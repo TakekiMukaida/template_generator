@@ -8,6 +8,7 @@
 require "digest"
 require "fileutils"
 require "json"
+require "open3"
 require "optparse"
 require "pathname"
 
@@ -50,6 +51,13 @@ module Normal03EquipmentRelease
 
   def sha256(path)
     Digest::SHA256.file(path).hexdigest
+  end
+
+  def current_commit
+    stdout, stderr, status = Open3.capture3("git", "-C", ROOT.to_s, "rev-parse", "HEAD")
+    raise Error, "cannot resolve generator commit: #{stderr}" unless status.success?
+
+    stdout.strip
   end
 
   def load_json(path)
@@ -234,13 +242,14 @@ module Normal03EquipmentRelease
     APPLESCRIPT
   end
 
-  def candidate_manifest(release_dir)
+  def candidate_manifest(release_dir, generator_commit:)
     {
       "schemaVersion" => 1,
       "state" => "ILLUSTRATOR_READY",
       "promotionAllowed" => false,
       "templateId" => TEMPLATE_ID,
       "version" => TARGET_VERSION,
+      "generatorCommit" => generator_commit,
       "requiredAssets" => REQUIRED_ASSETS,
       "files" => {
         "base_templete.ai" => "PENDING_ILLUSTRATOR",
@@ -286,12 +295,13 @@ module Normal03EquipmentRelease
     }
   end
 
-  def runtime_report(build_dir:, profile:, cases:, inventory:, manifest:)
+  def runtime_report(build_dir:, profile:, cases:, inventory:, manifest:, generator_commit:)
     command = "osascript #{build_dir.join('run-illustrator.applescript')}"
     {
       "schemaVersion" => 1,
       "templateId" => TEMPLATE_ID,
       "version" => TARGET_VERSION,
+      "generatorCommit" => generator_commit,
       "overallStatus" => "ILLUSTRATOR_READY",
       "pass" => false,
       "promotionAllowed" => false,
@@ -371,6 +381,7 @@ module Normal03EquipmentRelease
     build_dir = Pathname.new(build_dir).expand_path
     assert!(!build_dir.exist?, "refusing to overwrite isolated build directory: #{build_dir}")
     source_manifest = validate_source_bundle!
+    generator_commit = current_commit
     profile = load_layout_profile
     assert!(profile.fetch("destinationLayer") == DESTINATION_LAYER, "equipment destination layer mismatch")
     assert!(profile.fetch("cleanupLayers") == [LEGACY_FIXED_LAYER], "equipment cleanup layer mismatch")
@@ -399,13 +410,13 @@ module Normal03EquipmentRelease
     run_path = build_dir.join("run-illustrator.applescript")
     run_path.write(apple_script(runtime_dir.join(PATCH_SCRIPT.basename), patch_config_path))
 
-    manifest = candidate_manifest(release_dir)
+    manifest = candidate_manifest(release_dir, generator_commit:)
     write_json(build_dir.join("manifest.candidate.json"), manifest)
     write_json(release_dir.join("manifest.candidate.json"), manifest)
     write_json(qa_dir.join("equipment-placement.json"), equipment_qa(profile:, cases:, inventory:))
     write_json(
       qa_dir.join("runtime-validation.json"),
-      runtime_report(build_dir:, profile:, cases:, inventory:, manifest:)
+      runtime_report(build_dir:, profile:, cases:, inventory:, manifest:, generator_commit:)
     )
 
     assert!(sha256(SOURCE_BUNDLE.join("base_templete.ai")) == source_manifest.fetch("files").fetch("base_templete.ai"), "source AI changed during preparation")
