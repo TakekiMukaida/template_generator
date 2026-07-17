@@ -1,0 +1,23 @@
+{
+  "defaults": {
+    "textType":"POINTTEXT", "horizontalAlign":"LEFT", "verticalAlign":"MIDDLE",
+    "maxLines":1, "allowWrap":false, "sizeStep":0.25
+  },
+  "items": {
+    "room_name": {"horizontalAlign":"LEFT","maxLines":2,"allowWrap":false,"minSize":16,"fitToLogicalBounds":true},
+    "completion_date_and_is_it_done": {"horizontalAlign":"CENTER","minSize":6,"fitToLogicalBounds":true},
+    "property_type": {"horizontalAlign":"CENTER","minSize":7,"fitToLogicalBounds":true},
+    "price": {"horizontalAlign":"CENTER","minSize":24,"fitToLogicalBounds":true},
+    "room_size": {"horizontalAlign":"CENTER","minSize":13,"fitToLogicalBounds":true},
+    "room_type": {"horizontalAlign":"CENTER","minSize":14,"fitToLogicalBounds":true},
+    "detail": {"textType":"AREATEXT","horizontalAlign":"LEFT","verticalAlign":"TOP","maxLines":6,"allowWrap":true,"minSize":4.5,"sizeStep":0.1},
+    "life_information_name": {"horizontalAlign":"LEFT","verticalAlign":"TOP","maxLines":10,"allowWrap":false,"minSize":4.25,"sizeStep":0.1,"fitToLogicalBounds":true},
+    "life_information_distance": {"horizontalAlign":"RIGHT","verticalAlign":"TOP","maxLines":10,"allowWrap":false,"minSize":4.25,"sizeStep":0.1,"fitToLogicalBounds":true},
+    "walking_time": {"horizontalAlign":"CENTER","minSize":8,"reuseSourceFrame":true,"fitToLogicalBounds":true},
+    "station_name_with_brackets": {"horizontalAlign":"CENTER","minSize":7,"fitToLogicalBounds":true},
+    "line_and_railway": {"horizontalAlign":"CENTER","minSize":5,"fitToLogicalBounds":true},
+    "point1": {"horizontalAlign":"LEFT","minSize":7,"fitToLogicalBounds":true},
+    "point2": {"horizontalAlign":"LEFT","minSize":6,"reuseSourceFrame":true,"fitToLogicalBounds":true},
+    "point3": {"horizontalAlign":"LEFT","minSize":6,"reuseSourceFrame":true,"fitToLogicalBounds":true}
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "defaults": {
+    "textType": "POINTTEXT",
+    "horizontalAlign": "LEFT",
+    "verticalAlign": "MIDDLE",
+    "maxLines": 1,
+    "allowWrap": false,
+    "sizeStep": 0.25
+  },
+  "items": {
+    "address": {
+      "maxLines": 2,
+      "allowWrap": true,
+      "minSize": 8,
+      "fitToLogicalBounds": true
+    },
+    "room_name": {
+      "collapseInputLineBreaks": true,
+      "minSize": 18,
+      "fitToLogicalBounds": true,
+      "preserveFontSizeWithHorizontalScale": true,
+      "minimumHorizontalScale": 85
+    },
+    "completion_date_and_is_it_done": {
+      "horizontalAlign": "CENTER",
+      "maxLines": 2,
+      "minSize": 7,
+      "reuseSourceFrame": true,
+      "fitToLogicalBounds": true
+    },
+    "property_type": {
+      "horizontalAlign": "CENTER",
+      "minSize": 7,
+      "fitToLogicalBounds": true
+    },
+    "price": {
+      "horizontalAlign": "CENTER",
+      "minSize": 22,
+      "reuseSourceFrame": true,
+      "fitToLogicalBounds": true
+    },
+    "room_size": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "minSize": 14,
+      "reuseSourceFrame": true,
+      "fitToLogicalBounds": false,
+      "preserveSourceFramePlacement": true,
+      "validateToLogicalBounds": true,
+      "templateValuePattern": {
+        "numericOnly": true
+      }
+    },
+    "room_type": {
+      "horizontalAlign": "LEFT",
+      "minSize": 14,
+      "reuseSourceFrame": true,
+      "fitToLogicalBounds": false,
+      "preserveUnchangedSourceFrame": false,
+      "preserveSourceFramePlacement": true,
+      "linkedSuffix": {
+        "name": "room_type_suffix",
+        "overlapPt": -0.112,
+        "rightBoundaryPt": 510,
+        "groupCentering": {
+          "referenceSuffix": "LDK",
+          "referenceWidthPt": 22.843,
+          "suffixWidthPtByValue": {
+            "LDK": 22.843,
+            "DK": 15.851,
+            "K": 7.63,
+            "R": 7.902,
+            "SLDK": 29.257,
+            "SDK": 22.264,
+            "SK": 14.043,
+            "SR": 14.315,
+            "L": 7.22,
+            "D": 8.448
+          }
+        }
+      }
+    },
+    "railway_and_line": {
+      "horizontalAlign": "CENTER",
+      "minSize": 5,
+      "reuseSourceFrame": true,
+      "fitToLogicalBounds": true
+    },
+    "station_name_with_brackets": {
+      "horizontalAlign": "CENTER",
+      "minSize": 8,
+      "reuseSourceFrame": true,
+      "fitToLogicalBounds": true
+    },
+    "walking_time": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "minSize": 8,
+      "reuseSourceFrame": true,
+      "fitToLogicalBounds": false,
+      "preserveSourceFramePlacement": true,
+      "templateValuePattern": {
+        "numericOnly": true,
+        "prefix": "徒歩",
+        "suffix": "分",
+        "preserveSourceNumericStyle": true
+      }
+    },
+    "point1": {
+      "minSize": 7,
+      "fitToLogicalBounds": true
+    },
+    "point2": {
+      "minSize": 6,
+      "reuseSourceFrame": true,
+      "fitToLogicalBounds": true
+    },
+    "point3": {
+      "minSize": 6,
+      "reuseSourceFrame": true,
+      "fitToLogicalBounds": true
+    },
+    "life_information_name": {
+      "verticalAlign": "TOP",
+      "maxLines": 6,
+      "maxInputLines": 6,
+      "minSize": 4.5,
+      "sizeStep": 0.1,
+      "reuseSourceFrame": true,
+      "fitToLogicalBounds": true
+    },
+    "life_information_distance": {
+      "horizontalAlign": "RIGHT",
+      "verticalAlign": "TOP",
+      "maxLines": 6,
+      "maxInputLines": 6,
+      "minSize": 4.5,
+      "sizeStep": 0.1,
+      "reuseSourceFrame": true,
+      "fitToLogicalBounds": true
+    },
+    "detail": {
+      "textType": "AREATEXT",
+      "verticalAlign": "TOP",
+      "maxLines": 7,
+      "allowWrap": true,
+      "minSize": 4.5,
+      "sizeStep": 0.1
+    }
+  }
+}

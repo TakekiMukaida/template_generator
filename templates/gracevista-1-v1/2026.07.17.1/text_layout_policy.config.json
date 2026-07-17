@@ -1,0 +1,138 @@
+{
+  "defaults": {
+    "textType": "POINTTEXT",
+    "horizontalAlign": "LEFT",
+    "verticalAlign": "MIDDLE",
+    "maxLines": 1,
+    "allowWrap": false,
+    "sizeStep": 0.5
+  },
+  "items": {
+    "room_name": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "allowWrap": false,
+      "minSize": 17.585,
+      "sizeStep": 0.1,
+      "offsetY": 3.178
+    },
+    "property_type": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 12.394,
+      "sizeStep": 0.1,
+      "offsetY": 2.295
+    },
+    "completion_date_and_is_it_done": {
+      "horizontalAlign": "RIGHT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 6,
+      "offsetY": 1.503
+    },
+    "detail": {
+      "textType": "AREATEXT",
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 4,
+      "allowWrap": true,
+      "minSize": 5.5,
+      "sizeStep": 0.25
+    },
+    "prise": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 24,
+      "offsetY": 7.907
+    },
+    "room_type": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 23.816,
+      "sizeStep": 0.1,
+      "offsetY": 8.195
+    },
+    "room_size": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 18.906,
+      "sizeStep": 0.1,
+      "offsetY": 5.928
+    },
+    "line": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 9.155,
+      "sizeStep": 0.1,
+      "offsetX": 0.001,
+      "offsetY": 1.687
+    },
+    "station_name_with_brackets_without_station": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 10,
+      "offsetX": -0.001,
+      "offsetY": 2.806
+    },
+    "walking_time_with_toho": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 10.958,
+      "sizeStep": 0.1,
+      "offsetY": 15.888
+    },
+    "life_information_name": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 2,
+      "allowWrap": false,
+      "minSize": 6,
+      "sharedFontGroup": "life_information_pair",
+      "offsetY": 1.48
+    },
+    "life_information_distance": {
+      "horizontalAlign": "RIGHT",
+      "verticalAlign": "TOP",
+      "maxLines": 2,
+      "allowWrap": false,
+      "minSize": 6,
+      "sharedFontGroup": "life_information_pair",
+      "offsetY": 1.48
+    },
+    "point1": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 9,
+      "sizeStep": 0.1,
+      "offsetX": -0.45,
+      "offsetY": 1.623
+    },
+    "point2": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 9,
+      "sizeStep": 0.1,
+      "offsetX": -0.45,
+      "offsetY": 1.665
+    },
+    "point3": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 10,
+      "sizeStep": 0.1,
+      "offsetX": -0.5,
+      "offsetY": 1.821
+    }
+  }
+}
