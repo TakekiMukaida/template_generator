@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Gate 1 and Gate 3 exporter-derived source TextFrame/style/run acceptance contract",
+  "items": [
+    {
+      "key": "completion_date",
+      "sourceTextFrame": "completion_date",
+      "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+      "fontSizePt": 8.667
+    },
+    {
+      "key": "is_it_done",
+      "sourceTextFrame": "is_it_done",
+      "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+      "fontSizePt": 8.667
+    },
+    {
+      "key": "property_type",
+      "sourceTextFrame": "property_type",
+      "postScriptName": "KozGoPr6N-Medium",
+      "fontSizePt": 6.0
+    },
+    {
+      "key": "property_version",
+      "sourceTextFrame": "property_version",
+      "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+      "fontSizePt": 6.432
+    }
+  ],
+  "forbiddenSourceTextFrames": [
+    "room_name"
+  ],
+  "requiredExporterMatchMethod": "exact_name_then_overlap",
+  "requirePerRunStyle": true,
+  "fontSizeTolerancePt": 0.01
+}

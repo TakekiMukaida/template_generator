@@ -1,0 +1,136 @@
+{
+  "version": 2,
+  "coordinateSystem": "artboard_top_left",
+  "destinationLayer": "リフォームコンテンツ/__renovated_facilities_dynamic__",
+  "cleanupLayers": [
+    "リフォームコンテンツ/__renovated_facilities_dynamic__/__legacy_fixed_equipment__"
+  ],
+  "region": {
+    "leftPt": 542.0,
+    "topPt": 308.0,
+    "widthPt": 292.0,
+    "heightPt": 84.0
+  },
+  "validation": {
+    "allowOverlap": false,
+    "artboardWidthPt": 841.89,
+    "artboardHeightPt": 595.276
+  },
+  "dbPlacementRows": [
+    {
+      "group_key": "new_exchange",
+      "anchor_left_pt": 577.0,
+      "baseline_center_y_pt": 322.0,
+      "slot_pitch_pt": 38.0,
+      "row_id": "renovation_upper_left",
+      "row_span_slots": 7,
+      "display_order": 10
+    },
+    {
+      "group_key": "new_replace",
+      "anchor_left_pt": 725.0,
+      "baseline_center_y_pt": 322.0,
+      "slot_pitch_pt": 38.0,
+      "row_id": "renovation_upper_middle",
+      "row_span_slots": 2,
+      "display_order": 20
+    },
+    {
+      "group_key": "other",
+      "anchor_left_pt": 811.0,
+      "baseline_center_y_pt": 350.0,
+      "slot_pitch_pt": 38.0,
+      "row_id": "renovation_upper_right",
+      "row_span_slots": 1,
+      "display_order": 30
+    }
+  ],
+  "groups": [
+    {
+      "key": "new_exchange",
+      "displayOrder": 10,
+      "orderedItemComponentIds": [
+        "system_kitchen",
+        "unit_bath",
+        "washstand",
+        "toilet",
+        "fittings",
+        "dishwasher",
+        "pipe_update"
+      ],
+      "emptyBehavior": "collapse",
+      "originXPt": 0.0,
+      "originYPt": 0.0,
+      "label": {
+        "centerXPt": 16.0,
+        "centerYPt": 42.0
+      },
+      "itemLayout": {
+        "strategy": "explicit_slots",
+        "slots": [
+          { "centerXPt": 49.0, "centerYPt": 14.0 },
+          { "centerXPt": 87.0, "centerYPt": 14.0 },
+          { "centerXPt": 125.0, "centerYPt": 14.0 },
+          { "centerXPt": 49.0, "centerYPt": 42.0 },
+          { "centerXPt": 87.0, "centerYPt": 42.0 },
+          { "centerXPt": 125.0, "centerYPt": 42.0 },
+          { "centerXPt": 87.0, "centerYPt": 70.0 }
+        ]
+      },
+      "sizing": {
+        "maxWidthPt": 139.0,
+        "maxHeightPt": 84.0
+      }
+    },
+    {
+      "key": "new_replace",
+      "displayOrder": 20,
+      "orderedItemComponentIds": [
+        "all_wallpaper",
+        "flooring"
+      ],
+      "emptyBehavior": "collapse",
+      "originXPt": 148.0,
+      "originYPt": 0.0,
+      "label": {
+        "centerXPt": 16.0,
+        "centerYPt": 42.0
+      },
+      "itemLayout": {
+        "strategy": "explicit_slots",
+        "slots": [
+          { "centerXPt": 49.0, "centerYPt": 28.0 },
+          { "centerXPt": 49.0, "centerYPt": 56.0 }
+        ]
+      },
+      "sizing": {
+        "maxWidthPt": 63.0,
+        "maxHeightPt": 84.0
+      }
+    },
+    {
+      "key": "other",
+      "displayOrder": 30,
+      "orderedItemComponentIds": [
+        "house_cleaning"
+      ],
+      "emptyBehavior": "collapse",
+      "originXPt": 228.0,
+      "originYPt": 0.0,
+      "label": {
+        "centerXPt": 16.0,
+        "centerYPt": 42.0
+      },
+      "itemLayout": {
+        "strategy": "explicit_slots",
+        "slots": [
+          { "centerXPt": 49.0, "centerYPt": 42.0 }
+        ]
+      },
+      "sizing": {
+        "maxWidthPt": 63.0,
+        "maxHeightPt": 84.0
+      }
+    }
+  ]
+}

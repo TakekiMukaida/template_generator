@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "destinationLayer": "リフォームコンテンツ/__renovated_facilities_dynamic__",
+  "legacyFixedLayer": "リフォームコンテンツ/__renovated_facilities_dynamic__/__legacy_fixed_equipment__",
+  "preserveObjects": [
+    "Life Point! heading",
+    "renovation background decoration",
+    "photos",
+    "plan",
+    "text frames"
+  ],
+  "legacyRegionArtboardTopLeftPt": {
+    "left": 542.0,
+    "top": 308.0,
+    "right": 834.0,
+    "bottom": 392.0
+  },
+  "requiredStaticCentersArtboardTopLeftPt": [
+    { "label": "new_exchange_label", "x": 558.0, "y": 350.0 },
+    { "label": "system_kitchen", "x": 591.0, "y": 322.0 },
+    { "label": "unit_bath", "x": 629.0, "y": 322.0 },
+    { "label": "washstand", "x": 667.0, "y": 322.0 },
+    { "label": "toilet", "x": 591.0, "y": 364.0 },
+    { "label": "fittings", "x": 629.0, "y": 364.0 },
+    { "label": "dishwasher", "x": 667.0, "y": 364.0 },
+    { "label": "new_replace_label", "x": 706.0, "y": 350.0 },
+    { "label": "all_wallpaper", "x": 750.0, "y": 322.0 },
+    { "label": "flooring", "x": 750.0, "y": 364.0 },
+    { "label": "other_label", "x": 784.0, "y": 350.0 },
+    { "label": "house_cleaning", "x": 826.0, "y": 322.0 }
+  ],
+  "requiredCandidateChecks": {
+    "minimumStaticCenterMatches": 12,
+    "maximumRegionAreaPt2": 40000.0,
+    "mustExcludeTextContents": [
+      "Life Point!",
+      "Merit!"
+    ]
+  }
+}
