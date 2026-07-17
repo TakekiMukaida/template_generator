@@ -4,7 +4,7 @@
   "sourceCommit": "429209f700f1f228c719d11e1242d37f769e9ea8",
   "schemaVersion": 1,
   "files": {
-    "base_templete.ai": "4bdef348d6e1f251605a84d2e2537ecb33a08bcd253fc904bae8709b925c0598",
+    "base_templete.ai": "74c82d8acf4d9f4fa0e8921fb6d100f80a607ecc4885a6379d75b5f25a08cf81",
     "text_layout_policy.config.json": "bf7a08fb84e856182560e5c1362a3d649b447485e8f562b01f27ae171a14eb76",
     "image_replace.config.json": "7666156fc76fe40daea30cc1251285bbe9728d9a45dbb26d74fb0ea5d27b2da6",
     "thumbnail.jpg": "bd66b9f7469cd64b75bd982c58639dcf297a1d5436f4b9f7252a11bffe3e7620"

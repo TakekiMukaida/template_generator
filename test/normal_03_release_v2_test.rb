@@ -53,6 +53,10 @@ class Normal03ReleaseV2Test < Minitest::Test
     refute_equal "room_name_two_lines", config.dig("propertyType", "styleSourceFrame")
     assert_equal 7, config.dig("routeSplit", "splitAt")
     assert_equal "RIGHT", config.dig("lifeInformation", "distanceJustification")
+    assert_equal "preserve_background", config.dig("station", "fixedLabelMode")
+    assert_equal "station_name_suffix", config.dig("station", "fixedLabelName")
+    assert_includes config.dig("station", "fixedLabelLayer"), "背景"
+    assert_equal "「澄川」", config.dig("station", "contents")
     %w[property_type point2 point3 room_type price].each do |name|
       assert config.fetch("bounds").any? { |bound| bound.fetch("name") == name }
     end

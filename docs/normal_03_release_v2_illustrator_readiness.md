@@ -54,14 +54,14 @@ source-referenceのcanonical payloadを新AIへ流し、元ネタと最終PDFを
 ## USER_VISUAL_REVIEW_READY
 
 2026-07-18にIllustrator実機でGate 1〜4を実行した。確定候補は
-`normal-03-v1-2026.07.18.1-true-source-candidate-r10`、実経路の証跡は
-`normal-03-v1-2026.07.18.1-runtime-r10` である。実経路は約19秒で
+`normal-03-v1-2026.07.18.1-true-source-candidate-r11`、実経路の証跡は
+`normal-03-v1-2026.07.18.1-runtime-r11` である。実経路は通常時間内に
 AI/PDF/JSON/logを生成し、canonical 18キー一致、`fits=false` なし、
 `source frame not found` なしで完走した。
 
-元AIと最終PDFを144 DPI・sRGBで比較した全体差分率は0.3378466%である。
+元AIと最終PDFを144 DPI・sRGBで比較した全体差分率は0.3314147%である。
 `completion_date`、`is_it_done`、`line`、`point1`〜`point3`、`price`、
-`property_version`、`railway`、`room_size`、`room_type`、`walking_time` は
+`property_version`、`railway`、`room_size`、`room_type`、`station_name`、`walking_time` は
 領域差分ゼロ、`detail` は0.08786%だった。画像領域は差分ゼロである。
 
 残差の主因は次の2点である。

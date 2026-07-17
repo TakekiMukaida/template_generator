@@ -56,8 +56,11 @@
   "station": {
     "from": "station_name_quoted",
     "expectedContents": "「澄川」",
-    "contents": "澄川駅",
+    "contents": "「澄川」",
     "name": "station_name",
+    "fixedLabelMode": "preserve_background",
+    "fixedLabelName": "station_name_suffix",
+    "fixedLabelLayer": "背景_固定テキスト",
     "fixedLabelContents": "駅",
     "fixedLabelBounds": {
       "left": 598.857,

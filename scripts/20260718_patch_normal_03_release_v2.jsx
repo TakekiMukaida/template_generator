@@ -360,7 +360,7 @@
     selected.remove();
   }
 
-  function removeFixedStationLabel(documentRef, spec, report) {
+  function preserveFixedStationLabel(documentRef, spec, report) {
     var matches = [];
     for (var index = 0; index < documentRef.textFrames.length; index++) {
       var frame = documentRef.textFrames[index];
@@ -372,8 +372,23 @@
     if (matches.length !== 1) {
       throw new Error("Expected one fixed station label, found " + matches.length);
     }
-    report.removedFixedObjects.push({type: "station_suffix", contents: spec.fixedLabelContents, bounds: boundsObject(matches[0])});
-    matches[0].remove();
+    if (String(spec.fixedLabelMode || "") !== "preserve_background") {
+      throw new Error("Unsupported fixed station label mode: " + spec.fixedLabelMode);
+    }
+    var frame = matches[0];
+    var fixedLayer = requireTopLayer(documentRef, spec.fixedLabelLayer);
+    fixedLayer.locked = false;
+    fixedLayer.visible = true;
+    frame.name = String(spec.fixedLabelName);
+    frame.note = "auto-flyer fixed text frame";
+    frame.move(fixedLayer, ElementPlacement.PLACEATBEGINNING);
+    report.preservedFixedObjects.push({
+      type: "station_suffix",
+      name: frame.name,
+      layer: fixedLayer.name,
+      contents: spec.fixedLabelContents,
+      bounds: boundsObject(frame)
+    });
   }
 
   function namePhotoFrames(documentRef, specs, report) {
@@ -593,7 +608,8 @@
     splitFrames: [],
     createdFrames: [],
     renamedFrames: [],
-    removedFixedObjects: []
+    removedFixedObjects: [],
+    preservedFixedObjects: []
   };
 
   try {
@@ -624,7 +640,7 @@
 
     splitFrame(documentRef, textLayer, config.completionDateSplit, report);
     splitFrame(documentRef, textLayer, config.routeSplit, report);
-    removeFixedStationLabel(documentRef, config.station, report);
+    preserveFixedStationLabel(documentRef, config.station, report);
     namePhotoFrames(documentRef, config.photoFrames, report);
     configureStation(documentRef, config.station, report);
     configureWalkingTime(documentRef, config.walkingTime, report);
