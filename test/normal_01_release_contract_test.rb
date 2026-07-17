@@ -132,7 +132,7 @@ class Normal01ReleaseContractTest < Minitest::Test
 
     assert_equal "normal-01", manifest.fetch("templateId")
     assert_equal VERSION, manifest.fetch("version")
-    assert_equal "illustrator_built_uncommitted", manifest.fetch("buildStatus")
+    assert_equal "illustrator_built", manifest.fetch("buildStatus")
     assert_equal false, manifest.fetch("releaseApproved")
     assert_equal false, manifest.fetch("userVisualReviewApproved")
   end
