@@ -469,8 +469,8 @@ gate5_checks = [
     ],
   ),
   check(
-    "activation and production actions remain prohibited",
-    manifest["releaseApproved"] == false && manifest["userVisualReviewApproved"] == false,
+    "user visual review and release approval are recorded without production activation",
+    manifest["releaseApproved"] == true && manifest["userVisualReviewApproved"] == true,
     details: {
       "devIsActiveTruePerformed" => false,
       "productionUploadOrRegistrationPerformed" => false,

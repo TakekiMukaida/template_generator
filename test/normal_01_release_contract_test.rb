@@ -209,14 +209,14 @@ class Normal01ReleaseContractTest < Minitest::Test
     end
   end
 
-  def test_manifest_is_explicitly_not_a_release_approval
+  def test_manifest_records_explicit_user_visual_and_release_approval
     manifest = read_json(File.join(BUNDLE_DIR, "manifest.json"))
 
     assert_equal "normal-01", manifest.fetch("templateId")
     assert_equal VERSION, manifest.fetch("version")
     assert_equal "illustrator_built", manifest.fetch("buildStatus")
-    assert_equal false, manifest.fetch("releaseApproved")
-    assert_equal false, manifest.fetch("userVisualReviewApproved")
+    assert_equal true, manifest.fetch("releaseApproved")
+    assert_equal true, manifest.fetch("userVisualReviewApproved")
   end
 
   def test_runtime_report_separates_static_preflight_from_illustrator_finalization

@@ -10,6 +10,7 @@
 - TextFrameとlogical bounds: 名前・source identityとも一対一
 - true-source: AI / PDF / adjusted JSON / logまで完走
 - 別物件 `adream`: 18項目すべて `fits: true`
+- 別物件PDF `エクレール小松島301号室`: 抽出警告0件、18項目すべて `fits: true`
 - 写真4枚: 置換成功
 - 間取り: 配置・埋め込み成功
 - `demo-standard`: 作業開始HEAD比で144 DPI画像差分0 px、18 items JSON一致
@@ -54,6 +55,12 @@ true-sourceと、API表示変換を通したadreamの両方で、次を確認し
 adreamでは `近鉄` + `奈良線`、`「石切」駅`、`徒歩11分`、`4LDK`、`81.90㎡`
 が同時に正常表示された。
 
+ユーザー目視承認後、`エクレール小松島301号室.pdf`をPDF抽出から再投入した。
+抽出必須項目の欠落・警告は0件で、`JR` + `仙山線`、`「東照宮」駅`、`徒歩12分`、
+`4LDK`、`73.18㎡`、Life Information 5行、`令和9年1月 / 下旬完了予定`が
+同時に正常表示され、18 canonical項目はすべて`fits: true`だった。元PDFに販売価格欄はなく、
+間取り提供素材は「間取り図準備中」のため、この2点は既定表示・提供素材をそのまま使用した。
+
 demo-standardは作業開始HEADからビルドしたruntimeと修正後runtimeへ同じ入力を与え、
 144 DPI画像のAEが0、`adjusted_text_bounds.json`の18 itemsが完全一致した。
 
@@ -79,5 +86,5 @@ Life Informationは真の元AIと修正後AIで、本文、座標、geometric/vi
 ## リリース状態
 
 normal-01の構造テスト、true-source、別物件実機テスト、APIテスト、runtime全182テスト、
-demo-standard回帰は通過している。ユーザーの目視承認までは
-`releaseApproved: false` / `userVisualReviewApproved: false` を維持する。
+demo-standard回帰は通過している。2026-07-18にユーザーの目視承認を受けたため、
+`releaseApproved: true` / `userVisualReviewApproved: true` とする。

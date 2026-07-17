@@ -5,9 +5,9 @@
   "sourceCommit": "2c80fdbe7d3b4312e83d2524ce866787dd6cdc61",
   "schemaVersion": 1,
   "buildStatus": "illustrator_built",
-  "releaseApproved": false,
-  "userVisualReviewApproved": false,
-  "notes": "Illustrator build and automated QA complete; explicit user visual approval remains required before release approval.",
+  "releaseApproved": true,
+  "userVisualReviewApproved": true,
+  "notes": "Illustrator build, automated QA, and explicit user visual review completed on 2026-07-18.",
   "files": {
     "base_templete.ai": "361df4ffbb60e693628819e9204be91a2141c33bfcb664fd9de05e01ce4cb775",
     "text_layout_policy.config.json": "1ed99627b80d94a1e660eaa9867f782bbddc50ec3bd10d7ffd89568934e14da8",
