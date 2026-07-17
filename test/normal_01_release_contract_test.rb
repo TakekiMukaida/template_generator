@@ -87,6 +87,83 @@ class Normal01ReleaseContractTest < Minitest::Test
       assert_equal true, policy.dig(name, "reuseSourceFrame")
       assert_equal true, policy.dig(name, "preserveSourceFramePlacement")
     end
+    %w[detail price].each do |name|
+      assert_equal true, policy.dig(name, "reuseSourceFrame")
+      assert_equal true, policy.dig(name, "preserveSourceFramePlacement")
+      assert_equal true, policy.dig(name, "preserveSourceTextRuns")
+    end
+  end
+
+  def test_address_is_a_template_derived_display_field_not_a_nineteenth_canonical_key
+    policy = read_json(File.join(BUNDLE_DIR, "text_layout_policy.config.json"))
+    binding = policy.fetch("templateDisplayRules").find do |rule|
+      rule["type"] == "derivedText" && rule["target"] == "address"
+    end
+
+    assert_equal "property.address", binding.fetch("sourcePath")
+    assert_equal ["japaneseAddressOverview"], binding.fetch("transforms")
+    refute_includes policy.fetch("items").keys, "address"
+    assert_equal true, policy.dig("derivedItems", "address", "reuseSourceFrame")
+    assert_equal true, policy.dig("derivedItems", "address", "preserveSourceFramePlacement")
+  end
+
+  def test_completion_period_redistribution_is_template_declared_and_data_driven
+    policy = read_json(File.join(BUNDLE_DIR, "text_layout_policy.config.json"))
+    rule = policy.fetch("templateDisplayRules").find do |entry|
+      entry["type"] == "moveJapanesePeriodSuffix"
+    end
+
+    assert_equal "completion_date", rule.fetch("source")
+    assert_equal "is_it_done", rule.fetch("target")
+    assert_equal true, policy.dig("items", "completion_date", "preserveUniformDateStyle")
+    join_rule = policy.fetch("templateDisplayRules").find do |entry|
+      entry["type"] == "joinDisplayText"
+    end
+    assert_equal "completion_date", join_rule.fetch("target")
+    assert_equal %w[completion_date is_it_done], join_rule.fetch("sources")
+    assert_equal "\n", join_rule.fetch("separator")
+    assert_equal true, join_rule.fetch("clearConsumedSources")
+  end
+
+  def test_source_equivalent_regions_use_measured_original_geometry
+    config = read_json(File.join(WORK_DIR, "input", "patch.config.json"))
+    slots = config.fetch("textSlots").to_h { |slot| [slot.fetch("name"), slot] }
+
+    assert_equal [474.981, -179.998, 567.034, -230.834], bounds_of(slots.fetch("price"))
+    assert_in_delta 265.036, slots.fetch("life_information_distance").fetch("right"), 0.001
+    assert_equal [285.07, -432.65, 603.752, -483.544], bounds_of(slots.fetch("detail"))
+    assert_equal [424.2, -95.525, 498.726, -126.746], bounds_of(slots.fetch("completion_date"))
+  end
+
+  def test_source_shell_regions_preserve_structure_without_text_equality_branching
+    items = read_json(
+      File.join(BUNDLE_DIR, "text_layout_policy.config.json"),
+    ).fetch("items")
+
+    %w[completion_date is_it_done].each do |name|
+      assert_equal true, items.dig(name, "preserveSourceBaseStyle")
+      assert_equal false, items.dig(name, "selfFitReplacement")
+    end
+    assert_equal true, items.dig("detail", "preserveSourceBaseStyle")
+    %w[life_information_name life_information_distance].each do |name|
+      assert_equal true, items.dig(name, "preserveSourceBaseStyle")
+      assert_equal false, items.dig(name, "preserveSourceTextRuns")
+    end
+  end
+
+  def test_life_information_uses_declared_pair_and_filler_styles_for_the_original_line_structure
+    items = read_json(
+      File.join(BUNDLE_DIR, "text_layout_policy.config.json"),
+    ).fetch("items")
+    name_policy = items.fetch("life_information_name")
+    combined = name_policy.fetch("combinedLinePair")
+    filler_style = name_policy.fetch("lifeInformationFillerStyle")
+
+    assert_equal "life_information_distance", combined.fetch("partner")
+    assert_equal [104.959, -351.533, 268.124, -402.915], bounds_of(combined.fetch("bounds"))
+    assert_equal [0, 1, 0, 0, 0, 0], combined.fetch("fillerCountOffsets")
+    assert_equal 40, filler_style.fetch("bodyTracking")
+    assert_equal [35, 35, 48, 54, 40, 40], filler_style.fetch("prefixTrackingByLine")
   end
 
   def test_access_route_is_two_contiguous_structural_frames
@@ -94,11 +171,16 @@ class Normal01ReleaseContractTest < Minitest::Test
     slots = config.fetch("textSlots").to_h { |slot| [slot.fetch("name"), slot] }
     policy = read_json(File.join(BUNDLE_DIR, "text_layout_policy.config.json")).fetch("items")
 
-    assert_in_delta slots.fetch("railway").fetch("right"), slots.fetch("line").fetch("left"), 0.001
+    assert_in_delta 369.253, slots.fetch("railway").fetch("right"), 0.001
+    assert_in_delta 369.25, slots.fetch("line").fetch("left"), 0.001
+    assert_in_delta slots.fetch("railway").fetch("right"), slots.fetch("line").fetch("left"), 0.01
     assert_equal "RIGHT", policy.dig("railway", "horizontalAlign")
     assert_equal "LEFT", policy.dig("line", "horizontalAlign")
     assert_equal "access_route_pair", policy.dig("railway", "sharedFontGroup")
     assert_equal "access_route_pair", policy.dig("line", "sharedFontGroup")
+    combined = policy.dig("railway", "combinedLinePair")
+    assert_equal "line", combined.fetch("partner")
+    assert_equal [327.643, -117.666, 386.953, -126.535], bounds_of(combined.fetch("bounds"))
   end
 
   def test_policy_never_requests_unchanged_text_equality_reuse
@@ -153,5 +235,9 @@ class Normal01ReleaseContractTest < Minitest::Test
 
   def read_json(path)
     JSON.parse(File.read(path))
+  end
+
+  def bounds_of(slot)
+    %w[left top right bottom].map { |key| slot.fetch(key) }
   end
 end

@@ -8,6 +8,44 @@
     "sizeStep": 0.25,
     "fitToLogicalBounds": true
   },
+  "templateDisplayRules": [
+    {
+      "type": "derivedText",
+      "target": "address",
+      "sourcePath": "property.address",
+      "transforms": [
+        "japaneseAddressOverview"
+      ]
+    },
+    {
+      "type": "moveJapanesePeriodSuffix",
+      "source": "completion_date",
+      "target": "is_it_done"
+    },
+    {
+      "type": "joinDisplayText",
+      "target": "completion_date",
+      "sources": [
+        "completion_date",
+        "is_it_done"
+      ],
+      "separator": "\n",
+      "clearConsumedSources": true
+    }
+  ],
+  "derivedItems": {
+    "address": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 2,
+      "maxInputLines": 2,
+      "minSize": 8,
+      "reuseSourceFrame": true,
+      "preserveSourceFramePlacement": true,
+      "preserveSourceTextRuns": true,
+      "preserveSourceCharacterTransforms": true
+    }
+  },
   "items": {
     "property_version": {
       "horizontalAlign": "CENTER",
@@ -25,22 +63,39 @@
       "validateToLogicalBounds": true
     },
     "is_it_done": {
-      "horizontalAlign": "CENTER",
-      "minSize": 7,
-      "reuseSourceFrame": true
-    },
-    "completion_date": {
-      "horizontalAlign": "CENTER",
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
       "minSize": 7,
       "reuseSourceFrame": true,
       "preserveSourceFramePlacement": true,
       "preserveSourceTextRuns": true,
+      "preserveSourceBaseStyle": true,
+      "selfFitReplacement": false,
+      "validateToLogicalBounds": true
+    },
+    "completion_date": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 2,
+      "maxInputLines": 2,
+      "minSize": 7,
+      "reuseSourceFrame": true,
+      "preserveSourceFramePlacement": true,
+      "preserveSourceTextRuns": true,
+      "preserveUniformDateStyle": true,
+      "preserveSourceBaseStyle": true,
+      "selfFitReplacement": false,
       "validateToLogicalBounds": true
     },
     "price": {
-      "horizontalAlign": "CENTER",
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
       "minSize": 22,
-      "reuseSourceFrame": true
+      "reuseSourceFrame": true,
+      "preserveSourceFramePlacement": true,
+      "preserveSourceTextRuns": true,
+      "preserveSourceCharacterTransforms": true,
+      "validateToLogicalBounds": true
     },
     "room_size": {
       "horizontalAlign": "CENTER",
@@ -71,7 +126,9 @@
       "sharedFontGroup": "life_information_pair",
       "reuseSourceFrame": true,
       "preserveSourceFramePlacement": true,
-      "preserveSourceTextRuns": true
+      "preserveSourceTextRuns": false,
+      "preserveSourceBaseStyle": true,
+      "preserveConfiguredVerticalAlign": true
     },
     "life_information_name": {
       "verticalAlign": "TOP",
@@ -82,7 +139,25 @@
       "sharedFontGroup": "life_information_pair",
       "reuseSourceFrame": true,
       "preserveSourceFramePlacement": true,
-      "preserveSourceTextRuns": true
+      "preserveSourceTextRuns": false,
+      "preserveSourceBaseStyle": true,
+      "preserveConfiguredVerticalAlign": true,
+      "combinedLinePair": {
+        "partner": "life_information_distance",
+        "bounds": {
+          "left": 104.959,
+          "top": -351.533,
+          "right": 268.124,
+          "bottom": -402.915,
+          "width": 163.165,
+          "height": 51.382
+        },
+        "fillerCountOffsets": [0, 1, 0, 0, 0, 0]
+      },
+      "lifeInformationFillerStyle": {
+        "bodyTracking": 40,
+        "prefixTrackingByLine": [35, 35, 48, 54, 40, 40]
+      }
     },
     "walking_time": {
       "horizontalAlign": "CENTER",
@@ -126,7 +201,18 @@
       "sharedFontGroup": "access_route_pair",
       "reuseSourceFrame": true,
       "preserveSourceFramePlacement": true,
-      "preserveSourceTextRuns": true
+      "preserveSourceTextRuns": true,
+      "combinedLinePair": {
+        "partner": "line",
+        "bounds": {
+          "left": 327.643,
+          "top": -117.666,
+          "right": 386.953,
+          "bottom": -126.535,
+          "width": 59.31,
+          "height": 8.869
+        }
+      }
     },
     "detail": {
       "textType": "AREATEXT",
@@ -134,7 +220,13 @@
       "maxLines": 7,
       "allowWrap": true,
       "minSize": 4.5,
-      "sizeStep": 0.1
+      "sizeStep": 0.1,
+      "reuseSourceFrame": true,
+      "preserveSourceFramePlacement": true,
+      "preserveSourceTextRuns": true,
+      "preserveSourceCharacterTransforms": true,
+      "preserveSourceBaseStyle": true,
+      "validateToLogicalBounds": true
     },
     "point3": {
       "minSize": 6,

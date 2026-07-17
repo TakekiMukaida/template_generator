@@ -12,31 +12,38 @@
 - 別物件 `adream`: 18項目すべて `fits: true`
 - 写真4枚: 置換成功
 - 間取り: 配置・埋め込み成功
+- `demo-standard`: 作業開始HEAD比で144 DPI画像差分0 px、18 items JSON一致
 
 ## 時間短縮策
 
 以前180dpiで元AI一致を確認済みのprepared AIを、毎回変更しない隔離入力として利用した。
 先にJSON・ポリシー・TextFrame構造を静的検査し、Illustratorは候補生成と最終確認に限定した。
 
-- base AI patch + bounds export: 約7〜13秒
-- true-source最終実行: 約21秒
-- 写真・間取りを含むadream実行: 約33秒
+- base AI patch + bounds export: 約8〜15秒
+- true-source最終実行: 約24秒
+- 写真・間取りを含むadream実行: 約32秒
 
 ## 実装
 
-- `railway` / `line` は、旧 `walk_route` の座標順で左右を決める。文字列では判定しない。
+- `railway` / `line` は、旧 `walk_route` の座標順で左右を決める。各canonical値を処理した後、
+  テンプレート宣言に従い元AIと同じ1フレームへ結合する。文字列では判定しない。
 - `station_name` は可変部分を `「...」` に正規化し、固定の `駅` は背景側へ保持する。
 - `walking_time` は数値を抽出し、`徒歩...分` をテンプレート接辞として再構成する。
 - `room_size` は数値を抽出し、元AIの固定アウトライン `㎡` を保持する。
 - `point2` / `point3` は固定の `■ ` と可変本文を再構成する。
 - `room_type` は単一TextFrame内の混在文字runとして再構成し、数字と接尾辞のサイズ・倍率を保持する。
-- Life Informationは名称・距離の2 canonical frameへ分け、共通フォントサイズと右揃えを適用する。
+- Life Informationは名称・距離を2 canonical frameとして処理し、共通フォントサイズと右揃えを適用する。
+  最終描画時は元AIと同じ1フレームへ戻し、本文tracking 40と行別リーダーtracking
+  `35/35/48/54/40/40` を構造的に再生成する。
+- `completion_date` / `is_it_done` はAPIのテンプレート宣言で2行表示へ結合する。
+  自動fitによる「完了予定」の7.5pt縮小を止め、元AIの11.465ptを維持する。
+- 左上住所は `property.address` からテンプレート宣言済みの表示用住所を派生する。
 - 同一文字列時だけTextFrameや全文字runを保存する分岐は使用しない。元ネタと同じ入力でも、
   他の入力と同じ注入・スタイル適用経路を通る。
 
 ## 実機結果
 
-true-sourceとadreamの両方で、次を確認した。
+true-sourceと、API表示変換を通したadreamの両方で、次を確認した。
 
 - `source frame not found`: 0件
 - `preserved duplicated source appearance`: 0件
@@ -47,28 +54,30 @@ true-sourceとadreamの両方で、次を確認した。
 adreamでは `近鉄` + `奈良線`、`「石切」駅`、`徒歩11分`、`4LDK`、`81.90㎡`
 が同時に正常表示された。
 
+demo-standardは作業開始HEADからビルドしたruntimeと修正後runtimeへ同じ入力を与え、
+144 DPI画像のAEが0、`adjusted_text_bounds.json`の18 itemsが完全一致した。
+
 ## 元AIとの視覚差分
 
-元AIとtrue-source最終PDFを180dpi・同一A4寸法で比較した。
+元AIとtrue-source最終PDFを144 DPI・同一ページ寸法・同一レンダラで比較した。
 
-- 画像寸法: 2105 x 1489 px
-- exact changed pixels: 103,206 px
-- exact changed rate: 3.29275%
+- 画像寸法: 1684 x 1191 px
+- exact changed pixels: 6,984 px（0.3482%）
+- 5%ノイズ閾値後 changed pixels: 212 px（0.0106%）
+- 領域別5%差分: Access 0 px / Life Information 163 px / detail 49 px
 
-差分には、canonical resolverによる物件概要・完了予定・Life Informationの表示正規化と、
-18キー契約に独立した住所表示がないことが含まれる。自動fitと別物件差し替えは合格しているが、
-元AI完全一致および左上住所の動的表示は未完了である。
+Life Informationは真の元AIと修正後AIで、本文、座標、geometric/visible bounds、
+全196文字のフォントサイズ・tracking・kerning方式・leadingが一致した。
+残る212 pxはPDFラスタライズ時のアンチエイリアス差で、文字DOMの不一致ではない。
 
-## residential-flyer側に残る仕事
+比較画像:
 
-normal-01の左上住所は、標準18キーに独立した `address` がないため、base AIだけでは別物件へ
-正しく差し替えられない。元住所を固定で残すと誤表示になるため、新版では空欄にしている。
-
-residential-flyer側で、抽出済み `property.address` からテンプレート表示用の住所を派生させる
-データ駆動機構が必要である。normal-01固有分岐や文字列一致分岐では実装しない。
+- `output/pdf/normal-01-20260718-rigor-r12/original.png`
+- `output/pdf/normal-01-20260718-rigor-r12/final.png`
+- `output/pdf/normal-01-20260718-rigor-r12/difference-white-exact.png`
 
 ## リリース状態
 
-今回実行したnormal-01の構造テスト、true-source、別物件実機テストは通過している。
-全4 fixtureとAPI / Worker E2E、ユーザーの目視承認、住所派生表示の方針決定までは
-`releaseApproved: false` を維持する。
+normal-01の構造テスト、true-source、別物件実機テスト、APIテスト、runtime全182テスト、
+demo-standard回帰は通過している。ユーザーの目視承認までは
+`releaseApproved: false` / `userVisualReviewApproved: false` を維持する。

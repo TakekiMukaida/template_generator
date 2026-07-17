@@ -7,11 +7,11 @@
   "buildStatus": "illustrator_built",
   "releaseApproved": false,
   "userVisualReviewApproved": false,
-  "notes": "Illustrator build and normal-01 local runtime validation complete; full Gate 4 E2E, address-derived display, and explicit user visual approval remain required.",
+  "notes": "Illustrator build and automated QA complete; explicit user visual approval remains required before release approval.",
   "files": {
-    "base_templete.ai": "e4ced5edfbf8e9233046a9f294e0cfae19891af99ffdf41ec18c28e7bbb1a3f5",
-    "text_layout_policy.config.json": "876d1e885cf767d7b55e379b90696c4f1689b02e0c006b902f5e04a588f4ca45",
+    "base_templete.ai": "361df4ffbb60e693628819e9204be91a2141c33bfcb664fd9de05e01ce4cb775",
+    "text_layout_policy.config.json": "1ed99627b80d94a1e660eaa9867f782bbddc50ec3bd10d7ffd89568934e14da8",
     "image_replace.config.json": "c8cf08f0c6adb956859e1a8a0c7050b7ad254e92f1c992aee7f625106315fe5b",
-    "thumbnail.jpg": "10e36cb18cb3c08b5df735a8170eff2518198eb89eb9a4fe1aa6ca3520a3276f"
+    "thumbnail.jpg": "9f415f844c805761ac22936595e2d1ccbcb26629cdba966c96b5853417849c23"
   }
 }

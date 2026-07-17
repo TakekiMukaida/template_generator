@@ -31,6 +31,7 @@ CANONICAL_KEYS = %w[
   point1
   room_name
 ].freeze
+TEMPLATE_DERIVED_KEYS = %w[address].freeze
 LEGACY_KEYS = %w[
   address
   completion_date_and_is_it_done
@@ -92,6 +93,7 @@ def output_text_results(path)
 
   document = read_json(path)
   items = document["items"]
+  return items if items.is_a?(Hash)
   return {} unless items.is_a?(Array)
 
   items.filter_map do |entry|
@@ -229,15 +231,21 @@ if options[:candidate_bounds].file?
   names = entries.map { |entry| entry.fetch("name") }
   source_names = entries.map { |entry| entry.dig("sourceTextFrame", "name") }
   source_indices = entries.map { |entry| entry.dig("sourceTextFrame", "index") }
+  expected_candidate_names = CANONICAL_KEYS + TEMPLATE_DERIVED_KEYS
   gate1_checks << check(
-    "candidate has exactly 18 canonical logical bounds",
-    names.sort == CANONICAL_KEYS.sort,
+    "candidate has 18 canonical bounds plus declared template-derived bounds",
+    names.sort == expected_candidate_names.sort,
     evidence: relative(options[:candidate_bounds]),
-    details: { "missing" => CANONICAL_KEYS - names, "extra" => names - CANONICAL_KEYS },
+    details: {
+      "missing" => expected_candidate_names - names,
+      "extra" => names - expected_candidate_names,
+      "canonical" => CANONICAL_KEYS,
+      "templateDerived" => TEMPLATE_DERIVED_KEYS,
+    },
   )
   gate1_checks << check(
     "TextFrame and logical bounds are one-to-one",
-    source_names == names && source_indices.compact.uniq.length == CANONICAL_KEYS.length,
+    source_names == names && source_indices.compact.uniq.length == expected_candidate_names.length,
     evidence: relative(options[:candidate_bounds]),
     details: { "logicalNames" => names, "sourceNames" => source_names, "sourceIndices" => source_indices },
   )

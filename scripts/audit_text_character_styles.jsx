@@ -67,16 +67,25 @@
     };
   }
 
-  function findNamedFrames(documentRef, names) {
+  function findNamedFrames(documentRef, names, contentsIncludes) {
     var requested = {};
     for (var nameIndex = 0; nameIndex < names.length; nameIndex++) {
       requested[String(names[nameIndex])] = true;
     }
+    var requestedContents = contentsIncludes || [];
     var frames = [];
     for (var frameIndex = 0; frameIndex < documentRef.textFrames.length; frameIndex++) {
       var frame = documentRef.textFrames[frameIndex];
       var name = String(frame.name || "");
-      if (!requested[name]) continue;
+      var contents = String(frame.contents || "");
+      var contentMatched = false;
+      for (var contentIndex = 0; contentIndex < requestedContents.length; contentIndex++) {
+        if (contents.indexOf(String(requestedContents[contentIndex])) >= 0) {
+          contentMatched = true;
+          break;
+        }
+      }
+      if (!requested[name] && !contentMatched) continue;
       var characters = [];
       for (var characterIndex = 0; characterIndex < frame.characters.length; characterIndex++) {
         var character = frame.characters[characterIndex];
@@ -90,12 +99,14 @@
           verticalScale: roundNumber(attributes.verticalScale),
           baselineShift: roundNumber(attributes.baselineShift),
           tracking: roundNumber(attributes.tracking),
+          kerning: roundNumber(attributes.kerning),
+          kerningMethod: String(attributes.kerningMethod || ""),
           leading: roundNumber(attributes.leading)
         });
       }
       frames.push({
         name: name,
-        contents: String(frame.contents || ""),
+        contents: contents,
         position: {x: roundNumber(frame.position[0]), y: roundNumber(frame.position[1])},
         geometricBounds: boundsObject(frame.geometricBounds),
         visibleBounds: boundsObject(frame.visibleBounds),
@@ -110,6 +121,7 @@
   var config = readJson(configFile);
   var documents = config.documents || [];
   var names = config.names || [];
+  var contentsIncludes = config.contentsIncludes || [];
   var results = [];
   var previousLevel = app.userInteractionLevel;
   try {
@@ -123,7 +135,7 @@
         results.push({
           label: String(documentSpec.label || inputFile.name),
           inputAi: inputFile.fsName,
-          frames: findNamedFrames(documentRef, names)
+          frames: findNamedFrames(documentRef, names, contentsIncludes)
         });
       } finally {
         documentRef.close(SaveOptions.DONOTSAVECHANGES);

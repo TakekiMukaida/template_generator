@@ -457,7 +457,7 @@
     return rect;
   }
 
-  function assertCanonicalTextFrames(doc, names) {
+  function assertCanonicalTextFrames(doc, names, derivedNames) {
     var counts = {};
     for (var index = 0; index < doc.textFrames.length; index++) {
       var name = String(doc.textFrames[index].name || "");
@@ -473,8 +473,16 @@
         );
       }
     }
+    for (var derivedIndex = 0; derivedIndex < derivedNames.length; derivedIndex++) {
+      var derivedName = derivedNames[derivedIndex];
+      if (counts[derivedName] !== 1) {
+        throw new Error(
+          "Expected exactly one template-derived TextFrame named " + derivedName + ", actual=" +
+          String(counts[derivedName] || 0)
+        );
+      }
+    }
     var legacyNames = [
-      "address",
       "completion_date_and_is_it_done",
       "completion_date_status",
       "railway_and_line",
@@ -525,6 +533,11 @@
   for (var slotIndex = 0; slotIndex < config.textSlots.length; slotIndex++) {
     canonicalNames.push(String(config.textSlots[slotIndex].name));
   }
+  var derivedNames = [];
+  var derivedSlots = config.templateDerivedTextSlots || [];
+  for (var derivedSlotIndex = 0; derivedSlotIndex < derivedSlots.length; derivedSlotIndex++) {
+    derivedNames.push(String(derivedSlots[derivedSlotIndex].name));
+  }
 
   var previousInteractionLevel = app.userInteractionLevel;
   var previousDialogs = app.displayDialogs;
@@ -547,27 +560,15 @@
 
     var completionSource = findNamedTextFrame(doc, "completion_date_status");
     appendLog(logFile, "step completion start");
-    var completionDateFrame = completionSource.duplicate();
+    var completionDateFrame = completionSource;
     var isItDoneFrame = completionSource.duplicate();
-    completionSource.remove();
-    setCanonicalFrame(
-      completionDateFrame,
-      "completion_date",
-      displayMap.completion_date,
-      textLayer,
-      findSlot(config, "completion_date"),
-      Justification.CENTER,
-      10
-    );
-    setCanonicalFrame(
-      isItDoneFrame,
-      "is_it_done",
-      displayMap.is_it_done,
-      textLayer,
-      findSlot(config, "is_it_done"),
-      Justification.CENTER,
-      10
-    );
+    renameCanonicalFrame(completionDateFrame, "completion_date", textLayer);
+    alignFrame(completionDateFrame, findSlot(config, "completion_date"), "LEFT", "TOP");
+    isItDoneFrame.contents = toIllustratorText(displayMap.is_it_done);
+    setJustification(isItDoneFrame, Justification.LEFT);
+    renameCanonicalFrame(isItDoneFrame, "is_it_done", textLayer);
+    alignFrame(isItDoneFrame, findSlot(config, "is_it_done"), "LEFT", "TOP");
+    isItDoneFrame.opacity = 0;
     appendLog(logFile, "step completion done");
 
     appendLog(logFile, "step route start");
@@ -587,7 +588,9 @@
     propertyVersionOutline.note = "normal-01 original RENOVATION outline";
     propertyVersionOutline.move(backgroundLayer, ElementPlacement.PLACEATBEGINNING);
 
-    var propertyVersionFrame = findNamedTextFrame(doc, "address");
+    var addressFrame = findNamedTextFrame(doc, "address");
+    renameCanonicalFrame(addressFrame, "address", textLayer);
+    var propertyVersionFrame = findNamedTextFrame(doc, "point1").duplicate();
     setCanonicalFrame(
       propertyVersionFrame,
       "property_version",
@@ -604,7 +607,9 @@
     appendLog(logFile, "step property type start");
     var propertyTypeOutline = findNearestGroup(doc, config.propertyTypeOutlineBounds);
     unlockAncestorChain(propertyTypeOutline);
-    propertyTypeOutline.remove();
+    propertyTypeOutline.name = "property_type__renovation_outline";
+    propertyTypeOutline.note = "normal-01 original RENOVATION property-type outline";
+    propertyTypeOutline.move(backgroundLayer, ElementPlacement.PLACEATBEGINNING);
     var propertyTypeFrame = findNamedTextFrame(doc, "point1").duplicate();
     setCanonicalFrame(
       propertyTypeFrame,
@@ -615,6 +620,7 @@
       Justification.CENTER,
       9.5
     );
+    propertyTypeFrame.opacity = 0;
     appendLog(logFile, "step property type done");
 
     appendLog(logFile, "step room type start");
@@ -683,13 +689,16 @@
     appendLog(logFile, "step remaining frames done");
 
     appendLog(logFile, "step assertions start");
-    assertCanonicalTextFrames(doc, canonicalNames);
+    assertCanonicalTextFrames(doc, canonicalNames, derivedNames);
     appendLog(logFile, "step assertions done");
 
     var debugLayer = doc.layers.add();
     debugLayer.name = "__text_bounds_debug__";
     for (var debugIndex = 0; debugIndex < config.textSlots.length; debugIndex++) {
       addInvisibleRect(debugLayer, config.textSlots[debugIndex], "auto-flyer logical bounds");
+    }
+    for (var derivedDebugIndex = 0; derivedDebugIndex < derivedSlots.length; derivedDebugIndex++) {
+      addInvisibleRect(debugLayer, derivedSlots[derivedDebugIndex], "auto-flyer template-derived logical bounds");
     }
     var planLayer = doc.layers.add();
     planLayer.name = "__plan_bounds_debug__";
@@ -704,8 +713,9 @@
     exportThumbnail(doc, thumbnailFile);
     appendLog(logFile, "saved output=" + outputFile.fsName);
     appendLog(logFile, "canonicalTextFrames=" + canonicalNames.length);
+    appendLog(logFile, "templateDerivedTextFrames=" + derivedNames.length);
     return "normal-01 prepared canonicalTextFrames=" + canonicalNames.length +
-      " output=" + outputFile.fsName;
+      " templateDerivedTextFrames=" + derivedNames.length + " output=" + outputFile.fsName;
   } catch (error) {
     appendLog(logFile, "[ERROR] " + (error && error.message ? error.message : error));
     throw error;

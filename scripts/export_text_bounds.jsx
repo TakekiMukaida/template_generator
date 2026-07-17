@@ -419,6 +419,11 @@
     var itemPolicy = null;
     if (layoutPolicyConfig && layoutPolicyConfig.items && layoutPolicyConfig.items.hasOwnProperty(name)) {
       itemPolicy = layoutPolicyConfig.items[name];
+    } else if (
+      layoutPolicyConfig && layoutPolicyConfig.derivedItems &&
+      layoutPolicyConfig.derivedItems.hasOwnProperty(name)
+    ) {
+      itemPolicy = layoutPolicyConfig.derivedItems[name];
     }
     return mergeLayoutPolicy(itemPolicy, defaults);
   }
@@ -835,6 +840,12 @@
       unmatchedStyleNames: unmatchedStyleNames,
       skippedItems: skipped
     };
+    if (
+      layoutPolicyConfig && layoutPolicyConfig.templateDisplayRules &&
+      layoutPolicyConfig.templateDisplayRules instanceof Array
+    ) {
+      payload.templateDisplayRules = layoutPolicyConfig.templateDisplayRules;
+    }
 
     outFile.encoding = "UTF-8";
     if (!outFile.open("w")) throw new Error("Failed to open output JSON: " + outFile.fsName);
