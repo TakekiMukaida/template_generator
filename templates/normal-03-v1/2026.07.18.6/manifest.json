@@ -1,0 +1,22 @@
+{
+  "templateId": "normal-03-v1",
+  "version": "2026.07.18.6",
+  "sourceCommit": "b6cd1ceb970d64c994e951ff64ed15f579424d5d",
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "9baefc15482b8512d8d6e1f0532a12123cf78a55d5b6768b6ffae2be91dced8f",
+    "text_layout_policy.config.json": "82c019962b3200974a95411df7574abdfe2944a564b544911219522b9792e529",
+    "image_replace.config.json": "7666156fc76fe40daea30cc1251285bbe9728d9a45dbb26d74fb0ea5d27b2da6",
+    "thumbnail.jpg": "bd66b9f7469cd64b75bd982c58639dcf297a1d5436f4b9f7252a11bffe3e7620"
+  },
+  "sidecarFiles": {
+    "equipment_icon_layout.config.json": "23d34409af478c4d69a2321ebdf593b196396ec0f8eccd8c355e399f3c17263f"
+  },
+  "equipmentIcons": {
+    "source": "shared_master",
+    "assetCount": 12,
+    "componentAssetsOverride": false
+  },
+  "releaseEligibility": false,
+  "releaseState": "candidate_staged_shared_equipment_gate3_pending"
+}
