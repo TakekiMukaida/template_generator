@@ -4,6 +4,7 @@ require "json"
 require "minitest/autorun"
 require "pathname"
 require_relative "../scripts/20260718_prepare_normal_03_equipment_release"
+require_relative "../scripts/20260718_finalize_normal_03_equipment_release"
 
 class Normal03EquipmentReleaseTest < Minitest::Test
   ROOT = Pathname.new(__dir__).parent.expand_path.freeze
@@ -59,5 +60,24 @@ class Normal03EquipmentReleaseTest < Minitest::Test
     assert_equal 13, inventory.fetch("assetCount")
     assert_equal "fail", inventory.dig("alignment", "status")
     assert_includes inventory.dig("alignment", "reasons"), "request names 12 assets but the installed common inventory contains 13 files"
+  end
+
+  def test_final_manifest_keeps_core_assets_and_equipment_profile_as_a_sidecar
+    manifest = Normal03EquipmentReleaseFinalizer.build_manifest(
+      source_commit: "abc123",
+      files: {
+        "base_templete.ai" => "a" * 64,
+        "text_layout_policy.config.json" => "b" * 64,
+        "image_replace.config.json" => "c" * 64,
+        "thumbnail.jpg" => "d" * 64
+      },
+      sidecar_files: {"equipment_icon_layout.config.json" => "e" * 64}
+    )
+
+    assert_equal "normal-03-v1", manifest.fetch("templateId")
+    assert_equal "2026.07.18.2", manifest.fetch("version")
+    assert_equal "abc123", manifest.fetch("sourceCommit")
+    assert_equal 4, manifest.fetch("files").length
+    assert_equal "e" * 64, manifest.dig("sidecarFiles", "equipment_icon_layout.config.json")
   end
 end

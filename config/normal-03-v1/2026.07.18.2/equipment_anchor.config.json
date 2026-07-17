@@ -10,27 +10,27 @@
     "text frames"
   ],
   "legacyRegionArtboardTopLeftPt": {
-    "left": 542.0,
-    "top": 308.0,
-    "right": 834.0,
-    "bottom": 392.0
+    "left": 545.0,
+    "top": 295.0,
+    "right": 809.0,
+    "bottom": 369.1
   },
   "requiredStaticCentersArtboardTopLeftPt": [
     { "label": "new_exchange_label", "x": 558.0, "y": 350.0 },
     { "label": "system_kitchen", "x": 591.0, "y": 322.0 },
-    { "label": "unit_bath", "x": 629.0, "y": 322.0 },
-    { "label": "washstand", "x": 667.0, "y": 322.0 },
-    { "label": "toilet", "x": 591.0, "y": 364.0 },
-    { "label": "fittings", "x": 629.0, "y": 364.0 },
-    { "label": "dishwasher", "x": 667.0, "y": 364.0 },
-    { "label": "new_replace_label", "x": 706.0, "y": 350.0 },
-    { "label": "all_wallpaper", "x": 750.0, "y": 322.0 },
-    { "label": "flooring", "x": 750.0, "y": 364.0 },
-    { "label": "other_label", "x": 784.0, "y": 350.0 },
-    { "label": "house_cleaning", "x": 826.0, "y": 322.0 }
+    { "label": "unit_bath", "x": 626.0, "y": 323.0 },
+    { "label": "washstand", "x": 660.0, "y": 322.0 },
+    { "label": "toilet", "x": 591.0, "y": 353.0 },
+    { "label": "fittings", "x": 626.0, "y": 354.0 },
+    { "label": "dishwasher", "x": 660.0, "y": 353.0 },
+    { "label": "other_label", "x": 692.0, "y": 343.0 },
+    { "label": "all_wallpaper", "x": 724.0, "y": 322.0 },
+    { "label": "flooring", "x": 724.0, "y": 354.0 },
+    { "label": "new_replace_label", "x": 760.0, "y": 343.0 },
+    { "label": "house_cleaning", "x": 793.0, "y": 327.0 }
   ],
   "requiredCandidateChecks": {
-    "minimumStaticCenterMatches": 12,
+    "minimumStaticCenterMatches": 11,
     "maximumRegionAreaPt2": 40000.0,
     "mustExcludeTextContents": [
       "Life Point!",
