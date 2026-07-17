@@ -1,0 +1,13 @@
+.DS_Store
+.codex-previews/
+
+# 生成物・検証用ワークスペース
+output/
+tmp/
+local_illustrator/
+
+# 旧資産・入力原本は正式bundleへの移行後に個別に整理する
+legacy/
+fixtures/
+例/
+テン*/

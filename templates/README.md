@@ -1,0 +1,28 @@
+# テンプレート正本
+
+テンプレート資産は、次のバージョン付きディレクトリで管理する。
+
+```text
+templates/<template-id>/<version>/
+├── base_templete.ai
+├── text_layout_policy.config.json
+├── image_replace.config.json
+├── thumbnail.jpg
+└── manifest.json
+```
+
+`base_text_bounds.json`、`base_templete_text_frame_metadata.json`、
+`adjusted_text_bounds.json` は `residential-flyer` の取り込み工程で再生成するため、
+この正本ディレクトリには保存しない。
+
+`manifest.json` の `sourceCommit` は、このリポジトリで4つの入力資産を最初に固定した
+commitを指す。manifest自身はその次のcommitで追加する。
+
+## 2026-07-17 回収分
+
+| templateId | version | 回収元 |
+| --- | --- | --- |
+| `normal-01` | `2026.07.17.1` | `residential-flyer/storage/blob-assets/templates/normal-01` |
+| `normal-03-v1` | `2026.07.17.1` | `residential-flyer/storage/blob-assets/templates/normal-03-v1` |
+| `gracevista-1-v1` | `2026.07.17.1` | `residential-flyer/storage/blob-assets/templates/gracevista-1-v1` |
+
