@@ -1,0 +1,12 @@
+{
+  "templateId": "normal-01",
+  "version": "2026.07.17.1",
+  "sourceCommit": "b4851505712a6d55c7a0c1bd106c8caa1b68a57e",
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "c4860b4a3ee19a8312fb90bb26b5fb2e24eace52ef64e4eb8c5023f8b74a6372",
+    "text_layout_policy.config.json": "2a3f49bd9e73a3df2fe0ab57662aab609524a6c6f2dc1da8e2dc54c498b440cb",
+    "image_replace.config.json": "c8cf08f0c6adb956859e1a8a0c7050b7ad254e92f1c992aee7f625106315fe5b",
+    "thumbnail.jpg": "0b2c206c21fb360f58e7e8046c3b473f8150ff858d0759f83e9c5fc171c6342b"
+  }
+}

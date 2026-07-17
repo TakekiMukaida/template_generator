@@ -1,0 +1,12 @@
+{
+  "templateId": "gracevista-1-v1",
+  "version": "2026.07.17.1",
+  "sourceCommit": "b4851505712a6d55c7a0c1bd106c8caa1b68a57e",
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "25138a8c3c708846c07a26cdd691ede35645a695651308698df69861f8e037b4",
+    "text_layout_policy.config.json": "5397fdf0db4d6aa8940b920938ed1b37eafffa080174c513f031de37cdefbe7f",
+    "image_replace.config.json": "292d5142beaf494203b1f7aa4c881d49c3c3fe520826778097569663cf427a2f",
+    "thumbnail.jpg": "d07101feff5debc597b4abf2f57277f8f20a34ffdd02a3deefba03e2569b353d"
+  }
+}

@@ -18,6 +18,12 @@ templates/<template-id>/<version>/
 `manifest.json` の `sourceCommit` は、このリポジトリで4つの入力資産を最初に固定した
 commitを指す。manifest自身はその次のcommitで追加する。
 
+全bundleの必須ファイル、SHA-256、`sourceCommit`を検証する。
+
+```bash
+ruby scripts/validate_template_bundles.rb
+```
+
 ## 2026-07-17 回収分
 
 | templateId | version | 回収元 |
@@ -25,4 +31,3 @@ commitを指す。manifest自身はその次のcommitで追加する。
 | `normal-01` | `2026.07.17.1` | `residential-flyer/storage/blob-assets/templates/normal-01` |
 | `normal-03-v1` | `2026.07.17.1` | `residential-flyer/storage/blob-assets/templates/normal-03-v1` |
 | `gracevista-1-v1` | `2026.07.17.1` | `residential-flyer/storage/blob-assets/templates/gracevista-1-v1` |
-

@@ -1,0 +1,12 @@
+{
+  "templateId": "normal-03-v1",
+  "version": "2026.07.17.1",
+  "sourceCommit": "b4851505712a6d55c7a0c1bd106c8caa1b68a57e",
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "d2818b52a89d7a60beaa38af4c906dee4aa8f0173cc45442c8b81636d0932beb",
+    "text_layout_policy.config.json": "9b6347688f9bf5b61c9427df54cb96c7da95f305934312a0a0180d1bfb187305",
+    "image_replace.config.json": "7666156fc76fe40daea30cc1251285bbe9728d9a45dbb26d74fb0ea5d27b2da6",
+    "thumbnail.jpg": "bd66b9f7469cd64b75bd982c58639dcf297a1d5436f4b9f7252a11bffe3e7620"
+  }
+}
