@@ -1,0 +1,49 @@
+{
+  "displayTextMap": {
+    "property_version": "",
+    "property_type": "新規リノベーション物件",
+    "is_it_done": "完了予定",
+    "completion_date": "令和7年10月下旬",
+    "price": "0,000",
+    "room_size": "77.51㎡",
+    "room_type": "3LDK",
+    "life_information_distance": "約370m（徒歩5分）\n約870m（徒歩11分）\n約560m（徒歩7分）\n約670m（徒歩9分）\n約400m（徒歩5分）\n約360m（徒歩5分）",
+    "life_information_name": "札幌市立澄川小学校\n札幌市立澄川中学校\nコープ西岡店\nツルハドラッグ澄川3条店\nセブンイレブン札幌澄川5条店\n若草公園",
+    "walking_time": "8",
+    "station_name": "「澄川」",
+    "line": "南北線",
+    "railway": "札幌市営地下鉄",
+    "detail": "●所在地／北海道札幌市南区澄川五条3-8-13●構造／RC造10階建1階部分●総戸数／22戸●築年月／平成11年5月●土地権利／所有権●用途地域／第二種住居地域、第二種中高層住居専用地域●専有面積／77.51㎡●テラス面積／17.95㎡●管理費／月額10,850円●修繕積立金／月額16,590円●管理会社／明和地所コミュニティ㈱●管理方式／巡回（全部委託）●エレベーター／有●ペット飼育／不可●駐車場／有（平面：月額13,000円）※空き状況は管理会社へ要確認●分譲会社／明和地所㈱●施工会社／佐藤工業㈱●現況／空室●引渡／即時",
+    "point3": "トランクルーム付き",
+    "point2": "オートロック・宅配ボックス付き",
+    "point1": "南東向き・陽当り良好",
+    "room_name": "クリオ澄川壱番館\n101号室"
+  },
+  "displayRunsMap": {
+    "walking_time": [
+      {
+        "start": 2,
+        "end": 3,
+        "style": {
+          "baseFontSize": 14.332,
+          "horizontalScale": 200,
+          "verticalScale": 200,
+          "postAlignBaselineShift": 5.4
+        },
+        "label": "normal_template_walking_minutes_digits"
+      }
+    ],
+    "room_size": [
+      {
+        "start": 0,
+        "end": 6,
+        "style": {
+          "baseFontSize": 11.407,
+          "horizontalScale": 130,
+          "verticalScale": 130
+        },
+        "label": "room_size_template_scale"
+      }
+    ]
+  }
+}

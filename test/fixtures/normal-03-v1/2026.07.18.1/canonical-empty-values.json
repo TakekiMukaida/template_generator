@@ -1,0 +1,32 @@
+{
+  "displayTextMap": {
+    "property_version": "",
+    "property_type": "",
+    "is_it_done": "",
+    "completion_date": "",
+    "price": "0,000",
+    "room_size": "",
+    "room_type": "",
+    "life_information_distance": "",
+    "life_information_name": "",
+    "walking_time": "",
+    "station_name": "",
+    "line": "",
+    "railway": "",
+    "detail": "",
+    "point3": "",
+    "point2": "",
+    "point1": "",
+    "room_name": ""
+  },
+  "displayRunsMap": {},
+  "layoutDirectives": {
+    "conditions": {
+      "otherFacilityRowsCount": 0,
+      "lifeInformationRowsCount": 0,
+      "lifeInformationExtendThreshold": 5
+    },
+    "textBounds": {},
+    "linkedObjects": {}
+  }
+}

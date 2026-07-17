@@ -67,8 +67,31 @@
     };
   }
 
+  function colorObject(color) {
+    if (!color) return null;
+    var typename = String(color.typename || "");
+    var output = {typename: typename};
+    if (typename === "CMYKColor") {
+      output.cyan = roundNumber(color.cyan);
+      output.magenta = roundNumber(color.magenta);
+      output.yellow = roundNumber(color.yellow);
+      output.black = roundNumber(color.black);
+    } else if (typename === "RGBColor") {
+      output.red = roundNumber(color.red);
+      output.green = roundNumber(color.green);
+      output.blue = roundNumber(color.blue);
+    } else if (typename === "GrayColor") {
+      output.gray = roundNumber(color.gray);
+    } else if (typename === "SpotColor") {
+      output.tint = roundNumber(color.tint);
+      try { output.spotName = String(color.spot.name || ""); } catch (_) { output.spotName = ""; }
+    }
+    return output;
+  }
+
   function findNamedFrames(documentRef, names) {
     var requested = {};
+    var includeAll = names.length === 0;
     for (var nameIndex = 0; nameIndex < names.length; nameIndex++) {
       requested[String(names[nameIndex])] = true;
     }
@@ -76,11 +99,13 @@
     for (var frameIndex = 0; frameIndex < documentRef.textFrames.length; frameIndex++) {
       var frame = documentRef.textFrames[frameIndex];
       var name = String(frame.name || "");
-      if (!requested[name]) continue;
+      if (!includeAll && !requested[name]) continue;
       var characters = [];
       for (var characterIndex = 0; characterIndex < frame.characters.length; characterIndex++) {
         var character = frame.characters[characterIndex];
         var attributes = character.characterAttributes;
+        var characterBounds = null;
+        try { characterBounds = boundsObject(character.geometricBounds); } catch (_) {}
         characters.push({
           index: characterIndex,
           text: String(character.contents || ""),
@@ -90,7 +115,13 @@
           verticalScale: roundNumber(attributes.verticalScale),
           baselineShift: roundNumber(attributes.baselineShift),
           tracking: roundNumber(attributes.tracking),
-          leading: roundNumber(attributes.leading)
+          leading: roundNumber(attributes.leading),
+          fillColor: colorObject(attributes.fillColor),
+          strokeColor: colorObject(attributes.strokeColor),
+          strokeWeight: roundNumber(attributes.strokeWeight),
+          overprintFill: Boolean(attributes.overprintFill),
+          overprintStroke: Boolean(attributes.overprintStroke),
+          geometricBounds: characterBounds
         });
       }
       frames.push({

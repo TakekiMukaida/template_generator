@@ -1,0 +1,126 @@
+{
+  "displayTextMap": {
+    "property_version": "RENOVATION",
+    "property_type": "新規リノベーション\n物件",
+    "is_it_done": "完了予定",
+    "completion_date": "令和9年2月下旬",
+    "price": "12,880",
+    "room_size": "128.88㎡",
+    "room_type": "4LDK+WIC+SIC",
+    "life_information_distance": "約1180m(徒歩15分)\n約1870m(徒歩24分)\n約640m(徒歩8分)\n約720m(徒歩9分)\n約410m(徒歩6分)\n約960m(徒歩12分)",
+    "life_information_name": "千代田区立とても長い名称の中央第一小学校\n千代田区立とても長い名称の中央中学校\nスーパーマーケット都心中央公園前プレミアム店\nドラッグストア都心中央公園前メディカルモール店\nセブンイレブン都心中央公園前タワー店\n都心中央公園こども広場",
+    "walking_time": "13 分",
+    "station_name": "永田町駅",
+    "line": "有楽町線",
+    "railway": "東京地下鉄",
+    "detail": "●所在地／東京都千代田区架空町一丁目二番三号セントラルタワー ●交通／東京地下鉄有楽町線 「永田町」駅徒歩13分 ●構造／鉄骨鉄筋コンクリート造地下2階地上35階建12階部分 ●総戸数／348戸 ●築年月／2001年11月 ●土地権利／所有権 ●用途地域／商業地域・第二種住居地域 ●専有面積／128.88㎡ ●バルコニー面積／24.58㎡ ●ルーフバルコニー面積／38.75㎡ ●管理費／月額48,900円 ●修繕積立金／月額37,200円 ●管理会社／長い管理会社名称コミュニティサービス株式会社 ●管理方式／全部委託 日勤 ●エレベーター／有 ●ペット飼育／規約の範囲内で飼育可 ●駐車場／機械式駐車場有（空き状況とサイズ制限は管理会社へ要確認） ●分譲会社／長い分譲会社名称不動産株式会社 ●施工会社／長い施工会社名称建設共同企業体 ●引渡／令和9年2月下旬",
+    "point3": "24時間有人管理・コンシェルジュサービス・各階ごみ置場あり",
+    "point2": "大型ウォークインクローゼットとシューズインクローゼットを完備",
+    "point1": "全居室から都心の眺望を楽しめる南東角住戸です",
+    "room_name": "ザ・パークハウス都心中央公園前プレミアムレジデンス\n1208号室"
+  },
+  "displayRunsMap": {
+    "walking_time": [
+      {
+        "start": 2,
+        "end": 3,
+        "style": {
+          "baseFontSize": 6
+        },
+        "label": "space_before_minute_unit"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "style": {
+          "baseFontSize": 9
+        },
+        "label": "minute_unit"
+      }
+    ]
+  },
+  "layoutDirectives": {
+    "conditions": {
+      "otherFacilityRowsCount": 4,
+      "lifeInformationRowsCount": 6,
+      "lifeInformationExtendThreshold": 5
+    },
+    "textBounds": {
+      "life_information": {
+        "boundsDelta": {
+          "top": 10.0
+        },
+        "fitBoundsDelta": {
+          "height": 10.0
+        },
+        "layoutPolicyOverrides": {
+          "maxLines": 6
+        },
+        "reason": "life information の追加行数に合わせて、対象ボックスを上方向へ拡張する。"
+      },
+      "life_information_distance": {
+        "boundsDelta": {
+          "top": 10.0
+        },
+        "fitBoundsDelta": {
+          "height": 10.0
+        },
+        "layoutPolicyOverrides": {
+          "maxLines": 6
+        },
+        "reason": "life information の追加行数に合わせて、対象ボックスを上方向へ拡張する。"
+      },
+      "life_information_name": {
+        "boundsDelta": {
+          "top": 10.0
+        },
+        "fitBoundsDelta": {
+          "height": 10.0
+        },
+        "layoutPolicyOverrides": {
+          "maxLines": 6
+        },
+        "reason": "life information の追加行数に合わせて、対象ボックスを上方向へ拡張する。"
+      },
+      "school_distances": {
+        "boundsDelta": {
+          "top": 10.0
+        },
+        "fitBoundsDelta": {
+          "height": 10.0
+        },
+        "layoutPolicyOverrides": {
+          "maxLines": 6
+        },
+        "reason": "life information の追加行数に合わせて、対象ボックスを上方向へ拡張する。"
+      },
+      "school_names": {
+        "boundsDelta": {
+          "top": 10.0
+        },
+        "fitBoundsDelta": {
+          "height": 10.0
+        },
+        "layoutPolicyOverrides": {
+          "maxLines": 6
+        },
+        "reason": "life information の追加行数に合わせて、対象ボックスを上方向へ拡張する。"
+      }
+    },
+    "linkedObjects": {
+      "lifeInformationHeading": {
+        "matchText": "Life Information",
+        "positionDelta": {
+          "y": 10.0
+        },
+        "moveParentGroup": true,
+        "groupFallback": {
+          "targetName": "life_information_name",
+          "layerName": "テキスト",
+          "maxVerticalGapPt": 20.0
+        },
+        "reason": "life information 欄の拡張に合わせて見出しを上へ移動する。"
+      }
+    }
+  }
+}

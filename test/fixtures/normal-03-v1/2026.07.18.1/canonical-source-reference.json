@@ -1,0 +1,126 @@
+{
+  "displayTextMap": {
+    "property_version": "RENOVATION",
+    "property_type": "新規リノベーション\n物件",
+    "is_it_done": "完了予定",
+    "completion_date": "令和7年10月下旬",
+    "price": "0,000",
+    "room_size": "77.51㎡",
+    "room_type": "3LDK",
+    "life_information_distance": "約370m(徒歩5分)\n約870m(徒歩11分)\n約560m(徒歩7分)\n約670m(徒歩9分)\n約400m(徒歩5分)\n約360m(徒歩5分)",
+    "life_information_name": "札幌市立澄川小学校\n札幌市立澄川中学校\nコープ西岡店\nツルハドラッグ澄川3条店\nセブンイレブン札幌澄川5条店\n若草公園",
+    "walking_time": "8 分",
+    "station_name": "澄川駅",
+    "line": "南北線",
+    "railway": "札幌市営地下鉄",
+    "detail": "●所在地／北海道札幌市南区澄川五条3-8-13 ●交通／札幌市営地下鉄南北線 「澄川」駅徒歩8分 ●構造／RC造10階建1階部分 ●総戸数／22戸 ●築年月／1999年5月 ●土地権利／所有権 ●用途地域／第二種住居地域、第二種中高層住居専用地域 ●専有面積／77.51㎡ ●テラス面積／17.95㎡ ●管理費／月額10,850円 ●修繕積立金／月額16,590円 ●管理会社／明和地所コミュニティ㈱ ●管理方式／全部委託 巡回 ●エレベーター／有 ●ペット飼育／不可 ●駐車場／有（平面：月額13,000円）※空き状況は管理会社へ要確認 月額13,000円 ●分譲会社／明和地所㈱ ●施工会社／佐藤工業㈱ ●引渡／令和7年10月下旬",
+    "point3": "トランクルーム付き",
+    "point2": "オートロック・宅配ボックス付き",
+    "point1": "南東向き・陽当り良好",
+    "room_name": "クリオ澄川壱番館\n101号室"
+  },
+  "displayRunsMap": {
+    "walking_time": [
+      {
+        "start": 1,
+        "end": 2,
+        "style": {
+          "baseFontSize": 6
+        },
+        "label": "space_before_minute_unit"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "style": {
+          "baseFontSize": 9
+        },
+        "label": "minute_unit"
+      }
+    ]
+  },
+  "layoutDirectives": {
+    "conditions": {
+      "otherFacilityRowsCount": 4,
+      "lifeInformationRowsCount": 6,
+      "lifeInformationExtendThreshold": 5
+    },
+    "textBounds": {
+      "life_information": {
+        "boundsDelta": {
+          "top": 10.0
+        },
+        "fitBoundsDelta": {
+          "height": 10.0
+        },
+        "layoutPolicyOverrides": {
+          "maxLines": 6
+        },
+        "reason": "life information の追加行数に合わせて、対象ボックスを上方向へ拡張する。"
+      },
+      "life_information_distance": {
+        "boundsDelta": {
+          "top": 10.0
+        },
+        "fitBoundsDelta": {
+          "height": 10.0
+        },
+        "layoutPolicyOverrides": {
+          "maxLines": 6
+        },
+        "reason": "life information の追加行数に合わせて、対象ボックスを上方向へ拡張する。"
+      },
+      "life_information_name": {
+        "boundsDelta": {
+          "top": 10.0
+        },
+        "fitBoundsDelta": {
+          "height": 10.0
+        },
+        "layoutPolicyOverrides": {
+          "maxLines": 6
+        },
+        "reason": "life information の追加行数に合わせて、対象ボックスを上方向へ拡張する。"
+      },
+      "school_distances": {
+        "boundsDelta": {
+          "top": 10.0
+        },
+        "fitBoundsDelta": {
+          "height": 10.0
+        },
+        "layoutPolicyOverrides": {
+          "maxLines": 6
+        },
+        "reason": "life information の追加行数に合わせて、対象ボックスを上方向へ拡張する。"
+      },
+      "school_names": {
+        "boundsDelta": {
+          "top": 10.0
+        },
+        "fitBoundsDelta": {
+          "height": 10.0
+        },
+        "layoutPolicyOverrides": {
+          "maxLines": 6
+        },
+        "reason": "life information の追加行数に合わせて、対象ボックスを上方向へ拡張する。"
+      }
+    },
+    "linkedObjects": {
+      "lifeInformationHeading": {
+        "matchText": "Life Information",
+        "positionDelta": {
+          "y": 10.0
+        },
+        "moveParentGroup": true,
+        "groupFallback": {
+          "targetName": "life_information_name",
+          "layerName": "テキスト",
+          "maxVerticalGapPt": 20.0
+        },
+        "reason": "life information 欄の拡張に合わせて見出しを上へ移動する。"
+      }
+    }
+  }
+}

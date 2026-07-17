@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "generator": "scripts/20260718_generate_normal_03_canonical_fixtures.py",
+  "residentialRepositoryCommit": "afcabcf2db6b89857fc3439781e798a81fa2242c",
+  "resolver": {
+    "path": "packages/backend/api/app/calc_modules/content_resolution/resolver.py",
+    "sha256": "a72d98df7323fbbf4b79d2d9c0416101a7a2de8207d5c45a469710cad1966bd4"
+  },
+  "testBuilder": {
+    "path": "packages/backend/api/tests/test_content_resolution_resolver.py",
+    "sha256": "5760d421644449b82d4c367fa4a744c1f84a67c7b2bdc637483f52891e0d1fd7"
+  },
+  "canonicalKeys": [
+    "property_version",
+    "property_type",
+    "is_it_done",
+    "completion_date",
+    "price",
+    "room_size",
+    "room_type",
+    "life_information_distance",
+    "life_information_name",
+    "walking_time",
+    "station_name",
+    "line",
+    "railway",
+    "detail",
+    "point3",
+    "point2",
+    "point1",
+    "room_name"
+  ],
+  "cases": {
+    "source-reference": {
+      "purpose": "source AI content reconstructed through PropertyContentInput",
+      "referenceDate": "2025-07-18",
+      "inputPath": "resolver-input-source-reference.json",
+      "inputSha256": "f650122e6723c57b2b895958ee1bcf6050b5e4cdf9bc1d558bd8ff0bff833c33",
+      "payloadPath": "canonical-source-reference.json",
+      "payloadSha256": "eb7425f5f6be3fdf4896c2d6022e63af30e69ac62af872ef2eecaac076214304",
+      "displayTextMapSha256": "711e2c556fb0a5a04b2fc455aedca409959290061ff5c95ba542e3a27413e5c1",
+      "displayTextLineSha256": {
+        "property_version": [
+          "d359fc23d72be9f8fcd013ad0a96e05e68c63a139b157d9c24bf4143227574f1"
+        ],
+        "property_type": [
+          "b7e6f357c083ac3de6ae798404a822048301cbf8c5a776820d4e4349b8ce1514",
+          "bf7991eeeecf161a1cadad9d0cb3f37c0185768a0ba2bcc650452518ea9ceaaf"
+        ],
+        "is_it_done": [
+          "a1dbe5ccba67c7586e69efb6a48acae0f3fa041d34bd98607877bb85f3560a6e"
+        ],
+        "completion_date": [
+          "0c1356f94833109f364da87bb41276133dc33ead780d3ba77021976704545cbf"
+        ],
+        "price": [
+          "55dca63a40d45ead8e7fcaa71c4be438189c323d426125900d6cb1043fa41ff9"
+        ],
+        "room_size": [
+          "5671ad2be0c27e5f47c55a1031181a6622c9efe944b9fbfd1e63ae2290f2cdd0"
+        ],
+        "room_type": [
+          "630ae40ac8bf0fbf8df33de3d4fbe86dee72409e1472b5a66e8a44e2bea393a4"
+        ],
+        "life_information_distance": [
+          "421ff298f9ae7b9707bddffc36720d6e880a475741806aed42d18290bfe7f455",
+          "bd326fbb01621d0799f816a877af0ff164a8d122785c0d48dda4c6ba4088f01d",
+          "aebb07309b186e6c7c3f31206a1566c0b65432443ce75a446b0396b60c115a62",
+          "5d8eafc5b875c221ae7bfa254bf354a8b78710e62c7b517c0d3c861187dc0f0b",
+          "f5533bc0f4330c0c7cc62fb9e06a2a3e3e6fd7cc3190d389334bd315e5dbf859",
+          "b58016d56848effa92cc1a95745a1404db1bbf2acd7e460137a507327d3867ee"
+        ],
+        "life_information_name": [
+          "c0c7d0b10d7dc7d5738a87baf5e0b88b1363b3aaffe577f033d63e617c5abe0b",
+          "d0d545129742c09da363a268748b2765a839f1b90eecfc433db289738a385872",
+          "6369636807c63eb0fa697b84bd7f2c21eecb82e969bb494477ee0352308a9d17",
+          "2ff60a100a8d9f344a754425732576b05c1506a5781836a83d4533bb1742a9b5",
+          "1fdf272dd7af47a3a6418fa83b1ed6a1a39efa0419dae9158b76da464415d6c8",
+          "227684e100b337fef8317a80fe6c085f816dbdc813571be7599dfdf177d1b543"
+        ],
+        "walking_time": [
+          "b2e7546824836a86207e123377efeaff1b7d6ef9c03dc3942a41a1a25fec4f77"
+        ],
+        "station_name": [
+          "4781e055b49cab7f3437a9e79f425cf6d5792feda78d36f0bfce08602ee539c9"
+        ],
+        "line": [
+          "5efc82b411b0c4a475feac6da0c1db847ff11ba4e28e560958aba3521ed72c71"
+        ],
+        "railway": [
+          "9b6c605f7890bee155e38e025a433f80f8e1f6821c43bd2cf716529e4f940455"
+        ],
+        "detail": [
+          "c95249339429cd79a8f9a97ab84f47b53487de2395ba1642fd589c22ee17b29d"
+        ],
+        "point3": [
+          "ad01e59849557d79d68dcd380da53c8bca4775e910eb393cc001d4d1ed89292d"
+        ],
+        "point2": [
+          "c7c22244be1bfe8349c9555cc677c4e35be2c38b6bc23158ba82d64a8c94cc05"
+        ],
+        "point1": [
+          "6a624a864736a3ccc9560d8fd06ab099b1fa6da3f1a857b96d3087e28f0559a7"
+        ],
+        "room_name": [
+          "5f1aea92e83f9e69d89c15fa6f9c19e514b0f8649c9ff348068f424af18a990b",
+          "f617a3c5e641adc81e45b05a1248f44355f861ac8378f0739a93019d6dea5847"
+        ]
+      },
+      "emptyCanonicalKeys": []
+    },
+    "normal-adream": {
+      "purpose": "API resolver golden property",
+      "referenceDate": "2026-06-14",
+      "inputPath": "resolver-input-normal-adream.json",
+      "inputSha256": "b65a8361a993abf86522ed3ced0944df08c0d51c41674cc5f7cb2b4eb935d51f",
+      "payloadPath": "canonical-normal-adream.json",
+      "payloadSha256": "53a0539945e26734398ba33d44af44f02e9256d5e3053963b79610eaf673579e",
+      "displayTextMapSha256": "94a30ac704923c72f5a23328351e15ff65a523f782c20673d4679e2a4212420a",
+      "displayTextLineSha256": {
+        "property_version": [
+          "d359fc23d72be9f8fcd013ad0a96e05e68c63a139b157d9c24bf4143227574f1"
+        ],
+        "property_type": [
+          "b7e6f357c083ac3de6ae798404a822048301cbf8c5a776820d4e4349b8ce1514",
+          "bf7991eeeecf161a1cadad9d0cb3f37c0185768a0ba2bcc650452518ea9ceaaf"
+        ],
+        "is_it_done": [
+          "a1dbe5ccba67c7586e69efb6a48acae0f3fa041d34bd98607877bb85f3560a6e"
+        ],
+        "completion_date": [
+          "e832b865168cfe239cdac9a21107e9e3219554429d0be8c978d7ae3e2751fdc6"
+        ],
+        "price": [
+          "55dca63a40d45ead8e7fcaa71c4be438189c323d426125900d6cb1043fa41ff9"
+        ],
+        "room_size": [
+          "eb63bcea5f2491a0be5219cfda8206a7770b885090c0814da5c59d1db42107df"
+        ],
+        "room_type": [
+          "6a62f75a4e00cfc3833a279ebbec1bfd422406081e6f177640dcb5184a157e1a"
+        ],
+        "life_information_distance": [
+          "93f6b9fc32287316f17f66a69f7c3d62b61d37cac82d4860f6d6a3ab619a547f",
+          "12caf101b4d930c418d903c8299ab6e337366da032ace2addcc678906341a72e"
+        ],
+        "life_information_name": [
+          "79c23730f4f80dc095d1f3651a9587217ad8d959a68e84fcbea6e55d1fe38c55",
+          "839570d4697acb3564fd4b7c5af39e7e62d83adaa2ec2f7aa674350c49a67b6b"
+        ],
+        "walking_time": [
+          "42b5b65673091c6e1ec4b6059fb438be88abaf41b83095651ac573fdc5dc1317"
+        ],
+        "station_name": [
+          "b3d02c9c7b4770e1f1d065c31c7c487ecc0dfa61268cfdb4322be88ddf98127e"
+        ],
+        "line": [
+          "3c0f105613ba04abff2da0d87147f415244ff3fd925478a4b99996da6bfd4a06"
+        ],
+        "railway": [
+          "d952a7edf98f4bfd7e90275e555a163fbc7bd3369c5a4bea36b699469c817330"
+        ],
+        "detail": [
+          "f2ac354db609c7ef6d9770a186d7c005bf3806ecd3c65e2e25a1e04977f92219"
+        ],
+        "point3": [
+          "9b8c8fa23cff0da9eafbbbf739cb285f038a4c8f2788c8c105da7be056d68519"
+        ],
+        "point2": [
+          "4e195357e668e427c7546aef4ff56cfe6266661a147f180791568a03ec256a35"
+        ],
+        "point1": [
+          "2247d421d7227f73fdb7557ee50a90068c6ed0840f4ef74b03e72b6a1eedd2de"
+        ],
+        "room_name": [
+          "3fcf36016d14db96e9963af10598e87f225031cc855581dec45e6d0409ef80f8",
+          "aa28722235690faad76b5800b6e1c1c7eb3c4bfb35ee1322dc950ffbbde3a18c"
+        ]
+      },
+      "emptyCanonicalKeys": []
+    },
+    "long-multiline": {
+      "purpose": "long strings and six-line Life Information stress case",
+      "referenceDate": "2026-07-18",
+      "inputPath": "resolver-input-long-multiline.json",
+      "inputSha256": "08f12f4b7eb39553df65fdca24173d511f4bda20055cbf73e59557922c94512c",
+      "payloadPath": "canonical-long-multiline.json",
+      "payloadSha256": "b73b18a3f4db4dc2ae83c51424af4af1598d2260e1f959a87d6097e7a203a20f",
+      "displayTextMapSha256": "550f521282c63ba58ac73a9218d455976b06c8b8ba5350deb5611b10a02e6280",
+      "displayTextLineSha256": {
+        "property_version": [
+          "d359fc23d72be9f8fcd013ad0a96e05e68c63a139b157d9c24bf4143227574f1"
+        ],
+        "property_type": [
+          "b7e6f357c083ac3de6ae798404a822048301cbf8c5a776820d4e4349b8ce1514",
+          "bf7991eeeecf161a1cadad9d0cb3f37c0185768a0ba2bcc650452518ea9ceaaf"
+        ],
+        "is_it_done": [
+          "a1dbe5ccba67c7586e69efb6a48acae0f3fa041d34bd98607877bb85f3560a6e"
+        ],
+        "completion_date": [
+          "254a003c009a95f4ce3977c7b18e8be8cfd5c0e8c9e585a3f0606098ca3141b2"
+        ],
+        "price": [
+          "f4167539bbbac2696824dd86afb9610343e984368645646f4075f48e72c00b39"
+        ],
+        "room_size": [
+          "2821d4582f104b5c86bbad89dfdb1727f40edc4bc4a0c037c1f5981d4ca3d1ea"
+        ],
+        "room_type": [
+          "8fda3708d3cb62653f613a55ec4c75597a329ba2a40ac2609e1117826fdb52bd"
+        ],
+        "life_information_distance": [
+          "35c96e6d20e6f7a935a02a30a860a3bd44134bfee50990ba862008882ee3b073",
+          "a25517a8d28a16ee51e1a2e896bcae0a06487821266a641e55242c0eda5956a1",
+          "c338401fb16e1c0e1cd0dd9d96354bf0a7a20549dcbe33ef1c306445b26df8b5",
+          "5a13b202ad87abbe849c7c090e3224c65444066f62ddf67a7299adccaa38c9cc",
+          "a5d4083469daac617cddda3761e5ed8836a004639887c6ffb975554417ff1ba0",
+          "5a720a6e0f41d4999c90b30e3ba1261c9fe2e21548111e82c3f6da7ddc8626f0"
+        ],
+        "life_information_name": [
+          "6d2fdd36378c1c663a99b65f94f5f59c30c71c4da23a5a581dbb4e37660b5408",
+          "6a587f304c6b1f7bd20cd68af30c930cbf601b226fc5ee37d900f6f7d6901174",
+          "ec2b719b9f797147ad587ecba59a6058c418600207f497c30e09b42791e5ffec",
+          "2459075b305eeedd86a2a2913c297cee89710161804afa58d1c905d5c16a4d72",
+          "b18c7478642c26e68ac12923aaf26336e25c77a72f1b79dc24063f2e9ebe5d37",
+          "735e910bc175e34e12afee206f9567a69e9822a90d30c5634e76caddccb76c6d"
+        ],
+        "walking_time": [
+          "3f35357ebfac5fc024732a8b2f4d14bde37b47da05090268885eb24c6339e649"
+        ],
+        "station_name": [
+          "b7ca8cede4a79784d9d54d9c8bbc097cbab49626634671884c19e3db18d3dee8"
+        ],
+        "line": [
+          "3b4f32c16c4cdc1583a431d315bcd3231190bb6f95e0617cd99448d37b5c2f23"
+        ],
+        "railway": [
+          "ece73918c13da6d4d72ac33fd848e8e5bf3a0e70d293881757822835aaa78b73"
+        ],
+        "detail": [
+          "b4611225b166635574e4c73eb1d338f2b5faa2612199277c44a101de82cde939"
+        ],
+        "point3": [
+          "f73d9b6b30250d2a4c7db0138f01c11b45c66452e79e628c212be808ba087c39"
+        ],
+        "point2": [
+          "d566bd4b37ce206673f144486b9163bf8c73c7931c89c7b631c3bb14c4799670"
+        ],
+        "point1": [
+          "428eed680c747fc71cbe978ed66ffd6780b7a36df3d841809b3e57c7fd40164d"
+        ],
+        "room_name": [
+          "d318a7f83efbccbe4edc8c581e8150419afa96d04e868923d8772e93bb5b82f8",
+          "ec34073c852046d5f5b5921910ef2862552541959de5233dd25894027af6521d"
+        ]
+      },
+      "emptyCanonicalKeys": []
+    },
+    "empty-values": {
+      "purpose": "all optional source fields empty",
+      "referenceDate": "2026-07-18",
+      "inputPath": "resolver-input-empty-values.json",
+      "inputSha256": "adb273c8965a09e3c38edb95471ab642a81edef970ad3f92edc6f583f5e19cb7",
+      "payloadPath": "canonical-empty-values.json",
+      "payloadSha256": "d3e72534058580bba7c527c82387286203b195ab4a8e45531ecea51b60df0dc6",
+      "displayTextMapSha256": "6b202327f7887ab5e36e2623895dd3e2efb004c38228ad0a3ffbd49c8c5be95b",
+      "displayTextLineSha256": {
+        "property_version": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "property_type": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "is_it_done": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "completion_date": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "price": [
+          "55dca63a40d45ead8e7fcaa71c4be438189c323d426125900d6cb1043fa41ff9"
+        ],
+        "room_size": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "room_type": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "life_information_distance": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "life_information_name": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "walking_time": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "station_name": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "line": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "railway": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "detail": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "point3": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "point2": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "point1": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "room_name": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ]
+      },
+      "emptyCanonicalKeys": [
+        "property_version",
+        "property_type",
+        "is_it_done",
+        "completion_date",
+        "room_size",
+        "room_type",
+        "life_information_distance",
+        "life_information_name",
+        "walking_time",
+        "station_name",
+        "line",
+        "railway",
+        "detail",
+        "point3",
+        "point2",
+        "point1",
+        "room_name"
+      ]
+    }
+  }
+}

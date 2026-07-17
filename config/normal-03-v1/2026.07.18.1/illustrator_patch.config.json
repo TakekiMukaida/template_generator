@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-03-v1",
+  "sourceVersion": "2026.07.17.1",
+  "targetVersion": "2026.07.18.1",
+  "sourceAiSha256": "d2818b52a89d7a60beaa38af4c906dee4aa8f0173cc45442c8b81636d0932beb",
+  "inputAi": "./base_templete.ai",
+  "outputAi": "../output/base_templete.ai",
+  "reportJson": "../qa/illustrator-patch-report.json",
+  "targetLayer": "__text_bounds_debug__",
+  "textLayer": "テキスト",
+  "propertyType": {
+    "outlineGroupBounds": {
+      "left": 701.704,
+      "top": -84.951,
+      "right": 781.411,
+      "bottom": -91.831
+    },
+    "expectedNestedGroupCount": 2,
+    "outerGroupIndex": 0,
+    "styleSourceFrame": "walk_route",
+    "contents": "新規リノベーション物件",
+    "name": "property_type",
+    "characterStyle": {
+      "postScriptName": "KozGoPr6N-Medium",
+      "fontSize": 6,
+      "tracking": 273,
+      "horizontalScale": 100,
+      "verticalScale": 100,
+      "baselineShift": 0
+    }
+  },
+  "propertyVersion": {
+    "styleSourceFrame": "walk_route",
+    "contents": "RENOVATION",
+    "name": "property_version",
+    "opacity": 0,
+    "note": "auto-flyer static outline sentinel: New Renovation!"
+  },
+  "completionDateSplit": {
+    "from": "completion_date_status_inline",
+    "expectedContents": "令和7年10月下旬完了予定",
+    "splitAt": 9,
+    "leftName": "completion_date",
+    "rightName": "is_it_done"
+  },
+  "routeSplit": {
+    "from": "walk_route",
+    "expectedContents": "札幌市営地下鉄南北線",
+    "splitAt": 7,
+    "leftName": "railway",
+    "rightName": "line",
+    "leftTranslateX": 0.738,
+    "leftTranslateY": 0.422
+  },
+  "station": {
+    "from": "station_name_quoted",
+    "expectedContents": "「澄川」",
+    "contents": "澄川駅",
+    "name": "station_name",
+    "fixedLabelContents": "駅",
+    "fixedLabelBounds": {
+      "left": 598.857,
+      "top": -152.656,
+      "right": 607.067,
+      "bottom": -162.106
+    }
+  },
+  "walkingTime": {
+    "from": "walking_time_normal",
+    "expectedContents": "徒歩8分",
+    "name": "walking_time",
+    "translateX": 5.399,
+    "translateY": 17.105,
+    "numericCharacterStyle": {
+      "index": 2,
+      "fontSize": 14.332,
+      "horizontalScale": 100,
+      "verticalScale": 100,
+      "baselineShift": 0
+    }
+  },
+  "recommendationPointStyle": {
+    "names": ["point2", "point3"],
+    "horizontalScale": 100,
+    "verticalScale": 100,
+    "baselineShift": 0
+  },
+  "sourceFrameTranslations": [
+    {"name": "room_size", "translateX": 0, "translateY": -8.133},
+    {"name": "point2", "translateX": -3.921, "translateY": 2.839}
+  ],
+  "lifeInformation": {
+    "from": "life_information_full",
+    "expectedLineCount": 6,
+    "nameFrame": "life_information_name",
+    "distanceFrame": "life_information_distance",
+    "distanceJustification": "RIGHT",
+    "nameContents": "札幌市立澄川小学校\r札幌市立澄川中学校\rコープ西岡店\rツルハドラッグ澄川3条店\rセブンイレブン札幌澄川5条店\r若草公園",
+    "distanceContents": "・・・・・・・・・・・約370m（徒歩5分）\r・・・・・・・・・・約870m（徒歩11分）\r・・・・・・・・・・・・・・・・・約560m（徒歩7分）\r・・・・・・・約670m（徒歩9分）\r・・・約400m（徒歩5分）\r・・・・・・・・・・・・・・・・・・・・・約360m（徒歩5分）"
+  },
+  "roomType": {
+    "from": "room_type_unstyled",
+    "expectedContents": "3LDK",
+    "splitAt": 1,
+    "numberName": "room_type",
+    "suffixName": "room_type_suffix",
+    "normalizeSuffixScaleToFontSize": true
+  },
+  "renames": [
+    {"from": "room_name_two_lines", "to": "room_name"},
+    {"from": "point2_dot", "to": "point2"},
+    {"from": "point3_dot", "to": "point3"}
+  ],
+  "bounds": [
+    {"name": "property_version", "left": 35, "top": -211, "right": 515, "bottom": -358},
+    {"name": "property_type", "left": 699.497, "top": -80.517, "right": 785.561, "bottom": -94.028},
+    {"name": "is_it_done", "left": 758.8, "top": -95, "right": 798, "bottom": -113},
+    {"name": "completion_date", "left": 686, "top": -95, "right": 758.6, "bottom": -113},
+    {"name": "price", "left": 555, "top": -236, "right": 652, "bottom": -286},
+    {"name": "room_size", "left": 721, "top": -255.5, "right": 819, "bottom": -288},
+    {"name": "room_type", "left": 705, "top": -215, "right": 805, "bottom": -252},
+    {"name": "life_information_distance", "left": 643.449, "top": -143.024, "right": 800.738, "bottom": -210.024},
+    {"name": "life_information_name", "left": 619.68, "top": -143, "right": 722.025, "bottom": -210},
+    {"name": "walking_time", "left": 539.288, "top": -164, "right": 615, "bottom": -199},
+    {"name": "station_name", "left": 538, "top": -148.596, "right": 616.481, "bottom": -166.596},
+    {"name": "line", "left": 588.801, "top": -136.771, "right": 609.801, "bottom": -147.771},
+    {"name": "railway", "left": 541.832, "top": -134.5, "right": 587, "bottom": -145.5},
+    {"name": "detail", "left": 35, "top": -437, "right": 520, "bottom": -484},
+    {"name": "point3", "left": 372, "top": -414.83, "right": 510, "bottom": -429.93},
+    {"name": "point2", "left": 372, "top": -403.13, "right": 510, "bottom": -414.23},
+    {"name": "point1", "left": 372, "top": -379, "right": 525, "bottom": -401},
+    {"name": "room_name", "left": 548, "top": -29.33, "right": 833, "bottom": -112.33}
+  ],
+  "requiredCanonicalNames": [
+    "property_version",
+    "property_type",
+    "is_it_done",
+    "completion_date",
+    "price",
+    "room_size",
+    "room_type",
+    "life_information_distance",
+    "life_information_name",
+    "walking_time",
+    "station_name",
+    "line",
+    "railway",
+    "detail",
+    "point3",
+    "point2",
+    "point1",
+    "room_name"
+  ],
+  "requiredPostScriptNames": [
+    "KinutaMaruMaruGCSrStdN-R",
+    "KozGoPr6N-Medium",
+    "KozGoPro-Regular",
+    "SourceHanSansJP-Normal"
+  ]
+}

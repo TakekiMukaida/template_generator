@@ -1,0 +1,51 @@
+{
+  "displayTextMap": {
+    "property_version": "RENOVATION",
+    "property_type": "新規リノベーション\n物件",
+    "is_it_done": "完了予定",
+    "completion_date": "令和9年1月上旬",
+    "price": "0,000",
+    "room_size": "81.90㎡",
+    "room_type": "4LDK",
+    "life_information_distance": "約1,160m(徒歩15分)\n約1,870m(徒歩24分)",
+    "life_information_name": "東大阪市立石切東小学校\n東大阪市立石切中学校",
+    "walking_time": "11 分",
+    "station_name": "石切駅",
+    "line": "奈良線",
+    "railway": "近鉄",
+    "detail": "●所在地／東大阪市上石切町1丁目11番13号 ●交通／近鉄奈良線 「石切」駅徒歩11分 ●構造／RC造地下1階地上12階建4階部分 ●総戸数／130戸 ●築年月／1994年7月 ●土地権利／所有権 ●用途地域／第一種中高層住居専用地域 ●専有面積／81.90㎡ ●バルコニー面積／12.49㎡ ●アルコーブ面積／0.75㎡ ●管理費／月額13,100円 ●修繕積立金／月額12,290円 ●住宅情報盤積立金／月額1,300円 ●管理会社／㈱長谷工コミュニティ ●管理方式／全部委託 日勤 ●エレベーター／有 ●ペット飼育／不可 ●駐車場／有(継承不可) 月額12,000円〜15,000円 ●分譲会社／日本信販㈱ ●施工会社／大末建設㈱ ●引渡／令和9年1月上旬",
+    "point3": "オートロック付き",
+    "point2": "南向き・日当たり良好",
+    "point1": "総戸数131戸のビッグコミュニティ",
+    "room_name": "アドリーム石切山手\n410号室"
+  },
+  "displayRunsMap": {
+    "walking_time": [
+      {
+        "start": 2,
+        "end": 3,
+        "style": {
+          "baseFontSize": 6
+        },
+        "label": "space_before_minute_unit"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "style": {
+          "baseFontSize": 9
+        },
+        "label": "minute_unit"
+      }
+    ]
+  },
+  "layoutDirectives": {
+    "conditions": {
+      "otherFacilityRowsCount": 0,
+      "lifeInformationRowsCount": 2,
+      "lifeInformationExtendThreshold": 5
+    },
+    "textBounds": {},
+    "linkedObjects": {}
+  }
+}

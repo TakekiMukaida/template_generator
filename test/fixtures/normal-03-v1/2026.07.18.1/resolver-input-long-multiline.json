@@ -1,0 +1,230 @@
+{
+  "extraction": {
+    "id": "00000000-0000-0000-0000-000000000001",
+    "flyer_id": "00000000-0000-0000-0000-0000000000f1",
+    "source_file": null,
+    "extraction_status": "ok",
+    "extraction_template_id": null,
+    "property_name": "ザ・パークハウス都心中央公園前プレミアムレジデンス",
+    "room_number": "1208",
+    "prefecture": null,
+    "address": "東京都千代田区架空町一丁目二番三号セントラルタワー",
+    "branch": null,
+    "sales_person": null,
+    "renovation_type": null,
+    "style_select": null,
+    "floor_plan_type": null,
+    "layout": "4LDK+WIC+SIC",
+    "structure": "鉄骨鉄筋コンクリート",
+    "basement_floor_count": "2",
+    "ground_floor_count": "35",
+    "floor_number": null,
+    "floor_location_text": "12階部分",
+    "total_units": "348戸",
+    "built_year": "2001",
+    "built_month": "11",
+    "built_date_text": null,
+    "land_rights": "所有権",
+    "zoning": "商業地域・第二種住居地域",
+    "management_company": "長い管理会社名称コミュニティサービス株式会社",
+    "management_type": "全部委託",
+    "management_style": "日勤",
+    "elevator_available": "有",
+    "pet_policy": "規約の範囲内で飼育可",
+    "trunk_room_available": null,
+    "parking_available": "機械式駐車場有（空き状況とサイズ制限は管理会社へ要確認）",
+    "parking_note": null,
+    "parking_location": null,
+    "parking_type": null,
+    "parking_slot": null,
+    "dishwasher_available": null,
+    "seller": "長い分譲会社名称不動産株式会社",
+    "constructor": "長い施工会社名称建設共同企業体",
+    "disclosure": null,
+    "new_renovation": "新規リノベーション",
+    "completion_month": "2月",
+    "completion_period": "下旬",
+    "price": "12880万円",
+    "created_at": "2026-06-14T00:00:00Z",
+    "updated_at": "2026-06-14T00:00:00Z"
+  },
+  "accesses": [
+    {
+      "id": "00000000-0000-0000-0000-0000000000a1",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "access_type": "walk",
+      "route_name": "東京地下鉄有楽町線",
+      "station_name": "永田町駅",
+      "bus_stop_name": null,
+      "ride_time_value": "13",
+      "ride_time_unit": null,
+      "distance_value": null,
+      "distance_unit": null,
+      "raw_text": null,
+      "display_text": null,
+      "sort_order": 0
+    }
+  ],
+  "areas": [
+    {
+      "id": "00000000-0000-0000-0000-0000000000b1",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "area_type": "exclusive",
+      "label": null,
+      "area_value": "128.88",
+      "area_unit": null,
+      "raw_text": null,
+      "display_text": null,
+      "sort_order": 0
+    },
+    {
+      "id": "00000000-0000-0000-0000-0000000000b1",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "area_type": "balcony",
+      "label": null,
+      "area_value": "24.58",
+      "area_unit": null,
+      "raw_text": null,
+      "display_text": null,
+      "sort_order": 1
+    },
+    {
+      "id": "00000000-0000-0000-0000-0000000000b1",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "area_type": "other",
+      "label": "ルーフバルコニー面積",
+      "area_value": "38.75",
+      "area_unit": null,
+      "raw_text": null,
+      "display_text": null,
+      "sort_order": 2
+    }
+  ],
+  "costs": [
+    {
+      "id": "00000000-0000-0000-0000-0000000000c1",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "cost_type": "management_fee",
+      "label": null,
+      "payment_cycle": null,
+      "amount_value": "48900",
+      "amount_unit": null,
+      "amount_min_value": null,
+      "amount_max_value": null,
+      "range_unit": null,
+      "raw_text": null,
+      "display_text": null,
+      "sort_order": 0
+    },
+    {
+      "id": "00000000-0000-0000-0000-0000000000c1",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "cost_type": "repair_reserve_fund",
+      "label": null,
+      "payment_cycle": null,
+      "amount_value": "37200",
+      "amount_unit": null,
+      "amount_min_value": null,
+      "amount_max_value": null,
+      "range_unit": null,
+      "raw_text": null,
+      "display_text": null,
+      "sort_order": 1
+    }
+  ],
+  "nearby_places": [
+    {
+      "id": "00000000-0000-0000-0000-0000000000d1",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "category": "school",
+      "subcategory": "elementary",
+      "name": "千代田区立とても長い名称の中央第一小学校",
+      "distance_value": null,
+      "distance_unit": null,
+      "raw_text": null,
+      "display_text": "1180m",
+      "sort_order": 0
+    },
+    {
+      "id": "00000000-0000-0000-0000-0000000000d1",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "category": "school",
+      "subcategory": "middle",
+      "name": "千代田区立とても長い名称の中央中学校",
+      "distance_value": null,
+      "distance_unit": null,
+      "raw_text": null,
+      "display_text": "1870m",
+      "sort_order": 1
+    },
+    {
+      "id": "00000000-0000-0000-0000-0000000000d1",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "category": "other",
+      "subcategory": null,
+      "name": "スーパーマーケット都心中央公園前プレミアム店",
+      "distance_value": null,
+      "distance_unit": null,
+      "raw_text": null,
+      "display_text": "640m",
+      "sort_order": 2
+    },
+    {
+      "id": "00000000-0000-0000-0000-0000000000d1",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "category": "other",
+      "subcategory": null,
+      "name": "ドラッグストア都心中央公園前メディカルモール店",
+      "distance_value": null,
+      "distance_unit": null,
+      "raw_text": null,
+      "display_text": "720m",
+      "sort_order": 3
+    },
+    {
+      "id": "00000000-0000-0000-0000-0000000000d1",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "category": "other",
+      "subcategory": null,
+      "name": "セブンイレブン都心中央公園前タワー店",
+      "distance_value": null,
+      "distance_unit": null,
+      "raw_text": null,
+      "display_text": "410m",
+      "sort_order": 4
+    },
+    {
+      "id": "00000000-0000-0000-0000-0000000000d1",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "category": "other",
+      "subcategory": null,
+      "name": "都心中央公園こども広場",
+      "distance_value": null,
+      "distance_unit": null,
+      "raw_text": null,
+      "display_text": "960m",
+      "sort_order": 5
+    }
+  ],
+  "points": [
+    {
+      "id": "00000000-0000-0000-0000-0000000000e0",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "point_text": "全居室から都心の眺望を楽しめる南東角住戸です",
+      "sort_order": 0
+    },
+    {
+      "id": "00000000-0000-0000-0000-0000000000e1",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "point_text": "大型ウォークインクローゼットとシューズインクローゼットを完備",
+      "sort_order": 1
+    },
+    {
+      "id": "00000000-0000-0000-0000-0000000000e2",
+      "property_extraction_id": "00000000-0000-0000-0000-000000000001",
+      "point_text": "24時間有人管理・コンシェルジュサービス・各階ごみ置場あり",
+      "sort_order": 2
+    }
+  ],
+  "trunk_rooms": []
+}
