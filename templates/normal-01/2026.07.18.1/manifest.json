@@ -5,12 +5,12 @@
   "sourceCommit": "2c80fdbe7d3b4312e83d2524ce866787dd6cdc61",
   "schemaVersion": 1,
   "buildStatus": "illustrator_built",
-  "releaseApproved": true,
-  "userVisualReviewApproved": true,
-  "notes": "Illustrator build, automated QA, and explicit user visual review completed on 2026-07-18.",
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "notes": "Access route centering and source typography preservation were updated on 2026-07-18; automated QA passed and the revised output is awaiting user visual review.",
   "files": {
     "base_templete.ai": "361df4ffbb60e693628819e9204be91a2141c33bfcb664fd9de05e01ce4cb775",
-    "text_layout_policy.config.json": "1ed99627b80d94a1e660eaa9867f782bbddc50ec3bd10d7ffd89568934e14da8",
+    "text_layout_policy.config.json": "80086c8f267e64e31a810838b5dc4210f52ae811b3d6952b69ed74687684573a",
     "image_replace.config.json": "c8cf08f0c6adb956859e1a8a0c7050b7ad254e92f1c992aee7f625106315fe5b",
     "thumbnail.jpg": "9f415f844c805761ac22936595e2d1ccbcb26629cdba966c96b5853417849c23"
   }

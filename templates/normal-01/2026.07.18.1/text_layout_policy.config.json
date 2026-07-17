@@ -163,9 +163,13 @@
       "horizontalAlign": "CENTER",
       "minSize": 8,
       "reuseSourceFrame": true,
-      "preserveSourceFramePlacement": true,
+      "preserveSourceFramePlacement": false,
       "preserveSourceTextRuns": true,
       "preserveSourceCharacterTransforms": true,
+      "validateToLogicalBounds": true,
+      "fitBoundsOverride": {
+        "width": 90
+      },
       "templateValuePattern": {
         "numericOnly": true,
         "prefix": "徒歩",
@@ -177,13 +181,20 @@
       "horizontalAlign": "CENTER",
       "minSize": 8,
       "reuseSourceFrame": true,
-      "preserveSourceFramePlacement": true,
+      "preserveSourceFramePlacement": false,
       "preserveSourceTextRuns": true,
+      "validateToLogicalBounds": true,
+      "fitBoundsOverride": {
+        "width": 82
+      },
+      "linkedSuffix": {
+        "name": "station_name_suffix"
+      },
       "templateValuePattern": {
         "stripInputPrefixes": ["「"],
         "stripInputSuffixes": ["駅", "」"],
         "prefix": "「",
-        "suffix": "」",
+        "suffix": "」駅",
         "preserveSourceValueStyle": true
       }
     },
@@ -204,6 +215,7 @@
       "preserveSourceTextRuns": true,
       "combinedLinePair": {
         "partner": "line",
+        "horizontalAlign": "CENTER",
         "bounds": {
           "left": 327.643,
           "top": -117.666,

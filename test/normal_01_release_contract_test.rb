@@ -77,7 +77,12 @@ class Normal01ReleaseContractTest < Minitest::Test
       "preserveSourceNumericStyle" => true,
     }, policy.fetch("walking_time").fetch("templateValuePattern"))
     assert_equal "「", policy.dig("station_name", "templateValuePattern", "prefix")
-    assert_equal "」", policy.dig("station_name", "templateValuePattern", "suffix")
+    assert_equal "」駅", policy.dig("station_name", "templateValuePattern", "suffix")
+    assert_equal "station_name_suffix", policy.dig("station_name", "linkedSuffix", "name")
+    assert_equal 82, policy.dig("station_name", "fitBoundsOverride", "width")
+    assert_equal false, policy.dig("station_name", "preserveSourceFramePlacement")
+    assert_equal 90, policy.dig("walking_time", "fitBoundsOverride", "width")
+    assert_equal false, policy.dig("walking_time", "preserveSourceFramePlacement")
     assert_equal "■ ", policy.dig("point2", "templateValuePattern", "prefix")
     assert_equal "■ ", policy.dig("point3", "templateValuePattern", "prefix")
     assert_equal true, policy.dig("room_size", "templateValuePattern", "numericOnly")
@@ -181,6 +186,7 @@ class Normal01ReleaseContractTest < Minitest::Test
     combined = policy.dig("railway", "combinedLinePair")
     assert_equal "line", combined.fetch("partner")
     assert_equal [327.643, -117.666, 386.953, -126.535], bounds_of(combined.fetch("bounds"))
+    assert_equal "CENTER", combined.fetch("horizontalAlign")
   end
 
   def test_policy_never_requests_unchanged_text_equality_reuse
@@ -209,14 +215,14 @@ class Normal01ReleaseContractTest < Minitest::Test
     end
   end
 
-  def test_manifest_records_explicit_user_visual_and_release_approval
+  def test_manifest_requires_visual_review_after_access_layout_update
     manifest = read_json(File.join(BUNDLE_DIR, "manifest.json"))
 
     assert_equal "normal-01", manifest.fetch("templateId")
     assert_equal VERSION, manifest.fetch("version")
     assert_equal "illustrator_built", manifest.fetch("buildStatus")
-    assert_equal true, manifest.fetch("releaseApproved")
-    assert_equal true, manifest.fetch("userVisualReviewApproved")
+    assert_equal false, manifest.fetch("releaseApproved")
+    assert_equal false, manifest.fetch("userVisualReviewApproved")
   end
 
   def test_runtime_report_separates_static_preflight_from_illustrator_finalization
