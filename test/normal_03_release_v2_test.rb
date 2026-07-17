@@ -73,6 +73,16 @@ class Normal03ReleaseV2Test < Minitest::Test
       assert policy.fetch(name).fetch("preserveSourceTextRuns")
       assert policy.fetch(name).fetch("preserveSourceCharacterTransforms")
     end
+    assert_equal ["「"], policy.dig("station_name", "templateValuePattern", "stripInputPrefixes")
+    assert_equal ["駅", "」"], policy.dig("station_name", "templateValuePattern", "stripInputSuffixes")
+    assert_equal "「", policy.dig("station_name", "templateValuePattern", "prefix")
+    assert_equal "」", policy.dig("station_name", "templateValuePattern", "suffix")
+    assert policy.dig("point2", "templateValuePattern", "preserveSourceValueStyle")
+    assert policy.dig("point3", "templateValuePattern", "preserveSourceValueStyle")
+    refute policy.dig("price", "selfFitReplacement")
+    assert policy.dig("price", "preserveSourceBaseStyle")
+    assert policy.dig("price", "normalizeToSourceFrameWidth")
+    refute policy.dig("room_size", "selfFitReplacement")
     assert_equal 4.5, policy.fetch("point2").fetch("minSize")
     assert_equal 4.5, policy.fetch("point3").fetch("minSize")
   end

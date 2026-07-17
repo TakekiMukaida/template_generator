@@ -65,6 +65,21 @@ def normalized_lines(value)
   value.to_s.gsub("\r\n", "\n").gsub("\r", "\n")
 end
 
+def strip_configured_affixes(value, prefixes, suffixes)
+  output = value.to_s.strip
+  loop do
+    before = output
+    Array(prefixes).each do |prefix|
+      output = output.delete_prefix(prefix.to_s).strip unless prefix.to_s.empty?
+    end
+    Array(suffixes).each do |suffix|
+      output = output.delete_suffix(suffix.to_s).strip unless suffix.to_s.empty?
+    end
+    break if output == before
+  end
+  output
+end
+
 def expected_final_text(name, value, policy)
   output = normalized_lines(value)
   transformations = []
@@ -77,6 +92,14 @@ def expected_final_text(name, value, policy)
       numeric = output.scan(/[0-9０-９]+/).join
       output = numeric
       transformations << "templateValuePattern.numericOnly"
+    else
+      output = strip_configured_affixes(
+        output,
+        pattern["stripInputPrefixes"],
+        pattern["stripInputSuffixes"]
+      )
+      transformations << "templateValuePattern.stripInputAffixes" if
+        pattern["stripInputPrefixes"] || pattern["stripInputSuffixes"]
     end
     prefix = pattern.fetch("prefix", "")
     suffix = pattern.fetch("suffix", "")
@@ -277,7 +300,8 @@ options = {
   template_ai: nil,
   template_bounds: nil,
   policy_path: nil,
-  fixture_dir: nil
+  fixture_dir: nil,
+  case_names: CASE_NAMES
 }
 OptionParser.new do |parser|
   parser.on("--build-dir PATH") { |value| options[:build_dir] = Pathname.new(value).expand_path }
@@ -287,6 +311,7 @@ OptionParser.new do |parser|
   parser.on("--template-bounds PATH") { |value| options[:template_bounds] = Pathname.new(value).expand_path }
   parser.on("--policy-path PATH") { |value| options[:policy_path] = Pathname.new(value).expand_path }
   parser.on("--fixture-dir PATH") { |value| options[:fixture_dir] = Pathname.new(value).expand_path }
+  parser.on("--case-names NAMES") { |value| options[:case_names] = value.split(",").reject(&:empty?) }
 end.parse!
 
 begin
@@ -309,7 +334,7 @@ begin
   end
 
   cases = {}
-  CASE_NAMES.each do |case_name|
+  options.fetch(:case_names).each do |case_name|
     fixture = fixture_dir.join("canonical-#{case_name}.json")
     assert!(fixture.file?, "fixture missing: #{fixture}")
     job_dir = build_dir.join("qa/cases", case_name, "job")

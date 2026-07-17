@@ -49,8 +49,11 @@
       "horizontalAlign": "CENTER",
       "verticalAlign": "TOP",
       "minSize": 24,
-      "reuseSourceFrame": true,
-      "preserveSourceFramePlacement": true,
+    "selfFitReplacement": false,
+    "reuseSourceFrame": true,
+    "preserveSourceBaseStyle": true,
+    "normalizeToSourceFrameWidth": true,
+    "preserveSourceFramePlacement": true,
       "preserveSourceTextRuns": true,
       "fitToLogicalBounds": true,
       "validateToLogicalBounds": true
@@ -59,6 +62,7 @@
       "horizontalAlign": "CENTER",
       "verticalAlign": "TOP",
       "minSize": 13,
+      "selfFitReplacement": false,
       "fitToLogicalBounds": false,
       "reuseSourceFrame": true,
       "preserveSourceFramePlacement": true,
@@ -131,7 +135,13 @@
       "preserveSourceFramePlacement": true,
       "preserveSourceTextRuns": true,
       "fitToLogicalBounds": true,
-      "validateToLogicalBounds": true
+      "validateToLogicalBounds": true,
+      "templateValuePattern": {
+        "stripInputPrefixes": ["「"],
+        "stripInputSuffixes": ["駅", "」"],
+        "prefix": "「",
+        "suffix": "」"
+      }
     },
     "line": {
       "horizontalAlign": "LEFT",
@@ -173,7 +183,8 @@
       "preserveSourceCharacterTransforms": true,
       "validateToLogicalBounds": true,
       "templateValuePattern": {
-        "prefix": "● "
+        "prefix": "● ",
+        "preserveSourceValueStyle": true
       }
     },
     "point2": {
@@ -187,7 +198,8 @@
       "preserveSourceCharacterTransforms": true,
       "validateToLogicalBounds": true,
       "templateValuePattern": {
-        "prefix": "● "
+        "prefix": "● ",
+        "preserveSourceValueStyle": true
       }
     },
     "point1": {
