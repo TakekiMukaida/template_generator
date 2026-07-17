@@ -1,0 +1,32 @@
+{
+  "templateId": "normal-03-v1",
+  "version": "2026.07.18.3",
+  "sourceCommit": "9a77589eb91b466a3967e39d3016c8f5de398ea0",
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "9baefc15482b8512d8d6e1f0532a12123cf78a55d5b6768b6ffae2be91dced8f",
+    "text_layout_policy.config.json": "82c019962b3200974a95411df7574abdfe2944a564b544911219522b9792e529",
+    "image_replace.config.json": "7666156fc76fe40daea30cc1251285bbe9728d9a45dbb26d74fb0ea5d27b2da6",
+    "thumbnail.jpg": "bd66b9f7469cd64b75bd982c58639dcf297a1d5436f4b9f7252a11bffe3e7620"
+  },
+  "sidecarFiles": {
+    "equipment_icon_layout.config.json": "c575e1868449c12fcf450a2b9f27c26e5e8c0f703de2408fe04eb3e88a097228"
+  },
+  "componentAssets": {
+    "equipment-icons/new_exchange_label.ai": "d9bcef413722578d54c90d2b580f61f788f3e82beba0e6b36bd587dbbbd15428",
+    "equipment-icons/system_kitchen.ai": "3505365dfad52a5158a2a7bae1ad98c0278fccc5ef9aead7630332fd42a513c2",
+    "equipment-icons/unit_bath.ai": "4c7b0a0ff0711adebce4cf1a3b7a5791dcee7be8afebc217304263d17d95a955",
+    "equipment-icons/washstand.ai": "2f9b57697831e5e1b3d462b8b0f862764bb1253ef3b235effe7566d44da74096",
+    "equipment-icons/toilet.ai": "6a5937b8374566536433fa02424f1d5a79fb85ee19db44197079c6e3ab92f754",
+    "equipment-icons/fittings.ai": "aeeb7640b8cd02645b0138e7416d5204f7cbf7a273c9fe86bd8101acc9fdf4d9",
+    "equipment-icons/dishwasher.ai": "e00cba9ee1d6fd4652051bd91e87ba3f520801b1c5b3d5076df578fc111ac957",
+    "equipment-icons/pipe_update.ai": "374c3af4e07fc443742119f0c171050177c5fd71498ffbcf3a98fccd9b2fdab1",
+    "equipment-icons/new_replace_label.ai": "3875a190d41d60e9a0bbea2229e732e4e188948093aa749e42259cb464713f2f",
+    "equipment-icons/all_wallpaper.ai": "350abfaeaaafd499d7a7dcb74e822f81c622e189062f3a02a30191859a3f1c45",
+    "equipment-icons/flooring.ai": "c51ce35b11446f187d37f0873b7e1098a5970e52576058d68ede0b58f7d228a9",
+    "equipment-icons/other_label.ai": "3d7aa45967560ca3ddb1ff4c76c3e8e5731f4a5230c290c3331b6b2842c77d9a",
+    "equipment-icons/house_cleaning.ai": "e6218f0636f3d333165a52520eb0db81dff14ed2ad46789a74da641d7d07ec4a"
+  },
+  "releaseEligibility": false,
+  "releaseState": "candidate_staged_color_variants_gate1_pass_gate3_pending"
+}
