@@ -5,6 +5,7 @@ require "minitest/autorun"
 require "pathname"
 require_relative "../scripts/20260718_prepare_normal_03_equipment_release"
 require_relative "../scripts/20260718_finalize_normal_03_equipment_release"
+require_relative "../scripts/20260718_stage_normal_03_common_equipment_bundle"
 
 class Normal03EquipmentReleaseTest < Minitest::Test
   ROOT = Pathname.new(__dir__).parent.expand_path.freeze
@@ -60,6 +61,15 @@ class Normal03EquipmentReleaseTest < Minitest::Test
     assert_equal 13, inventory.fetch("assetCount")
     assert_equal "fail", inventory.dig("alignment", "status")
     assert_includes inventory.dig("alignment", "reasons"), "request names 12 assets but the installed common inventory contains 13 files"
+  end
+
+  def test_shared_master_bundle_profile_excludes_components_absent_from_dev_master
+    source_profile = JSON.parse(Normal03CommonEquipmentBundle::SOURCE_PROFILE.read)
+    profile = Normal03CommonEquipmentBundle.shared_master_profile(source_profile)
+    components = profile.fetch("groups").flat_map { |group| group.fetch("orderedItemComponentIds") }
+
+    assert_equal Normal03CommonEquipmentBundle::SHARED_MASTER_ITEM_COMPONENTS.sort, components.sort
+    refute_includes components, "pipe_update"
   end
 
   def test_final_manifest_keeps_core_assets_and_equipment_profile_as_a_sidecar

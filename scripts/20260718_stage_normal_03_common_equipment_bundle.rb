@@ -15,7 +15,7 @@ module Normal03CommonEquipmentBundle
   ROOT = Pathname.new(__dir__).parent.expand_path.freeze
   TEMPLATE_ID = "normal-03-v1"
   SOURCE_VERSION = "2026.07.18.2"
-  TARGET_VERSION = "2026.07.18.4"
+  TARGET_VERSION = ENV.fetch("NORMAL03_TARGET_VERSION", "2026.07.18.4")
   SOURCE_BUNDLE = ROOT.join("templates", TEMPLATE_ID, SOURCE_VERSION).freeze
   TARGET_BUNDLE = ROOT.join("templates", TEMPLATE_ID, TARGET_VERSION).freeze
   SOURCE_PROFILE = ROOT.join("config", TEMPLATE_ID, SOURCE_VERSION, "equipment_icon_layout.config.json").freeze
@@ -26,6 +26,12 @@ module Normal03CommonEquipmentBundle
     text_layout_policy.config.json
     image_replace.config.json
     thumbnail.jpg
+  ].freeze
+  # The current DEV shared master has three label assets and these nine item
+  # assets.  Do not reference a template-specific or absent shared asset.
+  SHARED_MASTER_ITEM_COMPONENTS = %w[
+    system_kitchen unit_bath washstand toilet fittings dishwasher
+    all_wallpaper flooring house_cleaning
   ].freeze
 
   class Error < StandardError; end
@@ -70,11 +76,25 @@ module Normal03CommonEquipmentBundle
     audit
   end
 
+  def shared_master_profile(profile)
+    sanitized = JSON.parse(JSON.generate(profile))
+    sanitized.fetch("groups").each do |group|
+      requested = group.fetch("orderedItemComponentIds")
+      retained = requested.select { |component| SHARED_MASTER_ITEM_COMPONENTS.include?(component) }
+      omitted = requested - retained
+      assert!(omitted.all? { |component| component == "pipe_update" }, "unavailable shared component: #{omitted.join(', ')}")
+      group["orderedItemComponentIds"] = retained
+    end
+    configured = sanitized.fetch("groups").flat_map { |group| group.fetch("orderedItemComponentIds") }.sort
+    assert!(configured == SHARED_MASTER_ITEM_COMPONENTS.sort, "profile does not exactly match the DEV shared item master")
+    sanitized
+  end
+
   def stage!
     assert!(!TARGET_BUNDLE.exist?, "refusing to overwrite versioned bundle: #{TARGET_BUNDLE}")
     assert!(!TARGET_PROFILE.exist?, "refusing to overwrite versioned profile: #{TARGET_PROFILE}")
     inherited_static_contract!
-    profile = read_json(SOURCE_PROFILE)
+    profile = shared_master_profile(read_json(SOURCE_PROFILE))
     assert!(!profile.key?("componentAssets"), "shared-icon release must not override common component blobs")
     assert!(profile.fetch("destinationLayer") == "リフォームコンテンツ/__renovated_facilities_dynamic__", "equipment anchor mismatch")
     assert!(profile.fetch("cleanupLayers") == ["リフォームコンテンツ/__renovated_facilities_dynamic__/__legacy_fixed_equipment__"], "equipment cleanup mismatch")
@@ -95,7 +115,7 @@ module Normal03CommonEquipmentBundle
       "schemaVersion" => 1,
       "files" => files,
       "sidecarFiles" => {"equipment_icon_layout.config.json" => sha256(TARGET_BUNDLE.join("equipment_icon_layout.config.json"))},
-      "equipmentIcons" => {"source" => "shared_master", "componentAssetsOverride" => false},
+      "equipmentIcons" => {"source" => "shared_master", "assetCount" => 12, "componentAssetsOverride" => false},
       "releaseEligibility" => false,
       "releaseState" => "candidate_staged_shared_equipment_gate3_pending"
     }
@@ -106,7 +126,13 @@ module Normal03CommonEquipmentBundle
       "version" => TARGET_VERSION,
       "gate1" => {"status" => "pass", "inheritedStaticAudit" => SOURCE_STATIC_AUDIT.to_s, "manifestSha256" => sha256(TARGET_BUNDLE.join("manifest.json"))},
       "gate2" => {"status" => "inherited", "reason" => "base AI and text policy are byte-identical to 2026.07.18.2; only version and equipment profile are staged"},
-      "equipmentIcons" => {"source" => "shared_master", "uploadRequired" => false, "componentAssetsOverride" => false},
+      "equipmentIcons" => {
+        "source" => "shared_master",
+        "assetCount" => 12,
+        "unavailableSourceProfileComponents" => ["pipe_update"],
+        "uploadRequired" => false,
+        "componentAssetsOverride" => false
+      },
       "generatedJsonDirectEdit" => false,
       "runtimeTemplateNameBranchAdded" => false,
       "devRegistered" => false,
