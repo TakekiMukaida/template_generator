@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "templateId": "normal-02",
+  "version": "2026.07.18.1",
+  "sourceCommit": "597432805f6627a61d979410caaa16455b83b1dd",
+  "buildStatus": "illustrator_built",
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "canonicalTextFrameCount": 18,
+  "assets": [
+    {
+      "path": "base_templete.ai",
+      "role": "illustratorSource",
+      "sha256": "3063f084169ad464491fbe2f2c4f4d223a122cbfad66c3e9badb1c76c8cbce85"
+    },
+    {
+      "path": "text_layout_policy.config.json",
+      "role": "textLayoutPolicy",
+      "sha256": "00d54dc5266e7637070f19c8ff7abeff78997bf0f8ade895b97786b700e2ccfb"
+    },
+    {
+      "path": "image_replace.config.json",
+      "role": "imageReplacementPolicy",
+      "sha256": "74cde4b5deae7feee10aa4179e0355aba730acfa0fc7c4b6100fda4a6193f847"
+    },
+    {
+      "path": "thumbnail.jpg",
+      "role": "thumbnail",
+      "sha256": "46c4a32323fae0270a753ce51472f2e5a9e14c269af87f576b16706d052bf57f"
+    }
+  ],
+  "capabilities": {
+    "equipmentIcons": {
+      "enabled": false,
+      "disabledReason": "No authoritative equipment placement profile exists in the normal-02 source artwork or prior release evidence."
+    }
+  },
+  "notes": "Source assets are fixed by sourceCommit; VM provenance verification, smoke tests, demo-standard regression, final visual comparison, and user approval remain required."
+}
