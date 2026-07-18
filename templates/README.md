@@ -31,3 +31,9 @@ ruby scripts/validate_template_bundles.rb
 | `normal-01` | `2026.07.17.1` | `residential-flyer/storage/blob-assets/templates/normal-01` |
 | `normal-03-v1` | `2026.07.17.1` | `residential-flyer/storage/blob-assets/templates/normal-03-v1` |
 | `gracevista-1-v1` | `2026.07.17.1` | `residential-flyer/storage/blob-assets/templates/gracevista-1-v1` |
+
+## 2026-07-18 修正版
+
+| templateId | version | 変更内容 |
+| --- | --- | --- |
+| `normal-01` | `2026.07.18.2` | 図面レイヤー名を `図面` へ正本化。151 × 314 pt の配置枠と注意書きは維持 |

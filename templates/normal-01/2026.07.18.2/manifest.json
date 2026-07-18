@@ -1,0 +1,17 @@
+{
+  "templateId": "normal-01",
+  "version": "2026.07.18.2",
+  "sourceVersion": "2026.07.18.1",
+  "sourceCommit": "cf4b97ca82c22f5d86cb5d04522fee600e87236d",
+  "schemaVersion": 1,
+  "buildStatus": "illustrator_built",
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "notes": "The authored floorplan layer was renamed from 間取り to the canonical 図面 layer. The 151 x 314 pt plan guide, authored notices, and 144 DPI visual output are unchanged. Final residential-flyer E2E and user visual approval remain required.",
+  "files": {
+    "base_templete.ai": "e95bedf6577af9e7f5dc44a872704bd4e9ed2c60884a84952f90d8c29cccb1d2",
+    "text_layout_policy.config.json": "80086c8f267e64e31a810838b5dc4210f52ae811b3d6952b69ed74687684573a",
+    "image_replace.config.json": "c8cf08f0c6adb956859e1a8a0c7050b7ad254e92f1c992aee7f625106315fe5b",
+    "thumbnail.jpg": "9f415f844c805761ac22936595e2d1ccbcb26629cdba966c96b5853417849c23"
+  }
+}
