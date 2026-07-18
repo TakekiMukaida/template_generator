@@ -1,0 +1,13 @@
+{
+  "fixtureId": "eclair-komatsushima-301-plan-exterior-transparent",
+  "file": "eclair_komatsushima_301.png",
+  "format": "PNG",
+  "dimensions": [3816, 6021],
+  "transparencyRule": "exterior_connected_white_only",
+  "fullyTransparentPixels": 8569434,
+  "fullyOpaquePixels": 14406702,
+  "fullyOpaqueWhitePixels": 10672797,
+  "partialAlphaPixels": 0,
+  "sourceValidationRun": "eclair-transparent-plan-r19",
+  "sha256": "c9f7c17fa6928a4168f703f22a44b4fc5a8b3929e47d722292ad246ff8cd2187"
+}

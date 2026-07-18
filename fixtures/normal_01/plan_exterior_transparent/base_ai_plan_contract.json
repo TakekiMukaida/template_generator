@@ -1,0 +1,26 @@
+{
+  "baseAiSha256": "e95bedf6577af9e7f5dc44a872704bd4e9ed2c60884a84952f90d8c29cccb1d2",
+  "sourceLayer": "間取り",
+  "canonicalLayer": "図面",
+  "layers": [
+    {"name": "__plan_bounds_debug__", "pageItemCount": 1, "sublayerCount": 0},
+    {"name": "__text_bounds_debug__", "pageItemCount": 19, "sublayerCount": 0},
+    {"name": "背景_固定テキスト", "pageItemCount": 1, "sublayerCount": 0},
+    {"name": "図面", "pageItemCount": 2, "sublayerCount": 0},
+    {"name": "テキスト", "pageItemCount": 19, "sublayerCount": 0},
+    {"name": "パーツ", "pageItemCount": 4, "sublayerCount": 0},
+    {"name": "背景", "pageItemCount": 72, "sublayerCount": 0}
+  ],
+  "planGuide": {
+    "layer": "__plan_bounds_debug__",
+    "name": "plan",
+    "geometricBounds": [646, -25, 797, -339],
+    "width": 151,
+    "height": 314
+  },
+  "planLayerText": [
+    "※図面と現況が相違する場合は現況を優先致します。\r※設置されているインテリア家具はディスプレイ用になります。"
+  ],
+  "planLayerRasterCount": 0,
+  "planLayerPlacedItemCount": 0
+}

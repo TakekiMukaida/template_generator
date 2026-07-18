@@ -1,0 +1,16 @@
+{
+  "inputAi": "../../../templates/normal-01/2026.07.18.1/base_templete.ai",
+  "outputAi": "../../../templates/normal-01/2026.07.18.2/base_templete.ai",
+  "reportJson": "./base_ai_plan_contract.json",
+  "sourceLayer": "間取り",
+  "targetLayer": "図面",
+  "planGuide": {
+    "layer": "__plan_bounds_debug__",
+    "name": "plan",
+    "width": 151,
+    "height": 314
+  },
+  "requiredNotices": [
+    "※図面と現況が相違する場合は現況を優先致します。"
+  ]
+}
