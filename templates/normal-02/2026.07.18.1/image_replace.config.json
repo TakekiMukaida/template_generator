@@ -1,0 +1,28 @@
+{
+  "embedAfterRelink": false,
+  "fitMode": "cover",
+  "preserveRotation": true,
+  "alignAnchor": "LEFT_TOP",
+  "rules": [
+    {
+      "match": "(?:^|/)img_powderroom(?:/|$)",
+      "flags": "i",
+      "to": "./img/powderroom.jpg"
+    },
+    {
+      "match": "(?:^|/)img_living(?:/|$)",
+      "flags": "i",
+      "to": "./img/living.jpg"
+    },
+    {
+      "match": "(?:^|/)img_kitchen(?:/|$)",
+      "flags": "i",
+      "to": "./img/kitchen.jpg"
+    },
+    {
+      "match": "(?:^|/)img_bathroom(?:/|$)",
+      "flags": "i",
+      "to": "./img/bathroom.jpg"
+    }
+  ]
+}
