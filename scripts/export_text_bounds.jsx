@@ -14,6 +14,9 @@
 
 (function (invocationArguments) {
   if (typeof DialogModes === "undefined") { var DialogModes = { NO: 3, ALL: 1 }; }
+  while (invocationArguments && invocationArguments.length === 1 && typeof invocationArguments[0] === "object" && invocationArguments[0] !== invocationArguments) {
+    invocationArguments = invocationArguments[0];
+  }
   var SCRIPT_ARGUMENTS = [];
   try {
     if (invocationArguments && invocationArguments.length) {
@@ -428,6 +431,29 @@
     return mergeLayoutPolicy(itemPolicy, defaults);
   }
 
+  function copyFitBoundsOverride(value) {
+    if (!value || typeof value !== "object") return null;
+    var result = {};
+    var width = toNumber(value.width, null);
+    var height = toNumber(value.height, null);
+    if (typeof width === "number" && isFinite(width) && width > 0) {
+      result.width = roundNumber(width, 3);
+    }
+    if (typeof height === "number" && isFinite(height) && height > 0) {
+      result.height = roundNumber(height, 3);
+    }
+    if (value.widthSource !== undefined && value.widthSource !== null) {
+      result.widthSource = toText(value.widthSource, "");
+    }
+    if (value.heightSource !== undefined && value.heightSource !== null) {
+      result.heightSource = toText(value.heightSource, "");
+    }
+    for (var key in result) {
+      if (result.hasOwnProperty(key)) return result;
+    }
+    return null;
+  }
+
   function intersectionArea(a, b) {
     if (!a || !b) return 0;
     var width = Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left));
@@ -728,6 +754,9 @@
       textStyle: style,
       layoutPolicy: layoutPolicy
     };
+    if (layoutPolicy && layoutPolicy.fitBoundsOverride) {
+      meta.fitBoundsOverride = copyFitBoundsOverride(layoutPolicy.fitBoundsOverride);
+    }
     return meta;
   }
 
@@ -826,7 +855,7 @@
         excludedLayerPrefix: targetLayer,
         candidateType: "TextFrame",
         requireNonEmptyContents: true,
-        matchingOrder: ["overlapArea", "centerDistance", "contentsLength"]
+        matchingOrder: ["exactName", "overlapArea", "centerDistance", "contentsLength"]
       },
       summary: {
         documentPageItemCount: rawPageItems.length,

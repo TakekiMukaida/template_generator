@@ -1,0 +1,48 @@
+{
+  "inputAi": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/text-fixtures/source-265/output/final_output.ai",
+  "outputJson": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/text-fixtures/source-265/audit/property-version-output-audit.json",
+  "contract": {
+    "schemaVersion": 1,
+    "sourceMode": "embedded_outline_slots_v1",
+    "targetName": "property_version",
+    "layers": {
+      "library": "__property_version_library__",
+      "slots": "__property_version_slots__",
+      "output": "__property_version_output__"
+    },
+    "sourceReferenceGroup": "property_version__source_reference_outline",
+    "variants": {
+      "RENOVATION": "property_version__renovation_outline",
+      "REFORM": "property_version__reform_outline"
+    },
+    "slot": {
+      "name": "property_version.slot",
+      "alignment": "visible_bounds_center",
+      "boundsPt": {
+        "left": 83.734,
+        "top": -271.251,
+        "right": 342.351,
+        "bottom": -355.255,
+        "width": 258.617,
+        "height": 84.004,
+        "centerX": 213.042,
+        "centerY": -313.253
+      }
+    },
+    "outputGroupName": "property_version__rendered_outline",
+    "rules": {
+      "runtimeScaling": false,
+      "emptyValue": "omit",
+      "unknownValue": "error",
+      "exactVariantMatchRequired": true,
+      "removeSourceReference": true,
+      "cleanupLayers": [
+        "__property_version_library__",
+        "__property_version_slots__"
+      ],
+      "artboardContainmentRequired": true
+    }
+  },
+  "expectedValue": "REFORM",
+  "quitAppAtEnd": true
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "photosPlanProperty": {
+    "cropGeometry": "2250x1500+0+100",
+    "beforeSha256": "fec07c3c4860eefca939b98c96a26d73f64d8f70e47a718a6313c2ad12eae202",
+    "afterSha256": "a17137997a9ee38dfaef7fccdad1a884da9288a6d48aceb7b1ff11a042a1e29e",
+    "absoluteDiffMean": 3.62465e-05,
+    "withinRasterTolerance": true
+  },
+  "bandAndFixedRaster": {
+    "beforeSha256": "b9c16e2ddceafed3373e839415807eb2f06d67b3e881361da9d5326dc2c198db",
+    "afterSha256": "8c716f9a175c95b30d6c9fc756fd4186362d3dccff3088176e824d10a94710a9",
+    "absoluteDiffMean": 0.0,
+    "withinRasterTolerance": true
+  },
+  "equipmentRuntimeArea": {
+    "absoluteDiffMean": 3.72884e-07,
+    "withinRasterTolerance": true
+  }
+}

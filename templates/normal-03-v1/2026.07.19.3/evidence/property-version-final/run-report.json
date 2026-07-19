@@ -1,0 +1,642 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-19T18:53:56+09:00",
+  "status": "pass",
+  "propertyVersionStatus": "pass",
+  "warningFree": true,
+  "releaseReady": false,
+  "candidate": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3",
+  "residentialFlyerHead": "464bd265e44ab2b28e9093f112efa2da1a51cd12",
+  "runtime": {
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/packages/backend/illustrator/dist/inject_content_to_final_output.jsx",
+    "sha256": "5c7fcc7aa57705ca2d2c36906da8a89da833ae49092d3f22036c035e7c4b247f"
+  },
+  "baseAi": {
+    "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/base_templete.ai",
+    "sha256": "9dce2ed0a9fbba600d5c3662454f553bcaad31e3ce00c9ad87c4bb26d7564aa2"
+  },
+  "contract": {
+    "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/property_version_slot_contract.json",
+    "sha256": "99590a79387bf3e112bb0c27d0888b1eebc58529d89eb769130895723656f46b"
+  },
+  "sourceReference": {
+    "kind": "source-reference",
+    "export": {
+      "command": [
+        "osascript",
+        "-e",
+        "with timeout of 600 seconds\n  tell application id \"com.adobe.illustrator\" to do javascript (POSIX file \"/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/scripts/qa/20260719_export_ai_reference_pdf.jsx\") with arguments {\"/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/export-reference.config.json\"}\nend timeout\n"
+      ],
+      "stdout": "reference pdf saved: /private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference.pdf\n",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    "raster": {
+      "command": [
+        "pdftoppm",
+        "-png",
+        "-r",
+        "300",
+        "-singlefile",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference.pdf",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference-300dpi"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    "files": {
+      "ai": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference.ai",
+      "pdf": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference.pdf",
+      "png": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference-300dpi.png"
+    },
+    "dimensionsPx": "3508x2481"
+  },
+  "cases": [
+    {
+      "id": "property-version-renovation",
+      "caseKey": "renovation",
+      "value": "RENOVATION",
+      "status": "pass",
+      "propertyVersionStatus": "pass",
+      "warningFree": true,
+      "runtime": {
+        "command": [
+          "osascript",
+          "-e",
+          "with timeout of 600 seconds\n  tell application id \"com.adobe.illustrator\" to do javascript (POSIX file \"/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/inject_content_to_final_output.jsx\")\nend timeout\n"
+        ],
+        "stdout": "undefined\n",
+        "stderr": "",
+        "exitStatus": 0,
+        "startedAt": "2026-07-19T18:53:10+09:00",
+        "durationSeconds": 14.456497
+      },
+      "propertyVersionReplace": {
+        "enabled": true,
+        "targetName": "property_version",
+        "displayValue": "RENOVATION",
+        "renderedCount": 1,
+        "removedSourceReferenceCount": 1,
+        "cleanedLayers": 2,
+        "movedCount": 1,
+        "status": "rendered"
+      },
+      "audit": {
+        "status": "pass",
+        "inputAi": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/output/final_output.ai",
+        "expectedValue": "RENOVATION",
+        "expectedOutputCount": 1,
+        "outputItemCount": 1,
+        "outputTypename": "GroupItem",
+        "outputTextFrameCount": 0,
+        "outputBounds": {
+          "left": 83.734,
+          "top": -271.251,
+          "right": 342.351,
+          "bottom": -355.255,
+          "width": 258.617,
+          "height": 84.004,
+          "centerX": 213.042,
+          "centerY": -313.253
+        },
+        "centerAligned": true,
+        "containedInArtboard": true,
+        "cleanup": {
+          "libraryRemoved": true,
+          "slotsRemoved": true,
+          "sourceReferenceRemoved": true,
+          "libraryVariantsRemoved": {
+            "RENOVATION": 0,
+            "REFORM": 0
+          },
+          "slotGuideRemoved": true
+        },
+        "issues": [
+
+        ]
+      },
+      "raster": {
+        "command": [
+          "pdftoppm",
+          "-png",
+          "-r",
+          "300",
+          "-singlefile",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/output/final_output.pdf",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/output/final_output-300dpi"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "unresolvedLogLines": [
+
+      ],
+      "warnings": [
+
+      ],
+      "files": {
+        "ai": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/output/final_output.ai",
+        "pdf": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/output/final_output.pdf",
+        "png": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/output/final_output-300dpi.png",
+        "log": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/output/inject_content_to_final_output.log",
+        "adjustedReport": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/output/adjusted_text_bounds.json",
+        "audit": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/property-version-output-audit.json"
+      },
+      "dimensionsPx": {
+        "final_output-300dpi.png": "3508x2481"
+      },
+      "sha256": {
+        "final_output.ai": "7a18b0fe2d2abca82d7624366963a9638f1c12148c7d415a719a0d734762ad45",
+        "final_output.pdf": "adf69895e2ace94d9a61ad7ac51b41b8901b2684210d209bf74e6ca46f6ae7a3",
+        "final_output-300dpi.png": "e30bf3dc589419600b51c0e030388773581c790cff7ec9df9dc5e13e36a36dbb",
+        "inject_content_to_final_output.log": "db4bbfa692ca9b12473fd9ca3350246b0ef7f76b21d089a16c40c793d2e7bfbd",
+        "adjusted_text_bounds.json": "cd17dc737e420949b519e2b25b90b2f0bc5d86e959861482b4fa8fcc25d5ef76",
+        "property-version-output-audit.json": "f93b3a331a9f8e0aa4e1f6297a5dca373ff94b60af808c0452b227de87034ce9"
+      }
+    },
+    {
+      "id": "property-version-reform",
+      "caseKey": "reform",
+      "value": "REFORM",
+      "status": "pass",
+      "propertyVersionStatus": "pass",
+      "warningFree": true,
+      "runtime": {
+        "command": [
+          "osascript",
+          "-e",
+          "with timeout of 600 seconds\n  tell application id \"com.adobe.illustrator\" to do javascript (POSIX file \"/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/inject_content_to_final_output.jsx\")\nend timeout\n"
+        ],
+        "stdout": "undefined\n",
+        "stderr": "",
+        "exitStatus": 0,
+        "startedAt": "2026-07-19T18:53:29+09:00",
+        "durationSeconds": 4.272625
+      },
+      "propertyVersionReplace": {
+        "enabled": true,
+        "targetName": "property_version",
+        "displayValue": "REFORM",
+        "renderedCount": 1,
+        "removedSourceReferenceCount": 1,
+        "cleanedLayers": 2,
+        "movedCount": 1,
+        "status": "rendered"
+      },
+      "audit": {
+        "status": "pass",
+        "inputAi": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/output/final_output.ai",
+        "expectedValue": "REFORM",
+        "expectedOutputCount": 1,
+        "outputItemCount": 1,
+        "outputTypename": "GroupItem",
+        "outputTextFrameCount": 0,
+        "outputBounds": {
+          "left": 116.391,
+          "top": -260.439,
+          "right": 309.694,
+          "bottom": -366.068,
+          "width": 193.303,
+          "height": 105.629,
+          "centerX": 213.042,
+          "centerY": -313.253
+        },
+        "centerAligned": true,
+        "containedInArtboard": true,
+        "cleanup": {
+          "libraryRemoved": true,
+          "slotsRemoved": true,
+          "sourceReferenceRemoved": true,
+          "libraryVariantsRemoved": {
+            "RENOVATION": 0,
+            "REFORM": 0
+          },
+          "slotGuideRemoved": true
+        },
+        "issues": [
+
+        ]
+      },
+      "raster": {
+        "command": [
+          "pdftoppm",
+          "-png",
+          "-r",
+          "300",
+          "-singlefile",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/output/final_output.pdf",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/output/final_output-300dpi"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "unresolvedLogLines": [
+
+      ],
+      "warnings": [
+
+      ],
+      "files": {
+        "ai": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/output/final_output.ai",
+        "pdf": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/output/final_output.pdf",
+        "png": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/output/final_output-300dpi.png",
+        "log": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/output/inject_content_to_final_output.log",
+        "adjustedReport": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/output/adjusted_text_bounds.json",
+        "audit": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/property-version-output-audit.json"
+      },
+      "dimensionsPx": {
+        "final_output-300dpi.png": "3508x2481"
+      },
+      "sha256": {
+        "final_output.ai": "07768260225ae95c5597f0a90e84d572ce4f790520617395803ccc7eda23a089",
+        "final_output.pdf": "bc8f5bcfc1a6a3db8566af7735465ed49e52e4430fa6db41afcaba3349b6b312",
+        "final_output-300dpi.png": "f409a493eb89116ebc5779166f01f95c6921f53923bf3d2fb872a4333ed71ebd",
+        "inject_content_to_final_output.log": "d2f21e37ac326258dbb5f1a76763230e31a8d726a6f70f0c8a6c189cef8bff48",
+        "adjusted_text_bounds.json": "cc2e9f99485bc7ae19917e1f15ab4278682c807d9e7ac8194d91744a18043216",
+        "property-version-output-audit.json": "74d8590d8d1cea76b68e9a14de7d698ef4b060eb2a081f98a95e01a679e3eaf0"
+      }
+    },
+    {
+      "id": "property-version-empty",
+      "caseKey": "empty",
+      "value": "",
+      "status": "pass",
+      "propertyVersionStatus": "pass",
+      "warningFree": true,
+      "runtime": {
+        "command": [
+          "osascript",
+          "-e",
+          "with timeout of 600 seconds\n  tell application id \"com.adobe.illustrator\" to do javascript (POSIX file \"/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/inject_content_to_final_output.jsx\")\nend timeout\n"
+        ],
+        "stdout": "undefined\n",
+        "stderr": "",
+        "exitStatus": 0,
+        "startedAt": "2026-07-19T18:53:38+09:00",
+        "durationSeconds": 4.476377
+      },
+      "propertyVersionReplace": {
+        "enabled": true,
+        "targetName": "property_version",
+        "displayValue": "",
+        "renderedCount": 0,
+        "removedSourceReferenceCount": 1,
+        "cleanedLayers": 2,
+        "movedCount": 0,
+        "status": "omitted"
+      },
+      "audit": {
+        "status": "pass",
+        "inputAi": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/output/final_output.ai",
+        "expectedValue": "",
+        "expectedOutputCount": 0,
+        "outputItemCount": 0,
+        "outputTypename": null,
+        "outputTextFrameCount": null,
+        "outputBounds": null,
+        "centerAligned": null,
+        "containedInArtboard": null,
+        "cleanup": {
+          "libraryRemoved": true,
+          "slotsRemoved": true,
+          "sourceReferenceRemoved": true,
+          "libraryVariantsRemoved": {
+            "RENOVATION": 0,
+            "REFORM": 0
+          },
+          "slotGuideRemoved": true
+        },
+        "issues": [
+
+        ]
+      },
+      "raster": {
+        "command": [
+          "pdftoppm",
+          "-png",
+          "-r",
+          "300",
+          "-singlefile",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/output/final_output.pdf",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/output/final_output-300dpi"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "unresolvedLogLines": [
+
+      ],
+      "warnings": [
+
+      ],
+      "files": {
+        "ai": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/output/final_output.ai",
+        "pdf": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/output/final_output.pdf",
+        "png": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/output/final_output-300dpi.png",
+        "log": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/output/inject_content_to_final_output.log",
+        "adjustedReport": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/output/adjusted_text_bounds.json",
+        "audit": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/property-version-output-audit.json"
+      },
+      "dimensionsPx": {
+        "final_output-300dpi.png": "3508x2481"
+      },
+      "sha256": {
+        "final_output.ai": "2be60f621f32a761ea6260c383ea477b581fe620611e80a7c91b9ed0e623f298",
+        "final_output.pdf": "3234df989224fe828d24e85215183ae227f3f43f6f9f9c241d73c796084e9acb",
+        "final_output-300dpi.png": "b15515462259da51be24cc140212f0535e07ab3d7b9dd215fd913899d7fd3fda",
+        "inject_content_to_final_output.log": "322b6f2bc5cd0b2f77a3eb8c5b0443baf522c3165b1a91ba073306840d56eb38",
+        "adjusted_text_bounds.json": "2f708fc65a25d38c95ef418f26ede5db2529e77c5aa6bfeead1eaf050a0cf9a6",
+        "property-version-output-audit.json": "ab60f555dcff2d713991df4d121014d7f84090899d57cf3f2f6108f37d7cc782"
+      }
+    }
+  ],
+  "visualCommands": [
+    {
+      "kind": "crop",
+      "key": "source-reference",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference-300dpi.png",
+          "-crop",
+          "1280x520+250+1030",
+          "+repage",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-property-version-crop.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      }
+    },
+    {
+      "kind": "crop",
+      "key": "renovation",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/output/final_output-300dpi.png",
+          "-crop",
+          "1280x520+250+1030",
+          "+repage",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/renovation-property-version-crop.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      }
+    },
+    {
+      "kind": "crop",
+      "key": "reform",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/output/final_output-300dpi.png",
+          "-crop",
+          "1280x520+250+1030",
+          "+repage",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/reform-property-version-crop.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      }
+    },
+    {
+      "kind": "crop",
+      "key": "empty",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/output/final_output-300dpi.png",
+          "-crop",
+          "1280x520+250+1030",
+          "+repage",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/empty-property-version-crop.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      }
+    },
+    {
+      "kind": "overlay",
+      "key": "renovation",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference-300dpi.png",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/output/final_output-300dpi.png",
+          "-compose",
+          "blend",
+          "-define",
+          "compose:args=50,50",
+          "-composite",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-renovation-overlay-50.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-renovation-overlay-50.png"
+    },
+    {
+      "kind": "absolute-diff",
+      "key": "renovation",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference-300dpi.png",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/output/final_output-300dpi.png",
+          "-compose",
+          "difference",
+          "-composite",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-renovation-absolute-diff.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-renovation-absolute-diff.png"
+    },
+    {
+      "kind": "absolute-error",
+      "key": "renovation",
+      "result": {
+        "command": [
+          "magick",
+          "compare",
+          "-metric",
+          "AE",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference-300dpi.png",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/renovation/output/final_output-300dpi.png",
+          "null:"
+        ],
+        "stdout": "",
+        "stderr": "0 (0)",
+        "exitStatus": 0
+      }
+    },
+    {
+      "kind": "overlay",
+      "key": "reform",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference-300dpi.png",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/output/final_output-300dpi.png",
+          "-compose",
+          "blend",
+          "-define",
+          "compose:args=50,50",
+          "-composite",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-reform-overlay-50.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-reform-overlay-50.png"
+    },
+    {
+      "kind": "absolute-diff",
+      "key": "reform",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference-300dpi.png",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/output/final_output-300dpi.png",
+          "-compose",
+          "difference",
+          "-composite",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-reform-absolute-diff.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-reform-absolute-diff.png"
+    },
+    {
+      "kind": "absolute-error",
+      "key": "reform",
+      "result": {
+        "command": [
+          "magick",
+          "compare",
+          "-metric",
+          "AE",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference-300dpi.png",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/reform/output/final_output-300dpi.png",
+          "null:"
+        ],
+        "stdout": "",
+        "stderr": "4.82855e+09 (73679)",
+        "exitStatus": 1
+      }
+    },
+    {
+      "kind": "overlay",
+      "key": "empty",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference-300dpi.png",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/output/final_output-300dpi.png",
+          "-compose",
+          "blend",
+          "-define",
+          "compose:args=50,50",
+          "-composite",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-empty-overlay-50.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-empty-overlay-50.png"
+    },
+    {
+      "kind": "absolute-diff",
+      "key": "empty",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference-300dpi.png",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/output/final_output-300dpi.png",
+          "-compose",
+          "difference",
+          "-composite",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-empty-absolute-diff.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-empty-absolute-diff.png"
+    },
+    {
+      "kind": "absolute-error",
+      "key": "empty",
+      "result": {
+        "command": [
+          "magick",
+          "compare",
+          "-metric",
+          "AE",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference-300dpi.png",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/empty/output/final_output-300dpi.png",
+          "null:"
+        ],
+        "stdout": "",
+        "stderr": "3.11265e+09 (47496)",
+        "exitStatus": 1
+      }
+    },
+    {
+      "kind": "contact-sheet",
+      "result": {
+        "command": [
+          "magick",
+          "montage",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-property-version-crop.png",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/renovation-property-version-crop.png",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/reform-property-version-crop.png",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/empty-property-version-crop.png",
+          "-tile",
+          "2x2",
+          "-geometry",
+          "+12+12",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/property-version-runtime-contact-sheet.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/property-version-runtime-contact-sheet.png"
+    }
+  ],
+  "visualDimensionsPx": {
+    "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/source-reference/source-reference-300dpi.png": "3508x2481",
+    "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/property-version-runtime-contact-sheet.png": "2608x1088",
+    "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/empty-property-version-crop.png": "1280x520",
+    "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/reform-property-version-crop.png": "1280x520",
+    "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/renovation-property-version-crop.png": "1280x520",
+    "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-property-version-crop.png": "1280x520",
+    "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-empty-absolute-diff.png": "3508x2481",
+    "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-empty-overlay-50.png": "3508x2481",
+    "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-reform-absolute-diff.png": "3508x2481",
+    "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-reform-overlay-50.png": "3508x2481",
+    "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-renovation-absolute-diff.png": "3508x2481",
+    "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/source-reference-vs-renovation-overlay-50.png": "3508x2481"
+  },
+  "contactSheet": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/property-version-final/visual/property-version-runtime-contact-sheet.png",
+  "warnings": [
+
+  ],
+  "externalStateChanged": false
+}

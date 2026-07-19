@@ -1,0 +1,193 @@
+{
+  "textBounds": [
+    {
+      "name": "is_it_done"
+    },
+    {
+      "name": "line"
+    },
+    {
+      "name": "room_name"
+    },
+    {
+      "name": "walking_time"
+    },
+    {
+      "name": "completion_date"
+    },
+    {
+      "name": "station_name"
+    },
+    {
+      "name": "point3"
+    },
+    {
+      "name": "point2"
+    },
+    {
+      "name": "room_type"
+    },
+    {
+      "name": "price"
+    },
+    {
+      "name": "life_information_distance"
+    },
+    {
+      "name": "property_type"
+    },
+    {
+      "name": "point1"
+    },
+    {
+      "name": "railway"
+    },
+    {
+      "name": "life_information_name"
+    },
+    {
+      "name": "detail"
+    },
+    {
+      "name": "room_size"
+    }
+  ],
+  "textFrames": [
+    {
+      "targetName": "is_it_done",
+      "name": "is_it_done",
+      "logicalName": "is_it_done"
+    },
+    {
+      "targetName": "line",
+      "name": "line",
+      "logicalName": "line"
+    },
+    {
+      "targetName": "room_name",
+      "name": "room_name",
+      "logicalName": "room_name"
+    },
+    {
+      "targetName": "walking_time",
+      "name": "walking_time",
+      "logicalName": "walking_time"
+    },
+    {
+      "targetName": "completion_date",
+      "name": "completion_date",
+      "logicalName": "completion_date"
+    },
+    {
+      "targetName": "station_name",
+      "name": "station_name",
+      "logicalName": "station_name"
+    },
+    {
+      "targetName": "point3",
+      "name": "point3",
+      "logicalName": "point3"
+    },
+    {
+      "targetName": "point2",
+      "name": "point2",
+      "logicalName": "point2"
+    },
+    {
+      "targetName": "room_type",
+      "name": "room_type",
+      "logicalName": "room_type"
+    },
+    {
+      "targetName": "price",
+      "name": "price",
+      "logicalName": "price"
+    },
+    {
+      "targetName": "life_information_distance",
+      "name": "life_information_distance",
+      "logicalName": "life_information_distance"
+    },
+    {
+      "targetName": "property_type",
+      "name": "property_type",
+      "logicalName": "property_type"
+    },
+    {
+      "targetName": "point1",
+      "name": "point1",
+      "logicalName": "point1"
+    },
+    {
+      "targetName": "railway",
+      "name": "railway",
+      "logicalName": "railway"
+    },
+    {
+      "targetName": "life_information_name",
+      "name": "life_information_name",
+      "logicalName": "life_information_name"
+    },
+    {
+      "targetName": "detail",
+      "name": "detail",
+      "logicalName": "detail"
+    },
+    {
+      "targetName": "room_size",
+      "name": "room_size",
+      "logicalName": "room_size"
+    }
+  ],
+  "layers": [
+    "__equipment_slots__",
+    "__plan_bounds_debug__",
+    "__plan_bounds_debug__/plan",
+    "__property_version_library__",
+    "__property_version_slots__",
+    "__text_bounds_debug__",
+    "all_wallpaper",
+    "dishwasher",
+    "dishwasher__layout_7_compact",
+    "fittings",
+    "fittings__layout_7_compact",
+    "flooring",
+    "house_cleaning",
+    "new_exchange",
+    "new_exchange_label",
+    "new_replace",
+    "new_replace_label",
+    "other",
+    "other_label",
+    "pipe_update",
+    "pipe_update__layout_7_compact",
+    "system_kitchen",
+    "system_kitchen__layout_7_compact",
+    "toilet",
+    "toilet__layout_7_compact",
+    "unit_bath",
+    "unit_bath__layout_7_compact",
+    "washstand",
+    "washstand__layout_7_compact",
+    "テキスト",
+    "パーツ",
+    "レイヤー 1",
+    "図面",
+    "背景",
+    "間取り"
+  ],
+  "photoSlots": [
+    "bathroom",
+    "kitchen",
+    "living",
+    "powderroom"
+  ],
+  "planSlots": [
+    "plan"
+  ],
+  "fonts": [
+    "KinutaMaruMaruGCSrStdN-R",
+    "KozGoPr6N-Medium",
+    "KozGoPro-Regular"
+  ]
+}

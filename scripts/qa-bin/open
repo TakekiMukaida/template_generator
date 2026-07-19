@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+set -u
+
+# Illustrator can remain registered with LaunchServices briefly after its
+# process exits. Retry the normal macOS launcher so QA restart checks do not
+# mistake that shutdown window for a template/runtime failure.
+attempt_limit="${NORMAL03_QA_OPEN_ATTEMPTS:-20}"
+retry_delay="${NORMAL03_QA_OPEN_RETRY_SECONDS:-1}"
+last_output=""
+last_status=1
+
+for ((attempt = 1; attempt <= attempt_limit; attempt += 1)); do
+  last_output="$(/usr/bin/open "$@" 2>&1)"
+  last_status=$?
+  if [[ $last_status -eq 0 ]]; then
+    if [[ -n $last_output ]]; then
+      printf '%s\n' "$last_output"
+    fi
+    exit 0
+  fi
+  sleep "$retry_delay"
+done
+
+if [[ -n $last_output ]]; then
+  printf '%s\n' "$last_output" >&2
+fi
+exit "$last_status"

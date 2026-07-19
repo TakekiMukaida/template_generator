@@ -1,0 +1,326 @@
+{
+  "evidence/baseline-2026.07.19.2/local-final_output-300dpi.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "a7b23fe8662987ecdcc1c0b7672be2db9d128baea55d50680a023645efbcb03f"
+  },
+  "evidence/baseline-2026.07.19.2/source-reference-300dpi.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "a1253464b3164b552795032566cf652996092446d9f9b4588e41fa2286985fe3"
+  },
+  "evidence/comparison-dev-final/contact-sheet.png": {
+    "dimensionsPx": "1840x860",
+    "sha256": "1a4f4a884f49b88b0567feedae09d5eb62a7411283ddd13d090a6975bdde6240"
+  },
+  "evidence/comparison-dev-final/detail-absolute-diff.png": {
+    "dimensionsPx": "2070x270",
+    "sha256": "dd190a454b978ce82d4b9f6f0771f7bcdd6048f1c0977cc0b90dc954548b5fe6"
+  },
+  "evidence/comparison-dev-final/detail-overlay-50.png": {
+    "dimensionsPx": "2070x270",
+    "sha256": "8cc318e6f9201bfae76a456ea4fd592ca32cf5afa89f8e169807784375b06a68"
+  },
+  "evidence/comparison-dev-final/detail-v2-300dpi.png": {
+    "dimensionsPx": "2070x270",
+    "sha256": "f1664b62fb8c4b95a4129739a8db78a635005b3ef89f3347605f850d68d2101a"
+  },
+  "evidence/comparison-dev-final/detail-v3-300dpi.png": {
+    "dimensionsPx": "2070x270",
+    "sha256": "1dee9a40186667c9897fe887f3ba5838eb4ee20736747bb9e9c83565cadf118e"
+  },
+  "evidence/comparison-dev-final/dev-v2-300dpi.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "28f40bfa499dac4ba176cb6f6a8ae75bc5a7bc7d5b09ac0823dbecd51a8e542e"
+  },
+  "evidence/comparison-dev-final/dev-v3-300dpi.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "a2910b1b49cb12b517e4bbf74434cd924b6aab41f8c970cb3ba77653ae823cc3"
+  },
+  "evidence/comparison-dev-final/equipment-area-absolute-diff.png": {
+    "dimensionsPx": "800x390",
+    "sha256": "4681e5358f8f96e704cc5218e06e41e914893a2ffa76703cae2a8d162c72d30e"
+  },
+  "evidence/comparison-dev-final/equipment-area-overlay-50.png": {
+    "dimensionsPx": "800x390",
+    "sha256": "93c1286efd73ab348916ba453065829a6c7bdef0de2f073569b226fc961f60b6"
+  },
+  "evidence/comparison-dev-final/equipment-area-v2-300dpi.png": {
+    "dimensionsPx": "800x390",
+    "sha256": "4120b90d4675bea72a5bdd816a524977bee004f4f8552108208711a3be1b742d"
+  },
+  "evidence/comparison-dev-final/equipment-area-v3-300dpi.png": {
+    "dimensionsPx": "800x390",
+    "sha256": "53b4fee8a11302590a0a2f0c08d2c804233401e2d5383991575392fd1b4cbeb7"
+  },
+  "evidence/comparison-dev-final/full-absolute-diff.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "dc8eb7db47ef2ed5060a4e5e319f11ee1076f99a5b6c98e8c212c24f98abf7eb"
+  },
+  "evidence/comparison-dev-final/full-overlay-50.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "03b4db9fb0c38bdf199c2676b7151bc926efdb080a59c696f57b88c6e32c03f4"
+  },
+  "evidence/comparison-dev-final/point2-point3-absolute-diff.png": {
+    "dimensionsPx": "740x240",
+    "sha256": "6dd559dd564b1f0bd06cb1e22ef7232ac9ef6ae6463148746a0ca3bd90d5a96d"
+  },
+  "evidence/comparison-dev-final/point2-point3-overlay-50.png": {
+    "dimensionsPx": "740x240",
+    "sha256": "a7b719200f8f60e7d9ae0d9f798f435549a5916075eddd891bbbcf1944bd053e"
+  },
+  "evidence/comparison-dev-final/point2-point3-v2-300dpi.png": {
+    "dimensionsPx": "740x240",
+    "sha256": "706c9f1d1e01e40c9e024947ea9a5fbfaa95b5facbc4454693c5e60b840197bd"
+  },
+  "evidence/comparison-dev-final/point2-point3-v3-300dpi.png": {
+    "dimensionsPx": "740x240",
+    "sha256": "28bbc1d552c8770c28a4e6345fb9d18de571cc1d216551bd025250ba70bc35c1"
+  },
+  "evidence/comparison-dev-final/room-size-absolute-diff.png": {
+    "dimensionsPx": "470x230",
+    "sha256": "bd8f0364dfce107d6e2a5fb3a017ed1b510a131e42ee67ffcae879d8581c08c5"
+  },
+  "evidence/comparison-dev-final/room-size-overlay-50.png": {
+    "dimensionsPx": "470x230",
+    "sha256": "0ec057a4228c554144d2647da8019bef2a8de0d7426b4a6c531fd8b959d42b0a"
+  },
+  "evidence/comparison-dev-final/room-size-v2-300dpi.png": {
+    "dimensionsPx": "470x230",
+    "sha256": "a75d8538db12cc85f54d795ccb2fa4d7eda911a9d3244071bacb78aa6bce9881"
+  },
+  "evidence/comparison-dev-final/room-size-v3-300dpi.png": {
+    "dimensionsPx": "470x230",
+    "sha256": "e34c5d6a78c6ced63e180c556da2bccee3846ba642798d2108cb678aad882e9f"
+  },
+  "evidence/comparison-dev-final/route-station-absolute-diff.png": {
+    "dimensionsPx": "1318x300",
+    "sha256": "e646a2c65a5bcd862c4dd93d56cecb01e540ed4952b982a64b754b66c933139b"
+  },
+  "evidence/comparison-dev-final/route-station-overlay-50.png": {
+    "dimensionsPx": "1318x300",
+    "sha256": "c131ce592ddfea5c403674eec96163a53d22c88a869578bd7eeea2bcfff76973"
+  },
+  "evidence/comparison-dev-final/route-station-v2-300dpi.png": {
+    "dimensionsPx": "1318x300",
+    "sha256": "7bfbcd3dd78ccf6a8a1c30fc56a9dd7ed22355be954b4541ef7aebdb3a1382fb"
+  },
+  "evidence/comparison-dev-final/route-station-v3-300dpi.png": {
+    "dimensionsPx": "1318x300",
+    "sha256": "6fad0bbd21d231a40b0ab3395453eecf74e7fe8c673f697c2bae9d28fc7b5c48"
+  },
+  "evidence/comparison-source-final/contact-sheet.png": {
+    "dimensionsPx": "1840x930",
+    "sha256": "e5298a63a459123da6a0080f695c0b5403126aa885bd0f81607a240d4c442d63"
+  },
+  "evidence/comparison-source-final/detail-absolute-diff.png": {
+    "dimensionsPx": "2070x270",
+    "sha256": "89ece46f939f9a6b342b3e7db0f8684d9b50881141777c5349b9b601349edf52"
+  },
+  "evidence/comparison-source-final/detail-overlay-50.png": {
+    "dimensionsPx": "2070x270",
+    "sha256": "594b0e07086f986b2bfd8738379bc3b871326f5b924f378d7d2aaa836a4ea225"
+  },
+  "evidence/comparison-source-final/detail-v2-300dpi.png": {
+    "dimensionsPx": "2070x270",
+    "sha256": "4a084f4d8ee96ca8b07172a3b7e669eea42baed21691c47c81b65aa6ed3c8730"
+  },
+  "evidence/comparison-source-final/detail-v3-300dpi.png": {
+    "dimensionsPx": "2070x270",
+    "sha256": "e0b6a62f3182d1157532da9a05ccce68e4aec2eff3ea9857a6814d3675b91094"
+  },
+  "evidence/comparison-source-final/fixed-ad-absolute-diff.png": {
+    "dimensionsPx": "800x390",
+    "sha256": "42b9f7a4bd46be6307652f0e3d512b53dbba13fc1659ed33c65c6022cd9dcb43"
+  },
+  "evidence/comparison-source-final/fixed-ad-overlay-50.png": {
+    "dimensionsPx": "800x390",
+    "sha256": "9fb1eb5eb26193489ecef713555c5234c8eb64e10bf2a10b01cfae8ec570d14b"
+  },
+  "evidence/comparison-source-final/fixed-ad-v2-300dpi.png": {
+    "dimensionsPx": "800x390",
+    "sha256": "b9c16e2ddceafed3373e839415807eb2f06d67b3e881361da9d5326dc2c198db"
+  },
+  "evidence/comparison-source-final/fixed-ad-v3-300dpi.png": {
+    "dimensionsPx": "800x390",
+    "sha256": "8c716f9a175c95b30d6c9fc756fd4186362d3dccff3088176e824d10a94710a9"
+  },
+  "evidence/comparison-source-final/full-absolute-diff.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "4bf661777584464f118f03ece25eaa6ed06b52727f3c659703fdbd0898b1e7ae"
+  },
+  "evidence/comparison-source-final/full-overlay-50.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "5c01ab2ca2e2f67e687d6b0913a5e095142e68318fbe3eb5e0a1721c840a8058"
+  },
+  "evidence/comparison-source-final/photos-plan-property-absolute-diff.png": {
+    "dimensionsPx": "2250x1500",
+    "sha256": "9e0a2630e4a87004ea5fba5f6e718180d1f3abbf0ffb268a2e2aaf4d0c2cb742"
+  },
+  "evidence/comparison-source-final/photos-plan-property-overlay-50.png": {
+    "dimensionsPx": "2250x1500",
+    "sha256": "b66a328a9d752fc0392bef3683e81dba78fbebe5654e259bf62fa001f64b1a3d"
+  },
+  "evidence/comparison-source-final/photos-plan-property-v2-300dpi.png": {
+    "dimensionsPx": "2250x1500",
+    "sha256": "fec07c3c4860eefca939b98c96a26d73f64d8f70e47a718a6313c2ad12eae202"
+  },
+  "evidence/comparison-source-final/photos-plan-property-v3-300dpi.png": {
+    "dimensionsPx": "2250x1500",
+    "sha256": "a17137997a9ee38dfaef7fccdad1a884da9288a6d48aceb7b1ff11a042a1e29e"
+  },
+  "evidence/comparison-source-final/point2-point3-absolute-diff.png": {
+    "dimensionsPx": "740x240",
+    "sha256": "9f5909bce7d5cee5b79833ef5c1760c80264db4c5383c1c6361704d34b813172"
+  },
+  "evidence/comparison-source-final/point2-point3-overlay-50.png": {
+    "dimensionsPx": "740x240",
+    "sha256": "49e2923c5ffb32d7e19564559b446943398bb79f01ed9ae6eb5c5911ef8b136b"
+  },
+  "evidence/comparison-source-final/point2-point3-v2-300dpi.png": {
+    "dimensionsPx": "740x240",
+    "sha256": "7818994a03990d90f86726fcd363ad02d05db983eaf46a3c6ebbf818af3bea02"
+  },
+  "evidence/comparison-source-final/point2-point3-v3-300dpi.png": {
+    "dimensionsPx": "740x240",
+    "sha256": "4644c79ef2290f8fa733ca06978ce1937855a23a9184793bf9ea6bbce763af36"
+  },
+  "evidence/comparison-source-final/price-absolute-diff.png": {
+    "dimensionsPx": "500x400",
+    "sha256": "58a7ebb08abab8932d551e1cf21cab1468b59f90161e9a08a5aab63c29e4492d"
+  },
+  "evidence/comparison-source-final/price-overlay-50.png": {
+    "dimensionsPx": "500x400",
+    "sha256": "40d6f070b6222d11a1ba59e6cd748d290666846f09a36ed89d3fd81bf6e8e293"
+  },
+  "evidence/comparison-source-final/price-v2-300dpi.png": {
+    "dimensionsPx": "500x400",
+    "sha256": "dcc7d766c60026efd7b7e03cd401bce3c65f3786ea892365422a1007a9137677"
+  },
+  "evidence/comparison-source-final/price-v3-300dpi.png": {
+    "dimensionsPx": "500x400",
+    "sha256": "dacfe7edc8663db800f2249a63825a1bacda8074603d2fa5627cb800678fb449"
+  },
+  "evidence/comparison-source-final/room-size-absolute-diff.png": {
+    "dimensionsPx": "470x230",
+    "sha256": "373f11e0183b3b9a13b827b75c412a09733a8e677fa44dbbc446e71c260616d0"
+  },
+  "evidence/comparison-source-final/room-size-overlay-50.png": {
+    "dimensionsPx": "470x230",
+    "sha256": "a0facb05417b870d3c423304ffeb6a73fab3342e5935e05ddd74c075337038dc"
+  },
+  "evidence/comparison-source-final/room-size-v2-300dpi.png": {
+    "dimensionsPx": "470x230",
+    "sha256": "73514c0276448a7fbe4984a0b3577ea560a5b258b90450785aa51178e013024f"
+  },
+  "evidence/comparison-source-final/room-size-v3-300dpi.png": {
+    "dimensionsPx": "470x230",
+    "sha256": "10579ecba1becd17efc3fe572ce1879d3aeb2e9fb35ed23ac71ec342b4163e05"
+  },
+  "evidence/comparison-source-final/route-station-absolute-diff.png": {
+    "dimensionsPx": "1318x300",
+    "sha256": "6203db3b198ad433944fd6a1c4f484c87778f29fe2159a61730fa2bc20cd6771"
+  },
+  "evidence/comparison-source-final/route-station-overlay-50.png": {
+    "dimensionsPx": "1318x300",
+    "sha256": "dfeb598535c91894a9ee93f15619b09cf25c404d7375620393a3ab644970fe22"
+  },
+  "evidence/comparison-source-final/route-station-v2-300dpi.png": {
+    "dimensionsPx": "1318x300",
+    "sha256": "2d3f9264b6c4dc844e76d6c6184a37ab3878cbaca7b3348d5cce5af8db5afef5"
+  },
+  "evidence/comparison-source-final/route-station-v3-300dpi.png": {
+    "dimensionsPx": "1318x300",
+    "sha256": "d307f471ebae25752ff09d630db724c49cec266084f6c5adc6572a41854f721b"
+  },
+  "evidence/comparison-source-final/unaffected-contact-sheet.png": {
+    "dimensionsPx": "1600x1120",
+    "sha256": "331f976ea88aebb586b1810d9f1b6e30b166de278af80845e68ed78c34de632b"
+  },
+  "evidence/equipment-fixtures-final/empty/output/equipment-layout-crop.png": {
+    "dimensionsPx": "1350x620",
+    "sha256": "f47b3713dceb76dceda6fae60108de92aa685b7ad058b7dcaf15716676352a28"
+  },
+  "evidence/equipment-fixtures-final/equipment-runtime-contact-sheet.png": {
+    "dimensionsPx": "6750x620",
+    "sha256": "05b1097686f4aa417b36f13dc95d931ce2ac8a06e603ad44606d26b48b72d586"
+  },
+  "evidence/equipment-fixtures-final/equipment-seven/output/equipment-layout-crop.png": {
+    "dimensionsPx": "1350x620",
+    "sha256": "5de31242a500b92724c2fb578733ad5b2154ac6584f6fdc8669d3ff7d3b3a467"
+  },
+  "evidence/equipment-fixtures-final/long-text-empty/output/equipment-layout-crop.png": {
+    "dimensionsPx": "1350x620",
+    "sha256": "c14b3b3fae2411e5a548499cf755c68f1725262688bc54d0719d47d131fd5664"
+  },
+  "evidence/equipment-fixtures-final/normal/output/equipment-layout-crop.png": {
+    "dimensionsPx": "1350x620",
+    "sha256": "fa1493f31d0f88878127fde5e3d6ec3f2d2a6e205468ba3abd79b8afea9fd4ba"
+  },
+  "evidence/equipment-fixtures-final/source-reference/output/equipment-layout-crop.png": {
+    "dimensionsPx": "1350x620",
+    "sha256": "4d729c75f76589d5f76243e58b4116163f27045293ab20a735052b5679a87028"
+  },
+  "evidence/final-2026.07.19.3/source-template-300dpi.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "4ba777c6443e2500f40b3a49d599637827947d3ccd817d95868835a9972d4db2"
+  },
+  "evidence/property-version-final/visual/empty-property-version-crop.png": {
+    "dimensionsPx": "1280x520",
+    "sha256": "7c670a6583389da909493d39779c20058462fafdb5ada46fb4d9c652ddd522af"
+  },
+  "evidence/property-version-final/visual/property-version-runtime-contact-sheet.png": {
+    "dimensionsPx": "2608x1088",
+    "sha256": "3f8aefcdbb6037772b393c9e77d2508054d6f354c2a5b78e26d6087e87d4b1d1"
+  },
+  "evidence/property-version-final/visual/reform-property-version-crop.png": {
+    "dimensionsPx": "1280x520",
+    "sha256": "643d37848102a78b04ed7f7594eec107b42d82c3940e9fe5c2381839465487b5"
+  },
+  "evidence/property-version-final/visual/renovation-property-version-crop.png": {
+    "dimensionsPx": "1280x520",
+    "sha256": "728164e753a975bcc20c7231762cfb22c9b93be0b7782a65a35c7eae15242521"
+  },
+  "evidence/property-version-final/visual/source-reference-property-version-crop.png": {
+    "dimensionsPx": "1280x520",
+    "sha256": "615970c7f7f18d6252d60671c65f3bc73aac73e44e83146f9832ba16f03a0a35"
+  },
+  "evidence/property-version-final/visual/source-reference-vs-empty-absolute-diff.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "dfa51b7910765e0f643498b8b523a96db4bc63e148be6700932c23c8ecfd8a54"
+  },
+  "evidence/property-version-final/visual/source-reference-vs-empty-overlay-50.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "8a14f1c1225b9ad55791482a33bed826b92581f8194a9f981f0073197838d27c"
+  },
+  "evidence/property-version-final/visual/source-reference-vs-reform-absolute-diff.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "01473ae387d782baeda91c7fc17b513d498763ab75149e29ea9d8a9e93e58f51"
+  },
+  "evidence/property-version-final/visual/source-reference-vs-reform-overlay-50.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "2a04a2ebe981fd7583051d07d3833ee3b2cfe834e697307d75deee6148a1c670"
+  },
+  "evidence/property-version-final/visual/source-reference-vs-renovation-absolute-diff.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "96c04a60436acef31d75872368b0fbda2cee6ead03d066276f195d347e67cea3"
+  },
+  "evidence/property-version-final/visual/source-reference-vs-renovation-overlay-50.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "1ea3cbdf7ed006e0d876cc3b32b4947d4a149bf799876fc5ccbbf3066bed16a7"
+  },
+  "evidence/text-fixtures/dev-294/output/final_output-300dpi.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "a2910b1b49cb12b517e4bbf74434cd924b6aab41f8c970cb3ba77653ae823cc3"
+  },
+  "evidence/text-fixtures/long-detail/output/final_output-300dpi.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "19adeeed90af69f6625379aca80210d05522612012981c67558b21aa12d5b17d"
+  },
+  "evidence/text-fixtures/short-detail/output/final_output-300dpi.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "152d3fec571b98e5f91c91d762db2e581eb5f691df5ff73ee96fad796165a287"
+  },
+  "evidence/text-fixtures/source-265/output/final_output-300dpi.png": {
+    "dimensionsPx": "3508x2481",
+    "sha256": "91a370ccab6cb43acfdf6681f872bc9b0c3dc8ecf7bc0bc2211b6f2e6aa6091a"
+  }
+}

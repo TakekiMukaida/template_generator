@@ -1,0 +1,30 @@
+{
+  "inputAi": "./input/final_templete.ai",
+  "targetTextBoundsJson": "./input/adjusted_text_bounds.json",
+  "adjustedTextBoundsJson": "./output/adjusted_text_bounds.json",
+  "outputAi": "./output/final_output.ai",
+  "outputPdf": "./output/final_output.pdf",
+  "logFile": "./output/inject_content_to_final_output.log",
+  "bandReplace": {
+    "enabled": false
+  },
+  "qrReplace": {
+    "enabled": false
+  },
+  "planReplace": {
+    "enabled": false
+  },
+  "roomNameRule": {
+    "name": "room_name",
+    "minSize": 16,
+    "maxLines": 2,
+    "sizeStep": 0.5,
+    "softToleranceRatio": 0.15,
+    "softTolerancePt": 8,
+    "allowAutoWrap": true,
+    "anchor": "CENTER"
+  },
+  "closeDocumentAfterExport": true,
+  "quitAppAtEnd": false,
+  "selfFitting": true
+}

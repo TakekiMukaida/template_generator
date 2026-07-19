@@ -1,0 +1,445 @@
+start 2026-07-19 07:05:14
+displayMap source: adjusted_text_bounds.displayTextMap
+displayRunsMap source: adjusted_text_bounds.displayRunsMap
+[LAYOUT] requested=0 applied=0 missing=0
+imageReplace config: C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\image_replace.config.json
+planReplace enabled: true
+opened C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\final_templete.ai
+[LAYOUT] document updated=0 missing=0 linkedMoved=0 linkedMissing=0
+saved prepared template C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\final_templete.ai
+[PROPERTY_VERSION][EMBEDDED][OK] removed source=property_version__source_reference_outline
+[PROPERTY_VERSION][EMBEDDED][OK] value=REFORM source=property_version__reform_outline slot=property_version.slot
+[PROPERTY_VERSION][EMBEDDED][OK] removed layer=__property_version_library__
+[PROPERTY_VERSION][EMBEDDED][OK] removed layer=__property_version_slots__
+[TIME] propertyVersionInsertionMs=2056
+assigned name 'property_type' to frame index=36 text='新規リノベーション物件'
+assigned name 'life_information_distance' to frame index=38 text='・・・・・・・・・・・約370m（徒歩5分）
+・・・・・・・・・・約870m（徒歩11分）
+・・・・・・・・・・・・・・・・・約560m（徒歩7分）
+・・・・・・・約670m（徒歩9分）
+・・・約400m（徒歩5分）
+・・・・・・・・・・・・・・・・・・・・・約360m（徒歩5分）'
+assigned name 'walking_time' to frame index=39 text='徒歩8分'
+assigned name 'station_name' to frame index=41 text='「澄川」'
+assigned name 'railway' to frame index=42 text='札幌市営地下鉄'
+assigned name 'line' to frame index=43 text='南北線'
+assigned name 'price' to frame index=44 text='0,000'
+assigned name 'room_size' to frame index=45 text='77.51㎡'
+assigned name 'room_type' to frame index=46 text='3'
+assigned name 'completion_date' to frame index=48 text='令和7年10月下旬'
+assigned name 'is_it_done' to frame index=49 text='完了予定'
+assigned name 'room_name' to frame index=50 text='クリオ澄川壱番館
+101号室'
+assigned name 'life_information_name' to frame index=51 text='札幌市立澄川小学校
+札幌市立澄川中学校
+コープ西岡店
+ツルハドラッグ澄川3条店
+セブンイレブン札幌澄川5条店
+若草公園'
+assigned name 'point3' to frame index=52 text='● トランクルーム付き'
+assigned name 'point2' to frame index=53 text='● オートロック・宅配ボックス付き'
+assigned name 'point1' to frame index=54 text='南東向き・陽当り良好'
+assigned name 'detail' to frame index=55 text='●所在地／北海道札幌市南区澄川五条3-8-13●構造／RC造10階建1階部分●総戸数／22戸●築年月／平成11年5月●土地権利／所有権●用途地域／第二種住居地域、第二種中高層住居専用地域●専有面積／77.51㎡●テラス面積／17.95㎡●管理費／月額10,850円●修繕積立金／月額16,590円●管理会社／明和地所コミュニティ㈱●管理方式／巡回（全部委託）●エレベーター／有●ペット飼育／不可●駐車場／有（平面：月額13,000円）※空き状況は管理会社へ要確認●分譲会社／明和地所㈱●施工会社／佐藤工業㈱●現況／空室●引渡／即時'
+bootstrap assigned keys: property_type, life_information_distance, walking_time, station_name, railway, line, price, room_size, room_type, completion_date, is_it_done, room_name, life_information_name, point3, point2, point1, detail
+[STEP] registered canonical source frames count=17
+[STEP] source frame for is_it_done => layer=テキスト/is_it_done
+[STEP] capture colors for is_it_done
+[STEP] merge style for is_it_done
+[STEP] normalized template value pattern for is_it_done
+[STEP] create replacement shell for is_it_done
+[STEP] created replacement for is_it_done via source frame duplicate
+removed overlapping text '完了予定'
+[STEP] preserved duplicated source appearance for is_it_done
+[STEP] capture position for is_it_done
+[STEP] capture visibleBounds for is_it_done
+[STEP] capture textKind for is_it_done
+[STEP] validate bounds fit for is_it_done
+[STEP] record requestedStyle for is_it_done
+[OK] injected is_it_done size=8.667 lines=1 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/is_it_done
+[STEP] source frame for line => layer=テキスト/line
+[STEP] capture colors for line
+[STEP] merge style for line
+[STEP] create replacement shell for line
+[STEP] created replacement for line via source frame duplicate
+removed overlapping text '南北線'
+[STEP] self-fit for line
+[STEP] set contents for line
+[STEP] apply style for line
+[STEP] set size for line
+[STEP] align bounds for line
+[STEP] capture position for line
+[STEP] capture visibleBounds for line
+[STEP] capture textKind for line
+[STEP] validate bounds fit for line
+[STEP] record requestedStyle for line
+[OK] injected line size=4.75 lines=1 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/line
+[STEP] source frame for room_name => layer=テキスト/room_name
+[STEP] capture colors for room_name
+[STEP] merge style for room_name
+[STEP] create replacement shell for room_name
+[STEP] created replacement for room_name via source frame duplicate
+removed overlapping text 'クリオ澄川壱番館
+101号室'
+[STEP] self-fit for room_name
+[STEP] set contents for room_name
+[STEP] apply style for room_name
+[STEP] set size for room_name
+[STEP] align bounds for room_name
+[STEP] capture position for room_name
+[STEP] capture visibleBounds for room_name
+[STEP] capture textKind for room_name
+[STEP] validate bounds fit for room_name
+[STEP] record requestedStyle for room_name
+[OK] injected room_name size=30.25 lines=2 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/room_name
+[STEP] source frame for walking_time => layer=テキスト/walking_time
+[STEP] capture colors for walking_time
+[STEP] merge style for walking_time
+[STEP] normalized template value pattern for walking_time
+[STEP] create replacement shell for walking_time
+[STEP] created replacement for walking_time via source frame duplicate
+removed overlapping text '徒歩8分'
+removed overlapping text '駅'
+[STEP] self-fit for walking_time
+[STEP] set contents for walking_time
+[STEP] apply style for walking_time
+[STEP] set size for walking_time
+[STEP] apply text runs for walking_time count=1
+[STEP] align bounds for walking_time
+[STEP] capture position for walking_time
+[STEP] capture visibleBounds for walking_time
+[STEP] capture textKind for walking_time
+[STEP] validate bounds fit for walking_time
+[STEP] record requestedStyle for walking_time
+[OK] injected walking_time size=10.75 lines=1 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/walking_time
+[STEP] source frame for completion_date => layer=テキスト/completion_date
+[STEP] capture colors for completion_date
+[STEP] merge style for completion_date
+[STEP] normalized template value pattern for completion_date
+[STEP] create replacement shell for completion_date
+[STEP] created replacement for completion_date via source frame duplicate
+removed overlapping text '令和7年10月下旬'
+[STEP] self-fit for completion_date
+[STEP] set contents for completion_date
+[STEP] apply style for completion_date
+[STEP] set size for completion_date
+[STEP] align bounds for completion_date
+[STEP] capture position for completion_date
+[STEP] capture visibleBounds for completion_date
+[STEP] capture textKind for completion_date
+[STEP] validate bounds fit for completion_date
+[STEP] record requestedStyle for completion_date
+[OK] injected completion_date size=8.667 lines=1 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/completion_date
+[STEP] source frame for station_name => layer=テキスト/station_name
+[STEP] capture colors for station_name
+[STEP] merge style for station_name
+[STEP] normalized template value pattern for station_name
+[STEP] create replacement shell for station_name
+[STEP] created replacement for station_name via source frame duplicate
+removed overlapping text '「澄川」'
+[STEP] self-fit for station_name
+[STEP] set contents for station_name
+[STEP] apply style for station_name
+[STEP] set size for station_name
+[STEP] align bounds for station_name
+[STEP] capture position for station_name
+[STEP] capture visibleBounds for station_name
+[STEP] capture textKind for station_name
+[STEP] validate bounds fit for station_name
+[STEP] record requestedStyle for station_name
+[OK] injected station_name size=9.75 lines=1 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/station_name
+[STEP] source frame for point3 => layer=テキスト/point3
+[STEP] capture colors for point3
+[STEP] merge style for point3
+[STEP] normalized template value pattern for point3
+[STEP] create replacement shell for point3
+[STEP] created replacement for point3 via source frame duplicate
+removed overlapping text '● トランクルーム付き'
+[STEP] self-fit for point3
+[STEP] set contents for point3
+[STEP] apply style for point3
+[STEP] set size for point3
+[STEP] apply text runs for point3 count=2
+[STEP] align bounds for point3
+[STEP] capture position for point3
+[STEP] capture visibleBounds for point3
+[STEP] capture textKind for point3
+[STEP] validate bounds fit for point3
+[STEP] record requestedStyle for point3
+[OK] injected point3 size=7.5 lines=1 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/point3
+[STEP] source frame for point2 => layer=テキスト/point2
+[STEP] capture colors for point2
+[STEP] merge style for point2
+[STEP] normalized template value pattern for point2
+[STEP] create replacement shell for point2
+[STEP] created replacement for point2 via source frame duplicate
+removed overlapping text '● オートロック・宅配ボックス付き'
+[STEP] self-fit for point2
+[STEP] set contents for point2
+[STEP] apply style for point2
+[STEP] set size for point2
+[STEP] apply text runs for point2 count=2
+[STEP] align bounds for point2
+[STEP] capture position for point2
+[STEP] capture visibleBounds for point2
+[STEP] capture textKind for point2
+[STEP] validate bounds fit for point2
+[STEP] record requestedStyle for point2
+[OK] injected point2 size=9 lines=1 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/point2
+[STEP] source frame for price => layer=テキスト/price
+[STEP] capture colors for price
+[STEP] merge style for price
+[STEP] create replacement shell for price
+[STEP] created replacement for price via source frame duplicate
+removed overlapping text '0,000'
+[STEP] preserved duplicated source appearance for price
+[STEP] capture position for price
+[STEP] capture visibleBounds for price
+[STEP] capture textKind for price
+[STEP] validate bounds fit for price
+[STEP] record requestedStyle for price
+[OK] injected price size=37.521 lines=1 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/price
+[STEP] source frame for life_information_distance => layer=テキスト/life_information_distance
+[STEP] capture colors for life_information_distance
+[STEP] merge style for life_information_distance
+[STEP] create replacement shell for life_information_distance
+[STEP] created replacement for life_information_distance via source frame duplicate
+removed overlapping text '・・・・・・・・・・・約370m（徒歩5分）
+・・・・・・・・・・約870m（徒歩11分）
+・・・・・・・・・・・・・・・・・約560m（徒歩7分）
+・・・・・・・約670m（徒歩9分）
+・・・約400m（徒歩5分）
+・・・・・・・・・・・・・・・・・・・・・約360m（徒歩5分）'
+[STEP] self-fit for life_information_distance
+[STEP] set contents for life_information_distance
+[STEP] apply style for life_information_distance
+[STEP] set size for life_information_distance
+[STEP] align bounds for life_information_distance
+[STEP] capture position for life_information_distance
+[STEP] capture visibleBounds for life_information_distance
+[STEP] capture textKind for life_information_distance
+[STEP] validate bounds fit for life_information_distance
+[STEP] record requestedStyle for life_information_distance
+[OK] injected life_information_distance size=7 lines=6 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/life_information_distance
+[STEP] source frame for property_type => layer=テキスト/property_type
+[STEP] capture colors for property_type
+[STEP] merge style for property_type
+[STEP] create replacement shell for property_type
+[STEP] created replacement for property_type via source frame duplicate
+removed overlapping text '新規リノベーション物件'
+[STEP] self-fit for property_type
+[STEP] set contents for property_type
+[STEP] apply style for property_type
+[STEP] set size for property_type
+[STEP] align bounds for property_type
+[STEP] capture position for property_type
+[STEP] capture visibleBounds for property_type
+[STEP] capture textKind for property_type
+[STEP] validate bounds fit for property_type
+[STEP] record requestedStyle for property_type
+[OK] injected property_type size=5 lines=2 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/property_type
+[STEP] source frame for point1 => layer=テキスト/point1
+[STEP] capture colors for point1
+[STEP] merge style for point1
+[STEP] create replacement shell for point1
+[STEP] created replacement for point1 via source frame duplicate
+removed overlapping text '南東向き・陽当り良好'
+[STEP] self-fit for point1
+[STEP] set contents for point1
+[STEP] apply style for point1
+[STEP] set size for point1
+[STEP] align bounds for point1
+[STEP] capture position for point1
+[STEP] capture visibleBounds for point1
+[STEP] capture textKind for point1
+[STEP] validate bounds fit for point1
+[STEP] record requestedStyle for point1
+[OK] injected point1 size=13.46 lines=1 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/point1
+[STEP] source frame for railway => layer=テキスト/railway
+[STEP] capture colors for railway
+[STEP] merge style for railway
+[STEP] normalized template value pattern for railway
+[STEP] create replacement shell for railway
+[STEP] created replacement for railway via source frame duplicate
+removed overlapping text '札幌市営地下鉄'
+[STEP] self-fit for railway
+[STEP] set contents for railway
+[STEP] apply style for railway
+[STEP] set size for railway
+[STEP] align bounds for railway
+[STEP] capture position for railway
+[STEP] capture visibleBounds for railway
+[STEP] capture textKind for railway
+[STEP] validate bounds fit for railway
+[STEP] record requestedStyle for railway
+[OK] injected railway size=6.432 lines=1 fit_check=validated result=pass overflow=(0,0,0.001,0)
+removed target path __text_bounds_debug__/railway
+[STEP] source frame for life_information_name => layer=テキスト/life_information_name
+[STEP] capture colors for life_information_name
+[STEP] merge style for life_information_name
+[STEP] create replacement shell for life_information_name
+[STEP] created replacement for life_information_name via source frame duplicate
+removed overlapping text '札幌市立澄川小学校
+札幌市立澄川中学校
+コープ西岡店
+ツルハドラッグ澄川3条店
+セブンイレブン札幌澄川5条店
+若草公園'
+[STEP] self-fit for life_information_name
+[STEP] set contents for life_information_name
+[STEP] apply style for life_information_name
+[STEP] set size for life_information_name
+[STEP] align bounds for life_information_name
+[STEP] capture position for life_information_name
+[STEP] capture visibleBounds for life_information_name
+[STEP] capture textKind for life_information_name
+[STEP] validate bounds fit for life_information_name
+[STEP] record requestedStyle for life_information_name
+[OK] injected life_information_name size=6.7 lines=6 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/life_information_name
+[STEP] source frame for room_size => layer=テキスト/room_size
+[STEP] capture colors for room_size
+[STEP] merge style for room_size
+[STEP] create replacement shell for room_size
+[STEP] created replacement for room_size via source frame duplicate
+removed overlapping text '77.51㎡'
+[STEP] self-fit for room_size
+[STEP] set contents for room_size
+[STEP] apply style for room_size
+[STEP] set size for room_size
+[STEP] apply text runs for room_size count=1
+[STEP] align bounds for room_size
+[STEP] capture position for room_size
+[STEP] capture visibleBounds for room_size
+[STEP] capture textKind for room_size
+[STEP] validate bounds fit for room_size
+[STEP] record requestedStyle for room_size
+[OK] injected room_size size=22.506 lines=1 fit_check=validated result=fail overflow=(0,0,10.303,0)
+removed target path __text_bounds_debug__/room_size
+[STEP] source frame for room_type => layer=テキスト/room_type
+[STEP] capture colors for room_type
+[STEP] merge style for room_type
+[STEP] create replacement shell for room_type
+[STEP] created replacement for room_type via source frame duplicate
+removed overlapping text '3'
+removed overlapping text 'LDK'
+[STEP] self-fit for room_type
+[STEP] set contents for room_type
+[STEP] apply style for room_type
+[STEP] set size for room_type
+[STEP] align bounds for room_type
+[STEP] capture position for room_type
+[STEP] capture visibleBounds for room_type
+[STEP] capture textKind for room_type
+[STEP] validate bounds fit for room_type
+[STEP] record requestedStyle for room_type
+[OK] injected room_type size=12 lines=1 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/room_type
+[STEP] source frame for detail => layer=テキスト/detail
+[STEP] capture colors for detail
+[STEP] merge style for detail
+[STEP] create replacement shell for detail
+[STEP] created replacement for detail via new TextType.AREATEXT
+removed overlapping text '●所在地／北海道札幌市南区澄川五条3-8-13●構造／RC造10階建1階部分●総戸数／22戸●築年月／平成11年5月●土地権利／所有権●用途地域／第二種住居地域、第二種中高層住居専用地域●専有面積／77.51㎡●テラス面積／17.95㎡●管理費／月額10,850円●修繕積立金／月額16,590円●管理会社／明和地所コミュニティ㈱●管理方式／巡回（全部委託）●エレベーター／有●ペット飼育／不可●駐車場／有（平面：月額13,000円）※空き状況は管理会社へ要確認●分譲会社／明和地所㈱●施工会社／佐藤工業㈱●現況／空室●引渡／即時'
+[STEP] self-fit for detail
+[STEP] set contents for detail
+[STEP] apply style for detail
+[STEP] set size for detail
+[STEP] align bounds for detail
+[STEP] capture position for detail
+[STEP] capture visibleBounds for detail
+[STEP] capture textKind for detail
+[STEP] validate bounds fit for detail
+[STEP] record requestedStyle for detail
+[OK] injected detail size=4.5 lines=1 fit_check=validated result=pass overflow=(0,0,0,0)
+removed target path __text_bounds_debug__/detail
+[STEP] harmonize shared font group life_information_pair members=2
+[STEP] re-apply harmonized size for life_information_distance size=6.7
+[STEP] capture position for life_information_distance
+[STEP] capture visibleBounds for life_information_distance
+[STEP] capture textKind for life_information_distance
+[STEP] validate bounds fit for life_information_distance
+[STEP] record requestedStyle for life_information_distance
+[OK] injected life_information_distance size=6.7 lines=6 fit_check=validated result=pass overflow=(0,0,0,0)
+[STEP] re-apply harmonized size for life_information_name size=6.7
+[STEP] capture position for life_information_name
+[STEP] capture visibleBounds for life_information_name
+[STEP] capture textKind for life_information_name
+[STEP] validate bounds fit for life_information_name
+[STEP] record requestedStyle for life_information_name
+[OK] injected life_information_name size=6.7 lines=6 fit_check=validated result=pass overflow=(0,0,0,0)
+[STEP] finalize life_information fillers pair life_information_name / life_information_distance
+[STEP] apply life_information fillers for life_information_distance
+[STEP] capture position for life_information_distance
+[STEP] capture visibleBounds for life_information_distance
+[STEP] capture textKind for life_information_distance
+[STEP] validate bounds fit for life_information_distance
+[STEP] record requestedStyle for life_information_distance
+[OK] injected life_information_distance size=6.7 lines=6 fit_check=validated result=pass overflow=(0,0,0,0)
+[TIME] textInsertionMs=45129
+removed empty layer __text_bounds_debug__
+[IMG][UNMATCHED] raster candidates=EGMVch | パーツ | パーツ/EGMVch/EGMVch
+[IMG][UNMATCHED] raster candidates=cLfcrC | パーツ | パーツ/cLfcrC/cLfcrC
+[IMG][OK] raster match=(?:^|/)img_kitchen(?:/|$) candidate=img_kitchen -> C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\img\019f471b-cdfc-77dd-bcd0-44645ede8b35_kitchen.jpg
+[IMG][OK] raster match=(?:^|/)img_powderroom(?:/|$) candidate=img_powderroom -> C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\img\019f471b-cdfc-7fd0-9af5-7b1db026ca7f_powderroom.jpg
+[IMG][OK] raster match=(?:^|/)img_bathroom(?:/|$) candidate=img_bathroom -> C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\img\019f471b-cdfc-71af-b79b-7aedd288903c_bathroom.jpg
+[IMG][OK] raster match=(?:^|/)img_living(?:/|$) candidate=img_living -> C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\img\019f471b-cdfc-7eab-b2ca-5eed4385c698_living.jpg
+[IMG] summary configured=4 matched=4 replaced=4 unmatched=2 missingTargetFiles=0
+[TIME] imageInsertionMs=980
+[PLAN] guide bounds loaded count=1 skipped=0 layer=__plan_bounds_debug__
+[PLAN] cleaned layer 図面 removed=1 preserved=0
+removed target path __plan_bounds_debug__/plan
+removed empty layer __plan_bounds_debug__
+[PLAN][OK] placed asset into bounds layer=__plan_bounds_debug__ target=plan file=C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\plan\plan.ai
+[TIME] planInsertionMs=5854
+[BAND] resolved asset dir to: C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\band\band.ai
+[BAND] cleared existing layer content: 0 items removed
+[BAND] importing asset=C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr/input/band layer=帯 placeAt=BEGINNING
+[BAND] item artboard translation dx=-2367.90571811024 dy=0.61415473067609
+[BAND] result imported=true items=1
+[TIME] bandInsertionMs=1951
+[QR] removed existing raster items in slot count=1
+[QR] placed asset=C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr/input/qr/qr.png layer=帯 left=574 top=-512 size=52
+[TIME] qrInsertionMs=89
+[EQUIP] source=embedded_library_slots_v1 selectedComponents=12
+[EQUIP][EMBEDDED][OK] group=other component=other_label slot=other.label
+[EQUIP][EMBEDDED][OK] group=other component=house_cleaning slot=other.item.01
+[EQUIP][EMBEDDED][OK] group=new_replace component=new_replace_label slot=new_replace.label
+[EQUIP][EMBEDDED][OK] group=new_replace component=all_wallpaper slot=new_replace.item.01
+[EQUIP][EMBEDDED][OK] group=new_replace component=flooring slot=new_replace.item.02
+[EQUIP][EMBEDDED][OK] group=new_exchange component=new_exchange_label slot=new_exchange.label
+[EQUIP][EMBEDDED][OK] group=new_exchange component=system_kitchen slot=new_exchange.item.01
+[EQUIP][EMBEDDED][OK] group=new_exchange component=unit_bath slot=new_exchange.item.02
+[EQUIP][EMBEDDED][OK] group=new_exchange component=washstand slot=new_exchange.item.03
+[EQUIP][EMBEDDED][OK] group=new_exchange component=toilet slot=new_exchange.item.04
+[EQUIP][EMBEDDED][OK] group=new_exchange component=fittings slot=new_exchange.item.05
+[EQUIP][EMBEDDED][OK] group=new_exchange component=dishwasher slot=new_exchange.item.06
+[EQUIP][EMBEDDED][OK] removed layer=__equipment_library__
+[EQUIP][EMBEDDED][OK] removed layer=__equipment_slots__
+[EQUIP] done engine=embedded imported=12 skipped=0 moved=12 cleaned=2
+[TIME] equipmentInsertionMs=271
+[HUE] skipped (shift=0)
+[TIME] hueShiftMs=12
+[EMBED] placedItems=6
+[EMBED][OK] qr_code
+[EMBED][OK] C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\plan\plan.ai
+[EMBED][OK] C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\img\019f471b-cdfc-77dd-bcd0-44645ede8b35_kitchen.jpg
+[EMBED][OK] C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\img\019f471b-cdfc-7fd0-9af5-7b1db026ca7f_powderroom.jpg
+[EMBED][OK] C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\img\019f471b-cdfc-71af-b79b-7aedd288903c_bathroom.jpg
+[EMBED][OK] C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr\input\img\019f471b-cdfc-7eab-b2ca-5eed4385c698_living.jpg
+[EMBED] summary scanned=6 embedded=6 failed=0
+[TIME] embedLinkedAssetsMs=705
+saved ai C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr/output/final_output.ai
+saved pdf C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr/output/final_output.pdf
+wrote adjusted C:\Users\vmadmin\AppData\Local\Temp\illustrator-job-019f7931-3fe6-7645-8271-4c382c4a5a2d-rfnlzvnr/output/adjusted_text_bounds.json

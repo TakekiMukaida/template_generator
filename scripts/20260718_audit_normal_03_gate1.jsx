@@ -1,5 +1,8 @@
 /* Audit normal template Gate 1 structure directly from Illustrator. */
 (function (invocationArguments) {
+  while (invocationArguments && invocationArguments.length === 1 && typeof invocationArguments[0] === "object" && invocationArguments[0] !== invocationArguments) {
+    invocationArguments = invocationArguments[0];
+  }
   if (typeof DialogModes === "undefined") { var DialogModes = { NO: 3 }; }
 
   function parseJson(text) {

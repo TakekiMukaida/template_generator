@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "baseline": "/private/tmp/codex-normal03-20260719-3/output/normal-03-v1-2026.07.19.3/raw-evidence/full-artifacts/baseline-2026.07.19.2/dev-final_output.pdf",
+  "final": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/text-fixtures/dev-294/output/final_output-300dpi.png",
+  "dimensionsPx": {
+    "dev-v2-300dpi.png": "3508x2481",
+    "dev-v3-300dpi.png": "3508x2481"
+  },
+  "cropGeometry": {
+    "route-station": "1318x300+2150+500",
+    "point2-point3": "740x240+1500+1620",
+    "room-size": "470x230+2990+990",
+    "detail": "2070x270+120+1770",
+    "equipment-area": "800x390+2550+1210"
+  },
+  "imageDimensionsPx": {
+    "contact-sheet.png": "1840x860",
+    "detail-absolute-diff.png": "2070x270",
+    "detail-overlay-50.png": "2070x270",
+    "detail-v2-300dpi.png": "2070x270",
+    "detail-v3-300dpi.png": "2070x270",
+    "dev-v2-300dpi.png": "3508x2481",
+    "dev-v3-300dpi.png": "3508x2481",
+    "equipment-area-absolute-diff.png": "800x390",
+    "equipment-area-overlay-50.png": "800x390",
+    "equipment-area-v2-300dpi.png": "800x390",
+    "equipment-area-v3-300dpi.png": "800x390",
+    "full-absolute-diff.png": "3508x2481",
+    "full-overlay-50.png": "3508x2481",
+    "point2-point3-absolute-diff.png": "740x240",
+    "point2-point3-overlay-50.png": "740x240",
+    "point2-point3-v2-300dpi.png": "740x240",
+    "point2-point3-v3-300dpi.png": "740x240",
+    "room-size-absolute-diff.png": "470x230",
+    "room-size-overlay-50.png": "470x230",
+    "room-size-v2-300dpi.png": "470x230",
+    "room-size-v3-300dpi.png": "470x230",
+    "route-station-absolute-diff.png": "1318x300",
+    "route-station-overlay-50.png": "1318x300",
+    "route-station-v2-300dpi.png": "1318x300",
+    "route-station-v3-300dpi.png": "1318x300"
+  },
+  "baselinePopplerWarnings": [
+    "Syntax Warning: Invalid Font Weight"
+  ],
+  "finalRasterStderr": "",
+  "commands": [
+    {
+      "label": "render baseline v2",
+      "command": [
+        "pdftoppm",
+        "-png",
+        "-r",
+        "300",
+        "-singlefile",
+        "/private/tmp/codex-normal03-20260719-3/output/normal-03-v1-2026.07.19.3/raw-evidence/full-artifacts/baseline-2026.07.19.2/dev-final_output.pdf",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v2-300dpi"
+      ],
+      "stdout": "",
+      "stderr": "Syntax Warning: Invalid Font Weight\n",
+      "exitStatus": 0
+    },
+    {
+      "label": "full overlay",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v3-300dpi.png",
+        "-alpha",
+        "off",
+        "-compose",
+        "blend",
+        "-define",
+        "compose:args=50,50",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/full-overlay-50.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "full absolute diff",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v3-300dpi.png",
+        "-compose",
+        "difference",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/full-absolute-diff.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "route-station v2 crop",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v2-300dpi.png",
+        "-crop",
+        "1318x300+2150+500",
+        "+repage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/route-station-v2-300dpi.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "route-station v3 crop",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v3-300dpi.png",
+        "-crop",
+        "1318x300+2150+500",
+        "+repage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/route-station-v3-300dpi.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "route-station overlay",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/route-station-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/route-station-v3-300dpi.png",
+        "-alpha",
+        "off",
+        "-compose",
+        "blend",
+        "-define",
+        "compose:args=50,50",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/route-station-overlay-50.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "route-station absolute diff",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/route-station-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/route-station-v3-300dpi.png",
+        "-compose",
+        "difference",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/route-station-absolute-diff.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "point2-point3 v2 crop",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v2-300dpi.png",
+        "-crop",
+        "740x240+1500+1620",
+        "+repage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/point2-point3-v2-300dpi.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "point2-point3 v3 crop",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v3-300dpi.png",
+        "-crop",
+        "740x240+1500+1620",
+        "+repage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/point2-point3-v3-300dpi.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "point2-point3 overlay",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/point2-point3-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/point2-point3-v3-300dpi.png",
+        "-alpha",
+        "off",
+        "-compose",
+        "blend",
+        "-define",
+        "compose:args=50,50",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/point2-point3-overlay-50.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "point2-point3 absolute diff",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/point2-point3-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/point2-point3-v3-300dpi.png",
+        "-compose",
+        "difference",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/point2-point3-absolute-diff.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "room-size v2 crop",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v2-300dpi.png",
+        "-crop",
+        "470x230+2990+990",
+        "+repage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/room-size-v2-300dpi.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "room-size v3 crop",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v3-300dpi.png",
+        "-crop",
+        "470x230+2990+990",
+        "+repage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/room-size-v3-300dpi.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "room-size overlay",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/room-size-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/room-size-v3-300dpi.png",
+        "-alpha",
+        "off",
+        "-compose",
+        "blend",
+        "-define",
+        "compose:args=50,50",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/room-size-overlay-50.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "room-size absolute diff",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/room-size-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/room-size-v3-300dpi.png",
+        "-compose",
+        "difference",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/room-size-absolute-diff.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "detail v2 crop",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v2-300dpi.png",
+        "-crop",
+        "2070x270+120+1770",
+        "+repage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/detail-v2-300dpi.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "detail v3 crop",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v3-300dpi.png",
+        "-crop",
+        "2070x270+120+1770",
+        "+repage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/detail-v3-300dpi.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "detail overlay",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/detail-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/detail-v3-300dpi.png",
+        "-alpha",
+        "off",
+        "-compose",
+        "blend",
+        "-define",
+        "compose:args=50,50",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/detail-overlay-50.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "detail absolute diff",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/detail-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/detail-v3-300dpi.png",
+        "-compose",
+        "difference",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/detail-absolute-diff.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "equipment-area v2 crop",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v2-300dpi.png",
+        "-crop",
+        "800x390+2550+1210",
+        "+repage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/equipment-area-v2-300dpi.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "equipment-area v3 crop",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/dev-v3-300dpi.png",
+        "-crop",
+        "800x390+2550+1210",
+        "+repage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/equipment-area-v3-300dpi.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "equipment-area overlay",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/equipment-area-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/equipment-area-v3-300dpi.png",
+        "-alpha",
+        "off",
+        "-compose",
+        "blend",
+        "-define",
+        "compose:args=50,50",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/equipment-area-overlay-50.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "equipment-area absolute diff",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/equipment-area-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/equipment-area-v3-300dpi.png",
+        "-compose",
+        "difference",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/equipment-area-absolute-diff.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "contact sheet",
+      "command": [
+        "magick",
+        "montage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/route-station-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/route-station-v3-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/route-station-overlay-50.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/route-station-absolute-diff.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/point2-point3-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/point2-point3-v3-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/point2-point3-overlay-50.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/point2-point3-absolute-diff.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/room-size-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/room-size-v3-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/room-size-overlay-50.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/room-size-absolute-diff.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/detail-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/detail-v3-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/detail-overlay-50.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/detail-absolute-diff.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/equipment-area-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/equipment-area-v3-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/equipment-area-overlay-50.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/equipment-area-absolute-diff.png",
+        "-thumbnail",
+        "440x180",
+        "-tile",
+        "4x5",
+        "-geometry",
+        "+10+20",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-dev-final/contact-sheet.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "source unaffected v2 crop",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/baseline-2026.07.19.2/source-reference-300dpi.png",
+        "-crop",
+        "2250x1500+0+100",
+        "+repage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/photos-plan-property-v2-300dpi.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "source unaffected v3 crop",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/final-2026.07.19.3/source-template-300dpi.png",
+        "-crop",
+        "2250x1500+0+100",
+        "+repage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/photos-plan-property-v3-300dpi.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "source unaffected overlay",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/photos-plan-property-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/photos-plan-property-v3-300dpi.png",
+        "-alpha",
+        "off",
+        "-compose",
+        "blend",
+        "-define",
+        "compose:args=50,50",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/photos-plan-property-overlay-50.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "source unaffected absolute diff",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/photos-plan-property-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/photos-plan-property-v3-300dpi.png",
+        "-compose",
+        "difference",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/photos-plan-property-absolute-diff.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "source unaffected contact sheet",
+      "command": [
+        "magick",
+        "montage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/photos-plan-property-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/photos-plan-property-v3-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/photos-plan-property-overlay-50.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/photos-plan-property-absolute-diff.png",
+        "-thumbnail",
+        "800x520",
+        "-tile",
+        "2x2",
+        "-geometry",
+        "+10+20",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/unaffected-contact-sheet.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "fixed raster absolute diff",
+      "command": [
+        "magick",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/fixed-ad-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/fixed-ad-v3-300dpi.png",
+        "-compose",
+        "difference",
+        "-composite",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/fixed-ad-absolute-diff.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    },
+    {
+      "label": "source comparison contact sheet",
+      "command": [
+        "magick",
+        "montage",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/route-station-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/route-station-v3-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/route-station-overlay-50.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/route-station-absolute-diff.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/point2-point3-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/point2-point3-v3-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/point2-point3-overlay-50.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/point2-point3-absolute-diff.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/room-size-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/room-size-v3-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/room-size-overlay-50.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/room-size-absolute-diff.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/detail-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/detail-v3-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/detail-overlay-50.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/detail-absolute-diff.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/fixed-ad-v2-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/fixed-ad-v3-300dpi.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/fixed-ad-overlay-50.png",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/fixed-ad-absolute-diff.png",
+        "-thumbnail",
+        "440x220",
+        "-tile",
+        "4x5",
+        "-geometry",
+        "+10+20",
+        "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/comparison-source-final/contact-sheet.png"
+      ],
+      "stdout": "",
+      "stderr": "",
+      "exitStatus": 0
+    }
+  ]
+}

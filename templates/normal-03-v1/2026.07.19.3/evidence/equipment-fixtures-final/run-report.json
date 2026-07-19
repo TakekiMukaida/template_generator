@@ -1,0 +1,1124 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-19T18:51:14+09:00",
+  "status": "pass",
+  "equipmentStatus": "pass",
+  "releaseReady": false,
+  "candidate": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3",
+  "residentialFlyerHead": "464bd265e44ab2b28e9093f112efa2da1a51cd12",
+  "runtime": {
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/packages/backend/illustrator/dist/inject_content_to_final_output.jsx",
+    "sha256": "5c7fcc7aa57705ca2d2c36906da8a89da833ae49092d3f22036c035e7c4b247f"
+  },
+  "baseAi": {
+    "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/base_templete.ai",
+    "sha256": "9dce2ed0a9fbba600d5c3662454f553bcaad31e3ce00c9ad87c4bb26d7564aa2"
+  },
+  "contract": {
+    "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/equipment_slot_contract.json",
+    "sha256": "571a8cdca12dabe8df779b19aa2927c7e5957b09cd23aaba96f809941f6a1c29"
+  },
+  "cases": [
+    {
+      "id": "all-selectable",
+      "kind": "source-reference",
+      "status": "pass",
+      "equipmentStatus": "pass",
+      "warningFree": true,
+      "selection": {
+        "system_kitchen": true,
+        "unit_bath": true,
+        "washstand": true,
+        "toilet": true,
+        "fittings": true,
+        "dishwasher": true,
+        "pipe_update": false,
+        "all_wallpaper": true,
+        "flooring": true,
+        "house_cleaning": true
+      },
+      "runtime": {
+        "command": [
+          "osascript",
+          "-e",
+          "with timeout of 600 seconds\n  tell application id \"com.adobe.illustrator\" to do javascript (POSIX file \"/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/source-reference/inject_content_to_final_output.jsx\")\nend timeout\n"
+        ],
+        "stdout": "undefined\n",
+        "stderr": "",
+        "exitStatus": 0,
+        "startedAt": "2026-07-19T18:43:21+09:00",
+        "durationSeconds": 4.722776
+      },
+      "illustratorRestartBeforeAudit": {
+        "command": [
+          "osascript",
+          "-e",
+          "with timeout of 30 seconds\n  tell application id \"com.adobe.illustrator\" to get version\nend timeout"
+        ],
+        "stdout": "30.4.0\n",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "audit": {
+        "status": "pass",
+        "inputAi": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/source-reference/output/final_output.ai",
+        "expectedComponentCount": 12,
+        "componentCount": 12,
+        "cleanup": {
+          "libraryRemoved": true,
+          "slotsRemoved": true
+        },
+        "components": [
+          {
+            "group": "other",
+            "componentId": "house_cleaning",
+            "bounds": {
+              "left": 798.132,
+              "top": -330.251,
+              "right": 829.234,
+              "bottom": -353.749,
+              "width": 31.101,
+              "height": 23.499,
+              "centerX": 813.683,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "other",
+            "componentId": "other_label",
+            "bounds": {
+              "left": 763.95,
+              "top": -327.409,
+              "right": 793.132,
+              "bottom": -356.591,
+              "width": 29.182,
+              "height": 29.182,
+              "centerX": 778.541,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_replace",
+            "componentId": "flooring",
+            "bounds": {
+              "left": 719.909,
+              "top": -339.593,
+              "right": 756.951,
+              "bottom": -376.419,
+              "width": 37.041,
+              "height": 36.825,
+              "centerX": 738.43,
+              "centerY": -358.006
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_replace",
+            "componentId": "all_wallpaper",
+            "bounds": {
+              "left": 720.334,
+              "top": -307.581,
+              "right": 756.525,
+              "bottom": -335.593,
+              "width": 36.191,
+              "height": 28.012,
+              "centerX": 738.43,
+              "centerY": -321.587
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_replace",
+            "componentId": "new_replace_label",
+            "bounds": {
+              "left": 685.727,
+              "top": -327.409,
+              "right": 714.909,
+              "bottom": -356.591,
+              "width": 29.182,
+              "height": 29.182,
+              "centerX": 700.318,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "dishwasher",
+            "bounds": {
+              "left": 657.139,
+              "top": -347.411,
+              "right": 671.057,
+              "bottom": -370.843,
+              "width": 13.917,
+              "height": 23.431,
+              "centerX": 664.098,
+              "centerY": -359.127
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "fittings",
+            "bounds": {
+              "left": 615.21,
+              "top": -346.113,
+              "right": 644.468,
+              "bottom": -372.141,
+              "width": 29.259,
+              "height": 26.028,
+              "centerX": 629.839,
+              "centerY": -359.127
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "toilet",
+            "bounds": {
+              "left": 587.536,
+              "top": -346.757,
+              "right": 603.624,
+              "bottom": -371.497,
+              "width": 16.088,
+              "height": 24.74,
+              "centerX": 595.58,
+              "centerY": -359.127
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "washstand",
+            "bounds": {
+              "left": 652.516,
+              "top": -311.246,
+              "right": 675.68,
+              "bottom": -338.5,
+              "width": 23.163,
+              "height": 27.255,
+              "centerX": 664.098,
+              "centerY": -324.873
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "unit_bath",
+            "bounds": {
+              "left": 619.032,
+              "top": -312.647,
+              "right": 640.646,
+              "bottom": -337.099,
+              "width": 21.614,
+              "height": 24.452,
+              "centerX": 629.839,
+              "centerY": -324.873
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "system_kitchen",
+            "bounds": {
+              "left": 581.331,
+              "top": -312.155,
+              "right": 609.829,
+              "bottom": -337.591,
+              "width": 28.499,
+              "height": 25.437,
+              "centerX": 595.58,
+              "centerY": -324.873
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "new_exchange_label",
+            "bounds": {
+              "left": 546.768,
+              "top": -327.409,
+              "right": 575.95,
+              "bottom": -356.591,
+              "width": 29.182,
+              "height": 29.182,
+              "centerX": 561.359,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          }
+        ],
+        "issues": [
+
+        ]
+      },
+      "raster": {
+        "command": [
+          "pdftoppm",
+          "-png",
+          "-r",
+          "300",
+          "-singlefile",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/source-reference/output/final_output.pdf",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/source-reference/output/final_output-300dpi"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "dimensionsPx": "3508x2481",
+      "unresolvedLogLines": [
+
+      ],
+      "files": {
+        "ai": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/source-reference/output/final_output.ai",
+        "pdf": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/source-reference/output/final_output.pdf",
+        "png": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/source-reference/output/final_output-300dpi.png",
+        "log": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/source-reference/output/inject_content_to_final_output.log"
+      },
+      "sha256": {
+        "final_output.ai": "dc4c08b1fac0c815eca2069e0d5f8da14af01eefb03c95f6d0a6be4ce434bef2",
+        "final_output.pdf": "744eb96a42b344ee443ddf23340db00795fc3cea8134d9e0cc85daf77bca0a83",
+        "final_output-300dpi.png": "1283508c605d1f9b27062cef4f2eac7a8436e95f401a3731bbe41618d206273b",
+        "inject_content_to_final_output.log": "53b5a96974d57c7f52f0a0c61e666438f9bc9ee887a8cf9361ffd47e04117f21"
+      }
+    },
+    {
+      "id": "partial-off",
+      "kind": "normal",
+      "status": "pass",
+      "equipmentStatus": "pass",
+      "warningFree": true,
+      "selection": {
+        "system_kitchen": true,
+        "unit_bath": false,
+        "washstand": true,
+        "toilet": false,
+        "fittings": true,
+        "dishwasher": false,
+        "pipe_update": false,
+        "all_wallpaper": false,
+        "flooring": true,
+        "house_cleaning": true
+      },
+      "runtime": {
+        "command": [
+          "osascript",
+          "-e",
+          "with timeout of 600 seconds\n  tell application id \"com.adobe.illustrator\" to do javascript (POSIX file \"/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/normal/inject_content_to_final_output.jsx\")\nend timeout\n"
+        ],
+        "stdout": "undefined\n",
+        "stderr": "",
+        "exitStatus": 0,
+        "startedAt": "2026-07-19T18:43:40+09:00",
+        "durationSeconds": 4.2245
+      },
+      "illustratorRestartBeforeAudit": {
+        "command": [
+          "osascript",
+          "-e",
+          "with timeout of 30 seconds\n  tell application id \"com.adobe.illustrator\" to get version\nend timeout"
+        ],
+        "stdout": "30.4.0\n",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "audit": {
+        "status": "pass",
+        "inputAi": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/normal/output/final_output.ai",
+        "expectedComponentCount": 8,
+        "componentCount": 8,
+        "cleanup": {
+          "libraryRemoved": true,
+          "slotsRemoved": true
+        },
+        "components": [
+          {
+            "group": "other",
+            "componentId": "house_cleaning",
+            "bounds": {
+              "left": 798.132,
+              "top": -330.251,
+              "right": 829.234,
+              "bottom": -353.749,
+              "width": 31.101,
+              "height": 23.499,
+              "centerX": 813.683,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "other",
+            "componentId": "other_label",
+            "bounds": {
+              "left": 763.95,
+              "top": -327.409,
+              "right": 793.132,
+              "bottom": -356.591,
+              "width": 29.182,
+              "height": 29.182,
+              "centerX": 778.541,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_replace",
+            "componentId": "flooring",
+            "bounds": {
+              "left": 719.909,
+              "top": -323.587,
+              "right": 756.951,
+              "bottom": -360.413,
+              "width": 37.041,
+              "height": 36.825,
+              "centerX": 738.43,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_replace",
+            "componentId": "new_replace_label",
+            "bounds": {
+              "left": 685.727,
+              "top": -327.409,
+              "right": 714.909,
+              "bottom": -356.591,
+              "width": 29.182,
+              "height": 29.182,
+              "centerX": 700.318,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "fittings",
+            "bounds": {
+              "left": 649.469,
+              "top": -328.986,
+              "right": 678.727,
+              "bottom": -355.014,
+              "width": 29.259,
+              "height": 26.028,
+              "centerX": 664.098,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "washstand",
+            "bounds": {
+              "left": 618.257,
+              "top": -328.373,
+              "right": 641.421,
+              "bottom": -355.627,
+              "width": 23.163,
+              "height": 27.255,
+              "centerX": 629.839,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "system_kitchen",
+            "bounds": {
+              "left": 581.331,
+              "top": -329.282,
+              "right": 609.829,
+              "bottom": -354.718,
+              "width": 28.499,
+              "height": 25.437,
+              "centerX": 595.58,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "new_exchange_label",
+            "bounds": {
+              "left": 546.768,
+              "top": -327.409,
+              "right": 575.95,
+              "bottom": -356.591,
+              "width": 29.182,
+              "height": 29.182,
+              "centerX": 561.359,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          }
+        ],
+        "issues": [
+
+        ]
+      },
+      "raster": {
+        "command": [
+          "pdftoppm",
+          "-png",
+          "-r",
+          "300",
+          "-singlefile",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/normal/output/final_output.pdf",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/normal/output/final_output-300dpi"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "dimensionsPx": "3508x2481",
+      "unresolvedLogLines": [
+
+      ],
+      "files": {
+        "ai": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/normal/output/final_output.ai",
+        "pdf": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/normal/output/final_output.pdf",
+        "png": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/normal/output/final_output-300dpi.png",
+        "log": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/normal/output/inject_content_to_final_output.log"
+      },
+      "sha256": {
+        "final_output.ai": "8b9726f52212bd0b9a799bed3d59720e1216d9f210f11afb2d128c0813ba8993",
+        "final_output.pdf": "cd802f4d2cec414e9102278c7b7d2d1bf03981b0897153e12d4b6eb4506067ac",
+        "final_output-300dpi.png": "d99c680eb9744ec2a3a12465c9d7d9ca059072570900c44b57da91bae6ebd0bf",
+        "inject_content_to_final_output.log": "f704c5bf67cf6b1c2db2c9621efb12a7a33627739227bd28089b78e22c6d8fe4"
+      }
+    },
+    {
+      "id": "group-empty",
+      "kind": "long-text-empty",
+      "status": "pass",
+      "equipmentStatus": "pass",
+      "warningFree": true,
+      "selection": {
+        "system_kitchen": false,
+        "unit_bath": true,
+        "washstand": false,
+        "toilet": true,
+        "fittings": false,
+        "dishwasher": false,
+        "pipe_update": false,
+        "all_wallpaper": false,
+        "flooring": false,
+        "house_cleaning": false
+      },
+      "runtime": {
+        "command": [
+          "osascript",
+          "-e",
+          "with timeout of 600 seconds\n  tell application id \"com.adobe.illustrator\" to do javascript (POSIX file \"/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/long-text-empty/inject_content_to_final_output.jsx\")\nend timeout\n"
+        ],
+        "stdout": "undefined\n",
+        "stderr": "",
+        "exitStatus": 0,
+        "startedAt": "2026-07-19T18:44:10+09:00",
+        "durationSeconds": 3.838593
+      },
+      "illustratorRestartBeforeAudit": {
+        "command": [
+          "osascript",
+          "-e",
+          "with timeout of 30 seconds\n  tell application id \"com.adobe.illustrator\" to get version\nend timeout"
+        ],
+        "stdout": "30.4.0\n",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "audit": {
+        "status": "pass",
+        "inputAi": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/long-text-empty/output/final_output.ai",
+        "expectedComponentCount": 3,
+        "componentCount": 3,
+        "cleanup": {
+          "libraryRemoved": true,
+          "slotsRemoved": true
+        },
+        "components": [
+          {
+            "group": "new_exchange",
+            "componentId": "toilet",
+            "bounds": {
+              "left": 638.925,
+              "top": -329.63,
+              "right": 655.013,
+              "bottom": -354.37,
+              "width": 16.088,
+              "height": 24.74,
+              "centerX": 646.969,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "unit_bath",
+            "bounds": {
+              "left": 601.902,
+              "top": -329.774,
+              "right": 623.516,
+              "bottom": -354.226,
+              "width": 21.614,
+              "height": 24.452,
+              "centerX": 612.709,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "new_exchange_label",
+            "bounds": {
+              "left": 546.768,
+              "top": -327.409,
+              "right": 575.95,
+              "bottom": -356.591,
+              "width": 29.182,
+              "height": 29.182,
+              "centerX": 561.359,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          }
+        ],
+        "issues": [
+
+        ]
+      },
+      "raster": {
+        "command": [
+          "pdftoppm",
+          "-png",
+          "-r",
+          "300",
+          "-singlefile",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/long-text-empty/output/final_output.pdf",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/long-text-empty/output/final_output-300dpi"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "dimensionsPx": "3508x2481",
+      "unresolvedLogLines": [
+
+      ],
+      "files": {
+        "ai": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/long-text-empty/output/final_output.ai",
+        "pdf": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/long-text-empty/output/final_output.pdf",
+        "png": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/long-text-empty/output/final_output-300dpi.png",
+        "log": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/long-text-empty/output/inject_content_to_final_output.log"
+      },
+      "sha256": {
+        "final_output.ai": "d450b63e3be6f3138f1dc357b3edea75ffb4be64d6c6015fb5ea4dafec0574c8",
+        "final_output.pdf": "2312f51274c2c07c8e1e3f8a241fec3f0415b2027146afc9f19313ac011d04bf",
+        "final_output-300dpi.png": "7a15c0a7a92a167d3f491ff53ee82a01dd5e5736a33a9d8512f81980eef879f0",
+        "inject_content_to_final_output.log": "de675c3a4112b1cc1b6c6799ac0376cf689f13fa774d199d7f748f0973b2d030"
+      }
+    },
+    {
+      "id": "all-empty",
+      "kind": "empty",
+      "status": "pass",
+      "equipmentStatus": "pass",
+      "warningFree": true,
+      "selection": {
+      },
+      "runtime": {
+        "command": [
+          "osascript",
+          "-e",
+          "with timeout of 600 seconds\n  tell application id \"com.adobe.illustrator\" to do javascript (POSIX file \"/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/empty/inject_content_to_final_output.jsx\")\nend timeout\n"
+        ],
+        "stdout": "undefined\n",
+        "stderr": "",
+        "exitStatus": 0,
+        "startedAt": "2026-07-19T18:46:26+09:00",
+        "durationSeconds": 7.870108
+      },
+      "illustratorRestartBeforeAudit": {
+        "command": [
+          "osascript",
+          "-e",
+          "with timeout of 30 seconds\n  tell application id \"com.adobe.illustrator\" to get version\nend timeout"
+        ],
+        "stdout": "30.4.0\n",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "audit": {
+        "status": "pass",
+        "inputAi": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/empty/output/final_output.ai",
+        "expectedComponentCount": 0,
+        "componentCount": 0,
+        "cleanup": {
+          "libraryRemoved": true,
+          "slotsRemoved": true
+        },
+        "components": [
+
+        ],
+        "issues": [
+
+        ]
+      },
+      "raster": {
+        "command": [
+          "pdftoppm",
+          "-png",
+          "-r",
+          "300",
+          "-singlefile",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/empty/output/final_output.pdf",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/empty/output/final_output-300dpi"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "dimensionsPx": "3508x2481",
+      "unresolvedLogLines": [
+
+      ],
+      "files": {
+        "ai": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/empty/output/final_output.ai",
+        "pdf": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/empty/output/final_output.pdf",
+        "png": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/empty/output/final_output-300dpi.png",
+        "log": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/empty/output/inject_content_to_final_output.log"
+      },
+      "sha256": {
+        "final_output.ai": "c9c127420cef1b347bd46b12d2659e34b436affdf67d54f14c7e82c5eac086cd",
+        "final_output.pdf": "b9ba294988faf95181d7e69ff08edbecec34140e523e0ab206914edc85a90752",
+        "final_output-300dpi.png": "e30bf3dc589419600b51c0e030388773581c790cff7ec9df9dc5e13e36a36dbb",
+        "inject_content_to_final_output.log": "984f90e1f1ea0bbb5882b583b5ebb019257f558920dd6820f7710b9f2dabc5f4"
+      }
+    },
+    {
+      "id": "seven-new-exchange",
+      "kind": "equipment-seven",
+      "status": "pass",
+      "equipmentStatus": "pass",
+      "warningFree": true,
+      "selection": {
+        "system_kitchen": true,
+        "unit_bath": true,
+        "washstand": true,
+        "toilet": true,
+        "fittings": true,
+        "dishwasher": true,
+        "pipe_update": true,
+        "all_wallpaper": true,
+        "flooring": true,
+        "house_cleaning": true
+      },
+      "runtime": {
+        "command": [
+          "osascript",
+          "-e",
+          "with timeout of 600 seconds\n  tell application id \"com.adobe.illustrator\" to do javascript (POSIX file \"/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-seven/inject_content_to_final_output.jsx\")\nend timeout\n"
+        ],
+        "stdout": "undefined\n",
+        "stderr": "",
+        "exitStatus": 0,
+        "startedAt": "2026-07-19T18:48:50+09:00",
+        "durationSeconds": 7.486913
+      },
+      "illustratorRestartBeforeAudit": {
+        "command": [
+          "osascript",
+          "-e",
+          "with timeout of 30 seconds\n  tell application id \"com.adobe.illustrator\" to get version\nend timeout"
+        ],
+        "stdout": "30.4.0\n",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "audit": {
+        "status": "pass",
+        "inputAi": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-seven/output/final_output.ai",
+        "expectedComponentCount": 13,
+        "componentCount": 13,
+        "cleanup": {
+          "libraryRemoved": true,
+          "slotsRemoved": true
+        },
+        "components": [
+          {
+            "group": "other",
+            "componentId": "house_cleaning",
+            "bounds": {
+              "left": 798.132,
+              "top": -330.251,
+              "right": 829.234,
+              "bottom": -353.749,
+              "width": 31.101,
+              "height": 23.499,
+              "centerX": 813.683,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "other",
+            "componentId": "other_label",
+            "bounds": {
+              "left": 763.95,
+              "top": -327.409,
+              "right": 793.132,
+              "bottom": -356.591,
+              "width": 29.182,
+              "height": 29.182,
+              "centerX": 778.541,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_replace",
+            "componentId": "flooring",
+            "bounds": {
+              "left": 719.909,
+              "top": -339.593,
+              "right": 756.951,
+              "bottom": -376.419,
+              "width": 37.041,
+              "height": 36.825,
+              "centerX": 738.43,
+              "centerY": -358.006
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_replace",
+            "componentId": "all_wallpaper",
+            "bounds": {
+              "left": 720.334,
+              "top": -307.581,
+              "right": 756.525,
+              "bottom": -335.593,
+              "width": 36.191,
+              "height": 28.012,
+              "centerX": 738.43,
+              "centerY": -321.587
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_replace",
+            "componentId": "new_replace_label",
+            "bounds": {
+              "left": 685.727,
+              "top": -327.409,
+              "right": 714.909,
+              "bottom": -356.591,
+              "width": 29.182,
+              "height": 29.182,
+              "centerX": 700.318,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "pipe_update",
+            "bounds": {
+              "left": 619.12,
+              "top": -355.061,
+              "right": 640.558,
+              "bottom": -376.499,
+              "width": 21.437,
+              "height": 21.437,
+              "centerX": 629.839,
+              "centerY": -365.78
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "dishwasher",
+            "bounds": {
+              "left": 658.67,
+              "top": -332.772,
+              "right": 669.526,
+              "bottom": -351.048,
+              "width": 10.856,
+              "height": 18.277,
+              "centerX": 664.098,
+              "centerY": -341.91
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "fittings",
+            "bounds": {
+              "left": 618.428,
+              "top": -331.759,
+              "right": 641.25,
+              "bottom": -352.061,
+              "width": 22.822,
+              "height": 20.302,
+              "centerX": 629.839,
+              "centerY": -341.91
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "toilet",
+            "bounds": {
+              "left": 589.306,
+              "top": -332.262,
+              "right": 601.854,
+              "bottom": -351.558,
+              "width": 12.548,
+              "height": 19.297,
+              "centerX": 595.58,
+              "centerY": -341.91
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "washstand",
+            "bounds": {
+              "left": 655.064,
+              "top": -307.501,
+              "right": 673.132,
+              "bottom": -328.759,
+              "width": 18.067,
+              "height": 21.259,
+              "centerX": 664.098,
+              "centerY": -318.13
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "unit_bath",
+            "bounds": {
+              "left": 621.41,
+              "top": -308.594,
+              "right": 638.268,
+              "bottom": -327.666,
+              "width": 16.859,
+              "height": 19.072,
+              "centerX": 629.839,
+              "centerY": -318.13
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "system_kitchen",
+            "bounds": {
+              "left": 584.465,
+              "top": -308.21,
+              "right": 606.695,
+              "bottom": -328.05,
+              "width": 22.229,
+              "height": 19.841,
+              "centerX": 595.58,
+              "centerY": -318.13
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          },
+          {
+            "group": "new_exchange",
+            "componentId": "new_exchange_label",
+            "bounds": {
+              "left": 546.768,
+              "top": -327.409,
+              "right": 575.95,
+              "bottom": -356.591,
+              "width": 29.182,
+              "height": 29.182,
+              "centerX": 561.359,
+              "centerY": -342
+            },
+            "containedInRegion": true,
+            "containedInArtboard": true
+          }
+        ],
+        "issues": [
+
+        ]
+      },
+      "raster": {
+        "command": [
+          "pdftoppm",
+          "-png",
+          "-r",
+          "300",
+          "-singlefile",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-seven/output/final_output.pdf",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-seven/output/final_output-300dpi"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "dimensionsPx": "3508x2481",
+      "unresolvedLogLines": [
+
+      ],
+      "files": {
+        "ai": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-seven/output/final_output.ai",
+        "pdf": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-seven/output/final_output.pdf",
+        "png": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-seven/output/final_output-300dpi.png",
+        "log": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-seven/output/inject_content_to_final_output.log"
+      },
+      "sha256": {
+        "final_output.ai": "a8623441b77be6fa9563757aa653956e6b4b274dcc6ceee7042935239863041f",
+        "final_output.pdf": "fdb67ea5d685e1b65594d4ae5b048f16cc68974ff9f82944b82cdd433f97736a",
+        "final_output-300dpi.png": "adf32f77f1884f78f3489cc030e6ffedf4a7761192cbcf4bfb0dd63e14771460",
+        "inject_content_to_final_output.log": "7ff8d91217bf687abf2da37a1a651b2638b99e959dd11c9617d9128f4fe60180"
+      }
+    }
+  ],
+  "contactSheet": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-runtime-contact-sheet.png",
+  "cropResults": [
+    {
+      "kind": "source-reference",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/source-reference/output/final_output-300dpi.png",
+          "-crop",
+          "1350x620+2158+1160",
+          "+repage",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/source-reference/output/equipment-layout-crop.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/source-reference/output/equipment-layout-crop.png"
+    },
+    {
+      "kind": "normal",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/normal/output/final_output-300dpi.png",
+          "-crop",
+          "1350x620+2158+1160",
+          "+repage",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/normal/output/equipment-layout-crop.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/normal/output/equipment-layout-crop.png"
+    },
+    {
+      "kind": "long-text-empty",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/long-text-empty/output/final_output-300dpi.png",
+          "-crop",
+          "1350x620+2158+1160",
+          "+repage",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/long-text-empty/output/equipment-layout-crop.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/long-text-empty/output/equipment-layout-crop.png"
+    },
+    {
+      "kind": "empty",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/empty/output/final_output-300dpi.png",
+          "-crop",
+          "1350x620+2158+1160",
+          "+repage",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/empty/output/equipment-layout-crop.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/empty/output/equipment-layout-crop.png"
+    },
+    {
+      "kind": "equipment-seven",
+      "result": {
+        "command": [
+          "magick",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-seven/output/final_output-300dpi.png",
+          "-crop",
+          "1350x620+2158+1160",
+          "+repage",
+          "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-seven/output/equipment-layout-crop.png"
+        ],
+        "stdout": "",
+        "stderr": "",
+        "exitStatus": 0
+      },
+      "path": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-seven/output/equipment-layout-crop.png"
+    }
+  ],
+  "contactSheetCommand": {
+    "command": [
+      "magick",
+      "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/source-reference/output/equipment-layout-crop.png",
+      "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/normal/output/equipment-layout-crop.png",
+      "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/long-text-empty/output/equipment-layout-crop.png",
+      "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/empty/output/equipment-layout-crop.png",
+      "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-seven/output/equipment-layout-crop.png",
+      "+append",
+      "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/equipment-fixtures-final/equipment-runtime-contact-sheet.png"
+    ],
+    "stdout": "",
+    "stderr": "",
+    "exitStatus": 0
+  },
+  "externalStateChanged": false
+}

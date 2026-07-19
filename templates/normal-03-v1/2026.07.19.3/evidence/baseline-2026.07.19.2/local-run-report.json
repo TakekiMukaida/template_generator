@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-19T15:40:35+09:00",
+  "status": "fail",
+  "functionalStatus": "fail",
+  "warningFree": false,
+  "releaseReady": false,
+  "sourcePdf": "アドリーム石切山手410号室.pdf",
+  "template": {
+    "directory": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/storage/blob-assets/templates/normal-03-v1-2026.07.19.2",
+    "baseAiSha256": "35a881e455aba3cfd8cc816996868380010f57b69595ec65fcd4ab4058670ca2"
+  },
+  "runtime": {
+    "command": [
+      "osascript",
+      "-e",
+      "with timeout of 600 seconds\n  tell application id \"com.adobe.illustrator\" to do javascript (POSIX file \"/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/inject_content_to_final_output.jsx\")\nend timeout\n"
+    ],
+    "stdout": "undefined\n",
+    "stderr": "",
+    "exitStatus": 0,
+    "startedAt": "2026-07-19T15:37:53+09:00",
+    "durationSeconds": 29.560938
+  },
+  "runtimeRestart": {
+    "command": [
+      "osascript",
+      "-e",
+      "with timeout of 30 seconds\n  tell application id \"com.adobe.illustrator\" to get version\nend timeout"
+    ],
+    "stdout": "30.4.0\n",
+    "stderr": "",
+    "exitStatus": 0
+  },
+  "text": {
+    "expectedCount": 18,
+    "actualCount": 18,
+    "issues": [
+      "text does not fit: room_size",
+      "text does not fit: point3"
+    ]
+  },
+  "equipmentAudit": {
+    "status": "pass",
+    "inputAi": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/output/final_output.ai",
+    "expectedComponentCount": 12,
+    "componentCount": 12,
+    "cleanup": {
+      "libraryRemoved": true,
+      "slotsRemoved": true
+    },
+    "components": [
+      {
+        "group": "other",
+        "componentId": "house_cleaning",
+        "bounds": {
+          "left": 798.132,
+          "top": -330.251,
+          "right": 829.234,
+          "bottom": -353.749,
+          "width": 31.101,
+          "height": 23.499,
+          "centerX": 813.683,
+          "centerY": -342
+        },
+        "containedInRegion": true,
+        "containedInArtboard": true
+      },
+      {
+        "group": "other",
+        "componentId": "other_label",
+        "bounds": {
+          "left": 763.95,
+          "top": -327.409,
+          "right": 793.132,
+          "bottom": -356.591,
+          "width": 29.182,
+          "height": 29.182,
+          "centerX": 778.541,
+          "centerY": -342
+        },
+        "containedInRegion": true,
+        "containedInArtboard": true
+      },
+      {
+        "group": "new_replace",
+        "componentId": "flooring",
+        "bounds": {
+          "left": 719.909,
+          "top": -339.593,
+          "right": 756.951,
+          "bottom": -376.419,
+          "width": 37.041,
+          "height": 36.825,
+          "centerX": 738.43,
+          "centerY": -358.006
+        },
+        "containedInRegion": true,
+        "containedInArtboard": true
+      },
+      {
+        "group": "new_replace",
+        "componentId": "all_wallpaper",
+        "bounds": {
+          "left": 720.334,
+          "top": -307.581,
+          "right": 756.525,
+          "bottom": -335.593,
+          "width": 36.191,
+          "height": 28.012,
+          "centerX": 738.43,
+          "centerY": -321.587
+        },
+        "containedInRegion": true,
+        "containedInArtboard": true
+      },
+      {
+        "group": "new_replace",
+        "componentId": "new_replace_label",
+        "bounds": {
+          "left": 685.727,
+          "top": -327.409,
+          "right": 714.909,
+          "bottom": -356.591,
+          "width": 29.182,
+          "height": 29.182,
+          "centerX": 700.318,
+          "centerY": -342
+        },
+        "containedInRegion": true,
+        "containedInArtboard": true
+      },
+      {
+        "group": "new_exchange",
+        "componentId": "dishwasher",
+        "bounds": {
+          "left": 657.139,
+          "top": -347.411,
+          "right": 671.057,
+          "bottom": -370.843,
+          "width": 13.917,
+          "height": 23.431,
+          "centerX": 664.098,
+          "centerY": -359.127
+        },
+        "containedInRegion": true,
+        "containedInArtboard": true
+      },
+      {
+        "group": "new_exchange",
+        "componentId": "fittings",
+        "bounds": {
+          "left": 615.21,
+          "top": -346.113,
+          "right": 644.468,
+          "bottom": -372.141,
+          "width": 29.259,
+          "height": 26.028,
+          "centerX": 629.839,
+          "centerY": -359.127
+        },
+        "containedInRegion": true,
+        "containedInArtboard": true
+      },
+      {
+        "group": "new_exchange",
+        "componentId": "toilet",
+        "bounds": {
+          "left": 587.536,
+          "top": -346.757,
+          "right": 603.624,
+          "bottom": -371.497,
+          "width": 16.088,
+          "height": 24.74,
+          "centerX": 595.58,
+          "centerY": -359.127
+        },
+        "containedInRegion": true,
+        "containedInArtboard": true
+      },
+      {
+        "group": "new_exchange",
+        "componentId": "washstand",
+        "bounds": {
+          "left": 652.516,
+          "top": -311.246,
+          "right": 675.68,
+          "bottom": -338.5,
+          "width": 23.163,
+          "height": 27.255,
+          "centerX": 664.098,
+          "centerY": -324.873
+        },
+        "containedInRegion": true,
+        "containedInArtboard": true
+      },
+      {
+        "group": "new_exchange",
+        "componentId": "unit_bath",
+        "bounds": {
+          "left": 619.032,
+          "top": -312.647,
+          "right": 640.646,
+          "bottom": -337.099,
+          "width": 21.614,
+          "height": 24.452,
+          "centerX": 629.839,
+          "centerY": -324.873
+        },
+        "containedInRegion": true,
+        "containedInArtboard": true
+      },
+      {
+        "group": "new_exchange",
+        "componentId": "system_kitchen",
+        "bounds": {
+          "left": 581.331,
+          "top": -312.155,
+          "right": 609.829,
+          "bottom": -337.591,
+          "width": 28.499,
+          "height": 25.437,
+          "centerX": 595.58,
+          "centerY": -324.873
+        },
+        "containedInRegion": true,
+        "containedInArtboard": true
+      },
+      {
+        "group": "new_exchange",
+        "componentId": "new_exchange_label",
+        "bounds": {
+          "left": 546.768,
+          "top": -327.409,
+          "right": 575.95,
+          "bottom": -356.591,
+          "width": 29.182,
+          "height": 29.182,
+          "centerX": 561.359,
+          "centerY": -342
+        },
+        "containedInRegion": true,
+        "containedInArtboard": true
+      }
+    ],
+    "issues": [
+
+    ]
+  },
+  "equipmentAuditRestart": {
+    "command": [
+      "osascript",
+      "-e",
+      "with timeout of 30 seconds\n  tell application id \"com.adobe.illustrator\" to get version\nend timeout"
+    ],
+    "stdout": "30.4.0\n",
+    "stderr": "",
+    "exitStatus": 0
+  },
+  "propertyVersionAudit": {
+    "status": "fail"
+  },
+  "propertyVersionAuditRestart": {
+    "command": [
+      "open",
+      "-a",
+      "/Applications/Adobe Illustrator 2026/Adobe Illustrator.app"
+    ],
+    "stdout": "",
+    "stderr": "_LSOpenURLsWithCompletionHandler() failed for the application /Applications/Adobe Illustrator 2026/Adobe Illustrator.app with error -600.\n",
+    "exitStatus": 1
+  },
+  "unresolvedLogLines": [
+
+  ],
+  "warnings": [
+    {
+      "source": "property-version-audit.stderr",
+      "text": "final AI missing"
+    },
+    {
+      "source": "raster.stderr",
+      "text": "Syntax Warning: Invalid Font Weight\n"
+    }
+  ],
+  "dimensionsPx": "3508x2481",
+  "files": {
+    "ai": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/output/final_output.ai",
+    "pdf": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/output/final_output.pdf",
+    "png": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/output/final_output-300dpi.png",
+    "log": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/output/inject_content_to_final_output.log",
+    "adjustedReport": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/output/adjusted_text_bounds.json",
+    "equipmentAudit": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/audit/equipment-output-audit.json",
+    "propertyVersionAudit": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/audit/property-version-output-audit.json"
+  },
+  "sha256": {
+    "final_output.ai": "85afc96e435603fa20ca233e28afb0c3e90cce1a6b898fc547eb9c712cfcf06b",
+    "final_output.pdf": "975bb5ca35d5ab13aa90945c7ea6a375221cf3b3e8789276079316c751edc521",
+    "final_output-300dpi.png": "a7b23fe8662987ecdcc1c0b7672be2db9d128baea55d50680a023645efbcb03f",
+    "inject_content_to_final_output.log": "70b38cb9c2ed50b62ac77a3a8d9d631829e8c360c1871938135338e7de3f74a3",
+    "adjusted_text_bounds.json": "0fb2bbee38f688294ef0340540d7ca8d14b22a78c237deffa3d3157f2ad4e36d"
+  },
+  "externalStateChanged": false
+}

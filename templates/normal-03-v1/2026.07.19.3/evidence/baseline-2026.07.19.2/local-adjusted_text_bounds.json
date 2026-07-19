@@ -1,0 +1,2170 @@
+{
+  "generatedAt": "2026-07-19 15:38:22",
+  "sourceAi": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/input/final_templete.ai",
+  "outputAi": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/output/final_output.ai",
+  "outputPdf": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/output/final_output.pdf",
+  "imageReplace": {
+    "configPath": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/input/image_replace.config.json",
+    "summary": {
+      "configuredRuleCount": 0,
+      "matchedItemCount": 0,
+      "replacedItemCount": 0,
+      "missingTargetFileCount": 0,
+      "unmatchedItemCount": 0
+    }
+  },
+  "planReplace": {
+    "enabled": false,
+    "sourceAi": "",
+    "asset": "",
+    "targetLayer": "__plan_bounds_debug__",
+    "targetName": "",
+    "cleanupLayer": "",
+    "cleanup": null,
+    "removeLayer": "",
+    "removedLayer": false,
+    "guideItemCount": 0,
+    "placed": false,
+    "skippedReason": "disabled"
+  },
+  "propertyVersionReplace": {
+    "enabled": true,
+    "targetName": "property_version",
+    "displayValue": "RENOVATION",
+    "renderedCount": 1,
+    "removedSourceReferenceCount": 1,
+    "cleanedLayers": 2,
+    "movedCount": 1,
+    "status": "rendered"
+  },
+  "qrReplace": {
+    "enabled": false,
+    "placed": false,
+    "skipped": "disabled",
+    "asset": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/input/qr/qr.png",
+    "destinationLayer": "帯",
+    "position": null
+  },
+  "embedLinkedAssets": {
+    "scannedPlacedItemCount": 0,
+    "embeddedPlacedItemCount": 0,
+    "failedPlacedItemCount": 0
+  },
+  "hueShift": {
+    "changedItemCount": 0,
+    "changedColorSlotCount": 0
+  },
+  "templatePreparation": {
+    "source": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/output/pdf/normal03-adream-ishikiri-20260719-run7/input/final_templete.ai",
+    "layoutDirectives": {
+      "requestedCount": 0,
+      "appliedCount": 0,
+      "appliedTargetNames": [
+
+      ],
+      "missingTargetNames": [
+
+      ],
+      "conditions": {
+
+      }
+    },
+    "documentLayout": {
+      "requestedCount": 0,
+      "updatedCount": 0,
+      "updatedTargetNames": [
+
+      ],
+      "missingTargetNames": [
+
+      ],
+      "movedLinkedObjectNames": [
+
+      ],
+      "missingLinkedObjectNames": [
+
+      ]
+    }
+  },
+  "timing": {
+    "propertyVersionInsertionMs": 418,
+    "textInsertionMs": 12777,
+    "imageInsertionMs": 1,
+    "planInsertionMs": 0,
+    "bandInsertionMs": 0,
+    "qrInsertionMs": 0,
+    "equipmentInsertionMs": 46,
+    "hueShiftMs": 0,
+    "embedLinkedAssetsMs": 1
+  },
+  "items": {
+    "is_it_done": {
+      "name": "is_it_done",
+      "beforeText": "令和7年10月下旬\n---\n完了予定\n---\nクリオ澄川壱番館\n101号室",
+      "finalText": "完了予定",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 8.667,
+      "fontSize": 8.667,
+      "lineCount": 1,
+      "appliedRuns": [
+
+      ],
+      "position": {
+        "x": 758.735,
+        "y": -99.437
+      },
+      "visibleBounds": {
+        "left": 758.735,
+        "top": -99.437,
+        "right": 793.401,
+        "bottom": -109.412,
+        "width": 34.666,
+        "height": 9.975
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 758.735,
+          "y": -99.437
+        },
+        "evaluatedBounds": {
+          "left": 758.735,
+          "top": -99.437,
+          "right": 793.401,
+          "bottom": -99.437,
+          "width": 34.666,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 9.975,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "砧 丸丸ゴシックCSr StdN",
+          "fontStyle": "R",
+          "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+          "baseFontSize": 8.667,
+          "fillColor": {
+            "typename": "SpotColor",
+            "model": "spot",
+            "tint": 100,
+            "spotName": "C=55 M=60 Y=70 K=40",
+            "baseColor": {
+              "typename": "CMYKColor",
+              "model": "cmyk",
+              "cyan": 55,
+              "magenta": 60,
+              "yellow": 70,
+              "black": 40
+            }
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": 0,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 10.4,
+          "autoLeading": true,
+          "autoLeadingAmount": 120,
+          "leadingType": "AutoLeadingType.BOTTOMTOBOTTOM",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": false,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "LEFT",
+          "verticalAlign": "MIDDLE",
+          "maxLines": 1,
+          "allowWrap": false,
+          "minSize": 6,
+          "sizeStep": 0.25,
+          "fitToLogicalBounds": false,
+          "reuseSourceFrame": true,
+          "preserveSourceFramePlacement": true,
+          "validateToLogicalBounds": false,
+          "templateValuePattern": {
+
+          }
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/is_it_done",
+          "contents": "完了予定",
+          "position": {
+            "x": 758.735,
+            "y": -99.437
+          }
+        }
+      }
+    },
+    "line": {
+      "name": "line",
+      "beforeText": "札幌市営地下鉄\n---\n南北線",
+      "finalText": "奈良線",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 6.432,
+      "fontSize": 6.432,
+      "lineCount": 1,
+      "appliedRuns": [
+
+      ],
+      "position": {
+        "x": 587.74,
+        "y": -137.193
+      },
+      "visibleBounds": {
+        "left": 587.74,
+        "top": -137.193,
+        "right": 606.394,
+        "bottom": -144.596,
+        "width": 18.653,
+        "height": 7.403
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 587.74,
+          "y": -137.193
+        },
+        "evaluatedBounds": {
+          "left": 587.74,
+          "top": -137.193,
+          "right": 606.394,
+          "bottom": -137.193,
+          "width": 18.654,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 7.403,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "砧 丸丸ゴシックCSr StdN",
+          "fontStyle": "R",
+          "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+          "baseFontSize": 6.432,
+          "fillColor": {
+            "typename": "CMYKColor",
+            "model": "cmyk",
+            "cyan": 0,
+            "magenta": 0,
+            "yellow": 0,
+            "black": 0
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": -50,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 7.719,
+          "autoLeading": true,
+          "autoLeadingAmount": 120,
+          "leadingType": "AutoLeadingType.BOTTOMTOBOTTOM",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": true,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "LEFT",
+          "verticalAlign": "TOP",
+          "maxLines": 1,
+          "allowWrap": false,
+          "minSize": 4.75,
+          "sizeStep": 0.25,
+          "reuseSourceFrame": true,
+          "preserveSourceFramePlacement": true,
+          "preserveSourceTextRuns": true,
+          "fitToLogicalBounds": true,
+          "validateToLogicalBounds": true
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/line",
+          "contents": "南北線",
+          "position": {
+            "x": 587.741,
+            "y": -137.193
+          }
+        }
+      }
+    },
+    "room_name": {
+      "name": "room_name",
+      "beforeText": "新規リノベーション物件\n---\n令和7年10月下旬\n---\n完了予定\n---\nクリオ澄川壱番館\n101号室",
+      "finalText": "アドリーム石切山手\n410号室",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 27.25,
+      "fontSize": 27.25,
+      "lineCount": 2,
+      "appliedRuns": [
+
+      ],
+      "position": {
+        "x": 555.62,
+        "y": -47.621
+      },
+      "visibleBounds": {
+        "left": 555.62,
+        "top": -47.621,
+        "right": 799.835,
+        "bottom": -110.571,
+        "width": 244.215,
+        "height": 62.95
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 555.62,
+          "y": -47.621
+        },
+        "evaluatedBounds": {
+          "left": 555.62,
+          "top": -47.621,
+          "right": 799.835,
+          "bottom": -47.621,
+          "width": 244.215,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 62.95,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "砧 丸丸ゴシックCSr StdN",
+          "fontStyle": "R",
+          "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+          "baseFontSize": 27.25,
+          "fillColor": {
+            "typename": "SpotColor",
+            "model": "spot",
+            "tint": 100,
+            "spotName": "C=55 M=60 Y=70 K=40",
+            "baseColor": {
+              "typename": "CMYKColor",
+              "model": "cmyk",
+              "cyan": 55,
+              "magenta": 60,
+              "yellow": 70,
+              "black": 40
+            }
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": 25,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 31.585,
+          "autoLeading": false,
+          "autoLeadingAmount": 120,
+          "leadingType": "AutoLeadingType.BOTTOMTOBOTTOM",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": false,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "LEFT",
+          "verticalAlign": "MIDDLE",
+          "maxLines": 2,
+          "allowWrap": false,
+          "minSize": 11,
+          "sizeStep": 0.25,
+          "reuseSourceFrame": true,
+          "preserveSourceFramePlacement": true,
+          "preserveSourceTextRuns": true,
+          "fitToLogicalBounds": true,
+          "validateToLogicalBounds": true
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/room_name",
+          "contents": "クリオ澄川壱番館\n101号室",
+          "position": {
+            "x": 555.621,
+            "y": -43.266
+          }
+        }
+      }
+    },
+    "walking_time": {
+      "name": "walking_time",
+      "beforeText": "徒歩8分\n---\n駅\n---\n「澄川」",
+      "finalText": "徒歩11分",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 10.75,
+      "fontSize": 10.75,
+      "lineCount": 1,
+      "appliedRuns": [
+        {
+          "start": 2,
+          "end": 4,
+          "style": {
+            "horizontalScale": 200,
+            "verticalScale": 200
+          },
+          "label": "template_source_style"
+        }
+      ],
+      "position": {
+        "x": 546.146,
+        "y": -162.183
+      },
+      "visibleBounds": {
+        "left": 546.146,
+        "top": -162.183,
+        "right": 605.808,
+        "bottom": -186.93,
+        "width": 59.662,
+        "height": 24.747
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 546.146,
+          "y": -162.183
+        },
+        "evaluatedBounds": {
+          "left": 546.146,
+          "top": -162.183,
+          "right": 605.808,
+          "bottom": -162.183,
+          "width": 59.662,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 24.747,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "砧 丸丸ゴシックCSr StdN",
+          "fontStyle": "R",
+          "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+          "baseFontSize": 10.75,
+          "fillColor": {
+            "typename": "CMYKColor",
+            "model": "cmyk",
+            "cyan": 0,
+            "magenta": 0,
+            "yellow": 0,
+            "black": 0
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": 25,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 15.489,
+          "autoLeading": false,
+          "autoLeadingAmount": 120,
+          "leadingType": "AutoLeadingType.BOTTOMTOBOTTOM",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": true,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "CENTER",
+          "verticalAlign": "TOP",
+          "maxLines": 1,
+          "allowWrap": false,
+          "minSize": 8,
+          "sizeStep": 0.25,
+          "fitToLogicalBounds": true,
+          "reuseSourceFrame": true,
+          "preserveSourceFramePlacement": true,
+          "preserveSourceTextRuns": true,
+          "preserveSourceCharacterTransforms": true,
+          "validateToLogicalBounds": true,
+          "templateValuePattern": {
+            "numericOnly": true,
+            "prefix": "徒歩",
+            "suffix": "分",
+            "preserveSourceNumericStyle": true
+          }
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/walking_time",
+          "contents": "徒歩8分",
+          "position": {
+            "x": 546.007,
+            "y": -162.183
+          }
+        }
+      }
+    },
+    "completion_date": {
+      "name": "completion_date",
+      "beforeText": "令和7年10月下旬\n---\nアドリーム石切山手\n410号室",
+      "finalText": "令和9年1月上旬",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 8.667,
+      "fontSize": 8.667,
+      "lineCount": 1,
+      "appliedRuns": [
+
+      ],
+      "position": {
+        "x": 696.338,
+        "y": -99.437
+      },
+      "visibleBounds": {
+        "left": 696.338,
+        "top": -99.437,
+        "right": 758.736,
+        "bottom": -109.412,
+        "width": 62.398,
+        "height": 9.975
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 696.338,
+          "y": -99.437
+        },
+        "evaluatedBounds": {
+          "left": 696.338,
+          "top": -99.437,
+          "right": 758.736,
+          "bottom": -99.437,
+          "width": 62.398,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 9.975,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "砧 丸丸ゴシックCSr StdN",
+          "fontStyle": "R",
+          "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+          "baseFontSize": 8.667,
+          "fillColor": {
+            "typename": "SpotColor",
+            "model": "spot",
+            "tint": 100,
+            "spotName": "C=55 M=60 Y=70 K=40",
+            "baseColor": {
+              "typename": "CMYKColor",
+              "model": "cmyk",
+              "cyan": 55,
+              "magenta": 60,
+              "yellow": 70,
+              "black": 40
+            }
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": 0,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 10.4,
+          "autoLeading": true,
+          "autoLeadingAmount": 120,
+          "leadingType": "AutoLeadingType.BOTTOMTOBOTTOM",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": false,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "RIGHT",
+          "verticalAlign": "MIDDLE",
+          "maxLines": 1,
+          "allowWrap": false,
+          "minSize": 6,
+          "sizeStep": 0.25,
+          "fitToLogicalBounds": true,
+          "reuseSourceFrame": true,
+          "preserveSourceFramePlacement": true,
+          "validateToLogicalBounds": true,
+          "templateValuePattern": {
+
+          }
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/completion_date",
+          "contents": "令和7年10月下旬",
+          "position": {
+            "x": 691.138,
+            "y": -99.437
+          }
+        }
+      }
+    },
+    "station_name": {
+      "name": "station_name",
+      "beforeText": "徒歩11分\n---\n「澄川」",
+      "finalText": "「石切」",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 12.865,
+      "fontSize": 12.865,
+      "lineCount": 1,
+      "appliedRuns": [
+
+      ],
+      "position": {
+        "x": 542.407,
+        "y": -148.314
+      },
+      "visibleBounds": {
+        "left": 542.407,
+        "top": -148.314,
+        "right": 599.04,
+        "bottom": -163.122,
+        "width": 56.633,
+        "height": 14.808
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 542.407,
+          "y": -148.314
+        },
+        "evaluatedBounds": {
+          "left": 542.407,
+          "top": -148.314,
+          "right": 599.04,
+          "bottom": -148.314,
+          "width": 56.633,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 14.808,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "砧 丸丸ゴシックCSr StdN",
+          "fontStyle": "R",
+          "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+          "baseFontSize": 12.865,
+          "fillColor": {
+            "typename": "CMYKColor",
+            "model": "cmyk",
+            "cyan": 0,
+            "magenta": 0,
+            "yellow": 0,
+            "black": 0
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": 300,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 15.438,
+          "autoLeading": true,
+          "autoLeadingAmount": 120,
+          "leadingType": "AutoLeadingType.BOTTOMTOBOTTOM",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": true,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "CENTER",
+          "verticalAlign": "TOP",
+          "maxLines": 1,
+          "allowWrap": false,
+          "minSize": 7,
+          "sizeStep": 0.25,
+          "reuseSourceFrame": true,
+          "preserveSourceFramePlacement": true,
+          "preserveSourceTextRuns": true,
+          "fitToLogicalBounds": true,
+          "validateToLogicalBounds": true,
+          "templateValuePattern": {
+            "stripInputPrefixes": [
+              "「"
+            ],
+            "stripInputSuffixes": [
+              "駅",
+              "」"
+            ],
+            "prefix": "「",
+            "suffix": "」"
+          }
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/station_name",
+          "contents": "「澄川」",
+          "position": {
+            "x": 542.407,
+            "y": -148.314
+          }
+        }
+      }
+    },
+    "point3": {
+      "name": "point3",
+      "beforeText": "● トランクルーム付き",
+      "finalText": "● オートロック付き",
+      "fits": false,
+      "warning": "text exceeds target bounds",
+      "baseFontSize": 9.434,
+      "fontSize": 9.434,
+      "lineCount": 1,
+      "appliedRuns": [
+        {
+          "start": 1,
+          "end": 2,
+          "style": {
+            "fillColor": {
+              "typename": "SpotColor",
+              "model": "spot",
+              "tint": 100,
+              "spotName": "R=95 G=62 B=114",
+              "baseColor": {
+                "typename": "CMYKColor",
+                "model": "cmyk",
+                "cyan": 35,
+                "magenta": 45,
+                "yellow": 10,
+                "black": 0
+              }
+            },
+            "tracking": 0,
+            "horizontalScale": 50,
+            "verticalScale": 50,
+            "baselineShift": 1.572
+          },
+          "label": "template_source_style"
+        },
+        {
+          "start": 2,
+          "end": 10,
+          "style": {
+            "fillColor": {
+              "typename": "SpotColor",
+              "model": "spot",
+              "tint": 100,
+              "spotName": "C=55 M=60 Y=70 K=40",
+              "baseColor": {
+                "typename": "CMYKColor",
+                "model": "cmyk",
+                "cyan": 55,
+                "magenta": 60,
+                "yellow": 70,
+                "black": 40
+              }
+            },
+            "tracking": 0,
+            "horizontalScale": 100,
+            "verticalScale": 100,
+            "baselineShift": 0
+          },
+          "label": "template_source_value_style"
+        }
+      ],
+      "position": {
+        "x": 375.921,
+        "y": -415.302
+      },
+      "visibleBounds": {
+        "left": 375.921,
+        "top": -415.302,
+        "right": 451.801,
+        "bottom": -428.257,
+        "width": 75.88,
+        "height": 12.955
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": false,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 375.921,
+          "y": -415.302
+        },
+        "evaluatedBounds": {
+          "left": 375.921,
+          "top": -415.302,
+          "right": 451.801,
+          "bottom": -415.302,
+          "width": 75.88,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 12.955,
+        "overflow": {
+          "left": 0,
+          "top": 0.898,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0.898
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "砧 丸丸ゴシックCSr StdN",
+          "fontStyle": "R",
+          "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+          "baseFontSize": 9.434,
+          "fillColor": {
+            "typename": "SpotColor",
+            "model": "spot",
+            "tint": 100,
+            "spotName": "C=60 M=20 Y=70 K=0",
+            "baseColor": {
+              "typename": "CMYKColor",
+              "model": "cmyk",
+              "cyan": 60,
+              "magenta": 20,
+              "yellow": 70,
+              "black": 0
+            }
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": -50,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 13.627,
+          "autoLeading": false,
+          "autoLeadingAmount": 120,
+          "leadingType": "AutoLeadingType.BOTTOMTOBOTTOM",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": false,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "LEFT",
+          "verticalAlign": "MIDDLE",
+          "maxLines": 1,
+          "allowWrap": false,
+          "minSize": 4.5,
+          "sizeStep": 0.25,
+          "fitToLogicalBounds": true,
+          "reuseSourceFrame": true,
+          "preserveSourceFramePlacement": true,
+          "preserveSourceTextRuns": true,
+          "preserveSourceCharacterTransforms": true,
+          "validateToLogicalBounds": true,
+          "templateValuePattern": {
+            "prefix": "● ",
+            "preserveSourceValueStyle": true
+          }
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/point3",
+          "contents": "● トランクルーム付き",
+          "position": {
+            "x": 375.921,
+            "y": -415.302
+          }
+        }
+      }
+    },
+    "point2": {
+      "name": "point2",
+      "beforeText": "● オートロック付き\n---\n● オートロック・宅配ボックス付き",
+      "finalText": "● 南向き・日当たり良好",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 9.434,
+      "fontSize": 9.434,
+      "lineCount": 1,
+      "appliedRuns": [
+        {
+          "start": 1,
+          "end": 2,
+          "style": {
+            "fillColor": {
+              "typename": "SpotColor",
+              "model": "spot",
+              "tint": 100,
+              "spotName": "R=95 G=62 B=114",
+              "baseColor": {
+                "typename": "CMYKColor",
+                "model": "cmyk",
+                "cyan": 35,
+                "magenta": 45,
+                "yellow": 10,
+                "black": 0
+              }
+            },
+            "horizontalScale": 50,
+            "verticalScale": 50,
+            "baselineShift": 1.572
+          },
+          "label": "template_source_style"
+        },
+        {
+          "start": 2,
+          "end": 12,
+          "style": {
+            "fillColor": {
+              "typename": "SpotColor",
+              "model": "spot",
+              "tint": 100,
+              "spotName": "C=55 M=60 Y=70 K=40",
+              "baseColor": {
+                "typename": "CMYKColor",
+                "model": "cmyk",
+                "cyan": 55,
+                "magenta": 60,
+                "yellow": 70,
+                "black": 40
+              }
+            },
+            "horizontalScale": 100,
+            "verticalScale": 100,
+            "baselineShift": 0
+          },
+          "label": "template_source_value_style"
+        }
+      ],
+      "position": {
+        "x": 375.921,
+        "y": -403.992
+      },
+      "visibleBounds": {
+        "left": 375.921,
+        "top": -403.992,
+        "right": 464.952,
+        "bottom": -416.947,
+        "width": 89.031,
+        "height": 12.955
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 375.921,
+          "y": -403.992
+        },
+        "evaluatedBounds": {
+          "left": 375.921,
+          "top": -403.992,
+          "right": 464.952,
+          "bottom": -403.992,
+          "width": 89.031,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 12.955,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "砧 丸丸ゴシックCSr StdN",
+          "fontStyle": "R",
+          "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+          "baseFontSize": 9.434,
+          "fillColor": {
+            "typename": "SpotColor",
+            "model": "spot",
+            "tint": 100,
+            "spotName": "C=60 M=20 Y=70 K=0",
+            "baseColor": {
+              "typename": "CMYKColor",
+              "model": "cmyk",
+              "cyan": 60,
+              "magenta": 20,
+              "yellow": 70,
+              "black": 0
+            }
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": -50,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 13.627,
+          "autoLeading": false,
+          "autoLeadingAmount": 120,
+          "leadingType": "AutoLeadingType.BOTTOMTOBOTTOM",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": false,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "LEFT",
+          "verticalAlign": "MIDDLE",
+          "maxLines": 1,
+          "allowWrap": false,
+          "minSize": 4.5,
+          "sizeStep": 0.25,
+          "fitToLogicalBounds": true,
+          "reuseSourceFrame": true,
+          "preserveSourceFramePlacement": true,
+          "preserveSourceTextRuns": true,
+          "preserveSourceCharacterTransforms": true,
+          "validateToLogicalBounds": true,
+          "templateValuePattern": {
+            "prefix": "● ",
+            "preserveSourceValueStyle": true
+          }
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/point2",
+          "contents": "● オートロック・宅配ボックス付き",
+          "position": {
+            "x": 375.921,
+            "y": -403.992
+          }
+        }
+      }
+    },
+    "price": {
+      "name": "price",
+      "beforeText": "0,000",
+      "finalText": "0,000",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 37.521,
+      "fontSize": 37.521,
+      "lineCount": 1,
+      "appliedRuns": [
+
+      ],
+      "position": {
+        "x": 559.365,
+        "y": -237.992
+      },
+      "visibleBounds": {
+        "left": 559.365,
+        "top": -237.992,
+        "right": 648.1,
+        "bottom": -310.332,
+        "width": 88.734,
+        "height": 72.34
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 559.365,
+          "y": -237.992
+        },
+        "evaluatedBounds": {
+          "left": 559.365,
+          "top": -237.992,
+          "right": 648.1,
+          "bottom": -237.992,
+          "width": 88.735,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 72.34,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "源ノ角ゴシック JP",
+          "fontStyle": "Normal",
+          "postScriptName": "SourceHanSansJP-Normal",
+          "baseFontSize": 37.521,
+          "fillColor": {
+            "typename": "SpotColor",
+            "model": "spot",
+            "tint": 100,
+            "spotName": "C=80 M=45 Y=100 K=0",
+            "baseColor": {
+              "typename": "CMYKColor",
+              "model": "cmyk",
+              "cyan": 80,
+              "magenta": 45,
+              "yellow": 100,
+              "black": 0
+            }
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": -20,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 44.343,
+          "autoLeading": false,
+          "autoLeadingAmount": 175,
+          "leadingType": "AutoLeadingType.TOPTOTOP",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": false,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "CENTER",
+          "verticalAlign": "TOP",
+          "maxLines": 1,
+          "allowWrap": false,
+          "minSize": 24,
+          "sizeStep": 0.25,
+          "selfFitReplacement": false,
+          "reuseSourceFrame": true,
+          "preserveSourceBaseStyle": true,
+          "normalizeToSourceFrameWidth": true,
+          "preserveSourceFramePlacement": true,
+          "preserveSourceTextRuns": true,
+          "fitToLogicalBounds": true,
+          "validateToLogicalBounds": true
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/price",
+          "contents": "0,000",
+          "position": {
+            "x": 559.365,
+            "y": -237.992
+          }
+        }
+      }
+    },
+    "life_information_distance": {
+      "name": "life_information_distance",
+      "beforeText": "・・・・・・・・・・・約370m（徒歩5分）\n・・・・・・・・・・約870m（徒歩11分）\n・・・・・・・・・・・・・・・・・約560m（徒歩7分）\n・・・・・・・約670m（徒歩9分）\n・・・約400m（徒歩5分）\n・・・・・・・・・・・・・・・・・・・・・約360m（徒歩5分）\n---\n札幌市立澄川小学校\n札幌市立澄川中学校\nコープ西岡店\nツルハドラッグ澄川3条店\nセブンイレブン札幌澄川5条店\n若草公園",
+      "finalText": "・・・・約1,160m(徒歩15分)\n・・・・・・約1,870m(徒歩24分)",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 7,
+      "fontSize": 7,
+      "lineCount": 2,
+      "appliedRuns": [
+
+      ],
+      "position": {
+        "x": 710.936,
+        "y": -167.135
+      },
+      "visibleBounds": {
+        "left": 710.936,
+        "top": -167.135,
+        "right": 800.738,
+        "bottom": -185.913,
+        "width": 89.803,
+        "height": 18.778
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 710.936,
+          "y": -167.135
+        },
+        "evaluatedBounds": {
+          "left": 710.936,
+          "top": -167.135,
+          "right": 800.738,
+          "bottom": -167.135,
+          "width": 89.802,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 18.778,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "小塚ゴシック Pr6N",
+          "fontStyle": "M",
+          "postScriptName": "KozGoPr6N-Medium",
+          "baseFontSize": 7,
+          "fillColor": {
+            "typename": "SpotColor",
+            "model": "spot",
+            "tint": 100,
+            "spotName": "C=55 M=60 Y=70 K=40",
+            "baseColor": {
+              "typename": "CMYKColor",
+              "model": "cmyk",
+              "cyan": 55,
+              "magenta": 60,
+              "yellow": 70,
+              "black": 40
+            }
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": 35,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 10,
+          "autoLeading": false,
+          "autoLeadingAmount": 120,
+          "leadingType": "AutoLeadingType.BOTTOMTOBOTTOM",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": false,
+          "justification": "Justification.RIGHT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "RIGHT",
+          "verticalAlign": "MIDDLE",
+          "maxLines": 6,
+          "allowWrap": false,
+          "minSize": 4.25,
+          "sizeStep": 0.1,
+          "maxInputLines": 6,
+          "sharedFontGroup": "life_information_pair",
+          "reuseSourceFrame": true,
+          "preserveSourceFramePlacement": true,
+          "preserveSourceTextRuns": true,
+          "preserveSourceLeaderFillers": true,
+          "fitToLogicalBounds": true,
+          "validateToLogicalBounds": true
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/life_information_distance",
+          "contents": "・・・・・・・・・・・約370m（徒歩5分）\n・・・・・・・・・・約870m（徒歩11分）\n・・・・・・・・・・・・・・・・・約560m（徒歩7分）\n・・・・・・・約670m（徒歩9分）\n・・・約400m（徒歩5分）\n・・・・・・・・・・・・・・・・・・・・・約360m（徒歩5分）",
+          "position": {
+            "x": 661.816,
+            "y": -147.218
+          }
+        }
+      }
+    },
+    "property_type": {
+      "name": "property_type",
+      "beforeText": "新規リノベーション物件\n---\nアドリーム石切山手\n410号室",
+      "finalText": "新規リノベーション\n物件",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 5,
+      "fontSize": 5,
+      "lineCount": 2,
+      "appliedRuns": [
+
+      ],
+      "position": {
+        "x": 721.043,
+        "y": -82.229
+      },
+      "visibleBounds": {
+        "left": 721.043,
+        "top": -82.229,
+        "right": 763.788,
+        "bottom": -93.983,
+        "width": 42.745,
+        "height": 11.755
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 721.043,
+          "y": -82.229
+        },
+        "evaluatedBounds": {
+          "left": 721.043,
+          "top": -82.229,
+          "right": 763.788,
+          "bottom": -82.229,
+          "width": 42.745,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 11.754,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "砧 丸丸ゴシックCSr StdN",
+          "fontStyle": "R",
+          "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+          "baseFontSize": 5,
+          "fillColor": {
+            "typename": "CMYKColor",
+            "model": "cmyk",
+            "cyan": 0,
+            "magenta": 0,
+            "yellow": 0,
+            "black": 0
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": 0,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 9,
+          "autoLeading": true,
+          "autoLeadingAmount": 120,
+          "leadingType": "AutoLeadingType.BOTTOMTOBOTTOM",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": false,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "CENTER",
+          "verticalAlign": "MIDDLE",
+          "maxLines": 2,
+          "allowWrap": false,
+          "minSize": 5,
+          "sizeStep": 0.25,
+          "collapseInputLineBreaks": false,
+          "fitToLogicalBounds": true,
+          "reuseSourceFrame": true,
+          "preserveSourceFramePlacement": true,
+          "preserveSourceTextRuns": true,
+          "validateToLogicalBounds": true
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/property_type",
+          "contents": "新規リノベーション物件",
+          "position": {
+            "x": 702.856,
+            "y": -83.79
+          }
+        }
+      }
+    },
+    "point1": {
+      "name": "point1",
+      "beforeText": "南東向き・陽当り良好",
+      "finalText": "総戸数131戸のビッグコミュニティ",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 8.25,
+      "fontSize": 8.25,
+      "lineCount": 1,
+      "appliedRuns": [
+
+      ],
+      "position": {
+        "x": 375.919,
+        "y": -385.744
+      },
+      "visibleBounds": {
+        "left": 375.806,
+        "top": -385.631,
+        "right": 501.797,
+        "bottom": -395.353,
+        "width": 125.991,
+        "height": 9.722
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 375.919,
+          "y": -385.744
+        },
+        "evaluatedBounds": {
+          "left": 375.806,
+          "top": -385.631,
+          "right": 501.797,
+          "bottom": -385.744,
+          "width": 125.991,
+          "height": 0.113
+        },
+        "ignoredDescenderDepth": 9.609,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "砧 丸丸ゴシックCSr StdN",
+          "fontStyle": "R",
+          "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+          "baseFontSize": 8.25,
+          "fillColor": {
+            "typename": "SpotColor",
+            "model": "spot",
+            "tint": 100,
+            "spotName": "C=55 M=60 Y=70 K=40",
+            "baseColor": {
+              "typename": "CMYKColor",
+              "model": "cmyk",
+              "cyan": 55,
+              "magenta": 60,
+              "yellow": 70,
+              "black": 40
+            }
+          },
+          "strokeColor": {
+            "typename": "SpotColor",
+            "model": "spot",
+            "tint": 100,
+            "spotName": "C=55 M=60 Y=70 K=40",
+            "baseColor": {
+              "typename": "CMYKColor",
+              "model": "cmyk",
+              "cyan": 55,
+              "magenta": 60,
+              "yellow": 70,
+              "black": 40
+            }
+          },
+          "tracking": 0,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 17.391,
+          "autoLeading": false,
+          "autoLeadingAmount": 120,
+          "leadingType": "AutoLeadingType.BOTTOMTOBOTTOM",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": false,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 0.227
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "LEFT",
+          "verticalAlign": "MIDDLE",
+          "maxLines": 1,
+          "allowWrap": false,
+          "minSize": 5.75,
+          "sizeStep": 0.25,
+          "fitToLogicalBounds": true,
+          "reuseSourceFrame": true,
+          "preserveSourceFramePlacement": true,
+          "preserveSourceTextRuns": true,
+          "validateToLogicalBounds": true
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/point1",
+          "contents": "南東向き・陽当り良好",
+          "position": {
+            "x": 375.92,
+            "y": -382.745
+          }
+        }
+      }
+    },
+    "railway": {
+      "name": "railway",
+      "beforeText": "札幌市営地下鉄\n---\n奈良線",
+      "finalText": "近鉄",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 6.432,
+      "fontSize": 6.432,
+      "lineCount": 1,
+      "appliedRuns": [
+
+      ],
+      "position": {
+        "x": 575.52,
+        "y": -137.193
+      },
+      "visibleBounds": {
+        "left": 575.52,
+        "top": -137.193,
+        "right": 588.063,
+        "bottom": -144.596,
+        "width": 12.543,
+        "height": 7.403
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 575.52,
+          "y": -137.193
+        },
+        "evaluatedBounds": {
+          "left": 575.52,
+          "top": -137.193,
+          "right": 588.063,
+          "bottom": -137.193,
+          "width": 12.543,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 7.403,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0.001,
+          "bottom": 0,
+          "width": 0.001,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "砧 丸丸ゴシックCSr StdN",
+          "fontStyle": "R",
+          "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+          "baseFontSize": 6.432,
+          "fillColor": {
+            "typename": "CMYKColor",
+            "model": "cmyk",
+            "cyan": 0,
+            "magenta": 0,
+            "yellow": 0,
+            "black": 0
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": -50,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 7.719,
+          "autoLeading": true,
+          "autoLeadingAmount": 120,
+          "leadingType": "AutoLeadingType.BOTTOMTOBOTTOM",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": true,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "RIGHT",
+          "verticalAlign": "TOP",
+          "maxLines": 1,
+          "allowWrap": false,
+          "minSize": 5,
+          "sizeStep": 0.25,
+          "fitToLogicalBounds": false,
+          "preserveSourceFramePlacement": true,
+          "validateToLogicalBounds": false,
+          "templateValuePattern": {
+
+          }
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/railway",
+          "contents": "札幌市営地下鉄",
+          "position": {
+            "x": 544.966,
+            "y": -137.193
+          }
+        }
+      }
+    },
+    "life_information_name": {
+      "name": "life_information_name",
+      "beforeText": "札幌市立澄川小学校\n札幌市立澄川中学校\nコープ西岡店\nツルハドラッグ澄川3条店\nセブンイレブン札幌澄川5条店\n若草公園",
+      "finalText": "東大阪市立石切東小学校\n東大阪市立石切中学校",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 7,
+      "fontSize": 7,
+      "lineCount": 2,
+      "appliedRuns": [
+
+      ],
+      "position": {
+        "x": 636.32,
+        "y": -167.111
+      },
+      "visibleBounds": {
+        "left": 636.32,
+        "top": -167.111,
+        "right": 716.12,
+        "bottom": -185.889,
+        "width": 79.8,
+        "height": 18.778
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 636.32,
+          "y": -167.111
+        },
+        "evaluatedBounds": {
+          "left": 636.32,
+          "top": -167.111,
+          "right": 716.12,
+          "bottom": -167.111,
+          "width": 79.8,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 18.778,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "小塚ゴシック Pr6N",
+          "fontStyle": "M",
+          "postScriptName": "KozGoPr6N-Medium",
+          "baseFontSize": 7,
+          "fillColor": {
+            "typename": "SpotColor",
+            "model": "spot",
+            "tint": 100,
+            "spotName": "C=55 M=60 Y=70 K=40",
+            "baseColor": {
+              "typename": "CMYKColor",
+              "model": "cmyk",
+              "cyan": 55,
+              "magenta": 60,
+              "yellow": 70,
+              "black": 40
+            }
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": 40,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 10,
+          "autoLeading": false,
+          "autoLeadingAmount": 120,
+          "leadingType": "AutoLeadingType.BOTTOMTOBOTTOM",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": false,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "LEFT",
+          "verticalAlign": "MIDDLE",
+          "maxLines": 6,
+          "allowWrap": false,
+          "minSize": 4.25,
+          "sizeStep": 0.1,
+          "maxInputLines": 6,
+          "sharedFontGroup": "life_information_pair",
+          "reuseSourceFrame": true,
+          "preserveSourceFramePlacement": true,
+          "preserveSourceTextRuns": true,
+          "fitToLogicalBounds": true,
+          "validateToLogicalBounds": true
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/life_information_name",
+          "contents": "札幌市立澄川小学校\n札幌市立澄川中学校\nコープ西岡店\nツルハドラッグ澄川3条店\nセブンイレブン札幌澄川5条店\n若草公園",
+          "position": {
+            "x": 631.938,
+            "y": -147.042
+          }
+        }
+      }
+    },
+    "room_size": {
+      "name": "room_size",
+      "beforeText": "77.51㎡",
+      "finalText": "81.90㎡",
+      "fits": false,
+      "warning": "text exceeds target bounds",
+      "baseFontSize": 22.506,
+      "fontSize": 22.506,
+      "lineCount": 1,
+      "appliedRuns": [
+        {
+          "start": 5,
+          "end": 6,
+          "style": {
+            "horizontalScale": 50,
+            "verticalScale": 50,
+            "baselineShift": -3.49
+          },
+          "label": "template_source_style"
+        }
+      ],
+      "position": {
+        "x": 733.737,
+        "y": -257.09
+      },
+      "visibleBounds": {
+        "left": 733.737,
+        "top": -257.09,
+        "right": 806.771,
+        "bottom": -286.485,
+        "width": 73.033,
+        "height": 29.395
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": false,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 733.737,
+          "y": -257.09
+        },
+        "evaluatedBounds": {
+          "left": 733.737,
+          "top": -257.09,
+          "right": 806.771,
+          "bottom": -257.09,
+          "width": 73.034,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 29.395,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 10.303,
+          "bottom": 0,
+          "width": 10.303,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "砧 丸丸ゴシックCSr StdN",
+          "fontStyle": "R",
+          "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+          "baseFontSize": 22.506,
+          "fillColor": {
+            "typename": "SpotColor",
+            "model": "spot",
+            "tint": 100,
+            "spotName": "C=55 M=60 Y=70 K=40",
+            "baseColor": {
+              "typename": "CMYKColor",
+              "model": "cmyk",
+              "cyan": 55,
+              "magenta": 60,
+              "yellow": 70,
+              "black": 40
+            }
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": -25,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 26.092,
+          "autoLeading": false,
+          "autoLeadingAmount": 175,
+          "leadingType": "AutoLeadingType.TOPTOTOP",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": false,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "CENTER",
+          "verticalAlign": "TOP",
+          "maxLines": 1,
+          "allowWrap": false,
+          "minSize": 13,
+          "sizeStep": 0.25,
+          "selfFitReplacement": false,
+          "fitToLogicalBounds": false,
+          "reuseSourceFrame": true,
+          "preserveSourceFramePlacement": true,
+          "preserveSourceTextRuns": true,
+          "preserveSourceCharacterTransforms": true,
+          "validateToLogicalBounds": true
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/room_size",
+          "contents": "77.51㎡",
+          "position": {
+            "x": 733.737,
+            "y": -257.09
+          }
+        }
+      }
+    },
+    "room_type": {
+      "name": "room_type",
+      "beforeText": "3\n---\nLDK",
+      "finalText": "4LDK",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 12,
+      "fontSize": 12,
+      "lineCount": 1,
+      "appliedRuns": [
+
+      ],
+      "position": {
+        "x": 725.716,
+        "y": -218.727
+      },
+      "visibleBounds": {
+        "left": 725.716,
+        "top": -218.727,
+        "right": 758.417,
+        "bottom": -232.539,
+        "width": 32.701,
+        "height": 13.812
+      },
+      "textKind": "TextType.POINTTEXT",
+      "validation": {
+        "fits": true,
+        "mode": "pointtext_baseline_above_only",
+        "tolerancePt": 0.2,
+        "baseline": {
+          "x": 725.716,
+          "y": -218.727
+        },
+        "evaluatedBounds": {
+          "left": 725.716,
+          "top": -218.727,
+          "right": 758.417,
+          "bottom": -218.727,
+          "width": 32.701,
+          "height": 0
+        },
+        "ignoredDescenderDepth": 13.812,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "砧 丸丸ゴシックCSr StdN",
+          "fontStyle": "R",
+          "postScriptName": "KinutaMaruMaruGCSrStdN-R",
+          "baseFontSize": 12,
+          "fillColor": {
+            "typename": "SpotColor",
+            "model": "spot",
+            "tint": 100,
+            "spotName": "C=55 M=60 Y=70 K=40",
+            "baseColor": {
+              "typename": "CMYKColor",
+              "model": "cmyk",
+              "cyan": 55,
+              "magenta": 60,
+              "yellow": 70,
+              "black": 40
+            }
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": 25,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 27.593,
+          "autoLeading": false,
+          "autoLeadingAmount": 175,
+          "leadingType": "AutoLeadingType.TOPTOTOP",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": false,
+          "justification": "Justification.LEFT",
+          "textKind": "TextType.POINTTEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.POINTTEXT",
+          "horizontalAlign": "CENTER",
+          "verticalAlign": "TOP",
+          "maxLines": 1,
+          "allowWrap": false,
+          "minSize": 12,
+          "sizeStep": 0.25,
+          "fitToLogicalBounds": true,
+          "preserveSourceFramePlacement": false,
+          "validateToLogicalBounds": true
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/room_type",
+          "contents": "3",
+          "position": {
+            "x": 734.927,
+            "y": -218.727
+          }
+        }
+      }
+    },
+    "detail": {
+      "name": "detail",
+      "beforeText": "●所在地／北海道札幌市南区澄川五条3-8-13●構造／RC造10階建1階部分●総戸数／22戸●築年月／平成11年5月●土地権利／所有権●用途地域／第二種住居地域、第二種中高層住居専用地域●専有面積／77.51㎡●テラス面積／17.95㎡●管理費／月額10,850円●修繕積立金／月額16,590円●管理会社／明和地所コミュニティ㈱●管理方式／巡回（全部委託）●エレベーター／有●ペット飼育／不可●駐車場／有（平面：月額13,000円）※空き状況は管理会社へ要確認●分譲会社／明和地所㈱●施工会社／佐藤工業㈱●現況／空室●引渡／即時",
+      "finalText": "●所在地／東大阪市上石切町1丁目11番13号 ●交通／近鉄奈良線 「石切」駅徒歩11分 ●構造／RC造地下1階階地上12階階建4階部分 ●総戸数／130戸 ●築年月／1994年07月 ●土地権利／所有権 ●用途地域／第一種中高層住居専用地域 ●専有面積／81.90㎡ ●バルコニー面積／12.49㎡ ●アルコーブ面積／0.75㎡ ●管理費／月額13,100円 ●修繕積立金／月額12,290円 ●住宅情報盤積立金／月額1,300円 ●管理会社／㈱長谷工コミュニティ ●管理方式／全部委託 日勤 ●エレベーター／有 ●ペット飼育／不可 ●駐車場／有(継承不可) 月額12,000円〜15,000円 ●分譲会社／日本信販㈱ ●施工会社／大末建設㈱ ●引渡／令和9年1月上旬",
+      "fits": true,
+      "warning": null,
+      "baseFontSize": 6.3,
+      "fontSize": 6.3,
+      "lineCount": 1,
+      "appliedRuns": [
+
+      ],
+      "position": {
+        "x": 35,
+        "y": -437
+      },
+      "visibleBounds": {
+        "left": 35,
+        "top": -437,
+        "right": 520,
+        "bottom": -484,
+        "width": 485,
+        "height": 47
+      },
+      "textKind": "TextType.AREATEXT",
+      "validation": {
+        "fits": true,
+        "tolerancePt": 0.2,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "mode": "bounds_strict"
+      },
+      "appliedStyle": {
+        "requested": {
+          "fontFamily": "小塚ゴシック Pro",
+          "fontStyle": "R",
+          "postScriptName": "KozGoPro-Regular",
+          "baseFontSize": 6.3,
+          "fillColor": {
+            "typename": "SpotColor",
+            "model": "spot",
+            "tint": 100,
+            "spotName": "C=55 M=60 Y=70 K=40",
+            "baseColor": {
+              "typename": "CMYKColor",
+              "model": "cmyk",
+              "cyan": 55,
+              "magenta": 60,
+              "yellow": 70,
+              "black": 40
+            }
+          },
+          "strokeColor": {
+            "typename": "NoColor",
+            "model": "none"
+          },
+          "tracking": 40,
+          "kerning": null,
+          "kerningMethod": "AutoKernType.AUTO",
+          "leading": 10,
+          "autoLeading": false,
+          "autoLeadingAmount": 175,
+          "leadingType": "AutoLeadingType.TOPTOTOP",
+          "akiLeft": 0,
+          "akiRight": 0,
+          "Tsume": 0,
+          "proportionalMetrics": false,
+          "justification": "Justification.FULLJUSTIFYLASTLINELEFT",
+          "textKind": "TextType.AREATEXT",
+          "strokeWeight": 1
+        },
+        "layoutPolicy": {
+          "textType": "TextType.AREATEXT",
+          "horizontalAlign": "LEFT",
+          "verticalAlign": "TOP",
+          "maxLines": 6,
+          "allowWrap": true,
+          "minSize": 4.5,
+          "sizeStep": 0.1,
+          "fitToLogicalBounds": true,
+          "validateToLogicalBounds": true
+        },
+        "sourceFrameMatched": {
+          "layerPath": "テキスト/detail",
+          "contents": "●所在地／北海道札幌市南区澄川五条3-8-13●構造／RC造10階建1階部分●総戸数／22戸●築年月／平成11年5月●土地権利／所有権●用途地域／第二種住居地域、第二種中高層住居専用地域●専有面積／77.51㎡●テラス面積／17.95㎡●管理費／月額10,850円●修繕積立金／月額16,590円●管理会社／明和地所コミュニティ㈱●管理方式／巡回（全部委託）●エレベーター／有●ペット飼育／不可●駐車場／有（平面：月額13,000円）※空き状況は管理会社へ要確認●分譲会社／明和地所㈱●施工会社／佐藤工業㈱●現況／空室●引渡／即時",
+          "position": {
+            "x": 38.523,
+            "y": -440.888
+          }
+        }
+      }
+    },
+    "property_version": {
+      "name": "property_version",
+      "beforeText": "RENOVATION",
+      "finalText": "RENOVATION",
+      "fits": true,
+      "warning": null,
+      "lineCount": 1,
+      "appliedRuns": [
+
+      ]
+    }
+  }
+}

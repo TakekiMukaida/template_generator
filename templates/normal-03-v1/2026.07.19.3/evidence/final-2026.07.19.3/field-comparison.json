@@ -1,0 +1,1011 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "source": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/baseline-2026.07.19.2/dev-adjusted_text_bounds.json",
+    "fields": {
+      "room_size": {
+        "finalText": "86.82㎡",
+        "characterCount": 6,
+        "requestedFontSize": 22.506,
+        "baseFontSize": 22.506,
+        "finalFontSize": 22.506,
+        "leading": 26.092,
+        "lineCount": 1,
+        "visibleBounds": {
+          "left": 733.737,
+          "top": -257.09,
+          "right": 806.771,
+          "bottom": -286.485,
+          "width": 73.033,
+          "height": 29.395
+        },
+        "fits": false,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 10.303,
+          "bottom": 0,
+          "width": 10.303,
+          "height": 0
+        },
+        "validationMode": "pointtext_baseline_above_only"
+      },
+      "railway": {
+        "finalText": "JR",
+        "characterCount": 2,
+        "requestedFontSize": 6.432,
+        "baseFontSize": 6.432,
+        "finalFontSize": 6.432,
+        "leading": 7.719,
+        "lineCount": 1,
+        "visibleBounds": {
+          "left": 580.279,
+          "top": -137.193,
+          "right": 588.063,
+          "bottom": -144.596,
+          "width": 7.783,
+          "height": 7.403
+        },
+        "fits": true,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0.001,
+          "bottom": 0,
+          "width": 0.001,
+          "height": 0
+        },
+        "validationMode": "pointtext_baseline_above_only"
+      },
+      "line": {
+        "finalText": "総武本線",
+        "characterCount": 4,
+        "requestedFontSize": 4.75,
+        "baseFontSize": 4.75,
+        "finalFontSize": 4.75,
+        "leading": 7.719,
+        "lineCount": 1,
+        "visibleBounds": {
+          "left": 587.74,
+          "top": -137.193,
+          "right": 606.027,
+          "bottom": -142.66,
+          "width": 18.287,
+          "height": 5.467
+        },
+        "fits": true,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "validationMode": "pointtext_baseline_above_only"
+      },
+      "station_name": {
+        "finalText": "「東千葉」",
+        "characterCount": 5,
+        "requestedFontSize": 9.75,
+        "baseFontSize": 9.75,
+        "finalFontSize": 9.75,
+        "leading": 15.438,
+        "lineCount": 1,
+        "visibleBounds": {
+          "left": 542.926,
+          "top": -148.314,
+          "right": 598.521,
+          "bottom": -159.536,
+          "width": 55.595,
+          "height": 11.222
+        },
+        "fits": true,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "validationMode": "pointtext_baseline_above_only"
+      },
+      "point2": {
+        "finalText": "● 総戸数340戸の大規模マンション",
+        "characterCount": 18,
+        "requestedFontSize": 9,
+        "baseFontSize": 9,
+        "finalFontSize": 9,
+        "leading": 13.627,
+        "lineCount": 1,
+        "visibleBounds": {
+          "left": 375.921,
+          "top": -404.242,
+          "right": 503.819,
+          "bottom": -416.697,
+          "width": 127.898,
+          "height": 12.455
+        },
+        "fits": true,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "validationMode": "pointtext_baseline_above_only"
+      },
+      "point3": {
+        "finalText": "● ペット飼育可(細則有り)",
+        "characterCount": 14,
+        "requestedFontSize": 7.5,
+        "baseFontSize": 7.5,
+        "finalFontSize": 7.5,
+        "leading": 13.627,
+        "lineCount": 1,
+        "visibleBounds": {
+          "left": 375.921,
+          "top": -416.415,
+          "right": 459.366,
+          "bottom": -427.144,
+          "width": 83.445,
+          "height": 10.729
+        },
+        "fits": true,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "validationMode": "pointtext_baseline_above_only"
+      },
+      "detail": {
+        "finalText": "●所在地／千葉市若葉区高品町899番1号 ●交通／JR総武本線 「東千葉」駅徒歩19分 ●構造／SRC造10階階建7階部分 ●総戸数／211戸 ●築年月／1983年07月 ●土地権利／所有権 ●用途地域／第一種中高層住居専用地域 ●専有面積／86.82㎡ ●バルコニー面積／8.93㎡ ●管理費／月額7,500円 ●修繕積立金／月額12,600円 ●管理会社／大和ライフネクスト㈱ ●管理方式／全部委託 日勤 ●エレベーター／有 ●ペット飼育／可 ●駐車場／有(継承不可) 月額5,500円〜5,800円 ●分譲会社／日本勤労者住宅協会 ●施工会社／小田急建設㈱ ●引渡／令和9年1月下旬",
+        "characterCount": 294,
+        "requestedFontSize": 4.5,
+        "baseFontSize": 4.5,
+        "finalFontSize": 4.5,
+        "leading": 10,
+        "lineCount": 1,
+        "visibleBounds": {
+          "left": 35,
+          "top": -437,
+          "right": 520,
+          "bottom": -484.36,
+          "width": 485,
+          "height": 47.36
+        },
+        "fits": true,
+        "overflow": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "width": 0,
+          "height": 0
+        },
+        "validationMode": "bounds_strict"
+      }
+    }
+  },
+  "fixtures": {
+    "short-detail": {
+      "canonical": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/fixtures/short-detail-canonical.json",
+      "adjusted": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/text-fixtures/short-detail/output/adjusted_text_bounds.json",
+      "fields": {
+        "room_size": {
+          "finalText": "86.82㎡",
+          "characterCount": 6,
+          "requestedFontSize": 22.506,
+          "baseFontSize": 22.506,
+          "finalFontSize": 22.506,
+          "leading": 26.092,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 733.737,
+            "top": -257.09,
+            "right": 806.771,
+            "bottom": -286.485,
+            "width": 73.033,
+            "height": 29.395
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "railway": {
+          "finalText": "JR",
+          "characterCount": 2,
+          "requestedFontSize": 6.432,
+          "baseFontSize": 6.432,
+          "finalFontSize": 6.432,
+          "leading": 7.719,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 580.235,
+            "top": -138.371,
+            "right": 588.019,
+            "bottom": -145.774,
+            "width": 7.783,
+            "height": 7.403
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "line": {
+          "finalText": "総武本線",
+          "characterCount": 4,
+          "requestedFontSize": 6.432,
+          "baseFontSize": 6.432,
+          "finalFontSize": 6.432,
+          "leading": 7.719,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 581.199,
+            "top": -138.338,
+            "right": 605.963,
+            "bottom": -145.741,
+            "width": 24.764,
+            "height": 7.403
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "station_name": {
+          "finalText": "「東千葉」",
+          "characterCount": 5,
+          "requestedFontSize": 12.865,
+          "baseFontSize": 12.865,
+          "finalFontSize": 12.865,
+          "leading": 15.438,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 535.331,
+            "top": -148.314,
+            "right": 598.396,
+            "bottom": -163.122,
+            "width": 63.065,
+            "height": 14.808
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "point2": {
+          "finalText": "● 総戸数340戸の大規模マンション",
+          "characterCount": 18,
+          "requestedFontSize": 9.434,
+          "baseFontSize": 9.434,
+          "finalFontSize": 9.434,
+          "leading": 13.627,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 375,
+            "top": -403.672,
+            "right": 509.07,
+            "bottom": -416.627,
+            "width": 134.07,
+            "height": 12.955
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "point3": {
+          "finalText": "● ペット飼育可(細則有り)",
+          "characterCount": 14,
+          "requestedFontSize": 9.434,
+          "baseFontSize": 9.434,
+          "finalFontSize": 9.434,
+          "leading": 13.627,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 375,
+            "top": -416.623,
+            "right": 474.541,
+            "bottom": -429.578,
+            "width": 99.541,
+            "height": 12.955
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "detail": {
+          "finalText": "●所在地／北海道札幌市南区澄川五条3-8-13●構造／RC造10階建1階部分●総戸数／22戸●築年月／平成11年5月●土地権利／所有権●用途地域／第二種住居地域、第二種中高層住居専用地域●専有面積／77.51㎡●テラス面積／17.95㎡",
+          "characterCount": 118,
+          "requestedFontSize": 7,
+          "baseFontSize": 7,
+          "finalFontSize": 7,
+          "leading": 8,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 35,
+            "top": -437,
+            "right": 520.002,
+            "bottom": -484,
+            "width": 485.002,
+            "height": 47
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "bounds_strict"
+        }
+      },
+      "detailRender": {
+        "actualWrappedLineCount": 2,
+        "renderedText": "●所在地／北海道札幌市南区澄川五条3-8-13●構造／RC造10階建1階部分●総戸数／22戸●築年月／平成11年5月●土地権利／所有権●用途地域／第二種住居地域、第二種中高層住居専用地域●専有面積／77.51㎡●テラス面積／17.95㎡",
+        "expectedText": "●所在地／北海道札幌市南区澄川五条3-8-13●構造／RC造10階建1階部分●総戸数／22戸●築年月／平成11年5月●土地権利／所有権●用途地域／第二種住居地域、第二種中高層住居専用地域●専有面積／77.51㎡●テラス面積／17.95㎡",
+        "fullTextRendered": true,
+        "pdftotextStdout": "",
+        "pdftotextStderr": ""
+      }
+    },
+    "source-265": {
+      "canonical": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/fixtures/source-265-canonical.json",
+      "adjusted": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/text-fixtures/source-265/output/adjusted_text_bounds.json",
+      "fields": {
+        "room_size": {
+          "finalText": "86.82㎡",
+          "characterCount": 6,
+          "requestedFontSize": 22.506,
+          "baseFontSize": 22.506,
+          "finalFontSize": 22.506,
+          "leading": 26.092,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 733.737,
+            "top": -257.09,
+            "right": 806.771,
+            "bottom": -286.485,
+            "width": 73.033,
+            "height": 29.395
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "railway": {
+          "finalText": "JR",
+          "characterCount": 2,
+          "requestedFontSize": 6.432,
+          "baseFontSize": 6.432,
+          "finalFontSize": 6.432,
+          "leading": 7.719,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 580.235,
+            "top": -138.371,
+            "right": 588.019,
+            "bottom": -145.774,
+            "width": 7.783,
+            "height": 7.403
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "line": {
+          "finalText": "総武本線",
+          "characterCount": 4,
+          "requestedFontSize": 6.432,
+          "baseFontSize": 6.432,
+          "finalFontSize": 6.432,
+          "leading": 7.719,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 581.199,
+            "top": -138.338,
+            "right": 605.963,
+            "bottom": -145.741,
+            "width": 24.764,
+            "height": 7.403
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "station_name": {
+          "finalText": "「東千葉」",
+          "characterCount": 5,
+          "requestedFontSize": 12.865,
+          "baseFontSize": 12.865,
+          "finalFontSize": 12.865,
+          "leading": 15.438,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 535.331,
+            "top": -148.314,
+            "right": 598.396,
+            "bottom": -163.122,
+            "width": 63.065,
+            "height": 14.808
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "point2": {
+          "finalText": "● 総戸数340戸の大規模マンション",
+          "characterCount": 18,
+          "requestedFontSize": 9.434,
+          "baseFontSize": 9.434,
+          "finalFontSize": 9.434,
+          "leading": 13.627,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 375,
+            "top": -403.672,
+            "right": 509.07,
+            "bottom": -416.627,
+            "width": 134.07,
+            "height": 12.955
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "point3": {
+          "finalText": "● ペット飼育可(細則有り)",
+          "characterCount": 14,
+          "requestedFontSize": 9.434,
+          "baseFontSize": 9.434,
+          "finalFontSize": 9.434,
+          "leading": 13.627,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 375,
+            "top": -416.623,
+            "right": 474.541,
+            "bottom": -429.578,
+            "width": 99.541,
+            "height": 12.955
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "detail": {
+          "finalText": "●所在地／北海道札幌市南区澄川五条3-8-13●構造／RC造10階建1階部分●総戸数／22戸●築年月／平成11年5月●土地権利／所有権●用途地域／第二種住居地域、第二種中高層住居専用地域●専有面積／77.51㎡●テラス面積／17.95㎡●管理費／月額10,850円●修繕積立金／月額16,590円●管理会社／明和地所コミュニティ㈱●管理方式／巡回（全部委託）●エレベーター／有●ペット飼育／不可●駐車場／有（平面：月額13,000円）※空き状況は管理会社へ要確認●分譲会社／明和地所㈱●施工会社／佐藤工業㈱●現況／空室●引渡／即時",
+          "characterCount": 265,
+          "requestedFontSize": 7,
+          "baseFontSize": 7,
+          "finalFontSize": 7,
+          "leading": 8,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 35,
+            "top": -437,
+            "right": 520.002,
+            "bottom": -484,
+            "width": 485.002,
+            "height": 47
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "bounds_strict"
+        }
+      },
+      "detailRender": {
+        "actualWrappedLineCount": 4,
+        "renderedText": "●所在地／北海道札幌市南区澄川五条3-8-13●構造／RC造10階建1階部分●総戸数／22戸●築年月／平成11年5月●土地権利／所有権●用途地域／第二種住居地域、第二種中高層住居専用地域●専有面積／77.51㎡●テラス面積／17.95㎡●管理費／月額10,850円●修繕積立金／月額16,590円●管理会社／明和地所コミュニティ㈱●管理方式／巡回（全部委託）●エレベーター／有●ペット飼育／不可●駐車場／有（平面：月額13,000円）※空き状況は管理会社へ要確認●分譲会社／明和地所㈱●施工会社／佐藤工業㈱●現況／空室●引渡／即時",
+        "expectedText": "●所在地／北海道札幌市南区澄川五条3-8-13●構造／RC造10階建1階部分●総戸数／22戸●築年月／平成11年5月●土地権利／所有権●用途地域／第二種住居地域、第二種中高層住居専用地域●専有面積／77.51㎡●テラス面積／17.95㎡●管理費／月額10,850円●修繕積立金／月額16,590円●管理会社／明和地所コミュニティ㈱●管理方式／巡回（全部委託）●エレベーター／有●ペット飼育／不可●駐車場／有（平面：月額13,000円）※空き状況は管理会社へ要確認●分譲会社／明和地所㈱●施工会社／佐藤工業㈱●現況／空室●引渡／即時",
+        "fullTextRendered": true,
+        "pdftotextStdout": "",
+        "pdftotextStderr": ""
+      }
+    },
+    "dev-294": {
+      "canonical": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/fixtures/dev-294-canonical.json",
+      "adjusted": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/text-fixtures/dev-294/output/adjusted_text_bounds.json",
+      "fields": {
+        "room_size": {
+          "finalText": "86.82㎡",
+          "characterCount": 6,
+          "requestedFontSize": 22.506,
+          "baseFontSize": 22.506,
+          "finalFontSize": 22.506,
+          "leading": 26.092,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 733.737,
+            "top": -257.09,
+            "right": 806.771,
+            "bottom": -286.485,
+            "width": 73.033,
+            "height": 29.395
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "railway": {
+          "finalText": "JR",
+          "characterCount": 2,
+          "requestedFontSize": 6.432,
+          "baseFontSize": 6.432,
+          "finalFontSize": 6.432,
+          "leading": 7.719,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 580.235,
+            "top": -138.371,
+            "right": 588.019,
+            "bottom": -145.774,
+            "width": 7.783,
+            "height": 7.403
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "line": {
+          "finalText": "総武本線",
+          "characterCount": 4,
+          "requestedFontSize": 6.432,
+          "baseFontSize": 6.432,
+          "finalFontSize": 6.432,
+          "leading": 7.719,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 581.199,
+            "top": -138.338,
+            "right": 605.963,
+            "bottom": -145.741,
+            "width": 24.764,
+            "height": 7.403
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "station_name": {
+          "finalText": "「東千葉」",
+          "characterCount": 5,
+          "requestedFontSize": 12.865,
+          "baseFontSize": 12.865,
+          "finalFontSize": 12.865,
+          "leading": 15.438,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 535.331,
+            "top": -148.314,
+            "right": 598.396,
+            "bottom": -163.122,
+            "width": 63.065,
+            "height": 14.808
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "point2": {
+          "finalText": "● 総戸数340戸の大規模マンション",
+          "characterCount": 18,
+          "requestedFontSize": 9.434,
+          "baseFontSize": 9.434,
+          "finalFontSize": 9.434,
+          "leading": 13.627,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 375,
+            "top": -403.672,
+            "right": 509.07,
+            "bottom": -416.627,
+            "width": 134.07,
+            "height": 12.955
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "point3": {
+          "finalText": "● ペット飼育可(細則有り)",
+          "characterCount": 14,
+          "requestedFontSize": 9.434,
+          "baseFontSize": 9.434,
+          "finalFontSize": 9.434,
+          "leading": 13.627,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 375,
+            "top": -416.623,
+            "right": 474.541,
+            "bottom": -429.578,
+            "width": 99.541,
+            "height": 12.955
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "detail": {
+          "finalText": "●所在地／千葉市若葉区高品町899番1号 ●交通／JR総武本線 「東千葉」駅徒歩19分 ●構造／SRC造10階階建7階部分 ●総戸数／211戸 ●築年月／1983年07月 ●土地権利／所有権 ●用途地域／第一種中高層住居専用地域 ●専有面積／86.82㎡ ●バルコニー面積／8.93㎡ ●管理費／月額7,500円 ●修繕積立金／月額12,600円 ●管理会社／大和ライフネクスト㈱ ●管理方式／全部委託 日勤 ●エレベーター／有 ●ペット飼育／可 ●駐車場／有(継承不可) 月額5,500円〜5,800円 ●分譲会社／日本勤労者住宅協会 ●施工会社／小田急建設㈱ ●引渡／令和9年1月下旬",
+          "characterCount": 294,
+          "requestedFontSize": 6.9,
+          "baseFontSize": 6.9,
+          "finalFontSize": 6.9,
+          "leading": 8,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 35,
+            "top": -437,
+            "right": 520,
+            "bottom": -484,
+            "width": 485,
+            "height": 47
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "bounds_strict"
+        }
+      },
+      "detailRender": {
+        "actualWrappedLineCount": 4,
+        "renderedText": "●所在地／千葉市若葉区高品町899番1号●交通／JR総武本線「東千葉」駅徒歩19分●構造／SRC造10階階建7階部分●総戸数／211戸●築年月／1983年07月●土地権利／所有権●用途地域／第一種中高層住居専用地域●専有面積／86.82㎡●バルコニー面積／8.93㎡●管理費／月額7,500円●修繕積立金／月額12,600円●管理会社／大和ライフネクスト㈱●管理方式／全部委託日勤●エレベーター／有●ペット飼育／可●駐車場／有(継承不可)月額5,500円〜5,800円●分譲会社／日本勤労者住宅協会●施工会社／小田急建設㈱●引渡／令和9年1月下旬",
+        "expectedText": "●所在地／千葉市若葉区高品町899番1号 ●交通／JR総武本線 「東千葉」駅徒歩19分 ●構造／SRC造10階階建7階部分 ●総戸数／211戸 ●築年月／1983年07月 ●土地権利／所有権 ●用途地域／第一種中高層住居専用地域 ●専有面積／86.82㎡ ●バルコニー面積／8.93㎡ ●管理費／月額7,500円 ●修繕積立金／月額12,600円 ●管理会社／大和ライフネクスト㈱ ●管理方式／全部委託 日勤 ●エレベーター／有 ●ペット飼育／可 ●駐車場／有(継承不可) 月額5,500円〜5,800円 ●分譲会社／日本勤労者住宅協会 ●施工会社／小田急建設㈱ ●引渡／令和9年1月下旬",
+        "fullTextRendered": true,
+        "pdftotextStdout": "",
+        "pdftotextStderr": ""
+      }
+    },
+    "long-detail": {
+      "canonical": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/fixtures/long-detail-canonical.json",
+      "adjusted": "/private/tmp/codex-normal03-20260719-3/templates/normal-03-v1/2026.07.19.3/evidence/text-fixtures/long-detail/output/adjusted_text_bounds.json",
+      "fields": {
+        "room_size": {
+          "finalText": "86.82㎡",
+          "characterCount": 6,
+          "requestedFontSize": 22.506,
+          "baseFontSize": 22.506,
+          "finalFontSize": 22.506,
+          "leading": 26.092,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 733.737,
+            "top": -257.09,
+            "right": 806.771,
+            "bottom": -286.485,
+            "width": 73.033,
+            "height": 29.395
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "railway": {
+          "finalText": "JR",
+          "characterCount": 2,
+          "requestedFontSize": 6.432,
+          "baseFontSize": 6.432,
+          "finalFontSize": 6.432,
+          "leading": 7.719,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 580.235,
+            "top": -138.371,
+            "right": 588.019,
+            "bottom": -145.774,
+            "width": 7.783,
+            "height": 7.403
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "line": {
+          "finalText": "総武本線",
+          "characterCount": 4,
+          "requestedFontSize": 6.432,
+          "baseFontSize": 6.432,
+          "finalFontSize": 6.432,
+          "leading": 7.719,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 581.199,
+            "top": -138.338,
+            "right": 605.963,
+            "bottom": -145.741,
+            "width": 24.764,
+            "height": 7.403
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "station_name": {
+          "finalText": "「東千葉」",
+          "characterCount": 5,
+          "requestedFontSize": 12.865,
+          "baseFontSize": 12.865,
+          "finalFontSize": 12.865,
+          "leading": 15.438,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 535.331,
+            "top": -148.314,
+            "right": 598.396,
+            "bottom": -163.122,
+            "width": 63.065,
+            "height": 14.808
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "point2": {
+          "finalText": "● 総戸数340戸の大規模マンション",
+          "characterCount": 18,
+          "requestedFontSize": 9.434,
+          "baseFontSize": 9.434,
+          "finalFontSize": 9.434,
+          "leading": 13.627,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 375,
+            "top": -403.672,
+            "right": 509.07,
+            "bottom": -416.627,
+            "width": 134.07,
+            "height": 12.955
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "point3": {
+          "finalText": "● ペット飼育可(細則有り)",
+          "characterCount": 14,
+          "requestedFontSize": 9.434,
+          "baseFontSize": 9.434,
+          "finalFontSize": 9.434,
+          "leading": 13.627,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 375,
+            "top": -416.623,
+            "right": 474.541,
+            "bottom": -429.578,
+            "width": 99.541,
+            "height": 12.955
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "pointtext_baseline_above_only"
+        },
+        "detail": {
+          "finalText": "●所在地／千葉市若葉区高品町899番1号 ●交通／JR総武本線 「東千葉」駅徒歩19分 ●構造／SRC造10階階建7階部分 ●総戸数／211戸 ●築年月／1983年07月 ●土地権利／所有権 ●用途地域／第一種中高層住居専用地域 ●専有面積／86.82㎡ ●バルコニー面積／8.93㎡ ●管理費／月額7,500円 ●修繕積立金／月額12,600円 ●管理会社／大和ライフネクスト㈱ ●管理方式／全部委託 日勤 ●エレベーター／有 ●ペット飼育／可 ●駐車場／有(継承不可) 月額5,500円〜5,800円 ●分譲会社／日本勤労者住宅協会 ●施工会社／小田急建設㈱ ●引渡／令和9年1月下旬 ●長期修繕計画に基づく管理状況と共用部の維持保全状況は管理会社へ確認してください",
+          "characterCount": 335,
+          "requestedFontSize": 6.9,
+          "baseFontSize": 6.9,
+          "finalFontSize": 6.9,
+          "leading": 8,
+          "lineCount": 1,
+          "visibleBounds": {
+            "left": 35,
+            "top": -437,
+            "right": 520,
+            "bottom": -484,
+            "width": 485,
+            "height": 47
+          },
+          "fits": true,
+          "overflow": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+          },
+          "validationMode": "bounds_strict"
+        }
+      },
+      "detailRender": {
+        "actualWrappedLineCount": 5,
+        "renderedText": "●所在地／千葉市若葉区高品町899番1号●交通／JR総武本線「東千葉」駅徒歩19分●構造／SRC造10階階建7階部分●総戸数／211戸●築年月／1983年07月●土地権利／所有権●用途地域／第一種中高層住居専用地域●専有面積／86.82㎡●バルコニー面積／8.93㎡●管理費／月額7,500円●修繕積立金／月額12,600円●管理会社／大和ライフネクスト㈱●管理方式／全部委託日勤●エレベーター／有●ペット飼育／可●駐車場／有(継承不可)月額5,500円〜5,800円●分譲会社／日本勤労者住宅協会●施工会社／小田急建設㈱●引渡／令和9年1月下旬●長期修繕計画に基づく管理状況と共用部の維持保全状況は管理会社へ確認してください",
+        "expectedText": "●所在地／千葉市若葉区高品町899番1号 ●交通／JR総武本線 「東千葉」駅徒歩19分 ●構造／SRC造10階階建7階部分 ●総戸数／211戸 ●築年月／1983年07月 ●土地権利／所有権 ●用途地域／第一種中高層住居専用地域 ●専有面積／86.82㎡ ●バルコニー面積／8.93㎡ ●管理費／月額7,500円 ●修繕積立金／月額12,600円 ●管理会社／大和ライフネクスト㈱ ●管理方式／全部委託 日勤 ●エレベーター／有 ●ペット飼育／可 ●駐車場／有(継承不可) 月額5,500円〜5,800円 ●分譲会社／日本勤労者住宅協会 ●施工会社／小田急建設㈱ ●引渡／令和9年1月下旬 ●長期修繕計画に基づく管理状況と共用部の維持保全状況は管理会社へ確認してください",
+        "fullTextRendered": true,
+        "pdftotextStdout": "",
+        "pdftotextStderr": ""
+      }
+    }
+  }
+}

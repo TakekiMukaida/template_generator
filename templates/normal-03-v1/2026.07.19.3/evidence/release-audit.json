@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "status": "pass",
+  "qualityEligible": true,
+  "releaseEligibility": false,
+  "provenance": {
+    "sourceCommit": null,
+    "commitExists": false
+  },
+  "checks": {
+    "baseAiSha256": "9dce2ed0a9fbba600d5c3662454f553bcaad31e3ce00c9ad87c4bb26d7564aa2",
+    "gate1": {
+      "status": "pass",
+      "totalCanonicalContractCount": 18,
+      "issues": [
+
+      ]
+    },
+    "sourceQuality": {
+      "status": "pass",
+      "sourceHanSansJPFrameCount": 0,
+      "fixedRasterNames": [
+        "fixed_kids_support_badge",
+        "fixed_kids_support_photo"
+      ]
+    },
+    "textFixtures": {
+      "short-detail": {
+        "status": "pass",
+        "warningFree": true,
+        "fitFailures": [
+
+        ]
+      },
+      "source-265": {
+        "status": "pass",
+        "warningFree": true,
+        "fitFailures": [
+
+        ]
+      },
+      "dev-294": {
+        "status": "pass",
+        "warningFree": true,
+        "fitFailures": [
+
+        ]
+      },
+      "long-detail": {
+        "status": "pass",
+        "warningFree": true,
+        "fitFailures": [
+
+        ]
+      }
+    },
+    "detailFixtures": {
+      "short-detail": {
+        "characterCount": 118,
+        "fontSize": 7,
+        "leading": 8,
+        "actualWrappedLineCount": 2,
+        "fits": true,
+        "fullTextRendered": true
+      },
+      "source-265": {
+        "characterCount": 265,
+        "fontSize": 7,
+        "leading": 8,
+        "actualWrappedLineCount": 4,
+        "fits": true,
+        "fullTextRendered": true
+      },
+      "dev-294": {
+        "characterCount": 294,
+        "fontSize": 6.9,
+        "leading": 8,
+        "actualWrappedLineCount": 4,
+        "fits": true,
+        "fullTextRendered": true
+      },
+      "long-detail": {
+        "characterCount": 335,
+        "fontSize": 6.9,
+        "leading": 8,
+        "actualWrappedLineCount": 5,
+        "fits": true,
+        "fullTextRendered": true
+      }
+    },
+    "devTypography": {
+      "roomSize": 22.506,
+      "railway": 6.432,
+      "line": 6.432,
+      "point2": 9.434,
+      "point3": 9.434,
+      "stationName": 12.865
+    },
+    "equipment": {
+      "status": "pass",
+      "counts": {
+        "source-reference": 12,
+        "normal": 8,
+        "long-text-empty": 3,
+        "empty": 0,
+        "equipment-seven": 13
+      }
+    },
+    "propertyVersion": {
+      "renovation": {
+        "status": "pass",
+        "outputItemCount": 1,
+        "cleanup": {
+          "libraryRemoved": true,
+          "slotsRemoved": true,
+          "sourceReferenceRemoved": true,
+          "libraryVariantsRemoved": {
+            "RENOVATION": 0,
+            "REFORM": 0
+          },
+          "slotGuideRemoved": true
+        }
+      },
+      "reform": {
+        "status": "pass",
+        "outputItemCount": 1,
+        "cleanup": {
+          "libraryRemoved": true,
+          "slotsRemoved": true,
+          "sourceReferenceRemoved": true,
+          "libraryVariantsRemoved": {
+            "RENOVATION": 0,
+            "REFORM": 0
+          },
+          "slotGuideRemoved": true
+        }
+      },
+      "empty": {
+        "status": "pass",
+        "outputItemCount": 0,
+        "cleanup": {
+          "libraryRemoved": true,
+          "slotsRemoved": true,
+          "sourceReferenceRemoved": true,
+          "libraryVariantsRemoved": {
+            "RENOVATION": 0,
+            "REFORM": 0
+          },
+          "slotGuideRemoved": true
+        }
+      }
+    },
+    "unaffectedVisualRegions": {
+      "schemaVersion": 1,
+      "photosPlanProperty": {
+        "cropGeometry": "2250x1500+0+100",
+        "beforeSha256": "fec07c3c4860eefca939b98c96a26d73f64d8f70e47a718a6313c2ad12eae202",
+        "afterSha256": "a17137997a9ee38dfaef7fccdad1a884da9288a6d48aceb7b1ff11a042a1e29e",
+        "absoluteDiffMean": 3.62465e-05,
+        "withinRasterTolerance": true
+      },
+      "bandAndFixedRaster": {
+        "beforeSha256": "b9c16e2ddceafed3373e839415807eb2f06d67b3e881361da9d5326dc2c198db",
+        "afterSha256": "8c716f9a175c95b30d6c9fc756fd4186362d3dccff3088176e824d10a94710a9",
+        "absoluteDiffMean": 0.0,
+        "withinRasterTolerance": true
+      },
+      "equipmentRuntimeArea": {
+        "absoluteDiffMean": 3.72884e-07,
+        "withinRasterTolerance": true
+      }
+    },
+    "warnings": {
+      "baseline": [
+        "Syntax Warning: Invalid Font Weight"
+      ],
+      "finalNonEmptyStderr": [
+
+      ],
+      "finalDiagnostics": {
+      }
+    },
+    "rawEvidence": {
+      "rawEvidenceRoot": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/output/normal-03-v1-2026.07.19.3/raw-evidence",
+      "rawIndex": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/output/normal-03-v1-2026.07.19.3/raw-evidence/index.json",
+      "rawIndexSha256": "cd676f2b6913d4bc9803ee6f95589bb26c1266d3f44bc4443d234eef6f01e421",
+      "rawFileCount": 319
+    }
+  },
+  "issues": [
+
+  ]
+}
