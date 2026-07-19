@@ -1,0 +1,30 @@
+{
+  "templateId": "normal-03-v1",
+  "version": "2026.07.19.1",
+  "sourceCommit": "b99fa7f304ee3c8aa706db11865058447d232c39",
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "2fa7c4f13464bfa540b145360fb606e521b27b412a9baedf3e41a13c83e7aa21",
+    "text_layout_policy.config.json": "8a0397bf44b38b6c1783aaf78e9c82fea8b25b91e0d178246f6af44ae06ed465",
+    "image_replace.config.json": "7666156fc76fe40daea30cc1251285bbe9728d9a45dbb26d74fb0ea5d27b2da6",
+    "thumbnail.jpg": "bd66b9f7469cd64b75bd982c58639dcf297a1d5436f4b9f7252a11bffe3e7620"
+  },
+  "sidecarFiles": {
+    "equipment_slot_contract.json": "571a8cdca12dabe8df779b19aa2927c7e5957b09cd23aaba96f809941f6a1c29",
+    "property_version_slot_contract.json": "99590a79387bf3e112bb0c27d0888b1eebc58529d89eb769130895723656f46b"
+  },
+  "sourceMode": "embedded_libraries_named_slots_v1",
+  "releaseEligibility": false,
+  "releaseState": "source_received_non_release_gate_failed",
+  "knownGateFailures": [
+    "Gate 1 standard text key count: expected 18, actual 15",
+    "PDF rasterization emits Poppler Syntax Warning: Invalid Font Weight"
+  ],
+  "allowedNextStep": "local residential-flyer intake only",
+  "prohibitedUntilResolved": [
+    "Blob upload",
+    "DB update",
+    "DEV or PROD activation",
+    "READY report"
+  ]
+}
