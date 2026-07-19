@@ -150,6 +150,14 @@
       "bytes": 131,
       "sha256": "1938ca565a510550c4eb11a4109dbc93b95fad36374a587657c22be2748cbf88"
     },
+    "evidence/commands/release-audit-final.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/commands/release-audit-final.stdout.log": {
+      "bytes": 103,
+      "sha256": "e46280ccad7b8de9fd6c54bf69bfc4c3939de525b7dab8649fb59e106c83237f"
+    },
     "evidence/commands/release-audit-precommit.stderr.log": {
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -1031,8 +1039,8 @@
       "sha256": "b7c90d26896e952dce8ac38af4eb31cc8065b781ba902c832d94e852d12f94ee"
     },
     "evidence/release-audit.json": {
-      "bytes": 4919,
-      "sha256": "1de0ed417bfb4f153319f610001c697339b431207d99284400d0e22b58220968"
+      "bytes": 4955,
+      "sha256": "acd7304dcea005c9c7053dcc384c19a38046291bc2f86bd8f17243e141fcd24d"
     },
     "evidence/text-fixtures/dev-294/audit/equipment-audit.config.json": {
       "bytes": 702,

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "status": "pass",
   "qualityEligible": true,
-  "releaseEligibility": false,
+  "releaseEligibility": true,
   "provenance": {
-    "sourceCommit": null,
-    "commitExists": false
+    "sourceCommit": "0767bfec9c48d1774cb8fc1532063508192ac943",
+    "commitExists": true
   },
   "checks": {
     "baseAiSha256": "9dce2ed0a9fbba600d5c3662454f553bcaad31e3ce00c9ad87c4bb26d7564aa2",

@@ -1,0 +1,66 @@
+{
+  "templateId": "normal-03-v1",
+  "version": "2026.07.19.3",
+  "sourceVersion": "2026.07.19.2",
+  "sourceCommit": "0767bfec9c48d1774cb8fc1532063508192ac943",
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "9dce2ed0a9fbba600d5c3662454f553bcaad31e3ce00c9ad87c4bb26d7564aa2",
+    "text_layout_policy.config.json": "7026c7d382a2fd86653a7055c69b33fbb79189c6cf5d9c69c1ca0a3256e55aca",
+    "image_replace.config.json": "7666156fc76fe40daea30cc1251285bbe9728d9a45dbb26d74fb0ea5d27b2da6",
+    "thumbnail.jpg": "0170fcecc0da99b36670884655e398eeb153f3554d336f1cbff75c74c173d499"
+  },
+  "sidecarFiles": {
+    "equipment_slot_contract.json": "571a8cdca12dabe8df779b19aa2927c7e5957b09cd23aaba96f809941f6a1c29",
+    "property_version_slot_contract.json": "99590a79387bf3e112bb0c27d0888b1eebc58529d89eb769130895723656f46b",
+    "gate1.config.json": "a9553f5e580de99d6d6ae7474abf06b38827bed118a91e4dd5eebd131a03fb57",
+    "gate1_equipment_fixtures.config.json": "289170508e88ba3738663dd8f8ba89ad23efb03f5bc8f1bcbedafd513ae016cc",
+    "rebuild-canonical-text.config.json": "dd8cfa625a2003c47abd77ff95d1aacfac6c05de03cc30e20d8d59e81c6e56cb",
+    "fixed_raster_contract.json": "6e901aeb89264979f676762bf9db674ff3dc0c54193e3ae247a2dd0d688b35a3",
+    "quality-patch.config.json": "8d4b371200545db9e625a051d16adc8da5096a467927e027b7f0c2b0ed3ac70c",
+    "export-text-bounds.config.json": "a5813b3c4be76e91f36873590d2a2a077738a79a5518611dbbdd6875aaba3fdb",
+    "export-text-frame-metadata.config.json": "d5d64b34b08faf5f55e9dde41c41e3ec7c41c44b27b6bc48e728b4f79eb8e4f2",
+    "release-notes.md": "04e3eb344bf894c7799e0d2ed377ccf6aa16351054e30d1da07bc4b56ed81397"
+  },
+  "sourceMode": "embedded_libraries_named_slots_v1",
+  "canonicalContract": {
+    "textFrames": 17,
+    "vectorItems": 1,
+    "total": 18,
+    "isItDoneTransportCompatibility": "preserved"
+  },
+  "releaseEligibility": true,
+  "releaseState": "generator_release_ready_for_residential_intake",
+  "knownGateFailures": [],
+  "verifiedPasses": [
+    "Generator Gate 1: 17 named TextFrames plus one property-version vector contract; four photo targets and one plan slot",
+    "DEV typography: room_size 22.506 pt, railway and line 6.432 pt, point2 and point3 9.434 pt, station_name 12.865 pt; every field fits with zero overflow",
+    "Detail fixtures: 118, 265, 294, and 335 characters render completely at 7, 7, 6.9, and 6.9 pt with 8 pt leading and no overset",
+    "Equipment fixtures: source-reference 12, normal 8, long-text-empty 3, empty 0, and equipment-seven 13; library and slot cleanup complete",
+    "Property-version fixtures: RENOVATION, REFORM, and empty pass with library, slot, source-reference, variant, and guide cleanup complete",
+    "PDF renders: final Poppler stderr is empty; the immutable .2 Invalid Font Weight warning is resolved",
+    "Runtime diagnostics: no WARN, ERROR, fallback, unresolved source frame, nonzero missing count, cleanup failure, or fits=false remains"
+  ],
+  "localResidentialValidation": {
+    "runtimeCommit": "464bd265e44ab2b28e9093f112efa2da1a51cd12",
+    "runtimeSha256": "5c7fcc7aa57705ca2d2c36906da8a89da833ae49092d3f22036c035e7c4b247f",
+    "externalStateChanged": false
+  },
+  "evidence": {
+    "releaseAudit": "evidence/release-audit.json",
+    "gate1": "evidence/gate1-static-illustrator-audit.json",
+    "fieldComparison": "evidence/final-2026.07.19.3/field-comparison.json",
+    "equipmentReport": "evidence/equipment-fixtures-final/run-report.json",
+    "propertyVersionReport": "evidence/property-version-final/run-report.json",
+    "devContactSheet": "evidence/comparison-dev-final/contact-sheet.png",
+    "sourceContactSheet": "evidence/comparison-source-final/contact-sheet.png",
+    "rawEvidenceLocation": "evidence/raw-evidence-location.json"
+  },
+  "allowedNextStep": "residential-flyer may import this immutable bundle and run its own intake validation in a separate task",
+  "prohibitedAsPartOfThisRelease": [
+    "Blob upload",
+    "DB update",
+    "DEV or PROD activation",
+    "push"
+  ]
+}
