@@ -29,7 +29,7 @@ def write_command_logs(output_dir, name, result)
 end
 
 def dimensions(path)
-  stdout, stderr, status = Open3.capture3("identify", "-format", "%wx%h", path)
+  stdout, stderr, status = Open3.capture3("magick", "identify", "-format", "%wx%h", path)
   raise "identify failed for #{path}: #{stderr}" unless status.success?
 
   stdout
@@ -53,7 +53,7 @@ commands = []
 end
 
 overlay_result = run_command([
-  "convert", before_png, after_png,
+  "magick", before_png, after_png,
   "-alpha", "on", "-define", "compose:args=50,50", "-compose", "blend", "-composite",
   overlay_png,
 ])
@@ -61,25 +61,25 @@ commands << overlay_result.merge("name" => "overlay-50")
 raise "overlay failed: #{overlay_result.fetch("stderr")}" unless overlay_result.fetch("exitStatus").zero?
 
 diff_result = run_command([
-  "convert", before_png, after_png,
+  "magick", before_png, after_png,
   "-compose", "difference", "-composite", "-threshold", "0", diff_png,
 ])
 commands << diff_result.merge("name" => "absolute-diff-image")
 raise "absolute diff failed: #{diff_result.fetch("stderr")}" unless diff_result.fetch("exitStatus").zero?
 
 contact_result = run_command([
-  "montage", before_png, after_png, overlay_png, diff_png,
+  "magick", "montage", before_png, after_png, overlay_png, diff_png,
   "-tile", "2x2", "-geometry", "1754x1241+20+20", "-background", "white",
   contact_sheet_png,
 ])
 commands << contact_result.merge("name" => "contact-sheet")
 raise "contact sheet failed: #{contact_result.fetch("stderr")}" unless contact_result.fetch("exitStatus").zero?
 
-ae_result = run_command(["compare", "-metric", "AE", before_png, after_png, "null:"])
+ae_result = run_command(["magick", "compare", "-metric", "AE", before_png, after_png, "null:"])
 write_command_logs(output_dir, "absolute-error", ae_result)
 commands << ae_result.merge("name" => "absolute-error")
 
-rmse_result = run_command(["compare", "-metric", "RMSE", before_png, after_png, "null:"])
+rmse_result = run_command(["magick", "compare", "-metric", "RMSE", before_png, after_png, "null:"])
 write_command_logs(output_dir, "rmse", rmse_result)
 commands << rmse_result.merge("name" => "rmse")
 
