@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "version": "2026.07.19.1",
+  "sourceVersion": "2026.07.18.2",
+  "sourceAiSha256": "e95bedf6577af9e7f5dc44a872704bd4e9ed2c60884a84952f90d8c29cccb1d2",
+  "text": {
+    "canonicalKeys": [
+      "property_version",
+      "property_type",
+      "is_it_done",
+      "completion_date",
+      "price",
+      "room_size",
+      "room_type",
+      "life_information_distance",
+      "life_information_name",
+      "walking_time",
+      "station_name",
+      "line",
+      "railway",
+      "detail",
+      "point3",
+      "point2",
+      "point1",
+      "room_name"
+    ],
+    "derivedKeys": [
+      "address"
+    ],
+    "logicalFrameCount": 19,
+    "oneTextFramePerLogicalFrame": true,
+    "sourceResolution": "exact_name_first",
+    "propertyVersionRepresentation": "TextFrame",
+    "linkedDecorations": [
+      {
+        "name": "station_name_suffix",
+        "owner": "station_name",
+        "role": "authored_suffix",
+        "contents": "駅"
+      }
+    ],
+    "forbiddenCanonicalKeys": [
+      "completion_date_and_is_it_done",
+      "station_name_with_brackets",
+      "station_name_quoted",
+      "line_and_railway",
+      "walk_route",
+      "life_information_full"
+    ]
+  },
+  "images": {
+    "replaceableTargets": [
+      "img_living",
+      "img_bathroom",
+      "img_powderroom",
+      "img_kitchen"
+    ],
+    "replacementCount": 4,
+    "placement": {
+      "fitMode": "cover",
+      "alignAnchor": "LEFT_TOP",
+      "embedAfterRelink": true
+    },
+    "fixedRasterCount": 3,
+    "fixedRasters": [
+      {
+        "classification": "authored_fixed_decoration",
+        "name": "",
+        "layerPath": "パーツ",
+        "geometricBounds": [775.26, -413.165, 821.319, -447.871]
+      },
+      {
+        "classification": "authored_fixed_decoration",
+        "name": "",
+        "layerPath": "パーツ",
+        "geometricBounds": [732.899, -410.133, 777.169, -441.805]
+      },
+      {
+        "classification": "authored_fixed_decoration",
+        "name": "kv.psd",
+        "layerPath": "パーツ/kv.psd",
+        "geometricBounds": [598.079, -452.794, 675.479, -495.881]
+      }
+    ]
+  },
+  "plan": {
+    "boundsLayer": "__plan_bounds_debug__",
+    "slotName": "plan",
+    "geometricBounds": [646.0, -25.0, 797.0, -339.0],
+    "width": 151.0,
+    "height": 314.0,
+    "placement": "fit_and_center_by_visible_bounds",
+    "cleanupLayer": "図面",
+    "expectedRemovedAuthoredPlanItems": 1,
+    "preserveNoticeText": true,
+    "rasterPreprocess": {
+      "mode": "exterior_connected_white_only",
+      "preserveEnclosedWhite": true,
+      "templateNameBranching": false
+    }
+  },
+  "librarySlot": {
+    "status": "not_applicable",
+    "detectedLayers": [],
+    "reason": "normal-01 has no selectable equipment library or alternate vector variant design; property_version is an authored TextFrame"
+  }
+}

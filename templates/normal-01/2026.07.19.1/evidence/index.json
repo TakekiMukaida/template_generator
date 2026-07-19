@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "version": "2026.07.19.1",
+  "sourceVersion": "2026.07.18.2",
+  "canonicalAi": {
+    "path": "../base_templete.ai",
+    "sha256": "e95bedf6577af9e7f5dc44a872704bd4e9ed2c60884a84952f90d8c29cccb1d2"
+  },
+  "configurationSha256": {
+    "text_layout_policy.config.json": "80086c8f267e64e31a810838b5dc4210f52ae811b3d6952b69ed74687684573a",
+    "image_replace.config.json": "c8cf08f0c6adb956859e1a8a0c7050b7ad254e92f1c992aee7f625106315fe5b",
+    "template_contract.json": "343e01b8220bc9098ae4263af5577db83355eb4d4e1d917769b733f998e7f8ae"
+  },
+  "gate1": {
+    "status": "pass",
+    "issues": [
+
+    ],
+    "canonicalTextFrames": 18,
+    "derivedTextFrames": 1,
+    "logicalFrames": 19,
+    "namedBounds": 19,
+    "photoTargets": 4,
+    "replaceableRasters": 4,
+    "fixedRasters": 3,
+    "plan": {
+      "index": 0,
+      "closed": true,
+      "clipping": false,
+      "guides": false,
+      "pathPointCount": 4,
+      "geometricBounds": [
+        646,
+        -25,
+        797,
+        -339
+      ],
+      "width": 151,
+      "height": 314
+    },
+    "fontInventory": {
+      "expected": [
+        "GenWanMin2JP-M",
+        "GenWanMin2JP-SB",
+        "HiraKakuProN-W6",
+        "KozGoPr6N-Medium",
+        "PA1MinchoStdN-Bold",
+        "PAotoGothicStdN-Regular",
+        "TimesNewRomanPSMT",
+        "TsukuMinPr6N-L"
+      ],
+      "detected": [
+        {
+          "postScriptName": "GenWanMin2JP-M",
+          "family": "源雲明朝",
+          "style": "M",
+          "characterCount": 19
+        },
+        {
+          "postScriptName": "GenWanMin2JP-SB",
+          "family": "源雲明朝",
+          "style": "SB",
+          "characterCount": 99
+        },
+        {
+          "postScriptName": "HiraKakuProN-W6",
+          "family": "ヒラギノ角ゴ ProN",
+          "style": "W6",
+          "characterCount": 30
+        },
+        {
+          "postScriptName": "KozGoPr6N-Medium",
+          "family": "小塚ゴシック Pr6N",
+          "style": "M",
+          "characterCount": 474
+        },
+        {
+          "postScriptName": "PA1MinchoStdN-Bold",
+          "family": "PA1MinchoStdN Bold-83pv-RKSJ-H",
+          "style": "Bold-83pv-RKSJ-H",
+          "characterCount": 165
+        },
+        {
+          "postScriptName": "PAotoGothicStdN-Regular",
+          "family": "PAotoGothicStdN Regular-83pv-RKSJ-H",
+          "style": "Regular-83pv-RKSJ-H",
+          "characterCount": 56
+        },
+        {
+          "postScriptName": "TimesNewRomanPSMT",
+          "family": "Times New Roman",
+          "style": "Regular",
+          "characterCount": 10
+        },
+        {
+          "postScriptName": "TsukuMinPr6N-L",
+          "family": "FOT-筑紫明朝 Pr6N",
+          "style": "L",
+          "characterCount": 9
+        }
+      ],
+      "missing": [
+
+      ],
+      "unexpected": [
+
+      ]
+    },
+    "librarySlot": {
+      "status": "not_applicable",
+      "detectedLayers": [
+
+      ]
+    },
+    "partialNameCollisions": [
+      {
+        "logicalKey": "station_name",
+        "frameName": "station_name_suffix",
+        "allowed": true
+      }
+    ],
+    "report": "gate1-static-illustrator-audit.json"
+  },
+  "exporter": {
+    "matchingOrder": [
+      "exactName",
+      "overlapArea",
+      "centerDistance",
+      "contentsLength"
+    ],
+    "summary": {
+      "documentPageItemCount": 4201,
+      "sourceTextFrameCandidateCount": 51,
+      "textBoundsCount": 19,
+      "styleMatchedCount": 19,
+      "styleUnmatchedCount": 0,
+      "skippedCount": 0
+    },
+    "sourceNamesMatch": true,
+    "matchMethods": [
+      "exact_name_then_overlap"
+    ],
+    "report": "gate1-base-text-bounds.json"
+  },
+  "visualComparison": {
+    "schemaVersion": 1,
+    "beforeAi": {
+      "path": "/Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.18.2/base_templete.ai",
+      "sha256": "e95bedf6577af9e7f5dc44a872704bd4e9ed2c60884a84952f90d8c29cccb1d2"
+    },
+    "afterAi": {
+      "path": "/Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/base_templete.ai",
+      "sha256": "e95bedf6577af9e7f5dc44a872704bd4e9ed2c60884a84952f90d8c29cccb1d2"
+    },
+    "artifacts": {
+      "source-before-300dpi.png": {
+        "dimensionsPx": "3508x2481",
+        "sha256": "7f6e70835df8c290805b6da6feb9ae1e151e8933e1891d441ffff80cf1bf5a09"
+      },
+      "canonical-after-300dpi.png": {
+        "dimensionsPx": "3508x2481",
+        "sha256": "7f6e70835df8c290805b6da6feb9ae1e151e8933e1891d441ffff80cf1bf5a09"
+      },
+      "overlay-50.png": {
+        "dimensionsPx": "3508x2481",
+        "sha256": "61d90a6ffcb518aa6aa4a1c07b700266895fc61d529ded02e047086d27db9cb0"
+      },
+      "absolute-diff.png": {
+        "dimensionsPx": "3508x2481",
+        "sha256": "d49914c50d5e60540102c1765500ab70de697d6913bb77c7d95df3e8370b8685"
+      },
+      "contact-sheet.png": {
+        "dimensionsPx": "3588x2562",
+        "sha256": "fa8c1ea2bfa438863ea326a724dcbe44608f655b43afc8ff5f32e83ff1737a8e"
+      }
+    },
+    "absoluteError": "0 (0)",
+    "rmse": "0 (0)",
+    "rasterWarnings": [
+
+    ],
+    "commands": [
+      {
+        "command": "pdftoppm -r 300 -png -singlefile /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.18.2/base_templete.ai /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/source-before-300dpi",
+        "exitStatus": 0,
+        "stdout": "",
+        "stderr": "",
+        "name": "source-before-raster"
+      },
+      {
+        "command": "pdftoppm -r 300 -png -singlefile /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/base_templete.ai /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/canonical-after-300dpi",
+        "exitStatus": 0,
+        "stdout": "",
+        "stderr": "",
+        "name": "canonical-after-raster"
+      },
+      {
+        "command": "convert /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/source-before-300dpi.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/canonical-after-300dpi.png -alpha on -define compose:args\\=50,50 -compose blend -composite /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/overlay-50.png",
+        "exitStatus": 0,
+        "stdout": "",
+        "stderr": "WARNING: The convert command is deprecated in IMv7, use \"magick\" instead of \"convert\" or \"magick convert\"\n\n",
+        "name": "overlay-50"
+      },
+      {
+        "command": "convert /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/source-before-300dpi.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/canonical-after-300dpi.png -compose difference -composite -threshold 0 /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/absolute-diff.png",
+        "exitStatus": 0,
+        "stdout": "",
+        "stderr": "WARNING: The convert command is deprecated in IMv7, use \"magick\" instead of \"convert\" or \"magick convert\"\n\n",
+        "name": "absolute-diff-image"
+      },
+      {
+        "command": "montage /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/source-before-300dpi.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/canonical-after-300dpi.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/overlay-50.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/absolute-diff.png -tile 2x2 -geometry 1754x1241+20+20 -background white /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/contact-sheet.png",
+        "exitStatus": 0,
+        "stdout": "",
+        "stderr": "",
+        "name": "contact-sheet"
+      },
+      {
+        "command": "compare -metric AE /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/source-before-300dpi.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/canonical-after-300dpi.png null:",
+        "exitStatus": 0,
+        "stdout": "",
+        "stderr": "0 (0)",
+        "name": "absolute-error"
+      },
+      {
+        "command": "compare -metric RMSE /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/source-before-300dpi.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/canonical-after-300dpi.png null:",
+        "exitStatus": 0,
+        "stdout": "",
+        "stderr": "0 (0)",
+        "name": "rmse"
+      }
+    ],
+    "status": "pass"
+  },
+  "warnings": [
+
+  ],
+  "checks": {
+    "gate1": true,
+    "exactNameFirstDeclared": true,
+    "allSourceNamesMatch": true,
+    "allMatchMethodsExactName": true,
+    "visualDifferenceZero": true,
+    "warningsEmpty": true,
+    "commandsSucceeded": true
+  },
+  "commands": [
+    {
+      "command": "osascript -e with\\ timeout\\ of\\ 900\\ seconds'\n'\\ \\ tell\\ application\\ id\\ \\\"com.adobe.illustrator\\\"\\ to\\ do\\ javascript\\ \\(POSIX\\ file\\ \\\"/Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/scripts/20260719_audit_normal_01_gate1.jsx\\\"\\)\\ with\\ arguments\\ \\{\\\"/Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/gate1.config.json\\\"\\}'\n'end\\ timeout'\n'",
+      "exitStatus": 0,
+      "stdout": "normal-01 Gate 1 audit=pass issues=0\n",
+      "stderr": "",
+      "name": "gate1"
+    },
+    {
+      "command": "osascript -e with\\ timeout\\ of\\ 900\\ seconds'\n'\\ \\ tell\\ application\\ id\\ \\\"com.adobe.illustrator\\\"\\ to\\ do\\ javascript\\ \\(POSIX\\ file\\ \\\"/Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/scripts/export_text_bounds.jsx\\\"\\)\\ with\\ arguments\\ \\{\\\"/Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/export-text-bounds.config.json\\\"\\}'\n'end\\ timeout'\n'",
+      "exitStatus": 0,
+      "stdout": "undefined\n",
+      "stderr": "",
+      "name": "export-text-bounds"
+    }
+  ],
+  "localResidentialE2E": {
+    "status": "pending",
+    "reason": "source assets must be committed before versioned residential-flyer intake"
+  },
+  "status": "pass",
+  "releaseReady": false
+}

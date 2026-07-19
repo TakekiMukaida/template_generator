@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "beforeAi": {
+    "path": "/Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.18.2/base_templete.ai",
+    "sha256": "e95bedf6577af9e7f5dc44a872704bd4e9ed2c60884a84952f90d8c29cccb1d2"
+  },
+  "afterAi": {
+    "path": "/Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/base_templete.ai",
+    "sha256": "e95bedf6577af9e7f5dc44a872704bd4e9ed2c60884a84952f90d8c29cccb1d2"
+  },
+  "artifacts": {
+    "source-before-300dpi.png": {
+      "dimensionsPx": "3508x2481",
+      "sha256": "7f6e70835df8c290805b6da6feb9ae1e151e8933e1891d441ffff80cf1bf5a09"
+    },
+    "canonical-after-300dpi.png": {
+      "dimensionsPx": "3508x2481",
+      "sha256": "7f6e70835df8c290805b6da6feb9ae1e151e8933e1891d441ffff80cf1bf5a09"
+    },
+    "overlay-50.png": {
+      "dimensionsPx": "3508x2481",
+      "sha256": "61d90a6ffcb518aa6aa4a1c07b700266895fc61d529ded02e047086d27db9cb0"
+    },
+    "absolute-diff.png": {
+      "dimensionsPx": "3508x2481",
+      "sha256": "d49914c50d5e60540102c1765500ab70de697d6913bb77c7d95df3e8370b8685"
+    },
+    "contact-sheet.png": {
+      "dimensionsPx": "3588x2562",
+      "sha256": "fa8c1ea2bfa438863ea326a724dcbe44608f655b43afc8ff5f32e83ff1737a8e"
+    }
+  },
+  "absoluteError": "0 (0)",
+  "rmse": "0 (0)",
+  "rasterWarnings": [
+
+  ],
+  "commands": [
+    {
+      "command": "pdftoppm -r 300 -png -singlefile /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.18.2/base_templete.ai /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/source-before-300dpi",
+      "exitStatus": 0,
+      "stdout": "",
+      "stderr": "",
+      "name": "source-before-raster"
+    },
+    {
+      "command": "pdftoppm -r 300 -png -singlefile /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/base_templete.ai /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/canonical-after-300dpi",
+      "exitStatus": 0,
+      "stdout": "",
+      "stderr": "",
+      "name": "canonical-after-raster"
+    },
+    {
+      "command": "convert /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/source-before-300dpi.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/canonical-after-300dpi.png -alpha on -define compose:args\\=50,50 -compose blend -composite /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/overlay-50.png",
+      "exitStatus": 0,
+      "stdout": "",
+      "stderr": "WARNING: The convert command is deprecated in IMv7, use \"magick\" instead of \"convert\" or \"magick convert\"\n\n",
+      "name": "overlay-50"
+    },
+    {
+      "command": "convert /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/source-before-300dpi.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/canonical-after-300dpi.png -compose difference -composite -threshold 0 /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/absolute-diff.png",
+      "exitStatus": 0,
+      "stdout": "",
+      "stderr": "WARNING: The convert command is deprecated in IMv7, use \"magick\" instead of \"convert\" or \"magick convert\"\n\n",
+      "name": "absolute-diff-image"
+    },
+    {
+      "command": "montage /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/source-before-300dpi.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/canonical-after-300dpi.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/overlay-50.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/absolute-diff.png -tile 2x2 -geometry 1754x1241+20+20 -background white /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/contact-sheet.png",
+      "exitStatus": 0,
+      "stdout": "",
+      "stderr": "",
+      "name": "contact-sheet"
+    },
+    {
+      "command": "compare -metric AE /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/source-before-300dpi.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/canonical-after-300dpi.png null:",
+      "exitStatus": 0,
+      "stdout": "",
+      "stderr": "0 (0)",
+      "name": "absolute-error"
+    },
+    {
+      "command": "compare -metric RMSE /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/source-before-300dpi.png /Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/evidence/canonical-after-300dpi.png null:",
+      "exitStatus": 0,
+      "stdout": "",
+      "stderr": "0 (0)",
+      "name": "rmse"
+    }
+  ],
+  "status": "pass"
+}

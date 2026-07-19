@@ -1,0 +1,6 @@
+{
+  "command": "osascript -e with\\ timeout\\ of\\ 900\\ seconds'\n'\\ \\ tell\\ application\\ id\\ \\\"com.adobe.illustrator\\\"\\ to\\ do\\ javascript\\ \\(POSIX\\ file\\ \\\"/Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/scripts/export_text_bounds.jsx\\\"\\)\\ with\\ arguments\\ \\{\\\"/Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/export-text-bounds.config.json\\\"\\}'\n'end\\ timeout'\n'",
+  "exitStatus": 0,
+  "stdout": "undefined\n",
+  "stderr": ""
+}

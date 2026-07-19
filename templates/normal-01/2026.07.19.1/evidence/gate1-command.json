@@ -1,0 +1,6 @@
+{
+  "command": "osascript -e with\\ timeout\\ of\\ 900\\ seconds'\n'\\ \\ tell\\ application\\ id\\ \\\"com.adobe.illustrator\\\"\\ to\\ do\\ javascript\\ \\(POSIX\\ file\\ \\\"/Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/scripts/20260719_audit_normal_01_gate1.jsx\\\"\\)\\ with\\ arguments\\ \\{\\\"/Users/takekimukaida/.codex/worktrees/normal01-20260719-1/templete_generator/templates/normal-01/2026.07.19.1/gate1.config.json\\\"\\}'\n'end\\ timeout'\n'",
+  "exitStatus": 0,
+  "stdout": "normal-01 Gate 1 audit=pass issues=0\n",
+  "stderr": ""
+}

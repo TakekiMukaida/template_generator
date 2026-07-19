@@ -826,7 +826,7 @@
         excludedLayerPrefix: targetLayer,
         candidateType: "TextFrame",
         requireNonEmptyContents: true,
-        matchingOrder: ["overlapArea", "centerDistance", "contentsLength"]
+        matchingOrder: ["exactName", "overlapArea", "centerDistance", "contentsLength"]
       },
       summary: {
         documentPageItemCount: rawPageItems.length,

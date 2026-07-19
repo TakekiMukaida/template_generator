@@ -1,0 +1,91 @@
+{
+  "inputAi": "./base_templete.ai",
+  "outputJson": "./evidence/gate1-static-illustrator-audit.json",
+  "textBoundsLayer": "__text_bounds_debug__",
+  "planBoundsLayer": "__plan_bounds_debug__",
+  "canonicalTextKeys": [
+    "property_version",
+    "property_type",
+    "is_it_done",
+    "completion_date",
+    "price",
+    "room_size",
+    "room_type",
+    "life_information_distance",
+    "life_information_name",
+    "walking_time",
+    "station_name",
+    "line",
+    "railway",
+    "detail",
+    "point3",
+    "point2",
+    "point1",
+    "room_name"
+  ],
+  "derivedTextKeys": [
+    "address"
+  ],
+  "expectedTextKeys": [
+    "property_version",
+    "property_type",
+    "is_it_done",
+    "completion_date",
+    "price",
+    "room_size",
+    "room_type",
+    "life_information_distance",
+    "life_information_name",
+    "walking_time",
+    "station_name",
+    "line",
+    "railway",
+    "detail",
+    "point3",
+    "point2",
+    "point1",
+    "room_name",
+    "address"
+  ],
+  "forbiddenTextKeys": [
+    "completion_date_and_is_it_done",
+    "station_name_with_brackets",
+    "station_name_quoted",
+    "line_and_railway",
+    "walk_route",
+    "life_information_full"
+  ],
+  "allowedPartialNameCollisions": [
+    {
+      "logicalKey": "station_name",
+      "frameName": "station_name_suffix"
+    }
+  ],
+  "expectedPhotoTargets": [
+    "img_living",
+    "img_bathroom",
+    "img_powderroom",
+    "img_kitchen"
+  ],
+  "expectedFixedRasterCount": 3,
+  "planSlotName": "plan",
+  "expectedPlanBounds": [646.0, -25.0, 797.0, -339.0],
+  "expectedFonts": [
+    "GenWanMin2JP-M",
+    "GenWanMin2JP-SB",
+    "HiraKakuProN-W6",
+    "KozGoPr6N-Medium",
+    "PA1MinchoStdN-Bold",
+    "PAotoGothicStdN-Regular",
+    "TimesNewRomanPSMT",
+    "TsukuMinPr6N-L"
+  ],
+  "vectorContracts": [],
+  "librarySlotStatus": "not_applicable",
+  "equipmentRequired": false,
+  "equipmentLayers": {
+    "library": "__equipment_library__",
+    "slots": "__equipment_slots__",
+    "output": "__equipment_output__"
+  }
+}

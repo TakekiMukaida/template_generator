@@ -1,0 +1,10 @@
+{
+  "inputAi": "./base_templete.ai",
+  "outputJson": "./evidence/gate1-base-text-bounds.json",
+  "layoutPolicyJson": "./text_layout_policy.config.json",
+  "targetLayer": "__text_bounds_debug__",
+  "requireName": true,
+  "closeDocumentAfterExport": true,
+  "quitAppAtEnd": false,
+  "logFile": "./evidence/export-text-bounds.log"
+}
