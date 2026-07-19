@@ -1,0 +1,131 @@
+{
+  "templateId": "normal-01",
+  "version": "2026.07.19.1",
+  "sourceVersion": "2026.07.18.2",
+  "sourceCommit": "bba8226706a18e32504f8dd9e81ef546145ce2e2",
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-19T18:17:52+09:00",
+  "sourceMode": "canonical_ai_exact_name_first",
+  "buildStatus": "local_validation_complete",
+  "releaseEligibility": false,
+  "releaseState": "not_ready_known_cross_template_baseline_issues",
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "files": {
+    "base_templete.ai": "e95bedf6577af9e7f5dc44a872704bd4e9ed2c60884a84952f90d8c29cccb1d2",
+    "text_layout_policy.config.json": "80086c8f267e64e31a810838b5dc4210f52ae811b3d6952b69ed74687684573a",
+    "image_replace.config.json": "c8cf08f0c6adb956859e1a8a0c7050b7ad254e92f1c992aee7f625106315fe5b",
+    "thumbnail.jpg": "9f415f844c805761ac22936595e2d1ccbcb26629cdba966c96b5853417849c23"
+  },
+  "sidecarFiles": {
+    "template_contract.json": "343e01b8220bc9098ae4263af5577db83355eb4d4e1d917769b733f998e7f8ae",
+    "export-text-bounds.config.json": "16a66d725701b411b18486307bb0ac4056daea52d86ed74fe067fd075d2cd9a7",
+    "gate1.config.json": "101ac0b24afd472d79474bddd9d4ac136c599e0474c41c9378501201d6be0983"
+  },
+  "canonicalContract": {
+    "canonicalTextFrames": 18,
+    "derivedTextFrames": 1,
+    "totalLogicalFrames": 19,
+    "photoTargets": 4,
+    "fixedRasters": 3,
+    "planSlots": 1,
+    "planBoundsPt": [646, -25, 797, -339],
+    "planSizePt": [151, 314],
+    "planRasterPreprocess": "exterior_connected_white_only",
+    "preserveEnclosedWhite": true,
+    "librarySlot": "not_applicable",
+    "propertyVersionRepresentation": "TextFrame"
+  },
+  "generatorGate": {
+    "status": "pass",
+    "issues": [],
+    "warnings": [],
+    "exactNameMatches": "19/19",
+    "fontInventory": "8/8 expected; missing 0; unexpected 0",
+    "sourceCanonicalAbsoluteError300dpi": "0 (0)",
+    "sourceCanonicalDimensionsPx": "3508x2481",
+    "contactSheetDimensionsPx": "3588x2562",
+    "evidenceIndex": "evidence/index.json",
+    "evidenceIndexSha256": "7177e3c7dd8c9102d3a597d99dc9595f51149a5f273def85b5d31c4df0c793dc",
+    "gate1Report": "evidence/gate1-static-illustrator-audit.json",
+    "gate1ReportSha256": "1ac37ef33f9078c2eebe417b6218a5c098ea4ceae4bf5c804fdcc5a38aecb1ae",
+    "exportReport": "evidence/gate1-base-text-bounds.json",
+    "exportReportSha256": "9bdd11ae89b1653222428b28e9ee2aacb182321a05041afc1f3aaae996eac6e4"
+  },
+  "localResidentialValidation": {
+    "baseCommit": "7d763c2bd2e0d2747a47c0a0ae7f6da4cf5dc1b1",
+    "bundle": "storage/blob-assets/templates/normal-01-2026.07.19.1",
+    "runReport": "outputs/normal-01-2026.07.19.1/local-e2e-r6/run-report.json",
+    "runReportSha256": "96e4aad77a5748cacfb173fca38ac0d09b4e9dc9240dcdd8801cf33da7b0a0e0",
+    "status": "pass",
+    "cases": [
+      "source-reference",
+      "normal",
+      "long-text-empty",
+      "empty"
+    ],
+    "normalProperty": "エクレール小松島 301号室",
+    "additionalApiResolvedProperty": "アドリーム石切山手 410号室",
+    "longTextProperty": "チサンマンション一乗寺 307号室",
+    "canonicalFits": "19/19 in every case",
+    "runtimeDiagnostics": 0,
+    "warnings": 0,
+    "fallbacks": 0,
+    "missing": 0,
+    "cleanupFailures": 0,
+    "photoReplacement": "4/4 in every case",
+    "planReplacement": "151x314 pt target in every case",
+    "planNoticePreserved": true,
+    "planExteriorAlpha": 0,
+    "planInteriorAlpha": 255,
+    "comparisonDimensionsPx": "3508x2481 per source/output/overlay/diff image",
+    "contactSheet": "outputs/normal-01-2026.07.19.1/local-e2e-r6/visual/normal-01-runtime-contact-sheet.png",
+    "contactSheetDimensionsPx": "2480x2667",
+    "contactSheetSha256": "e4a6719eb10899e2c39c49d5f384bbf4a4cec78d1231d573ae64bfd681f6da43",
+    "externalStateChanged": false
+  },
+  "commonRuntime": {
+    "candidateSha256": "d1317b4f101c07d3e19019f390ee8342e710b00356ede79161ee94ae37ecb92f",
+    "baselineSha256": "aac51c2974b3b00668829795b224015605d4f3e3ba3cb62a1df11badaca1bf18",
+    "contract": "Use property-version outline replacement only when the target declares propertyVersionOutlineVariants; otherwise use the canonical TextFrame path.",
+    "templateNameBranching": false,
+    "rollback": "Revert the residential-flyer runtime commit and rebuild; no data migration or external state rollback is required."
+  },
+  "crossTemplateRegression": {
+    "status": "pass",
+    "report": "outputs/normal-01-2026.07.19.1/property-version-regression-r6/regression-report.json",
+    "reportSha256": "81baf2e0ec4f368d8f94d871f20b3c9f6a67f9faf60537256da980f3231b0761",
+    "demoStandard": {
+      "itemsEqual": true,
+      "absoluteErrorPixels144dpi": "0 (0)",
+      "dimensionsPx": "1684x1191",
+      "diagnosticsEqual": true,
+      "fitFailuresEqual": true
+    },
+    "standard1": {
+      "candidateRuntimeDiagnostics": 0,
+      "candidateFitFailures": 0,
+      "expectedChangedRegion": "property_version heading only"
+    }
+  },
+  "knownGateFailures": [
+    "demo-standard baseline and candidate both retain two legacy runtime WARN lines and the same detail fit failure; the 144 dpi output and items are nevertheless exactly equal",
+    "standard-1 baseline and candidate PDFs both emit Poppler Syntax Warning: Invalid Font Weight"
+  ],
+  "verifiedPasses": [
+    "Generator Gate 1: 18 canonical TextFrames plus one derived address TextFrame",
+    "All 19 logical frames resolve exact-name-first without duplicate or partial-match fallback",
+    "Four photo targets, one explicit 151 x 314 pt plan slot, authored plan cleanup, and notice retention",
+    "Exterior-connected plan white becomes transparent while enclosed white remains opaque",
+    "Local API to Worker to Illustrator E2E passes all four kinds with 19/19 fits and zero runtime diagnostics",
+    "demo-standard common-runtime regression is pixel-identical at 144 dpi and item-identical"
+  ],
+  "allowedNextStep": "Resolve the known cross-template baseline issues, obtain user visual approval, then perform a separately authorized external intake or activation.",
+  "prohibitedUntilExplicitlyAuthorized": [
+    "Blob upload",
+    "DB update",
+    "Worker deployment",
+    "DEV or PROD activation",
+    "push"
+  ]
+}
