@@ -1,0 +1,53 @@
+{
+  "templateId": "normal-03-v1",
+  "version": "2026.07.19.2",
+  "sourceCommit": "140edfffdc6d6efc66c3bb3b6ed0700d41a63e2d",
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "35a881e455aba3cfd8cc816996868380010f57b69595ec65fcd4ab4058670ca2",
+    "text_layout_policy.config.json": "8a0397bf44b38b6c1783aaf78e9c82fea8b25b91e0d178246f6af44ae06ed465",
+    "image_replace.config.json": "7666156fc76fe40daea30cc1251285bbe9728d9a45dbb26d74fb0ea5d27b2da6",
+    "thumbnail.jpg": "0170fcecc0da99b36670884655e398eeb153f3554d336f1cbff75c74c173d499"
+  },
+  "sidecarFiles": {
+    "equipment_slot_contract.json": "571a8cdca12dabe8df779b19aa2927c7e5957b09cd23aaba96f809941f6a1c29",
+    "property_version_slot_contract.json": "99590a79387bf3e112bb0c27d0888b1eebc58529d89eb769130895723656f46b",
+    "gate1.config.json": "a9553f5e580de99d6d6ae7474abf06b38827bed118a91e4dd5eebd131a03fb57",
+    "rebuild-canonical-text.config.json": "dd8cfa625a2003c47abd77ff95d1aacfac6c05de03cc30e20d8d59e81c6e56cb"
+  },
+  "sourceMode": "embedded_libraries_named_slots_v1",
+  "canonicalContract": {
+    "textFrames": 17,
+    "vectorItems": 1,
+    "total": 18,
+    "isItDoneTransportCompatibility": "preserved"
+  },
+  "releaseEligibility": false,
+  "releaseState": "local_residential_intake_gate_failed",
+  "knownGateFailures": [
+    "Local residential E2E fit validation failed for room_size and point3",
+    "PDF rasterization emits Poppler Syntax Warning: Invalid Font Weight"
+  ],
+  "verifiedPasses": [
+    "Generator Gate 1: 17 named TextFrames plus one property-version vector contract",
+    "Four photo targets and one explicit plan slot",
+    "Equipment fixtures: source-reference 12, normal 8, long-text-empty 3, empty 0, and equipment-seven 13 components; library and slot cleanup complete in every case",
+    "Property-version output: one centered outline, library, slot, source reference, and variants cleanup complete",
+    "Canonical source-frame resolution: no missing, fallback, or unresolved runtime log lines",
+    "300 dpi source/canonical absolute error: 0 pixels"
+  ],
+  "localResidentialValidation": {
+    "bundle": "storage/blob-assets/templates/normal-03-v1-2026.07.19.2",
+    "runReport": "output/pdf/normal03-adream-ishikiri-20260719-run7/run-report.json",
+    "equipmentFixtureReport": "output/pdf/normal03-equipment-library-20260719-v2/run-report.json",
+    "supplementalPropertyVersionAudit": "output/pdf/normal03-adream-ishikiri-20260719-run7/audit/property-version-output-audit.json",
+    "externalStateChanged": false
+  },
+  "allowedNextStep": "local residential-flyer inspection and gate-failure correction only",
+  "prohibitedUntilResolved": [
+    "Blob upload",
+    "DB update",
+    "DEV or PROD activation",
+    "READY report"
+  ]
+}
