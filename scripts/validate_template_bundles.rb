@@ -13,6 +13,10 @@ REQUIRED_FILENAMES = %w[
   thumbnail.jpg
 ].freeze
 
+def valid_sha256?(value)
+  value.is_a?(String) && value.match?(/\A[0-9a-f]{64}\z/)
+end
+
 def commit_exists?(source_commit)
   _stdout, _stderr, status = Open3.capture3(
     "git",
@@ -37,6 +41,33 @@ def committed_sha256(source_commit, relative_path)
   return lfs_oid[1] if lfs_oid
 
   Digest::SHA256.hexdigest(stdout)
+end
+
+def validate_committed_asset(bundle_directory:, filename:, expected_sha256:, source_commit_exists:, source_commit:)
+  errors = []
+  asset_path = File.join(bundle_directory, filename)
+  unless File.file?(asset_path)
+    errors << "#{filename}がありません"
+    return errors
+  end
+  unless valid_sha256?(expected_sha256)
+    errors << "#{filename}のSHA-256形式が不正です"
+    return errors
+  end
+
+  actual_sha256 = Digest::SHA256.file(asset_path).hexdigest
+  errors << "#{filename}のSHA-256が一致しません" unless actual_sha256 == expected_sha256
+
+  return errors unless source_commit_exists
+
+  relative_asset_path = asset_path.delete_prefix("#{ROOT_DIR}/")
+  source_sha256 = committed_sha256(source_commit, relative_asset_path)
+  if source_sha256.nil?
+    errors << "#{filename}がsourceCommitに存在しません"
+  elsif source_sha256 != expected_sha256
+    errors << "#{filename}がsourceCommitの内容と一致しません"
+  end
+  errors
 end
 
 def validate_bundle(manifest_path)
@@ -66,33 +97,47 @@ def validate_bundle(manifest_path)
   end
 
   REQUIRED_FILENAMES.each do |filename|
-    asset_path = File.join(bundle_directory, filename)
     expected_sha256 = files[filename]
-    unless File.file?(asset_path)
-      errors << "#{filename}がありません"
-      next
-    end
-    unless expected_sha256.is_a?(String) && expected_sha256.match?(/\A[0-9a-f]{64}\z/)
-      errors << "#{filename}のSHA-256形式が不正です"
-      next
-    end
-
-    actual_sha256 = Digest::SHA256.file(asset_path).hexdigest
-    errors << "#{filename}のSHA-256が一致しません" unless actual_sha256 == expected_sha256
-
-    next unless source_commit_exists
-
-    relative_asset_path = asset_path.delete_prefix("#{ROOT_DIR}/")
-    source_sha256 = committed_sha256(source_commit, relative_asset_path)
-    if source_sha256.nil?
-      errors << "#{filename}がsourceCommitに存在しません"
-    elsif source_sha256 != expected_sha256
-      errors << "#{filename}がsourceCommitの内容と一致しません"
-    end
+    errors.concat(
+      validate_committed_asset(
+        bundle_directory: bundle_directory,
+        filename: filename,
+        expected_sha256: expected_sha256,
+        source_commit_exists: source_commit_exists,
+        source_commit: source_commit,
+      ),
+    )
   end
 
   unexpected_filenames = files.keys - REQUIRED_FILENAMES
   errors << "filesに未定義の項目があります: #{unexpected_filenames.join(', ')}" unless unexpected_filenames.empty?
+
+  sidecar_files = manifest.fetch("sidecarFiles", {})
+  unless sidecar_files.is_a?(Hash)
+    errors << "sidecarFilesはJSON objectである必要があります"
+    return errors
+  end
+
+  sidecar_files.each do |filename, expected_sha256|
+    unless filename.is_a?(String) && File.basename(filename) == filename && !filename.empty?
+      errors << "sidecarFilesのファイル名が不正です: #{filename.inspect}"
+      next
+    end
+    if REQUIRED_FILENAMES.include?(filename) || filename == "manifest.json"
+      errors << "sidecarFilesに予約済みファイル名があります: #{filename}"
+      next
+    end
+
+    errors.concat(
+      validate_committed_asset(
+        bundle_directory: bundle_directory,
+        filename: filename,
+        expected_sha256: expected_sha256,
+        source_commit_exists: source_commit_exists,
+        source_commit: source_commit,
+      ),
+    )
+  end
   errors
 rescue JSON::ParserError => e
   ["manifest.jsonが不正なJSONです: #{e.message}"]
