@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-03-v1",
+  "version": "2026.07.19.2",
+  "canonicalAi": {
+    "path": "../base_templete.ai",
+    "sha256": "35a881e455aba3cfd8cc816996868380010f57b69595ec65fcd4ab4058670ca2"
+  },
+  "visualComparison": {
+    "sourceBefore": {
+      "path": "source-before-300dpi.png",
+      "dimensionsPx": "3508x2481",
+      "sha256": "a1253464b3164b552795032566cf652996092446d9f9b4588e41fa2286985fe3"
+    },
+    "canonicalAfter": {
+      "path": "canonical-after-300dpi.png",
+      "dimensionsPx": "3508x2481",
+      "sha256": "a1253464b3164b552795032566cf652996092446d9f9b4588e41fa2286985fe3"
+    },
+    "overlay": {
+      "path": "overlay-50.png",
+      "dimensionsPx": "3508x2481"
+    },
+    "absoluteDiff": {
+      "path": "absolute-diff.png",
+      "dimensionsPx": "3508x2481"
+    },
+    "absoluteErrorPixelCount": 0,
+    "rmse": 0
+  },
+  "thumbnail": {
+    "path": "../thumbnail.jpg",
+    "dimensionsPx": "1199x848",
+    "sha256": "0170fcecc0da99b36670884655e398eeb153f3554d336f1cbff75c74c173d499"
+  },
+  "gate1": {
+    "status": "pass",
+    "issues": 0,
+    "canonicalTextFrames": 17,
+    "canonicalVectorContracts": 1,
+    "canonicalContractTotal": 18,
+    "photoTargets": 4,
+    "planSlots": 1,
+    "equipmentLibraryLayers": 1,
+    "equipmentSlotLayers": 1,
+    "equipmentOutputLayers": 1,
+    "report": "gate1-static-illustrator-audit.json"
+  },
+  "commands": [
+    {
+      "name": "gate1-static-illustrator-audit",
+      "command": "osascript -e 'with timeout of 900 seconds; tell application id \"com.adobe.illustrator\" to do javascript (POSIX file \"scripts/20260718_audit_normal_03_gate1.jsx\") with arguments {\"templates/normal-03-v1/2026.07.19.2/gate1.config.json\"}; end timeout'",
+      "exitStatus": 0,
+      "stdout": "normal-03 Gate 1 audit=pass issues=0\n",
+      "stderr": ""
+    },
+    {
+      "name": "absolute-error",
+      "command": "compare -metric AE evidence/source-before-300dpi.png evidence/canonical-after-300dpi.png null:",
+      "exitStatus": 0,
+      "stdout": "",
+      "stderr": "0 (0)"
+    },
+    {
+      "name": "rmse",
+      "command": "compare -metric RMSE evidence/source-before-300dpi.png evidence/canonical-after-300dpi.png null:",
+      "exitStatus": 0,
+      "stdout": "",
+      "stderr": "0 (0)"
+    }
+  ],
+  "warnings": [
+    {
+      "source": "source-before-raster.stderr.log",
+      "text": "Syntax Warning: Invalid Font Weight"
+    },
+    {
+      "source": "canonical-after-raster.stderr.log",
+      "text": "Syntax Warning: Invalid Font Weight"
+    }
+  ],
+  "releaseReady": false
+}
