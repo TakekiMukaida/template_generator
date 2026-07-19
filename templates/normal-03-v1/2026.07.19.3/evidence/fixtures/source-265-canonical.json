@@ -1,0 +1,32 @@
+{
+  "displayTextMap": {
+    "is_it_done": "完了予定",
+    "line": "総武本線",
+    "room_name": "高品ハイツ１号棟\n713号室",
+    "walking_time": "19 分",
+    "completion_date": "令和9年1月下旬",
+    "station_name": "東千葉駅",
+    "point3": "ペット飼育可(細則有り)",
+    "point2": "総戸数340戸の大規模マンション",
+    "price": "0,000",
+    "life_information_distance": "約1,410m(徒歩18分)\n約1,440m(徒歩18分)\n約670ｍ(徒歩9分)\n約470ｍ(徒歩6分)\n約600ｍ(徒歩8分)\n約380ｍ(徒歩5分)",
+    "property_type": "新規リフォーム\n物件",
+    "point1": "7階部分眺望良好",
+    "railway": "JR",
+    "life_information_name": "千葉市立みつわ台南小学校\n千葉市立椿森中学校\nオーケー千葉中央店\nセブンイレブン千葉東寺山町店\nウエルシア千葉東寺山店\n高品西第2公園",
+    "room_size": "86.82㎡",
+    "room_type": "4LDK",
+    "detail": "●所在地／北海道札幌市南区澄川五条3-8-13●構造／RC造10階建1階部分●総戸数／22戸●築年月／平成11年5月●土地権利／所有権●用途地域／第二種住居地域、第二種中高層住居専用地域●専有面積／77.51㎡●テラス面積／17.95㎡●管理費／月額10,850円●修繕積立金／月額16,590円●管理会社／明和地所コミュニティ㈱●管理方式／巡回（全部委託）●エレベーター／有●ペット飼育／不可●駐車場／有（平面：月額13,000円）※空き状況は管理会社へ要確認●分譲会社／明和地所㈱●施工会社／佐藤工業㈱●現況／空室●引渡／即時",
+    "property_version": "REFORM"
+  },
+  "displayRunsMap": {
+  },
+  "layoutDirectives": {
+  },
+  "provenance": {
+    "source": "2026.07.19.2 source detail plus DEV representative fields",
+    "jobId": "019f7931-3fe6-7645-8271-4c382c4a5a2d",
+    "reconstruction": "final display text with template-owned punctuation removed",
+    "sourceFixtureReference": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/residential-flyer/qa/fixtures/normal-03-adream-ishikiri.json"
+  }
+}
