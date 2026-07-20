@@ -6,7 +6,7 @@ require_relative "../lib/normal_03_visual_fixes"
 class Normal03VisualFixesTest < Minitest::Test
   def test_新候補は既存versionを上書きしない
     assert_equal "2026.07.20.1", Normal03VisualFixes::SOURCE_VERSION
-    assert_equal "2026.07.20.3", Normal03VisualFixes::CANDIDATE_VERSION
+    assert_equal "2026.07.20.4", Normal03VisualFixes::CANDIDATE_VERSION
   end
 
   def test_徒歩時間だけを中央揃えへ変更する
@@ -40,7 +40,8 @@ class Normal03VisualFixesTest < Minitest::Test
 
     assert_equal "KinutaMaruMaruGCSrStdN-R", config.fetch("pricePostScriptName")
     assert_equal 92, config.fetch("priceHorizontalScalePercent")
-    assert_equal 12, config.fetch("lifeInformationDistanceRightExpansionPt")
+    assert_equal 12.1, config.fetch("lifeInformationDistanceRightExpansionPt")
+    assert_equal 12, config.fetch("lifeInformationDistanceLeftExpansionPt")
     assert_equal 3, config.fetch("walkingTimeDownwardOffsetPt")
     assert_equal "source.ai", config.fetch("inputAi")
     assert_equal "base_templete.ai", config.fetch("outputAi")

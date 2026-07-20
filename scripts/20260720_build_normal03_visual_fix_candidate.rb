@@ -121,6 +121,9 @@ unless options[:resume_existing]
       横比率を#{Normal03VisualFixes::PRICE_HORIZONTAL_SCALE_PERCENT}%として論理枠内へ収める。
     - `life_information_distance` の論理枠右端を
       #{Normal03VisualFixes::LIFE_INFORMATION_DISTANCE_RIGHT_EXPANSION_PT}pt 広げ、リーダー点を増やす。
+    - 同論理枠の左端も
+      #{Normal03VisualFixes::LIFE_INFORMATION_DISTANCE_LEFT_EXPANSION_PT}pt 広げ、
+      各行の名前幅に応じてリーダー点数を変えられるようにする。
     - `walking_time.verticalAlign` を `MIDDLE` に戻し、2桁の徒歩分数を枠中央へ配置する。
     - `walking_time` の論理枠を
       #{Normal03VisualFixes::WALKING_TIME_DOWNWARD_OFFSET_PT}pt下げ、表示位置を補正する。

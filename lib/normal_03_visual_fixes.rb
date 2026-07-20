@@ -3,10 +3,11 @@
 # normal-03の視覚修正candidateを組み立てる純粋処理。
 module Normal03VisualFixes
   SOURCE_VERSION = "2026.07.20.1"
-  CANDIDATE_VERSION = "2026.07.20.3"
+  CANDIDATE_VERSION = "2026.07.20.4"
   PRICE_POSTSCRIPT_NAME = "KinutaMaruMaruGCSrStdN-R"
   PRICE_HORIZONTAL_SCALE_PERCENT = 92
-  LIFE_INFORMATION_DISTANCE_RIGHT_EXPANSION_PT = 12
+  LIFE_INFORMATION_DISTANCE_RIGHT_EXPANSION_PT = 12.1
+  LIFE_INFORMATION_DISTANCE_LEFT_EXPANSION_PT = 12
   WALKING_TIME_DOWNWARD_OFFSET_PT = 3
   DERIVED_SOURCE_PATHS = %w[
     adjusted_text_bounds.json
@@ -34,6 +35,8 @@ module Normal03VisualFixes
       "priceHorizontalScalePercent" => PRICE_HORIZONTAL_SCALE_PERCENT,
       "lifeInformationDistanceRightExpansionPt" =>
         LIFE_INFORMATION_DISTANCE_RIGHT_EXPANSION_PT,
+      "lifeInformationDistanceLeftExpansionPt" =>
+        LIFE_INFORMATION_DISTANCE_LEFT_EXPANSION_PT,
       "walkingTimeDownwardOffsetPt" => WALKING_TIME_DOWNWARD_OFFSET_PT,
     }
   end

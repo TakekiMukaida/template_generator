@@ -161,19 +161,26 @@
     pathPoint.rightDirection = [rightDirection[0], rightDirection[1] + delta];
   }
 
-  function extendRightEdge(path, amount) {
+  function expandHorizontalEdges(path, leftAmount, rightAmount) {
     var before = boundsObject(path.geometricBounds);
+    var left = Number(path.geometricBounds[0]);
     var right = Number(path.geometricBounds[2]);
-    var delta = Number(amount || 0);
-    if (!(delta > 0)) throw new Error("Right expansion must be positive");
+    var leftDelta = Number(leftAmount || 0);
+    var rightDelta = Number(rightAmount || 0);
+    if (!(leftDelta > 0)) throw new Error("Left expansion must be positive");
+    if (!(rightDelta > 0)) throw new Error("Right expansion must be positive");
     for (var index = 0; index < path.pathPoints.length; index++) {
+      if (Math.abs(Number(path.pathPoints[index].anchor[0]) - left) < 0.01) {
+        movePointX(path.pathPoints[index], -leftDelta);
+      }
       if (Math.abs(Number(path.pathPoints[index].anchor[0]) - right) < 0.01) {
-        movePointX(path.pathPoints[index], delta);
+        movePointX(path.pathPoints[index], rightDelta);
       }
     }
     return {
       before: before,
-      appliedRightEdgeDelta: round(delta),
+      appliedLeftEdgeDelta: round(leftDelta),
+      appliedRightEdgeDelta: round(rightDelta),
       after: boundsObject(path.geometricBounds)
     };
   }
@@ -240,8 +247,9 @@
 
     var boundsLayer = findTopLayer(documentRef, "__text_bounds_debug__");
     var distanceBounds = findPathItem(boundsLayer, "life_information_distance");
-    report.lifeInformationDistanceLogicalBounds = extendRightEdge(
+    report.lifeInformationDistanceLogicalBounds = expandHorizontalEdges(
       distanceBounds,
+      config.lifeInformationDistanceLeftExpansionPt,
       config.lifeInformationDistanceRightExpansionPt
     );
     var walkingTimeBounds = findPathItem(boundsLayer, "walking_time");
