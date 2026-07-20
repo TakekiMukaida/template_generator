@@ -1,0 +1,20 @@
+{
+  "contractMode": "exact-named-slots-v1",
+  "expectedSlotCount": 4,
+  "slots": [
+    {"objectName": "img_living", "sourceKind": "raster"},
+    {"objectName": "img_kitchen", "sourceKind": "raster"},
+    {"objectName": "img_bathroom", "sourceKind": "raster"},
+    {"objectName": "img_powderroom", "sourceKind": "raster"}
+  ],
+  "embedAfterRelink": true,
+  "fitMode": "cover",
+  "preserveRotation": true,
+  "alignAnchor": "LEFT_TOP",
+  "rules": [
+    {"match": "img_living", "to": "./img/living.jpg"},
+    {"match": "img_kitchen", "to": "./img/kitchen.jpg"},
+    {"match": "img_bathroom", "to": "./img/bathroom.jpg"},
+    {"match": "img_powderroom", "to": "./img/powderroom.jpg"}
+  ]
+}

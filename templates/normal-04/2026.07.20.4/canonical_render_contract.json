@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "1.0",
+  "sourceMode": "canonical_named_with_derived_v1+embedded_outline_slots_v1+embedded_library_slots_v1",
+  "contentProfile": "residential-normal-18-v1",
+  "canonicalLogicalFields": [
+    "property_version",
+    "property_type",
+    "is_it_done",
+    "completion_date",
+    "price",
+    "room_size",
+    "room_type",
+    "life_information_distance",
+    "life_information_name",
+    "walking_time",
+    "station_name",
+    "line",
+    "railway",
+    "detail",
+    "point1",
+    "point2",
+    "point3",
+    "room_name"
+  ],
+  "physicalRenderTargets": {
+    "textFrames": [
+      "property_type",
+      "is_it_done",
+      "completion_date",
+      "price",
+      "room_size",
+      "room_type",
+      "life_information_distance",
+      "life_information_name",
+      "walking_time",
+      "station_name",
+      "route_display",
+      "detail",
+      "point1",
+      "point2_point3_display",
+      "room_name"
+    ],
+    "fixedDecorations": [],
+    "embeddedOutlineTargets": ["property_version"]
+  },
+  "dynamicPropertyVersion": {
+    "contract": "property_version_slot_contract.json",
+    "sourceMode": "embedded_outline_slots_v1",
+    "variants": ["RENOVATION", "REFORM"],
+    "emptyValue": "omit",
+    "unknownValue": "error",
+    "runtimeScaling": false,
+    "alignment": "visible_bounds_center"
+  },
+  "dynamicEquipment": {
+    "contract": "equipment_slot_contract.json",
+    "sourceMode": "embedded_library_slots_v1",
+    "groups": ["new_exchange", "new_replace", "other"],
+    "selectionBehavior": "selected_ids_only",
+    "emptyGroupLabel": "omit",
+    "crossGroupCompaction": false,
+    "runtimeScaling": false
+  },
+  "canonicalBindings": {
+    "property_version": {
+      "kind": "embedded_outline",
+      "contract": "property_version_slot_contract.json",
+      "targetName": "property_version"
+    },
+    "property_type": {"kind": "text_frame", "textFrame": "property_type", "bounds": "property_type"},
+    "is_it_done": {"kind": "text_frame", "textFrame": "is_it_done", "bounds": "is_it_done"},
+    "completion_date": {"kind": "text_frame", "textFrame": "completion_date", "bounds": "completion_date"},
+    "price": {"kind": "text_frame", "textFrame": "price", "bounds": "price"},
+    "room_size": {"kind": "text_frame", "textFrame": "room_size", "bounds": "room_size"},
+    "room_type": {"kind": "text_frame", "textFrame": "room_type", "bounds": "room_type"},
+    "life_information_distance": {"kind": "text_frame", "textFrame": "life_information_distance", "bounds": "life_information_distance"},
+    "life_information_name": {"kind": "text_frame", "textFrame": "life_information_name", "bounds": "life_information_name"},
+    "walking_time": {"kind": "text_frame", "textFrame": "walking_time", "bounds": "walking_time"},
+    "station_name": {"kind": "text_frame", "textFrame": "station_name", "bounds": "station_name"},
+    "line": {"kind": "derived_input", "derivedTarget": "route_display"},
+    "railway": {"kind": "derived_input", "derivedTarget": "route_display"},
+    "detail": {"kind": "text_frame", "textFrame": "detail", "bounds": "detail"},
+    "point1": {"kind": "text_frame", "textFrame": "point1", "bounds": "point1"},
+    "point2": {"kind": "derived_input", "derivedTarget": "point2_point3_display"},
+    "point3": {"kind": "derived_input", "derivedTarget": "point2_point3_display"},
+    "room_name": {"kind": "text_frame", "textFrame": "room_name", "bounds": "room_name"}
+  },
+  "derivedBindings": {
+    "route_display": {
+      "kind": "text_frame",
+      "sources": ["railway", "line"],
+      "target": "route_display",
+      "bounds": "route_display",
+      "operation": "join_nonempty",
+      "separator": "",
+      "finalOwner": "route_display",
+      "consumeSources": true,
+      "emptyBehavior": "clear",
+      "horizontalAlign": "CENTER"
+    },
+    "point2_point3_display": {
+      "kind": "text_frame",
+      "sources": ["point2", "point3"],
+      "target": "point2_point3_display",
+      "bounds": "point2_point3_display",
+      "operation": "join_nonempty",
+      "separator": "・",
+      "finalOwner": "point2_point3_display",
+      "consumeSources": true,
+      "emptyBehavior": "clear",
+      "horizontalAlign": "CENTER"
+    }
+  },
+  "resolutionRules": {
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false,
+    "contentSearchFallback": false,
+    "duplicateTargetBehavior": "hard_error",
+    "missingTargetBehavior": "hard_error",
+    "unknownCanonicalFieldBehavior": "hard_error"
+  }
+}

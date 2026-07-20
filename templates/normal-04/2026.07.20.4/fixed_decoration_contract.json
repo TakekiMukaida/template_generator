@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0",
+  "sourceMode": "fixed_decorations_v1",
+  "decorations": [
+    {
+      "id": "equipment_section_heading",
+      "role": "fixed-section-heading",
+      "visibleText": "改修済み設備",
+      "artboardBounds": {"left": 576, "top": -247, "right": 592, "bottom": -311},
+      "runtimeReplacement": false,
+      "emptyBehavior": "keep-fixed",
+      "dynamicContentContract": "equipment_slot_contract.json"
+    },
+    {
+      "id": "kids_support",
+      "role": "fixed-support-panel",
+      "artboardBounds": {"left": 535, "top": -390, "right": 807, "bottom": -489},
+      "runtimeReplacement": false,
+      "emptyBehavior": "keep-fixed",
+      "fixedRasters": ["fixed_kids_support_photo"]
+    }
+  ],
+  "forbiddenReplacementTargets": [
+    "equipment_section_heading",
+    "kids_support",
+    "fixed_kids_support_photo"
+  ]
+}
