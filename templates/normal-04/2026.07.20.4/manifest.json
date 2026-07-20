@@ -76,11 +76,11 @@
   },
   "runtimeCandidate": {
     "baseCheckoutCommit": "124832123869c49f1ad0395632ebafb08531f0df",
-    "runtimeCommit": "ec8d8b487cde11ce661ee15a0d751090ed0ae32f",
-    "compiledRuntimeSha256": "cbe937b0ad993868ad8fb2364eb724f8f9bab650fb7de94fa60d3e5ca64f944a",
+    "runtimeCommit": "70463cdbdf36620228fe1f373d28a3c565d148c0",
+    "compiledRuntimeSha256": "0c3892a81bb819e81355db39e7ffd1c4b0aa652cf56b902d5fc67e537a25f847",
     "apiTestResult": {"passed": 504, "skipped": 10},
     "workerTestResult": {"passed": 46, "skipped": 1},
-    "illustratorTestResult": {"passed": 301, "failed": 0}
+    "illustratorTestResult": {"passed": 303, "failed": 0}
   },
   "releaseEligibility": false,
   "releaseReady": false,
