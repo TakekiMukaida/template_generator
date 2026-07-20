@@ -1,0 +1,100 @@
+{
+  "templateId": "normal-04",
+  "version": "2026.07.20.4",
+  "sourceVersion": "2026.07.20.3",
+  "sourceCommit": "ac6470592613ad8eb2c962ff25ee03a4eca0a28b",
+  "schemaVersion": 2,
+  "files": {
+    "base_templete.ai": "4ee7504a1b70669aac0387750eccab376b6b7768caf1ca4c32e64bcb8aff0a1e",
+    "text_layout_policy.config.json": "d0ebd21a806e9468f44916e82ef98d8238e307817701d3e7b0e8ad588294069a",
+    "image_replace.config.json": "1f9ea5683becaefdfbfaa14b2068258bfc800a0d0fd4b2f0efef95075fcab4d3",
+    "thumbnail.jpg": "ec5783a746e3b340eb8160720e34c0291b6daef724f8a36da4eff5fbbf840c10"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "018daafd9c3d9b76f90191662f811a936d3e8b11ec931e338a414989bb39e591",
+    "equipment_slot_contract.json": "95438fc1baea9bb56821f4edcdc1658882dd578deb55ffcac3693e9dc2b662e0",
+    "fixed_decoration_contract.json": "632b019c38650076aace326879c4ac4639fb5b840baa898a04bf777afba997c0",
+    "gate1.config.json": "e662cc30f1d43fafa05752a2da6b2666d5b9efd1c9d6ceab8c042fcf9082649d",
+    "property_version_slot_contract.json": "553b1ff9bdc5756d3749305291b2170a578d0bc552919ccc09d1d1a24a378985",
+    "release-notes.md": "e4d05c0451b9681763bb9264dae23c46a508e6992777b7cf9248b5a3e6463eed"
+  },
+  "sourceAssetProvenance": {
+    "templateId": "normal-04",
+    "version": "2026.07.20.4",
+    "bundlePath": "templates/normal-04/2026.07.20.4",
+    "immediatePredecessor": "2026.07.20.3",
+    "canonicalRole": "generator_canonical",
+    "canonicalBaseAi": "base_templete.ai",
+    "copyMode": "byte-identical-predecessor-except-strict-image-sidecar-and-release-notes",
+    "byteIdenticalFilePaths": [
+      "base_templete.ai",
+      "canonical_render_contract.json",
+      "equipment_slot_contract.json",
+      "fixed_decoration_contract.json",
+      "gate1.config.json",
+      "property_version_slot_contract.json",
+      "text_layout_policy.config.json",
+      "thumbnail.jpg"
+    ],
+    "filePaths": [
+      "base_templete.ai",
+      "canonical_render_contract.json",
+      "equipment_slot_contract.json",
+      "fixed_decoration_contract.json",
+      "gate1.config.json",
+      "image_replace.config.json",
+      "property_version_slot_contract.json",
+      "release-notes.md",
+      "text_layout_policy.config.json",
+      "thumbnail.jpg"
+    ],
+    "changedFilePaths": [
+      "image_replace.config.json",
+      "release-notes.md",
+      "manifest.json"
+    ]
+  },
+  "canonicalContract": {
+    "logicalFields": 18,
+    "physicalTextFrames": 15,
+    "embeddedOutlineTargets": 1,
+    "derivedTargets": 2,
+    "derivedOperations": ["join_nonempty"]
+  },
+  "imageContract": {
+    "contractMode": "exact-named-slots-v1",
+    "expectedSlotCount": 4,
+    "sourceKind": "raster",
+    "schema": "image-replace-config-v2",
+    "schemaSha256": "2a1a6731be521493c56f43c235f027c493f1fb909c63eb304394c85b239d40a6"
+  },
+  "exporterProvenance": {
+    "exporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935",
+    "matchingMethod": "exact-name-first-then-spatial-overlap-distance",
+    "capabilities": ["derivedItems", "fitBoundsOverride"]
+  },
+  "runtimeCandidate": {
+    "baseCheckoutCommit": "124832123869c49f1ad0395632ebafb08531f0df",
+    "runtimeCommit": "ec8d8b487cde11ce661ee15a0d751090ed0ae32f",
+    "compiledRuntimeSha256": "cbe937b0ad993868ad8fb2364eb724f8f9bab650fb7de94fa60d3e5ca64f944a",
+    "apiTestResult": {"passed": 504, "skipped": 10},
+    "workerTestResult": {"passed": 46, "skipped": 1},
+    "illustratorTestResult": {"passed": 301, "failed": 0}
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseState": "source_committed_dev_vm_validation_pending",
+  "knownGateFailures": [],
+  "pendingGates": [
+    "DEV VM 16-case matrix",
+    "DB-free API to Worker to Illustrator E2E",
+    "300 dpi sRGB visual comparison",
+    "temporary Blob and Illustrator document cleanup"
+  ],
+  "prohibitedUntilResolved": [
+    "DEV or PROD activation",
+    "existing version overwrite",
+    "releaseReady declaration"
+  ]
+}
