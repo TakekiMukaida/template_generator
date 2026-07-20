@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "sourceMode": "fixed_decorations_v1",
+  "purpose": "Classify the two embedded rasters in the fixed kids-support advertisement; they are not photo replacement targets.",
+  "parentRegion": {
+    "role": "fixed_kids_support_advertisement",
+    "layer": "パーツ",
+    "visibleBounds": {
+      "left": 656.494,
+      "top": -383.159,
+      "right": 830.962,
+      "bottom": -459.63,
+      "width": 174.468,
+      "height": 76.471
+    },
+    "tolerancePt": 0.01
+  },
+  "items": [
+    {
+      "id": "fixed_kids_support_badge",
+      "sourceName": "EGMVch",
+      "role": "fixed-decoration",
+      "embedded": true,
+      "replaceable": false,
+      "expectedPixelDimensions": [324, 152],
+      "visibleBounds": {
+        "left": 757.508,
+        "top": -395.314,
+        "right": 781.382,
+        "bottom": -406.514,
+        "width": 23.874,
+        "height": 11.2
+      },
+      "tolerancePt": 0.01
+    },
+    {
+      "id": "fixed_kids_support_photo",
+      "sourceName": "cLfcrC",
+      "role": "fixed-decoration",
+      "embedded": true,
+      "replaceable": false,
+      "expectedPixelDimensions": [1920, 1065],
+      "visibleBounds": {
+        "left": 735.757,
+        "top": -390.459,
+        "right": 820.764,
+        "bottom": -437.611,
+        "width": 85.006,
+        "height": 47.152
+      },
+      "tolerancePt": 0.01
+    }
+  ],
+  "runtimeInterpretation": {
+    "expectedImageReplacementRules": 4,
+    "allowedFixedRasterCandidates": [
+      "fixed_kids_support_badge",
+      "fixed_kids_support_photo"
+    ],
+    "unclassifiedRasterCandidatesAllowed": false
+  }
+}

@@ -122,6 +122,8 @@ unless options[:resume_existing]
     - `life_information_distance` の論理枠右端を
       #{Normal03VisualFixes::LIFE_INFORMATION_DISTANCE_RIGHT_EXPANSION_PT}pt 広げ、リーダー点を増やす。
     - `walking_time.verticalAlign` を `MIDDLE` に戻し、2桁の徒歩分数を枠中央へ配置する。
+    - `walking_time` の論理枠を
+      #{Normal03VisualFixes::WALKING_TIME_DOWNWARD_OFFSET_PT}pt下げ、表示位置を補正する。
     - `2026.07.20.1` の4写真枠 `preserveFullSource` は維持する。
     - Blob upload、DB参照変更、DEV/PROD有効化はこのcandidate準備に含めない。
   MARKDOWN

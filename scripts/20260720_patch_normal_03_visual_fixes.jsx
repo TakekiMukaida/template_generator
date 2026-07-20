@@ -152,6 +152,15 @@
     pathPoint.rightDirection = [rightDirection[0] + delta, rightDirection[1]];
   }
 
+  function movePointY(pathPoint, delta) {
+    var anchor = pathPoint.anchor;
+    var leftDirection = pathPoint.leftDirection;
+    var rightDirection = pathPoint.rightDirection;
+    pathPoint.anchor = [anchor[0], anchor[1] + delta];
+    pathPoint.leftDirection = [leftDirection[0], leftDirection[1] + delta];
+    pathPoint.rightDirection = [rightDirection[0], rightDirection[1] + delta];
+  }
+
   function extendRightEdge(path, amount) {
     var before = boundsObject(path.geometricBounds);
     var right = Number(path.geometricBounds[2]);
@@ -165,6 +174,20 @@
     return {
       before: before,
       appliedRightEdgeDelta: round(delta),
+      after: boundsObject(path.geometricBounds)
+    };
+  }
+
+  function moveBoundsDown(path, amount) {
+    var before = boundsObject(path.geometricBounds);
+    var downwardAmount = Number(amount || 0);
+    if (!(downwardAmount > 0)) throw new Error("Downward offset must be positive");
+    for (var index = 0; index < path.pathPoints.length; index++) {
+      movePointY(path.pathPoints[index], -downwardAmount);
+    }
+    return {
+      before: before,
+      appliedDownwardOffset: round(downwardAmount),
       after: boundsObject(path.geometricBounds)
     };
   }
@@ -188,7 +211,8 @@
     inputAi: inputFile.fsName,
     outputAi: outputFile.fsName,
     price: null,
-    lifeInformationDistanceLogicalBounds: null
+    lifeInformationDistanceLogicalBounds: null,
+    walkingTimeLogicalBounds: null
   };
   try {
     if (inputFile.fsName !== outputFile.fsName) {
@@ -219,6 +243,11 @@
     report.lifeInformationDistanceLogicalBounds = extendRightEdge(
       distanceBounds,
       config.lifeInformationDistanceRightExpansionPt
+    );
+    var walkingTimeBounds = findPathItem(boundsLayer, "walking_time");
+    report.walkingTimeLogicalBounds = moveBoundsDown(
+      walkingTimeBounds,
+      config.walkingTimeDownwardOffsetPt
     );
 
     documentRef.save();

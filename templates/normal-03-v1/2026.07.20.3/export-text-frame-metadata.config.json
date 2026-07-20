@@ -1,0 +1,10 @@
+{
+  "inputAi": "./base_templete.ai",
+  "outputJson": "./evidence/final-2026.07.19.3/base_templete_text_frame_metadata.json",
+  "includeContents": true,
+  "includeCharacterSizeList": true,
+  "includeCharacterColorList": true,
+  "closeDocumentAfterExport": true,
+  "quitAppAtEnd": false,
+  "logFile": "./evidence/commands/export-text-frame-metadata.runtime.log"
+}

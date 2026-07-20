@@ -1,0 +1,189 @@
+{
+  "inputAi": "base_templete.ai",
+  "reportJson": "qa/gate1/equipment-fixtures.json",
+  "pngScalePercent": 416.667,
+  "layers": {
+    "library": "__equipment_library__",
+    "slots": "__equipment_slots__",
+    "output": "__equipment_output__"
+  },
+  "groups": [
+    {
+      "key": "new_exchange",
+      "labelComponentId": "new_exchange_label",
+      "orderedItemComponentIds": ["system_kitchen", "unit_bath", "washstand", "toilet", "fittings", "dishwasher", "pipe_update"],
+      "labelSlot": {"name": "new_exchange.label", "center": {"x": 561.359, "y": -342}},
+      "itemSlots": [
+        {"name": "new_exchange.item.01", "center": {"x": 595.58, "y": -324.873}},
+        {"name": "new_exchange.item.02", "center": {"x": 629.839, "y": -324.873}},
+        {"name": "new_exchange.item.03", "center": {"x": 664.098, "y": -324.873}},
+        {"name": "new_exchange.item.04", "center": {"x": 595.58, "y": -359.127}},
+        {"name": "new_exchange.item.05", "center": {"x": 629.839, "y": -359.127}},
+        {"name": "new_exchange.item.06", "center": {"x": 664.098, "y": -359.127}},
+        {"name": "new_exchange.layout.1.item.01", "center": {"x": 629.839, "y": -342}},
+        {"name": "new_exchange.layout.2.item.01", "center": {"x": 612.709, "y": -342}},
+        {"name": "new_exchange.layout.2.item.02", "center": {"x": 646.969, "y": -342}},
+        {"name": "new_exchange.layout.3.item.01", "center": {"x": 595.58, "y": -342}},
+        {"name": "new_exchange.layout.3.item.02", "center": {"x": 629.839, "y": -342}},
+        {"name": "new_exchange.layout.3.item.03", "center": {"x": 664.098, "y": -342}},
+        {"name": "new_exchange.layout.4.item.01", "center": {"x": 612.709, "y": -324.873}},
+        {"name": "new_exchange.layout.4.item.02", "center": {"x": 646.969, "y": -324.873}},
+        {"name": "new_exchange.layout.4.item.03", "center": {"x": 612.709, "y": -359.127}},
+        {"name": "new_exchange.layout.4.item.04", "center": {"x": 646.969, "y": -359.127}},
+        {"name": "new_exchange.layout.5.item.01", "center": {"x": 595.58, "y": -324.873}},
+        {"name": "new_exchange.layout.5.item.02", "center": {"x": 629.839, "y": -324.873}},
+        {"name": "new_exchange.layout.5.item.03", "center": {"x": 664.098, "y": -324.873}},
+        {"name": "new_exchange.layout.5.item.04", "center": {"x": 612.709, "y": -359.127}},
+        {"name": "new_exchange.layout.5.item.05", "center": {"x": 646.969, "y": -359.127}},
+        {"name": "new_exchange.layout.7.item.01", "center": {"x": 595.58, "y": -318.13}},
+        {"name": "new_exchange.layout.7.item.02", "center": {"x": 629.839, "y": -318.13}},
+        {"name": "new_exchange.layout.7.item.03", "center": {"x": 664.098, "y": -318.13}},
+        {"name": "new_exchange.layout.7.item.04", "center": {"x": 595.58, "y": -341.91}},
+        {"name": "new_exchange.layout.7.item.05", "center": {"x": 629.839, "y": -341.91}},
+        {"name": "new_exchange.layout.7.item.06", "center": {"x": 664.098, "y": -341.91}},
+        {"name": "new_exchange.layout.7.item.07", "center": {"x": 629.839, "y": -365.78}}
+      ],
+      "itemSlotLayoutsByCount": {
+        "1": ["new_exchange.layout.1.item.01"],
+        "2": ["new_exchange.layout.2.item.01", "new_exchange.layout.2.item.02"],
+        "3": ["new_exchange.layout.3.item.01", "new_exchange.layout.3.item.02", "new_exchange.layout.3.item.03"],
+        "4": ["new_exchange.layout.4.item.01", "new_exchange.layout.4.item.02", "new_exchange.layout.4.item.03", "new_exchange.layout.4.item.04"],
+        "5": ["new_exchange.layout.5.item.01", "new_exchange.layout.5.item.02", "new_exchange.layout.5.item.03", "new_exchange.layout.5.item.04", "new_exchange.layout.5.item.05"],
+        "6": ["new_exchange.item.01", "new_exchange.item.02", "new_exchange.item.03", "new_exchange.item.04", "new_exchange.item.05", "new_exchange.item.06"],
+        "7": ["new_exchange.layout.7.item.01", "new_exchange.layout.7.item.02", "new_exchange.layout.7.item.03", "new_exchange.layout.7.item.04", "new_exchange.layout.7.item.05", "new_exchange.layout.7.item.06", "new_exchange.layout.7.item.07"]
+      },
+      "componentVariantSuffixBySelectedCount": {
+        "7": "__layout_7_compact"
+      },
+      "overflowReserveSlots": []
+    },
+    {
+      "key": "new_replace",
+      "labelComponentId": "new_replace_label",
+      "orderedItemComponentIds": ["all_wallpaper", "flooring"],
+      "labelSlot": {"name": "new_replace.label", "center": {"x": 700.318, "y": -342}},
+      "itemSlots": [
+        {"name": "new_replace.item.01", "center": {"x": 738.43, "y": -321.587}},
+        {"name": "new_replace.item.02", "center": {"x": 738.43, "y": -358.006}},
+        {"name": "new_replace.layout.1.item.01", "center": {"x": 738.43, "y": -342}}
+      ]
+      ,"itemSlotLayoutsByCount": {
+        "1": ["new_replace.layout.1.item.01"],
+        "2": ["new_replace.item.01", "new_replace.item.02"]
+      }
+    },
+    {
+      "key": "other",
+      "labelComponentId": "other_label",
+      "orderedItemComponentIds": ["house_cleaning"],
+      "labelSlot": {"name": "other.label", "center": {"x": 778.541, "y": -342}},
+      "itemSlots": [
+        {"name": "other.item.01", "center": {"x": 813.683, "y": -342}}
+      ],
+      "itemSlotLayoutsByCount": {
+        "1": ["other.item.01"]
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "all-selectable",
+      "kind": "source-reference",
+      "selection": {
+        "system_kitchen": true,
+        "unit_bath": true,
+        "washstand": true,
+        "toilet": true,
+        "fittings": true,
+        "dishwasher": true,
+        "pipe_update": false,
+        "all_wallpaper": true,
+        "flooring": true,
+        "house_cleaning": true
+      },
+      "expectedOutputComponentCount": 12,
+      "outputs": {
+        "ai": "qa/gate1/source-reference/final_output.ai",
+        "pdf": "qa/gate1/source-reference/final_output.pdf",
+        "png": "qa/gate1/source-reference/final_output-300dpi.png"
+      }
+    },
+    {
+      "id": "partial-off",
+      "kind": "normal",
+      "selection": {
+        "system_kitchen": true,
+        "unit_bath": false,
+        "washstand": true,
+        "toilet": false,
+        "fittings": true,
+        "dishwasher": false,
+        "pipe_update": false,
+        "all_wallpaper": false,
+        "flooring": true,
+        "house_cleaning": true
+      },
+      "expectedOutputComponentCount": 8,
+      "outputs": {
+        "ai": "qa/gate1/normal/final_output.ai",
+        "pdf": "qa/gate1/normal/final_output.pdf",
+        "png": "qa/gate1/normal/final_output-300dpi.png"
+      }
+    },
+    {
+      "id": "group-empty",
+      "kind": "long-text-empty",
+      "selection": {
+        "system_kitchen": false,
+        "unit_bath": true,
+        "washstand": false,
+        "toilet": true,
+        "fittings": false,
+        "dishwasher": false,
+        "pipe_update": false,
+        "all_wallpaper": false,
+        "flooring": false,
+        "house_cleaning": false
+      },
+      "expectedOutputComponentCount": 3,
+      "outputs": {
+        "ai": "qa/gate1/long-text-empty/final_output.ai",
+        "pdf": "qa/gate1/long-text-empty/final_output.pdf",
+        "png": "qa/gate1/long-text-empty/final_output-300dpi.png"
+      }
+    },
+    {
+      "id": "all-empty",
+      "kind": "empty",
+      "selection": {},
+      "expectedOutputComponentCount": 0,
+      "outputs": {
+        "ai": "qa/gate1/empty/final_output.ai",
+        "pdf": "qa/gate1/empty/final_output.pdf",
+        "png": "qa/gate1/empty/final_output-300dpi.png"
+      }
+    },
+    {
+      "id": "seven-new-exchange",
+      "kind": "equipment-seven",
+      "selection": {
+        "system_kitchen": true,
+        "unit_bath": true,
+        "washstand": true,
+        "toilet": true,
+        "fittings": true,
+        "dishwasher": true,
+        "pipe_update": true,
+        "all_wallpaper": true,
+        "flooring": true,
+        "house_cleaning": true
+      },
+      "expectedOutputComponentCount": 13,
+      "outputs": {
+        "ai": "qa/gate1/equipment-seven/final_output.ai",
+        "pdf": "qa/gate1/equipment-seven/final_output.pdf",
+        "png": "qa/gate1/equipment-seven/final_output-300dpi.png"
+      }
+    }
+  ]
+}
