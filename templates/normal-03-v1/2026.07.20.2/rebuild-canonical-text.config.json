@@ -1,0 +1,58 @@
+{
+  "inputAi": "source_base_templete.ai",
+  "outputAi": "base_templete.ai",
+  "reportJson": "evidence/patch-report.json",
+  "textBoundsLayer": "__text_bounds_debug__",
+  "completion": {
+    "from": "completion_date_and_is_it_done",
+    "dateName": "completion_date",
+    "statusName": "is_it_done",
+    "splitAt": 9
+  },
+  "station": {
+    "from": "station_name_quoted",
+    "to": "station_name"
+  },
+  "lineBound": {
+    "from": "line_and_railway",
+    "to": "line"
+  },
+  "walkRoute": {
+    "from": "walk_route",
+    "railwayName": "railway",
+    "lineName": "line",
+    "splitAt": 7
+  },
+  "lifeInformation": {
+    "from": "life_information_full",
+    "nameTarget": "life_information_name",
+    "distanceTarget": "life_information_distance"
+  },
+  "canonicalTextKeys": [
+    "property_type",
+    "completion_date",
+    "is_it_done",
+    "price",
+    "room_size",
+    "room_type",
+    "life_information_distance",
+    "life_information_name",
+    "walking_time",
+    "station_name",
+    "line",
+    "railway",
+    "detail",
+    "point1",
+    "point2",
+    "point3",
+    "room_name"
+  ],
+  "forbiddenTextKeys": [
+    "completion_date_and_is_it_done",
+    "station_name_with_brackets",
+    "station_name_quoted",
+    "line_and_railway",
+    "walk_route",
+    "life_information_full"
+  ]
+}

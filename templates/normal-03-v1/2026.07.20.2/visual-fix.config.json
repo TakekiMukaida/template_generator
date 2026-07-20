@@ -1,0 +1,8 @@
+{
+  "inputAi": "base_templete.ai",
+  "outputAi": "base_templete.ai",
+  "reportJson": "evidence/visual-fix-report.json",
+  "pricePostScriptName": "KinutaMaruMaruGCSrStdN-R",
+  "priceHorizontalScalePercent": 92,
+  "lifeInformationDistanceRightExpansionPt": 12
+}
