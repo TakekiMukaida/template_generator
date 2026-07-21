@@ -7,7 +7,7 @@ require "pathname"
 
 class GracevistaSchoolNamePositionTest < Minitest::Test
   ROOT = Pathname.new(__dir__).join("..").expand_path
-  CANDIDATE = ROOT.join("templates/gracevista-1-v1/2026.07.21.4")
+  CANDIDATE = ROOT.join("templates/gracevista-1-v1/2026.07.21.5")
   EXPECTED_AI_SHA256 = "1230bc0a420ea219ebf1ddbad203aacf461edd1621f9e276c137938152f1b88f"
   GENERATED_FILENAMES = %w[
     adjusted_text_bounds.json
@@ -39,6 +39,13 @@ class GracevistaSchoolNamePositionTest < Minitest::Test
     GENERATED_FILENAMES.each do |filename|
       refute CANDIDATE.join(filename).exist?, "source candidate must not contain #{filename}"
     end
+  end
+
+  def test_required_font_contract_uses_the_same_release_identity
+    required_fonts = read_json(CANDIDATE.join("qa/required_fonts.json"))
+
+    assert_equal "gracevista-1-v1", required_fonts.fetch("templateId")
+    assert_equal "2026.07.21.5", required_fonts.fetch("version")
   end
 
   private
