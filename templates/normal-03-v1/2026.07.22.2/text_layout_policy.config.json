@@ -291,7 +291,7 @@
       "minSize": 5.75,
       "fitToLogicalBounds": true,
       "reuseSourceFrame": true,
-      "preserveSourceFramePlacement": true,
+      "preserveSourceFramePlacement": false,
       "preserveSourceTextRuns": true,
       "validateToLogicalBounds": true
     },
