@@ -1,0 +1,25 @@
+{
+  "templateId": "normal-02",
+  "version": "2026.07.22.1",
+  "sourceCommit": "1ff49ecd5e22052fe5bf49d1ad5ecdd1533b499b",
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "2064ab83f1895388d853095c2c8989ceed2eacf388440bcf65025648c0086b3f",
+    "text_layout_policy.config.json": "4356186a402eed0514e9a417ccb01bcfd5c474ae131add00a40d83ac3c0e10a3",
+    "image_replace.config.json": "a78760e1d1e588489f4753e068135d0ab725efa739dbd5b0ff28a11f9c88af1b",
+    "thumbnail.jpg": "0170fcecc0da99b36670884655e398eeb153f3554d336f1cbff75c74c173d499"
+  },
+  "sidecarFiles": {
+    "equipment_slot_contract.json": "9af3239ba1b7f154cbb6021c723977954ca7fa4fa986ff7e3d9ad54d34124819",
+    "export-text-bounds.config.json": "a5813b3c4be76e91f36873590d2a2a077738a79a5518611dbbdd6875aaba3fdb",
+    "export-text-frame-metadata.config.json": "d5d64b34b08faf5f55e9dde41c41e3ec7c41c44b27b6bc48e728b4f79eb8e4f2",
+    "fixed_raster_contract.json": "6e901aeb89264979f676762bf9db674ff3dc0c54193e3ae247a2dd0d688b35a3",
+    "gate1.config.json": "a9553f5e580de99d6d6ae7474abf06b38827bed118a91e4dd5eebd131a03fb57",
+    "gate1_equipment_fixtures.config.json": "289170508e88ba3738663dd8f8ba89ad23efb03f5bc8f1bcbedafd513ae016cc",
+    "property_version_slot_contract.json": "99590a79387bf3e112bb0c27d0888b1eebc58529d89eb769130895723656f46b",
+    "quality-patch.config.json": "c2cc8f3b6e153d4ab43e2a1f589719d7f5ef4357aa0eb15d41ccf2cfff8919b3",
+    "rebuild-canonical-text.config.json": "dd8cfa625a2003c47abd77ff95d1aacfac6c05de03cc30e20d8d59e81c6e56cb",
+    "release-notes.md": "f0a1d8b0e59b58184966ffdb38e713fc5ad50a1ac3d09368a427d9daef7c0f3f",
+    "visual-fix.config.json": "0ea83b5efef5fd8229e5adb4e680700dd3dbc3adf0db68aaad2fa9e980123959"
+  }
+}
