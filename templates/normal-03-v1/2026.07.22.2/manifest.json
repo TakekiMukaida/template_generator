@@ -1,0 +1,41 @@
+{
+  "templateId": "normal-03-v1",
+  "version": "2026.07.22.2",
+  "sourceVersion": "2026.07.19.6",
+  "sourceCommit": "1f7630e091c27a5b358028dd435e2089990a0a0c",
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "9abea081cbb4a68f889ffc46c38147d1e0da3590ddaef623865614ad792e1d99",
+    "text_layout_policy.config.json": "d402805cf070567866bf85bd9fd6a0e88d8373227c7ec5a1957790a6231957cc",
+    "image_replace.config.json": "7666156fc76fe40daea30cc1251285bbe9728d9a45dbb26d74fb0ea5d27b2da6",
+    "thumbnail.jpg": "0170fcecc0da99b36670884655e398eeb153f3554d336f1cbff75c74c173d499"
+  },
+  "sidecarFiles": {
+    "equipment_slot_contract.json": "571a8cdca12dabe8df779b19aa2927c7e5957b09cd23aaba96f809941f6a1c29",
+    "export-text-bounds.config.json": "a5813b3c4be76e91f36873590d2a2a077738a79a5518611dbbdd6875aaba3fdb",
+    "export-text-frame-metadata.config.json": "d5d64b34b08faf5f55e9dde41c41e3ec7c41c44b27b6bc48e728b4f79eb8e4f2",
+    "exporter-provenance.json": "28e133a69bf7893ce4205a75a515980c2b324a9f2d354d07315d731f9a528a85",
+    "fixed_raster_contract.json": "6e901aeb89264979f676762bf9db674ff3dc0c54193e3ae247a2dd0d688b35a3",
+    "gate1.config.json": "a9553f5e580de99d6d6ae7474abf06b38827bed118a91e4dd5eebd131a03fb57",
+    "gate1_equipment_fixtures.config.json": "289170508e88ba3738663dd8f8ba89ad23efb03f5bc8f1bcbedafd513ae016cc",
+    "property_version_slot_contract.json": "99590a79387bf3e112bb0c27d0888b1eebc58529d89eb769130895723656f46b",
+    "quality-patch.config.json": "8d4b371200545db9e625a051d16adc8da5096a467927e027b7f0c2b0ed3ac70c",
+    "rebuild-canonical-text.config.json": "dd8cfa625a2003c47abd77ff95d1aacfac6c05de03cc30e20d8d59e81c6e56cb",
+    "release-notes.md": "d3af1f14fbecc8336349c84e9d22d5b78508af84d728f6575ad0851cfd316ba7"
+  },
+  "sourceAssetProvenance": {
+    "templateId": "normal-03-v1",
+    "version": "2026.07.19.6",
+    "baseAiSha256": "9abea081cbb4a68f889ffc46c38147d1e0da3590ddaef623865614ad792e1d99",
+    "copyMode": "byte-identical-ai-and-sidecars-with-three-policy-overrides"
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseState": "candidate_pending_runtime_and_visual_quality_gates",
+  "knownGateFailures": [
+    "normal-03 strict runtime and visual regression has not been completed",
+    "demo-standard legacy regression has not been completed",
+    "human visual approval has not been completed"
+  ],
+  "allowedNextStep": "copy to a new immutable blob path and run API, Worker, Illustrator quality gates only"
+}
