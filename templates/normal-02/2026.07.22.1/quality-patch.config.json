@@ -1,0 +1,22 @@
+{
+  "inputAi": "../2026.07.19.2/base_templete.ai",
+  "outputAi": "base_templete.ai",
+  "reportJson": "evidence/final-2026.07.19.3/quality-patch-report.json",
+  "copyThenSaveInPlace": true,
+  "priceFont": "KinutaMaruMaruGCSrStdN-R",
+  "stationNameTracking": 100,
+  "point3Tracking": -50,
+  "detailLeading": 8,
+  "roomSizeLogicalBoundsSafetyMargin": 0.5,
+  "stationNameLogicalLeftExpansion": 2,
+  "fixedRasters": [
+    {
+      "from": "EGMVch",
+      "to": "fixed_kids_support_badge"
+    },
+    {
+      "from": "cLfcrC",
+      "to": "fixed_kids_support_photo"
+    }
+  ]
+}
