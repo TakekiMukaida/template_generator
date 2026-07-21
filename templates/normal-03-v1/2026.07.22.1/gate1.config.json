@@ -1,0 +1,53 @@
+{
+  "inputAi": "base_templete.ai",
+  "outputJson": "evidence/gate1-static-illustrator-audit.json",
+  "textBoundsLayer": "__text_bounds_debug__",
+  "planBoundsLayer": "__plan_bounds_debug__",
+  "planSlotName": "plan",
+  "expectedTextKeys": [
+    "property_type",
+    "completion_date",
+    "is_it_done",
+    "price",
+    "room_size",
+    "room_type",
+    "life_information_distance",
+    "life_information_name",
+    "walking_time",
+    "station_name",
+    "line",
+    "railway",
+    "detail",
+    "point1",
+    "point2",
+    "point3",
+    "room_name"
+  ],
+  "forbiddenTextKeys": [
+    "completion_date_and_is_it_done",
+    "station_name_with_brackets",
+    "station_name_quoted",
+    "line_and_railway",
+    "walk_route",
+    "life_information_full"
+  ],
+  "vectorContracts": [
+    {
+      "key": "property_version",
+      "libraryLayer": "__property_version_library__",
+      "slotsLayer": "__property_version_slots__",
+      "outputLayer": "__property_version_output__"
+    }
+  ],
+  "expectedPhotoTargets": [
+    "img_living",
+    "img_bathroom",
+    "img_powderroom",
+    "img_kitchen"
+  ],
+  "equipmentLayers": {
+    "library": "__equipment_library__",
+    "slots": "__equipment_slots__",
+    "output": "__equipment_output__"
+  }
+}
