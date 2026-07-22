@@ -9,6 +9,7 @@ class Normal03202607223ReleaseContractTest < Minitest::Test
   SOURCE_BUNDLE_DIR = File.join(ROOT, "templates", "normal-03-v1", "2026.07.22.2")
   BUNDLE_DIR = File.join(ROOT, "templates", "normal-03-v1", "2026.07.22.3")
   SOURCE_AI_SHA256 = "9abea081cbb4a68f889ffc46c38147d1e0da3590ddaef623865614ad792e1d99"
+  SOURCE_COMMIT = "eea7a1515a3b367d027904960e2ecf4c7402aa86"
 
   def test_reuses_the_verified_source_ai_without_mutation
     assert_equal SOURCE_AI_SHA256,
@@ -35,6 +36,7 @@ class Normal03202607223ReleaseContractTest < Minitest::Test
     assert_equal "normal-03-v1", manifest.fetch("templateId")
     assert_equal "2026.07.22.3", manifest.fetch("version")
     assert_equal "2026.07.22.2", manifest.fetch("sourceVersion")
+    assert_equal SOURCE_COMMIT, manifest.fetch("sourceCommit")
     assert_equal SOURCE_AI_SHA256, tracked_files.fetch("base_templete.ai")
     assert_equal false, manifest.fetch("releaseEligibility")
     assert_equal false, manifest.fetch("releaseReady")
