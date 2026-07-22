@@ -1,0 +1,218 @@
+{
+  "defaults": {
+    "textType": "POINTTEXT",
+    "horizontalAlign": "LEFT",
+    "verticalAlign": "MIDDLE",
+    "maxLines": 1,
+    "allowWrap": false,
+    "sizeStep": 0.25,
+    "fitToLogicalBounds": true,
+    "validateToLogicalBounds": true,
+    "requireExactSourceFrameName": true,
+    "failOnTextOverflow": true,
+    "selfFitReplacement": true,
+    "reuseSourceFrame": true,
+    "preserveSourceBaseStyle": true,
+    "preserveSourceTextRuns": true,
+    "preserveSourceCharacterTransforms": true,
+    "preserveSourceFramePlacement": true,
+    "preserveExactSourceWhenDisplayUnchanged": true
+  },
+  "items": {
+    "room_name": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "allowWrap": false,
+      "minSize": 17.585,
+      "sizeStep": 0.1,
+      "displayValueNormalization": {
+        "rule": "gracevista_room_name_building_v1",
+        "source": "canonical room_name split into building and unit targets",
+        "inputPattern": "^\\s*(.+?)[\\s\\r\\n　]+([0-9０-９A-Za-zＡ-Ｚａ-ｚ-]+号室)\\s*$",
+        "replacement": "$1",
+        "normalizedPattern": "^\\S(?:.*\\S)?$"
+      }
+    },
+    "room_number": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "allowWrap": false,
+      "minSize": 17.585,
+      "sizeStep": 0.1,
+      "displayValueNormalization": {
+        "rule": "gracevista_room_name_unit_v1",
+        "source": "canonical room_name split into building and unit targets",
+        "inputPattern": "^\\s*(.+?)[\\s\\r\\n　]+([0-9０-９A-Za-zＡ-Ｚａ-ｚ-]+号室)\\s*$",
+        "replacement": "$2",
+        "normalizedPattern": "^[0-9０-９A-Za-zＡ-Ｚａ-ｚ-]+号室$"
+      }
+    },
+    "property_type": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "minSize": 12.394,
+      "sizeStep": 0.1,
+      "fitBoundsOverride": {
+        "width": 106,
+        "height": 17,
+        "widthSource": "measured_source_design_region",
+        "heightSource": "measured_source_design_region"
+      }
+    },
+    "completion_date_and_is_it_done": {
+      "horizontalAlign": "RIGHT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 6,
+      "fitBoundsOverride": {
+        "width": 102,
+        "height": 12,
+        "widthSource": "measured_source_design_region",
+        "heightSource": "measured_source_design_region"
+      }
+    },
+    "detail": {
+      "textType": "AREATEXT",
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 4,
+      "allowWrap": true,
+      "minSize": 5.5,
+      "sizeStep": 0.25,
+      "preserveSourceFramePlacement": false
+    },
+    "price": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 24,
+      "preserveSourceCharacterTransforms": true,
+      "fitBoundsOverride": {
+        "width": 104,
+        "height": 46,
+        "widthSource": "measured_source_design_region",
+        "heightSource": "measured_source_design_region"
+      },
+      "templateValuePattern": {
+        "numericOnly": true,
+        "stripInputSuffixes": [
+          "万円",
+          "万",
+          "円"
+        ],
+        "preserveSourceNumericStyle": true,
+        "preserveSourcePunctuationStyles": true
+      }
+    },
+    "room_type": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 23.816,
+      "sizeStep": 0.1,
+      "preserveSourceFramePlacement": false
+    },
+    "room_size": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 18.906,
+      "sizeStep": 0.1,
+      "fitBoundsOverride": {
+        "width": 84,
+        "height": 28,
+        "widthSource": "measured_source_design_region",
+        "heightSource": "measured_source_design_region"
+      }
+    },
+    "route_display": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 9.155,
+      "sizeStep": 0.1,
+      "preserveSourceFramePlacement": false
+    },
+    "station_name": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 10,
+      "preserveSourceFramePlacement": false,
+      "templateValuePattern": {
+        "stripInputPrefixes": [
+          "「"
+        ],
+        "stripInputSuffixes": [
+          "駅",
+          "」"
+        ],
+        "prefix": "「",
+        "suffix": "」"
+      }
+    },
+    "walking_time": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 10.958,
+      "sizeStep": 0.1,
+      "preserveSourceCharacterTransforms": true,
+      "preserveSourceFramePlacement": false,
+      "templateValuePattern": {
+        "numericOnly": true,
+        "prefix": "徒歩 ",
+        "suffix": "分",
+        "preserveSourceNumericStyle": true
+      }
+    },
+    "life_information_name": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 2,
+      "maxInputLines": 2,
+      "allowWrap": false,
+      "minSize": 6,
+      "maxSize": 7.25,
+      "sharedFontGroup": "life_information_pair",
+      "preserveSharedFontMemberPlacement": true,
+      "preserveSourceFramePlacement": false
+    },
+    "life_information_distance": {
+      "horizontalAlign": "RIGHT",
+      "verticalAlign": "TOP",
+      "maxLines": 2,
+      "maxInputLines": 2,
+      "allowWrap": false,
+      "minSize": 6,
+      "maxSize": 7.25,
+      "sharedFontGroup": "life_information_pair",
+      "preserveSharedFontMemberPlacement": true
+    },
+    "point1": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 9,
+      "sizeStep": 0.1
+    },
+    "point2": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 9,
+      "sizeStep": 0.1
+    },
+    "point3": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "minSize": 10,
+      "sizeStep": 0.1
+    }
+  }
+}
