@@ -1,0 +1,27 @@
+{
+  "embedAfterRelink": true,
+  "fitMode": "cover",
+  "preserveRotation": true,
+  "alignAnchor": "LEFT_TOP",
+  "rules": [
+    {
+      "match": "(?:^|/)img_living(?:/|$)",
+      "flags": "i",
+      "to": "./img/living.jpg",
+      "preprocess": {
+        "cropStrategy": "openai",
+        "analysisModel": "gpt-5.4-mini",
+        "analysisDetail": "low",
+        "analysisMaxSide": 768,
+        "widthPx": 2028,
+        "heightPx": 1352,
+        "visibleWindow": {
+          "x": 0.078182,
+          "y": 0.048848,
+          "width": 0.834223,
+          "height": 0.940801
+        }
+      }
+    }
+  ]
+}
