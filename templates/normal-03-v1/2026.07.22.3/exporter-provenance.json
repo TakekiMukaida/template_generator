@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "exporterProfile": "named-contract-v2",
+  "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935",
+  "matchingMethod": "exact-name-first-then-spatial-overlap-distance",
+  "capabilities": [
+    "derivedItems",
+    "fitBoundsOverride"
+  ],
+  "runtimePolicyCapabilities": [
+    "genericAreaTextCompositionFit",
+    "genericCombinedLinePairAllowGrow",
+    "strictLinkedSuffixPolicy",
+    "linkedSuffixAppendSourceText",
+    "lineBreakJoinerPolicy",
+    "removeInputWhitespacePolicy"
+  ],
+  "profileSelection": "explicit-normal-03-vm-intake-opt-in",
+  "legacyDefaultPreserved": true,
+  "policyTransport": "mergeLayoutPolicy copies non-null unknown policy keys verbatim",
+  "runtimeContract": {
+    "combinedLinePair": "separate keys; common typography/baseline; adjacent frames; source-union centered; fail-closed fit",
+    "linkedSuffix": "required named source frames and explicit supportedValuePattern",
+    "singleLine": "maxLines=1; CR/LF collapse with empty lineBreakJoiner"
+  }
+}

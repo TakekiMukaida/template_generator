@@ -1,0 +1,88 @@
+{
+  "embedAfterRelink": true,
+  "fitMode": "cover",
+  "preserveRotation": true,
+  "alignAnchor": "LEFT_TOP",
+  "rules": [
+    {
+      "match": "(?:^|/)img_living(?:/|$)",
+      "flags": "i",
+      "to": "./img/living.jpg",
+      "preprocess": {
+        "cropStrategy": "openai",
+        "analysisModel": "gpt-5.4-mini",
+        "analysisDetail": "low",
+        "analysisMaxSide": 768,
+        "preserveFullSource": true,
+        "widthPx": 1572,
+        "heightPx": 1048,
+        "visibleWindow": {
+          "x": 0.046095,
+          "y": 0.013277,
+          "width": 0.890691,
+          "height": 0.982854
+        }
+      }
+    },
+    {
+      "match": "(?:^|/)img_bathroom(?:/|$)",
+      "flags": "i",
+      "to": "./img/bathroom.jpg",
+      "preprocess": {
+        "cropStrategy": "openai",
+        "analysisModel": "gpt-5.4-mini",
+        "analysisDetail": "low",
+        "analysisMaxSide": 768,
+        "preserveFullSource": true,
+        "widthPx": 533,
+        "heightPx": 400,
+        "visibleWindow": {
+          "x": 0.023692,
+          "y": 0.144556,
+          "width": 0.78123,
+          "height": 0.841029
+        }
+      }
+    },
+    {
+      "match": "(?:^|/)img_powderroom(?:/|$)",
+      "flags": "i",
+      "to": "./img/powderroom.jpg",
+      "preprocess": {
+        "cropStrategy": "openai",
+        "analysisModel": "gpt-5.4-mini",
+        "analysisDetail": "low",
+        "analysisMaxSide": 768,
+        "preserveFullSource": true,
+        "widthPx": 560,
+        "heightPx": 373,
+        "visibleWindow": {
+          "x": 0.062474,
+          "y": 0.044876,
+          "width": 0.743995,
+          "height": 0.901397
+        }
+      }
+    },
+    {
+      "match": "(?:^|/)img_kitchen(?:/|$)",
+      "flags": "i",
+      "to": "./img/kitchen.jpg",
+      "preprocess": {
+        "cropStrategy": "openai",
+        "analysisModel": "gpt-5.4-mini",
+        "analysisDetail": "low",
+        "analysisMaxSide": 768,
+        "preserveFullSource": true,
+        "widthPx": 625,
+        "heightPx": 417,
+        "visibleWindow": {
+          "x": 0.044949,
+          "y": 0.181417,
+          "width": 0.666764,
+          "height": 0.807512
+        }
+      }
+    }
+  ]
+}
