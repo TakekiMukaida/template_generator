@@ -1,0 +1,92 @@
+{
+  "defaults": {
+    "textType": "POINTTEXT",
+    "horizontalAlign": "LEFT",
+    "verticalAlign": "TOP",
+    "maxLines": 1,
+    "allowWrap": false,
+    "sizeStep": 0.1,
+    "fitToLogicalBounds": true,
+    "validateToLogicalBounds": true,
+    "requireExactSourceFrameName": true,
+    "failOnTextOverflow": true,
+    "selfFitReplacement": true,
+    "reuseSourceFrame": true,
+    "preserveSourceBaseStyle": true,
+    "preserveSourceTextRuns": true,
+    "preserveSourceCharacterTransforms": true,
+    "preserveSourceFramePlacement": true,
+    "preserveExactSourceWhenDisplayUnchanged": true
+  },
+  "items": {
+    "point1": {"horizontalAlign": "CENTER", "minSize": 9},
+    "point2": {"horizontalAlign": "CENTER", "minSize": 9},
+    "point3": {"horizontalAlign": "CENTER", "minSize": 9},
+    "life_information_name": {
+      "maxLines": 5, "maxInputLines": 5, "allowWrap": false,
+      "minSize": 5.5, "sharedFontGroup": "life_information_pair"
+    },
+    "life_information_distance": {
+      "horizontalAlign": "RIGHT", "maxLines": 5, "maxInputLines": 5,
+      "allowWrap": false, "minSize": 5.5, "sharedFontGroup": "life_information_pair"
+    },
+    "route_display": {"horizontalAlign": "CENTER", "minSize": 6},
+    "station_name": {
+      "horizontalAlign": "CENTER", "minSize": 8,
+      "templateValuePattern": {
+        "stripInputPrefixes": ["「"], "stripInputSuffixes": ["駅", "」"],
+        "prefix": "「", "suffix": "」"
+      }
+    },
+    "walking_time": {
+      "horizontalAlign": "CENTER", "minSize": 8,
+      "templateValuePattern": {
+        "numericOnly": true, "stripInputPrefixes": ["徒歩", "歩"],
+        "stripInputSuffixes": ["分"], "prefix": "徒歩", "suffix": "分",
+        "preserveSourceNumericStyle": true
+      }
+    },
+    "room_type": {"horizontalAlign": "CENTER", "minSize": 18},
+    "room_size": {
+      "horizontalAlign": "CENTER", "minSize": 14,
+      "templateValuePattern": {
+        "numericOnly": true, "stripInputSuffixes": ["㎡", "m2", "m²"],
+        "suffix": "㎡", "preserveSourceNumericStyle": true
+      }
+    },
+    "price": {
+      "horizontalAlign": "CENTER", "minSize": 24,
+      "templateValuePattern": {
+        "numericOnly": true, "stripInputSuffixes": ["万円", "万", "円"],
+        "preserveSourceNumericStyle": true, "preserveSourcePunctuationStyles": true
+      }
+    },
+    "detail": {
+      "textType": "AREATEXT", "horizontalAlign": "LEFT", "maxLines": 10,
+      "allowWrap": true, "minSize": 5, "sizeStep": 0.1,
+      "preserveSourceFramePlacement": false
+    },
+    "property_type": {"horizontalAlign": "CENTER", "minSize": 8},
+    "completion_date_and_is_it_done": {"horizontalAlign": "CENTER", "minSize": 7},
+    "room_name": {
+      "horizontalAlign": "CENTER", "minSize": 16,
+      "displayValueNormalization": {
+        "rule": "gracevista_room_name_building_v1",
+        "source": "canonical room_name split into building and unit targets",
+        "inputPattern": "^\\s*(.+?)[\\s\\r\\n　]+([0-9０-９A-Za-zＡ-Ｚａ-ｚ-]+号室)\\s*$",
+        "replacement": "$1",
+        "normalizedPattern": "^\\S(?:.*\\S)?$"
+      }
+    },
+    "room_number": {
+      "horizontalAlign": "CENTER", "minSize": 16,
+      "displayValueNormalization": {
+        "rule": "gracevista_room_name_unit_v1",
+        "source": "canonical room_name split into building and unit targets",
+        "inputPattern": "^\\s*(.+?)[\\s\\r\\n　]+([0-9０-９A-Za-zＡ-Ｚａ-ｚ-]+号室)\\s*$",
+        "replacement": "$2",
+        "normalizedPattern": "^[0-9０-９A-Za-zＡ-Ｚａ-ｚ-]+号室$"
+      }
+    }
+  }
+}

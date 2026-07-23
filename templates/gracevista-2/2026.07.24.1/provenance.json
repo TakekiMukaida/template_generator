@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-2",
+  "version": "2026.07.24.1",
+  "sourceAsset": {
+    "relativePath": "templates/gracevista-2/2026.07.23.1/base_templete.ai",
+    "sha256": "17e0e640e255609d816bc0ebd90cf75802a2dc87919e14728b190f5453d33aca",
+    "sizeBytes": 60835895
+  },
+  "originalSourceAsset": {
+    "relativePath": "テンプレート/グレイビスタ/グレイスビスタ_デザイン (2).ai",
+    "sha256": "7dd73ce80dc7a92fa53001ed3a1b0fd01c67bb6eafc338cd27fee213f53df382",
+    "sizeBytes": 60925075
+  },
+  "previousBundle": {
+    "version": "2026.07.23.1",
+    "baseAiSha256": "17e0e640e255609d816bc0ebd90cf75802a2dc87919e14728b190f5453d33aca"
+  },
+  "conversion": {
+    "mode": "versioned-strict-debug-layer-visibility-repair",
+    "repairScript": {
+      "path": "scripts/20260724_hide_gracevista_02_debug_layers.jsx",
+      "sha256": "93509f92811474ce3d0f23fcd93f4c4b42431cbf04657efbca41c7177f575747"
+    },
+    "resultBaseAiSha256": "609f9bf9fd965facee54b0d4e30d8e78095f45608124338af3ca3d830e1454c6",
+    "resultBaseAiBytes": 60835142,
+    "repairs": [
+      "__text_bounds_debug__ was changed from visible/non-printing to hidden/non-printing",
+      "__plan_bounds_debug__ was changed from visible/non-printing to hidden/non-printing",
+      "canonical text, photo, plan, fixed equipment, and dynamic equipment structures were preserved"
+    ]
+  },
+  "runtimeEvidence": {
+    "residentialFlyerCommit": "a71faad493b1ef67fe28272b64271623b1e863e1",
+    "worktreeClean": true,
+    "canonicalAdapterSha256": "4c8a12e9fa7bb921fbcd0eb3474feaabcb9600008611200bcc21d983649c5359",
+    "illustratorSourceSha256": "421306854d19ddc55e6f750a22ce19045d03a702bcd39d54d399663a10550090",
+    "illustratorRuntimeSha256": "dfaeec4e68ca50c404710c548039bdc5672adec9fa465bc72883c50746bc0661",
+    "runtimeConfigSha256": "71fa9a2cd9e9649692165054eecb56bed07052a033e3910bcd4fb526ad723619",
+    "requiredExporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935"
+  },
+  "generatorSource": {
+    "workingTreeHead": "fe1d74ec97b991ad55df726f209a5005b6227783",
+    "sourceCommit": null,
+    "worktreeClean": false
+  },
+  "releaseEligible": false,
+  "notes": [
+    "The repair was performed against a temporary copy; the previous source SHA-256 did not change.",
+    "Illustrator had zero open documents before and after the repair.",
+    "The immutable source commit is recorded by the follow-up manifest commit.",
+    "No common API, Worker, Illustrator runtime, schema, upload, database, or activation change was performed.",
+    "VM-derived assets, API/Worker/Illustrator E2E, VM font evidence, and user visual approval remain pending."
+  ]
+}
