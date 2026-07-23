@@ -1,0 +1,58 @@
+{
+  "templateId": "gracevista-2",
+  "version": "2026.07.24.1",
+  "sourceVersion": "gracevista-2/2026.07.23.1@17e0e640e255609d816bc0ebd90cf75802a2dc87919e14728b190f5453d33aca",
+  "sourceCommit": "b28d993ccb7b9d3e95d0c2edc1e8afbb1fb8f42c",
+  "schemaVersion": 1,
+  "requiredExporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "609f9bf9fd965facee54b0d4e30d8e78095f45608124338af3ca3d830e1454c6",
+    "text_layout_policy.config.json": "c0501884d3d723944b8641788b4a27f615eb28c9fba522f41168f9cd0f60c1a1",
+    "image_replace.config.json": "14d1e801e41044e756f8641258c40ee317ce99af60962574950ca677cc1547cf",
+    "thumbnail.jpg": "b2ba44b8dd956464c1395804d4a55c97eba1ad6e1e1ee7939d215b1bcfd3b62c"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "5501b57fd5f3117a090e46064c6e419267330ed2d6e62a006654dcfe411a2603",
+    "image_layer_contract.json": "792ef802f3b2bb33b1dfb6d6dca59f902978ccf921423be1f1e23a679e0b67e9",
+    "fixed_equipment_layer_contract.json": "d452108fa13a4ed316e8bf47d7d17d9c9d568f7c4fbc26c6f979750c3e04b490",
+    "equipment_slot_contract.json": "e2fe3747e8438eafd8bd0de0aef63501a685b14c2a67e5bda74d6eef6f9c77be",
+    "provenance.json": "3b66cb505a4e16a1dfa4ed63c91b57cd9ad4f70e0687ea6ad4fbd46823052616",
+    "release-notes.md": "6b268eea0492a92ef0bbb82f01241fa2f2c9a46386baf440c8dabd1a1225b375"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "templates/gracevista-2/2026.07.23.1/base_templete.ai",
+    "sourceAiSha256": "17e0e640e255609d816bc0ebd90cf75802a2dc87919e14728b190f5453d33aca",
+    "copyMode": "versioned-strict-debug-layer-visibility-repair"
+  },
+  "previousBundle": {
+    "version": "2026.07.23.1",
+    "baseAiSha256": "17e0e640e255609d816bc0ebd90cf75802a2dc87919e14728b190f5453d33aca"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 16,
+    "propertyVersionPhysicalTarget": false,
+    "photoSlots": 2,
+    "planSlots": 1,
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": false,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "pending",
+  "releaseState": "STATIC_PASS_RUNTIME_CONTRACT_PASS_VM_PENDING",
+  "knownGateFailures": [
+    "API/Worker/Illustrator VM E2E and runtime content fixtures have not been completed for this AI SHA-256",
+    "VM font evidence has not been captured for this version",
+    "human visual approval has not been completed"
+  ],
+  "allowedNextStep": "run this immutable local candidate through named-contract-v2 VM intake and strict runtime/visual regression without uploading or activating it"
+}
