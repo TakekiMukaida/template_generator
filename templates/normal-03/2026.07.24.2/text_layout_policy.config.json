@@ -1,0 +1,122 @@
+{
+  "defaults": {
+    "textType": "POINTTEXT",
+    "horizontalAlign": "LEFT",
+    "verticalAlign": "TOP",
+    "maxLines": 1,
+    "allowWrap": false,
+    "sizeStep": 0.1,
+    "requireExactSourceFrameName": true,
+    "reuseSourceFrame": false,
+    "preserveSourceFramePlacement": false,
+    "preserveSourceTextRuns": true,
+    "fitToLogicalBounds": true,
+    "validateToLogicalBounds": true
+  },
+  "items": {
+    "property_type": {
+      "minSize": 10,
+      "collapseInputLineBreaks": true,
+      "lineBreakJoiner": ""
+    },
+    "completion_date_and_is_it_done": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "allowWrap": false,
+      "minSize": 8
+    },
+    "price": {
+      "horizontalAlign": "CENTER",
+      "minSize": 18,
+      "preserveSourceBaseStyle": true
+    },
+    "room_size": {
+      "minSize": 7,
+      "preserveSourceCharacterTransforms": true,
+      "templateValuePattern": {
+        "numericOnly": true,
+        "stripInputSuffixes": [
+          "㎡",
+          "m²",
+          "m2"
+        ],
+        "preserveSourceNumericStyle": true,
+        "preserveSourcePunctuationStyles": true
+      }
+    },
+    "room_type": {
+      "horizontalAlign": "CENTER",
+      "maxLines": 1,
+      "allowWrap": false,
+      "minSize": 8,
+      "preserveFontSizeWithHorizontalScale": true,
+      "minimumHorizontalScale": 85
+    },
+    "life_information_distance": {
+      "horizontalAlign": "RIGHT",
+      "maxLines": 4,
+      "maxInputLines": 4,
+      "minSize": 5,
+      "sharedFontGroup": "life_information_pair"
+    },
+    "life_information_name": {
+      "maxLines": 4,
+      "maxInputLines": 4,
+      "minSize": 5,
+      "sharedFontGroup": "life_information_pair"
+    },
+    "walking_time": {
+      "minSize": 8,
+      "preserveSourceCharacterTransforms": true,
+      "templateValuePattern": {
+        "numericOnly": true,
+        "preserveSourceNumericStyle": true
+      }
+    },
+    "station_name": {
+      "minSize": 10,
+      "preserveFontSizeWithHorizontalScale": true,
+      "minimumHorizontalScale": 85
+    },
+    "route_display": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "allowWrap": false,
+      "minSize": 5,
+      "preserveSourceCharacterTransforms": true
+    },
+    "detail": {
+      "textType": "AREATEXT",
+      "maxLines": 18,
+      "allowWrap": true,
+      "minSize": 5
+    },
+    "point1": {
+      "textType": "POINTTEXT",
+      "maxLines": 2,
+      "allowWrap": true,
+      "minSize": 6
+    },
+    "point2_point3_display": {
+      "textType": "AREATEXT",
+      "horizontalAlign": "CENTER",
+      "maxLines": 2,
+      "allowWrap": true,
+      "minSize": 6,
+      "preserveFontSizeWithHorizontalScale": true,
+      "minimumHorizontalScale": 80
+    },
+    "room_name": {
+      "textType": "AREATEXT",
+      "maxLines": 2,
+      "allowWrap": true,
+      "minSize": 15,
+      "collapseInputLineBreaks": false,
+      "lineBreakJoiner": " ",
+      "preserveFontSizeWithHorizontalScale": true,
+      "minimumHorizontalScale": 85
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-03-v1",
+  "version": "2026.07.24.2",
+  "sourceAi": "templates/normal-03/2026.07.24.2/base_templete.ai",
+  "sourceAiSha256": "52374ab6359097abd34c4d7de196be05096e8b0175d957744ffcd05af93a0088",
+  "predecessorVersion": "2026.07.24.1",
+  "predecessorAiSha256": "7c406a477abec571bf2aaeeb073e5e48750314735bff361e277288e6e2008eab",
+  "authoringScripts": [
+    "scripts/20260724_expand_normal_03_point23_capacity.jsx",
+    "scripts/20260724_fix_normal_03_room_type_clearance.jsx"
+  ],
+  "authoringReports": [
+    "work/normal-03-2026.07.24.2-dev-candidate/evidence/expand-point23-authoring.json",
+    "work/normal-03-2026.07.24.2-dev-candidate/evidence/fix-room-type-clearance-authoring.json"
+  ],
+  "derivedBundleBuilder": "scripts/20260724_build_normal_03_v2_derived_bundle.rb",
+  "localStaticAudit": "work/normal-03-2026.07.24.2-dev-candidate/evidence/local-static-current/local-static-guard-report.json",
+  "sourceVisualDiff": "work/normal-03-2026.07.24.2-dev-candidate/evidence/local-static-current/source-reference-diff/source-reference-diff-metrics.json",
+  "localLongRuntime": "work/normal-03-2026.07.24.2-dev-candidate/local-jobs/long-multiline-run-12",
+  "devVmLongRuntime": {
+    "runId": "20260724084928-7fdbb6",
+    "outputAiSha256": "52db8072aa8758165e07f8353acfc12fb16897185d198c025b850d9168533038",
+    "outputPdfSha256": "5aad1cdbeb35fc04ea5262e9ed84233d8c3b9fe4aa5a3970d7c0786c695a9822"
+  },
+  "commonRuntimeChangedForThisVersion": false,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeRepository": "residential-flyer",
+  "runtimeCommit": "b41ac872c58a63ced3be5fa00ca5eea0d7dde1a0",
+  "workerBundleSha256": "458b61569f2c56afe03a0b487dc12c2fb7ae22a048c61bb750a68cfe0e1ef5c5",
+  "illustratorJsxSha256": "7d3c497b9a38f579d5f23b63ad8b982ddf69d2261a179620f7d896baa1345a9a",
+  "runnerComSha256": "0722f1479b3d86e3b87a4bfc17118e5123fe227eec5518613ed3d918cbc0f05a"
+}

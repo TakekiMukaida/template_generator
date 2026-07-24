@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "roomType": {
+    "targetName": "room_type",
+    "safeBounds": {
+      "left": 511,
+      "top": -432.176,
+      "right": 563,
+      "bottom": -450.747
+    },
+    "sourceCharacterTransform": {
+      "horizontalScale": 85,
+      "verticalScale": 100
+    },
+    "fixedSeparator": {
+      "name": "fixed_room_type_room_size_separator",
+      "minimumGapPt": 1.5
+    },
+    "fixedRoomSizeLabel": {
+      "name": "fixed_room_size_label",
+      "minimumGapPt": 7
+    }
+  }
+}

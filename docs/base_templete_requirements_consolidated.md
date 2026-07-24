@@ -5,12 +5,16 @@
 
 ## 1. この文書の基準点
 
-この文書は、2026-07-22 時点の `residential-flyer` の実装から、
+この文書は、2026-07-24 時点の `residential-flyer` の実装から、
 `base_templete.ai` が満たすべき契約を逆算したものである。
 
-- `residential-flyer` HEAD: `0590e96b09eb2d1c2a19dfafe838183f9765e239`
-- Illustrator runtime SHA-256:
-  `3d99275f9e39c02b8fb9bf59ec03c8146e7453146feda97f4dcee8236235126b`
+- `residential-flyer` HEAD: `b41ac872c58a63ced3be5fa00ca5eea0d7dde1a0`
+- Worker bundle SHA-256:
+  `458b61569f2c56afe03a0b487dc12c2fb7ae22a048c61bb750a68cfe0e1ef5c5`
+- Illustrator JSX SHA-256:
+  `7d3c497b9a38f579d5f23b63ad8b982ddf69d2261a179620f7d896baa1345a9a`
+- VM runner SHA-256:
+  `0722f1479b3d86e3b87a4bfc17118e5123fe227eec5518613ed3d918cbc0f05a`
 - runtime config SHA-256:
   `71fa9a2cd9e9649692165054eecb56bed07052a033e3910bcd4fb526ad723619`
 - `named-contract-v2` exporter SHA-256:
@@ -295,6 +299,46 @@ AIは、sidecarのlayout policyが成立するだけの物理構造を持たな�
 - 空値では元文字とtarget境界が除去される。空値後に固定サンプル文字を残さない。
 - 最終的に各dynamic TextFrame名は1個だけでなければならない。
 
+#### 5.6.1 `normal-03` の文字容量・固定文字clearance
+
+`normal-03`では、source-referenceだけでなく実運用の長文入力を収めるため、次を
+AIと`text_layout_policy.config.json`の両方の契約とする。
+
+- `point2_point3_display`: Area Text、最大2行、最小6pt。`point2`と`point3`は
+  `join_nonempty`し、入力の一方が空ならseparatorを出さない。
+- `point1`: 最大2行、最小6pt。
+- `room_name`: Area Text、最大2行、最小15pt。入力中の意図した改行を保持する。
+- `detail`: Area Text、最大18行、最小5pt。全文字保持、oversetなしを要求する。
+- `room_type`: `4LDK+WIC+SIC`を含む最大1行、最小8pt。中央寄せとし、必要なら
+  宣言済み範囲で横倍率を縮小する。
+- `room_type`の論理枠は固定の「専有面積」とseparatorを含めない。
+  固定要素は`fixed_room_size_label`、`fixed_room_type_room_size_separator`のように
+  一意命名し、`fixed_text_clearance_contract.json`で最小間隔を宣言する。
+- 動的文字のvisible boundsと固定文字・固定separatorのvisible boundsが交差したら、
+  `fits=true`でも不合格とする。
+
+canonical targetの差し込み順は、派生JSONの`textBounds`配列で安定させる。
+`normal-03`の順序は次を正とし、Illustrator DOMのcollection indexやpage item順は
+契約に使わない。
+
+```text
+room_size
+walking_time
+route_display
+completion_date_and_is_it_done
+point2_point3_display
+property_type
+detail
+property_version
+room_name
+point1
+station_name
+life_information_name
+life_information_distance
+room_type
+price
+```
+
 ### 5.7 フォント
 
 - dynamic TextFrameの全PostScript名をDEV/PROD VMのIllustratorで解決できること。
@@ -496,6 +540,7 @@ thumbnail.jpg
 manifest.json
 canonical_render_contract.json       # 1対1以外のbindingを使う場合
 image_layer_contract.json            # strict QAで画像root・slot・固定画像を宣言する場合
+fixed_text_clearance_contract.json   # dynamic文字と固定文字・separatorの間隔を宣言する場合
 property_version_slot_contract.json  # vectorを使う場合
 equipment_slot_contract.json         # embedded設備を使う場合
 ```
@@ -551,6 +596,11 @@ DB側では少なくとも次を同じversionとして登録する。
 - 写真、plan、帯、QR、設備、vectorが宣言どおり配置・clip・cleanupされる。
 - 最終AIに未埋め込みPlacedItemとリンク切れがない。
 - 同一ジョブを連続実行して前jobの内容が残らない。
+- ローカルmacOS Illustratorはauthoring、静的構造、元AI不変、自己収まりの確認に使い、
+  DEV合否の最終描画は実運用と同じWindows VM Illustratorで判定する。
+- MacとWindowsでArea Textの複製・再取得挙動が異なる場合、片方だけの成功を
+  cross-platform合格にしない。Windows VM最終AIでtargetごとのTextFrameが1個、
+  全文保持、想定行数、visual cropが合格することを要求する。
 - source-referenceは、元ネタと同一の物件情報、写真、間取り、設備選択、`property_version`、改行、半角・全角空白を入力する。比較を通すためだけのproperty別の座標補正や0差分layout directiveをfixtureへ追加しない。
 - source-referenceで元ネタの写真・間取りを維持する場合は、置換を無効化したことをconfigとreportへ記録する。置換経路の検証は別のnormal fixtureで必ず行う。
 
@@ -566,6 +616,29 @@ DB側では少なくとも次を同じversionとして登録する。
 - 設備0件/部分/最大/未知ID
 - `property_version`: RENOVATION/REFORM/空/未知値
 - sequential job
+
+DEVへ有効化する版は、少なくとも次の状態遷移を同一version・同一AI SHAで通す。
+
+```text
+SOURCE_RECEIVED
+→ MANIFEST_PASS
+→ BLOB_STAGED
+→ STATIC_PASS
+→ CANONICAL_PASS
+→ GENERATOR_VISUAL_PASS
+→ DEV_STAGED (is_active=false)
+→ RESIDENTIAL_E2E_PASS
+→ USER_APPROVED
+→ DEV_ACTIVE
+```
+
+`RESIDENTIAL_E2E_PASS`は、実際のDEV API → Worker → Windows VM Illustrator経路で
+`source-reference`、`normal`、`long`、`empty`を実行した結果で判定する。
+設備は最大/部分/空、`property_version`は`RENOVATION`/`REFORM`/空、写真4枠とplanを
+matrix全体で網羅する。非対応の帯・QRは「未入力」ではなく、DB capabilityと結果の
+両方で明示的にN/Aであることを確認する。各jobでWARN、ERROR、fallback、missing、
+cleanup失敗、`fits=false`を0件にする。同一versionへの明示承認前に`is_active=true`
+へ変更してはならない。
 
 ### 13.3 視覚
 
@@ -604,6 +677,7 @@ DB側では少なくとも次を同じversionとして登録する。
 - [ ] direct targetの同名TextFrameが同layerに1個
 - [ ] `requireExactSourceFrameName=true`
 - [ ] dynamic targetと固定文字の不要な重なりなし
+- [ ] `fixed_text_clearance_contract.json`対象の動的文字・固定文字・separator間隔が合格
 - [ ] `__plan_bounds_debug__/plan`が1個
 - [ ] `画像`rootが1個で、宣言どおりの写真slot、clip、placeholder
 - [ ] `画像`は背景より上・`画像キャプション`等の固定前景と文字より下で、固定画像やcleanup対象の混在なし
@@ -623,6 +697,7 @@ DB側では少なくとも次を同じversionとして登録する。
 ### QA
 
 - [ ] source-reference、normal、long、empty、negative
+- [ ] source-reference、normal、long、emptyを実DEV API → Worker → Windows VM Illustratorで実行
 - [ ] 元ネタと同一の情報・写真・間取り・設備状態を流したsource-referenceを実行
 - [ ] 写真・planの縦横fixture
 - [ ] 設備とproperty versionの全分岐
@@ -630,6 +705,7 @@ DB側では少なくとも次を同じversionとして登録する。
 - [ ] source/candidate/overlay/absolute diff/白差分mask/cropを同一DPIで目視
 - [ ] 差分threshold、差分pixel数、画像距離、差分分類、allowlistをreportへ記録
 - [ ] 元ネタをIllustrator書き出しした場合、AI hash不変・未保存・open document 0件を確認
+- [ ] ローカルIllustratorとWindows VM Illustratorの両方で確認し、VM最終AIのtarget重複が0件
 - [ ] ユーザー承認前に有効化・PROD反映しない
 
 ## 16. 実装根拠

@@ -1,0 +1,19 @@
+{
+  "inputAi": "base_templete.ai",
+  "outputJson": "../evidence/source-bundle-v4/equipment-color-audit.json",
+  "libraryLayer": "__equipment_library__",
+  "components": [
+    {
+      "group": "new_exchange",
+      "layer": "system_kitchen"
+    },
+    {
+      "group": "new_exchange",
+      "layer": "pipe_update"
+    },
+    {
+      "group": "new_exchange",
+      "layer": "pipe_update__layout_7_compact"
+    }
+  ]
+}
