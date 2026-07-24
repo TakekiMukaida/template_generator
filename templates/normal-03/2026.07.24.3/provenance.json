@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-03-v1",
+  "version": "2026.07.24.3",
+  "sourceAi": "templates/normal-03/2026.07.24.3/base_templete.ai",
+  "sourceAiSha256": "708bd07f5248d107d47fc9f1355d2f093d31dfc239716ded9fea16452a2c4738",
+  "predecessorVersion": "2026.07.24.2",
+  "predecessorAiSha256": "52374ab6359097abd34c4d7de196be05096e8b0175d957744ffcd05af93a0088",
+  "authoringScripts": [
+    "scripts/20260724_expand_normal_03_point23_capacity.jsx",
+    "scripts/20260724_fix_normal_03_room_type_clearance.jsx",
+    "scripts/20260724_patch_normal_03_v3_point_backgrounds.jsx"
+  ],
+  "authoringReports": [
+    "work/normal-03-2026.07.24.2-dev-candidate/evidence/expand-point23-authoring.json",
+    "work/normal-03-2026.07.24.2-dev-candidate/evidence/fix-room-type-clearance-authoring.json",
+    "work/normal-03-2026.07.24.3-candidate/evidence/point-background-patch.json"
+  ],
+  "derivedBundleBuilder": "scripts/20260724_build_normal_03_v3_derived_bundle.rb",
+  "localStaticAudit": {
+    "status": "pass",
+    "evidenceDirectory": "work/normal-03-2026.07.24.3-candidate/evidence/local-static-current",
+    "audits": [
+      "strict-illustrator-audit.json",
+      "gate1-static-illustrator-audit.json",
+      "equipment-contract-audit.json",
+      "equipment-color-audit.json",
+      "property-version-library-audit.json",
+      "point-background-audit.json"
+    ]
+  },
+  "sourceVisualDiff": {
+    "status": "pass",
+    "sourceCrop": "work/normal-03-2026.07.24.3-candidate/evidence/local-static-current/source-point-background-crop.png",
+    "localContactSheet": "work/normal-03-2026.07.24.3-candidate/evidence/local-final-point-contact-sheet.png",
+    "devVmContactSheet": "work/normal-03-2026.07.24.3-candidate/evidence/vm-final/vm-final-point-contact-sheet.png"
+  },
+  "localRuntime": {
+    "status": "pass",
+    "normal": {
+      "outputAiSha256": "fc69b133a2ae94de136fa8b91db2cb8f85293aa79cf9d4ad583e274ca8286c1e",
+      "outputPdfSha256": "52951be8513f5fa2c66513dfd240ced128acdd76c34a5c43799305df0e4827ad"
+    },
+    "long": {
+      "outputAiSha256": "dc44a8e13d1f24c6804302bf7e8477041b6cd29a039010340b336c9d7c4adc96",
+      "outputPdfSha256": "67ca92adf65d7da20e445b59d82185aeb4d097673a135bd25dbd51010aa59bb6"
+    }
+  },
+  "predecessorDevVmLongRuntime": {
+    "runId": "20260724084928-7fdbb6",
+    "outputAiSha256": "52db8072aa8758165e07f8353acfc12fb16897185d198c025b850d9168533038",
+    "outputPdfSha256": "5aad1cdbeb35fc04ea5262e9ed84233d8c3b9fe4aa5a3970d7c0786c695a9822"
+  },
+  "devVmRuntime": {
+    "status": "pass",
+    "normal": {
+      "runId": "20260724114320-f4cfe2",
+      "outputAiSha256": "dbc2f69a2455791f53e05a8fa496a61a4026dd2d77b55efd39a748117b1487b1",
+      "outputPdfSha256": "6ddb5e54b8d2e131a4bd58177d7ce9cb1aaca3df1e9b1e769dc6fd659c81b1c8",
+      "remoteCleanup": "pass"
+    },
+    "long": {
+      "runId": "20260724115307-10c187",
+      "outputAiSha256": "a7ca3f84efbcdc4c5683fd1192047c2e0551cdb494773335fe1673eeca899d41",
+      "outputPdfSha256": "4b559ea39b9cadd00a10100aa6b8e39e3c04c4010020474f19b026ca9e724eb9",
+      "remoteCleanup": "pass"
+    },
+    "finalTextFrameMetadata": {
+      "runId": "20260724120848-fd59c1",
+      "status": "pass",
+      "expectedDynamicTextFrames": 14,
+      "validationReport": "work/normal-03-2026.07.24.3-candidate/evidence/vm-final-metadata/vm-final-metadata-validation.json",
+      "remoteCleanup": "pass"
+    }
+  },
+  "pointHighlightBackgroundFix": {
+    "targetVisibleBottom": -419,
+    "blueBandTop": -420.477,
+    "minimumBandClearancePt": 1.25,
+    "report": "work/normal-03-2026.07.24.3-candidate/evidence/point-background-patch.json"
+  },
+  "commonRuntimeChangedForThisVersion": false,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeRepository": "residential-flyer",
+  "runtimeCommit": "b41ac872c58a63ced3be5fa00ca5eea0d7dde1a0",
+  "workerBundleSha256": "458b61569f2c56afe03a0b487dc12c2fb7ae22a048c61bb750a68cfe0e1ef5c5",
+  "illustratorJsxSha256": "7d3c497b9a38f579d5f23b63ad8b982ddf69d2261a179620f7d896baa1345a9a",
+  "runnerComSha256": "0722f1479b3d86e3b87a4bfc17118e5123fe227eec5518613ed3d918cbc0f05a"
+}

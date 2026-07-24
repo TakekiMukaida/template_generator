@@ -305,7 +305,9 @@ AIは、sidecarのlayout policyが成立するだけの物理構造を持たな�
 AIと`text_layout_policy.config.json`の両方の契約とする。
 
 - `point2_point3_display`: Area Text、最大2行、最小6pt。`point2`と`point3`は
-  `join_nonempty`し、入力の一方が空ならseparatorを出さない。
+  `join_nonempty`し、入力の一方が空ならseparatorを出さない。Area Textの
+  MIDDLE再配置で文字送りが変形するIllustrator環境では、TOP基準の論理枠を白背景内の
+  中央域へ配置し、2行時の行送りを明示して1行・2行の双方を検証する。
 - `point1`: 最大2行、最小6pt。
 - `room_name`: Area Text、最大2行、最小15pt。入力中の意図した改行を保持する。
 - `detail`: Area Text、最大18行、最小5pt。全文字保持、oversetなしを要求する。
@@ -316,6 +318,13 @@ AIと`text_layout_policy.config.json`の両方の契約とする。
   一意命名し、`fixed_text_clearance_contract.json`で最小間隔を宣言する。
 - 動的文字のvisible boundsと固定文字・固定separatorのvisible boundsが交差したら、
   `fits=true`でも不合格とする。
+- pointなど固定背景枠を持つ可変文字は、最終文字のvisible boundsが固定背景枠内に
+  収まることを別途検査する。論理TextFrameだけに収まっていても、文字が白枠などの
+  固定装飾から出た場合は不合格とする。
+- 固定背景枠と直後の色帯・写真・別セクションとの間隔も
+  `fixed_text_clearance_contract.json`へ宣言し、背景枠を拡張した結果の二次衝突を
+  検査する。`normal-03`のpoint背景は`fixed_point1_background`、
+  `fixed_point2_point3_background`として一意命名する。
 
 canonical targetの差し込み順は、派生JSONの`textBounds`配列で安定させる。
 `normal-03`の順序は次を正とし、Illustrator DOMのcollection indexやpage item順は
@@ -648,6 +657,8 @@ cleanup失敗、`fits=false`を0件にする。同一versionへの明示承認�
 - source、candidate、50% overlay、absolute diff、`黒=一致・白=差分`の二値mask、文字・写真・plan・設備・固定装飾のcropを保存する。
 - 二値maskは完全一致用threshold 0と、アンチエイリアス差を分離する実用thresholdの両方を保存し、threshold、差分pixel数、総pixel数、RMSEまたは同等の画像距離をreportへ記録する。
 - font、字形、文字run、tracking、scale、baseline、改行、写真crop、重なり順を目視する。
+- 複数行文字では文字そのものだけでなく、背景枠、罫線、角丸、下接する色帯を含む
+  原寸cropを確認する。`fits=true`やoversetなしだけで固定装飾内の収まりを代替しない。
 - API/Workerの完走や`fits=true`だけで視覚合格にしない。
 - 白く出た領域をtargetまたは固定要素ごとに分類し、base AI、sidecar、runtime、意図した構造差のいずれに属するか記録してから修正する。
 - 許容する構造差は、結合fieldの分割描画など理由・対象・cropをallowlist化する。説明されていない差分、新規WARN、fallback、欠落が1件でもあればrelease不可とする。
@@ -678,6 +689,7 @@ cleanup失敗、`fits=false`を0件にする。同一versionへの明示承認�
 - [ ] `requireExactSourceFrameName=true`
 - [ ] dynamic targetと固定文字の不要な重なりなし
 - [ ] `fixed_text_clearance_contract.json`対象の動的文字・固定文字・separator間隔が合格
+- [ ] 複数行dynamic文字が固定背景枠内に収まり、背景枠と隣接セクションも交差しない
 - [ ] `__plan_bounds_debug__/plan`が1個
 - [ ] `画像`rootが1個で、宣言どおりの写真slot、clip、placeholder
 - [ ] `画像`は背景より上・`画像キャプション`等の固定前景と文字より下で、固定画像やcleanup対象の混在なし
