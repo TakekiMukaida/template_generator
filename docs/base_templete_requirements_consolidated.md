@@ -1,493 +1,652 @@
-# `base_templete.ai` 統合要件
+# 現行 `residential-flyer` から見た `base_templete.ai` 要件
 
-更新日: 2026-07-14  
-対象: 新システムのテンプレート登録要件と、`templete_generator/legacy/basic-flow` で得られた既存知見
+更新日: 2026-07-24
+対象: 新規・改版する residential flyer 用 Illustrator テンプレート
 
-## 1. 結論
+## 1. この文書の基準点
 
-`base_templete.ai` の要件は、次の3種類に分けて扱う必要がある。
+この文書は、2026-07-22 時点の `residential-flyer` の実装から、
+`base_templete.ai` が満たすべき契約を逆算したものである。
 
-1. **AIファイル自体の要件**
-   - PDF互換、アートボード、レイヤー、TextFrame、写真枠、図面枠、フォントなど。
-2. **ランタイムとの契約**
-   - テキストの論理キー、写真スロット名、cleanup対象、差し込み単位など。
-3. **AI以外の運用要件**
-   - 派生JSON、サムネイル、Blob配置、DB登録、E2E検証など。
+- `residential-flyer` HEAD: `0590e96b09eb2d1c2a19dfafe838183f9765e239`
+- Illustrator runtime SHA-256:
+  `3d99275f9e39c02b8fb9bf59ec03c8146e7453146feda97f4dcee8236235126b`
+- runtime config SHA-256:
+  `71fa9a2cd9e9649692165054eecb56bed07052a033e3910bcd4fb526ad723619`
+- `named-contract-v2` exporter SHA-256:
+  `8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935`
+- 共通API、Worker、Illustrator runtimeはcommit済みのDEV確定版を基準とする。
 
-添付要件と既存資料の一部は矛盾して見えるが、実際には対象ランタイムが異なる。
+ここでは要件を次の3段階に分ける。
 
-- **新システム**は、APIが出力する18個の標準キーへAIを合わせる厳格な契約である。
-- **旧フロー**は、`template_manifest.json` と `B2_content_display_rules.py` により、テンプレート固有の結合・分割スロットを扱える。
+| 区分 | 意味 |
+| --- | --- |
+| runtime必須 | 満たさないとファイル欠落、対象欠落、重複、cleanup失敗などでジョブが失敗する |
+| strict受入必須 | 現行コードがfallbackやWARNで継続できても、新規・改版テンプレートでは合格にしない |
+| capability使用時必須 | 写真、間取り、帯、QR、設備、`property_version` vectorなどを使う場合だけ必要 |
 
-したがって、新システムへ登録するテンプレートは添付要件を正とする。旧フローで生成できることだけを根拠に、新システムでも利用可能とは判定しない。
+## 2. 結論
 
-今後の新規テンプレートは、可能であれば後述の「両対応構造」で作成する。これにより、テンプレート名に依存する条件分岐を増やさず、移行コストを抑えられる。
+`base_templete.ai` に必要なのは、単純な「18個のTextFrame」ではない。
 
-## 2. 要件の適用範囲
+APIが生成する18個のcanonical logical fieldを、次のいずれかへ宣言的かつ一意にbindingできることが本質である。
 
-| 区分 | `base_templete.ai` 内に必要 | AI外で必要 |
-| --- | --- | --- |
-| ドキュメント形式 | PDF互換AI、アートボード、private data | Illustrator/Workerのバージョン整合 |
-| テキスト | 境界PathItem、元TextFrame、論理名、文字スタイル | bounds、metadata、レイアウト計算結果 |
-| 写真 | 名前付きクリッピンググループ、マスク、画像 | 写真スロット登録、差し替え設定、入力画像 |
-| 間取り | `plan`境界、cleanup可能な既存図面 | 配置方式、入力間取り、保持条件 |
-| 帯・設備 | 専用レイヤー、動的配置可能な空間 | 帯資産、設備配置マスター |
-| フォント | 正しいPostScript名を持つTextFrame | Worker VMへの同一フォント導入 |
-| 色相変更 | 再配色可能なオブジェクトと除外レイヤー | `base_hue`、変更ロジック、代表色QA |
-| UI・リリース | なし | サムネイル、Blob、DB、E2E、ロールバック |
+1. 同名のTextFrameへ直接描画する。
+2. 複数のcanonical fieldを1つの物理TextFrameへ`join_nonempty`で結合する。
+3. 表示しない制御値を`non_rendered_control`にする。
+4. `property_version`のように、TextFrameではなく宣言済みの埋め込みvectorへ描画する。
 
-`base_templete.ai` 単体が正常でも、派生資産や登録情報が無ければ「利用可能なテンプレート」にはならない。
+したがって、logical field数と物理TextFrame数は一致しなくてもよい。ただし、全logical fieldについて、描画先または非描画理由が一意でなければならない。
 
-## 3. 全ランタイムに共通するAI要件
+新規strictテンプレートの最小原則は次のとおりである。
 
-### 3.1 ファイルとドキュメント
+- `base_templete.ai`を正本とする。
+- `adjusted_text_bounds.json`へ`runtimeProfile = "strict-named-contract-v1"`を明示し、
+  profile未指定のlegacy互換処理へ暗黙fallbackさせない。
+- 1つのcanonical targetに対し、論理境界と物理rendererをそれぞれ1つだけ持つ。
+- 名前・レイヤーの完全一致を使い、座標、内容、collection indexによるfallbackへ依存しない。
+- 写真、間取り、設備、vectorの個数と名前をsidecarで明示する。
+- debug、library、slot、制作参照用オブジェクトを最終PDFへ残さない。
+- AI内のフォント、リンク、文字run、クリッピング、重なり順をVM Illustratorで再現できるようにする。
 
-- ファイル名は既存契約どおり `base_templete.ai` とする。`templete` の綴りを変更しない。
-- Adobe Illustratorで再編集できるAI形式とする。
-- 「PDF互換ファイルを作成」を有効にする。
-- Illustrator private dataを保持する。
-- 暗号化・パスワード保護をしない。
-- Workerにない外部プラグインを必要とする効果を使わない。
-- 重要要素をアートボード外へ置かない。
-- 静的ロゴや装飾画像は原則埋め込み、リンク切れを残さない。
-- 不要な非表示オブジェクト、作業途中の候補、作成者PC固有の絶対リンクを残さない。
+## 3. 現行の処理フロー
 
-現行の通常チラシでは、1アートボード、A4横、`841.89 × 595.276 pt`、PDF回転0を合格条件とする。将来ほかの用紙サイズを扱う場合は、AIだけを例外化せず、ランタイム側の用紙capabilityを先に定義する。
+```text
+Template.base_ai_file_path
+        │
+        ▼
+Workerが base_templete.ai をダウンロード
+        │
+        ├─ ジョブごとに final_templete.ai へコピー
+        ├─ adjusted_text_bounds.json を配置
+        ├─ image_replace.config.json、写真、plan、帯、QR、設備を配置
+        ▼
+Illustrator runtime
+        │
+        ├─ テキスト差し込み
+        ├─ 写真差し替え
+        ├─ 間取り配置
+        ├─ 帯・QR・設備・property_version配置
+        ├─ 色相変更
+        ├─ 全PlacedItemの埋め込み
+        ▼
+final_output.ai / final_output.pdf / adjusted_text_bounds.json / log
+```
 
-### 3.2 正本の扱い
+`final_templete.ai`と`final_output.ai`はジョブ成果物であり、テンプレート正本ではない。
 
-- `base_templete.ai` をテンプレートの正本とする。
-- ジョブごとに正本をコピーして案件用AIを作る。
-- 固定の `final_templete.ai` や `final_output.ai` をテンプレート資産として管理しない。
-- 原本デザインAIを直接上書きせず、変換済み正本を別パスで管理する。
-- AIを変更した場合は、座標・メタデータ・ハッシュを必ず再生成する。
+## 4. ファイル・ドキュメント要件
 
-### 3.3 デバッグ境界
+### 4.1 runtime必須
 
-テキストと間取りの配置範囲は、AI内に機械可読なPathItemとして保持する。
+- ファイル名は誤記を含む既存契約どおり`base_templete.ai`とする。
+- 新規・改版strict bundleは`adjusted_text_bounds.json`へ
+  `"runtimeProfile": "strict-named-contract-v1"`を持たせる。未知profileはhard error、
+  profile未指定は既存releaseのlegacy互換だけに限定する。
+- Adobe Illustratorで正常にopen、save、PDF exportできるAIであること。
+- 暗号化、パスワード、ユーザー操作を要求する警告、Workerにないplugin依存を持たないこと。
+- 静的PlacedItemを使う場合は、VMからリンク先を解決できること。実運用では静的画像を埋め込み、作成者PC固有のリンクを残さないこと。
+- runtimeは最後に全PlacedItemを埋め込み、1件でも埋め込みに失敗するとジョブを失敗させる。リンク切れを許容しない。
+
+### 4.2 strict受入必須
+
+- 通常チラシはアートボード1面、A4横、`841.89 × 595.276 pt`、回転0とする。
+- 「PDF互換ファイルを作成」を有効にし、AI private dataとPDF互換ページの両方を保持する。
+- 重要要素をアートボード外へ置かない。例外は非印刷の埋め込みlibraryだけとする。
+- ベースAIをPDFとして直接開いても、debug、slot、library、制作メモ、差し替え候補が印刷されないこと。
+- 不要な非表示要素、重複候補、`copy`や日付付きの類似レイヤーを残さないこと。
+
+アートボード1面・A4横・PDF互換は現行JSXがすべてを強制検査しているわけではないが、帯の位置合わせ、QR座標、設備・vectorのcontainment、最終PDFの1ページ契約を安定させるための受入要件である。
+
+### 4.3 レイヤー管理の推奨標準
+
+新規・改版テンプレートでは、見た目だけでレイヤーを分けるのではなく、runtimeでの役割、置換単位、cleanup境界を基準に分離する。推奨root構造は次のとおりである。未使用capabilityのレイヤーは作らない。
+
+```text
+__property_version_output__     # runtime出力。base AIでは空
+__property_version_slots__      # named slot。非表示・非印刷
+__property_version_library__    # 埋め込み原本。非表示・非印刷
+__equipment_output__            # runtime出力。base AIでは空
+__equipment_slots__             # named slot。非表示・非印刷
+__equipment_library__           # component原本。非表示・非印刷、原則artboard外
+__plan_bounds_debug__           # plan境界のみ。非表示・非印刷
+__text_bounds_debug__           # canonical text境界のみ。非表示・非印刷
+帯                              # 帯差し替え対象だけ
+図面                            # plan cleanup対象と保持対象注記だけ
+テキスト                        # dynamic TextFrameと固定文字
+パーツ                          # 固定vector装飾
+画像キャプション                # 写真に重ねる固定文字・前景装飾
+画像                            # 差し替え写真のclipped groupだけ
+背景                            # cleanupしない固定背景
+```
+
+- root名、child名、用途はsidecarと完全一致させ、同名rootを複数作らない。
+- 差し替え写真は`画像`へ集約し、固定画像、固定vector、制作参照を混在させない。
+- 差し替え写真に重ねる固定キャプションや前景装飾は、画像slot groupへ混在させず`画像キャプション`などの固定前景レイヤーへ分離する。
+- z-orderは上から`画像キャプション`（または固定前景）、`画像`、`背景`を基本とする。レイヤー移動後も、原稿の重なり順、キャプション表示、クリップ結果が変わらないことを同一DPI差分で確認する。
+- 固定RasterItemは、固定要素だけの`固定画像`または対応する固定装飾レイヤーへ置き、`fixed_<role>`で一意に命名する。runtimeのcleanup対象へ置かない。
+- plan、帯、設備、vectorは、それぞれのdestination/cleanup/library/slot/output境界を共有しない。固定デザインをcleanup対象へ混在させない。
+- debug、library、slot、制作参照は非表示・非印刷とする。outputは表示・印刷可能でも、base AIでは空にする。
+- 動的オブジェクト名はdocument全体で一意にし、ancestorとdescendantへ同じ名前を付けない。
+- レイヤー順、表示、印刷、lock、object数、cleanup ownerはstrict監査対象とし、座標だけで用途を推定しない。
+
+`image_layer_contract.json`をstrict QA用sidecarとして用意する場合は、写真root、各slot group、clip、placeholder、固定キャプション、固定画像、想定z-orderを宣言する。現行runtimeの必須入力ではないため、これだけを根拠に置換処理を変更せず、`image_replace.config.json`とAI実数の一致を同時に検査する。
+
+runtimeの`PlacedItem` / `RasterItem`走査へ入る固定画像は、`fixed_raster_contract.json`で`replaceable=false`と宣言するだけでなく、`image_replace.config.json`の`protectedCandidates`へobject名を完全一致で列挙する。`protectedCandidates`は「警告を隠すだけ」の設定ではなく、該当candidateを置換禁止として画像rule照合前に除外する契約とする。runtimeは該当項目を`[IMG][FIXED]`として記録し、`[IMG][UNMATCHED]`や置換件数へ含めない。`protectedCandidates`に存在しない固定RasterItem、存在しない名前、重複名、写真slot名との衝突はstrict不合格とする。
+
+## 5. canonical text契約
+
+### 5.1 canonical logical field
+
+現行resolverは次の18項目を生成する。
+
+```text
+property_version
+property_type
+is_it_done
+completion_date
+price
+room_size
+room_type
+life_information_distance
+life_information_name
+walking_time
+station_name
+line
+railway
+detail
+point3
+point2
+point1
+room_name
+```
+
+新規テンプレートの価格名は`price`とする。`prise`などは既存テンプレート互換aliasであり、新規命名に使わない。
+
+### 5.2 physical renderer数
+
+- 18はlogical field数であり、TextFrame数ではない。
+- direct bindingでは、logical field名と同名の境界PathItem、同名のTextFrameを1つずつ用意する。
+- 1つの物理TextFrameへ複数値を入れる場合、`canonical_render_contract.json`のderived bindingとして宣言する。
+- 現行APIがcanonical結合で実行できるoperationは`join_nonempty`だけである。
+- 非描画値は`non_rendered_control`として宣言する。
+- 一般的なsplit、fan-out、任意の計算式は現行canonical adapterの標準機能ではない。既存runtimeに個別policyがあっても、新規テンプレートで暗黙利用しない。
+- TextFrameとvectorの二重描画、同じlogical fieldへの複数write、未宣言の物理targetを禁止する。
+
+例:
+
+```json
+{
+  "schemaVersion": 1,
+  "derivedBindings": [
+    {
+      "target": "completion_display",
+      "sources": ["completion_date", "is_it_done"],
+      "operation": "join_nonempty",
+      "separator": " "
+    }
+  ]
+}
+```
+
+`point3`を任意入力にする場合、`text_bounds`を枠外へ逃がしてはならない。枠外配置は
+空値処理ではなく、印刷物外への残存、不要なcleanup、座標fallbackの原因になる。
+`point2`と`point3`を同じ行に表示するデザインでは、次を標準とする。
+
+- 物理TextFrameと境界は`point2_point3_display`の各1個だけにする。
+- `point2`と`point3`は`derived_input`として同じtargetへbindingする。
+- `operation = join_nonempty`、`separator = "・"`、`emptyBehavior = clear`を宣言する。
+- `point3`が空なら`point2`だけを表示し、区切り記号を表示しない。
+- `point2`が空なら`point3`だけを表示し、両方が空なら物理TextFrameと境界をclearする。
+- 固定区切り文字のTextFrameやoutlineをAIへ残さない。
+- `point3`あり、`point3`なし、両方なしの3fixtureを検証する。
+
+### 5.2.1 元ネタの文字組みを保つ複合表示
+
+元ネタが1つのTextFrameと複数の文字runで組まれている表示を、canonical field数に合わせて
+複数の物理TextFrameへ分割してはならない。分割すると、同じ値を流してもtracking、
+kerning、baseline、文字間、cleanup境界が変わり、白色差分が残る。
+
+- `completion_date`と`is_it_done`が元ネタで連続する1枠なら、
+  `completion_date_and_is_it_done`へ`join_nonempty`し、元TextFrameの文字runを保持する。
+- `railway`と`line`が元ネタで連続する1枠なら、`route_display`へ`join_nonempty`する。
+- `walking_time`や`room_size`の単位・接尾辞が固定デザインなら、動的TextFrameは数値部分だけにし、
+  固定部分をoutline化するか、動的境界と重ならない固定vectorとしてcleanup対象外へ置く。
+  入力側の単位はlayout policyで除去する。固定接尾辞をTextFrameのまま動的境界へ重ねてはならない。
+- 結合順、separator、空値処理、最終ownerを`canonical_render_contract.json`へ明示する。
+- 元ネタと同一値を流した300dpi出力について、黒=一致・白=差分の二値maskを作り、
+  複合表示の白差分が増えた場合はTextFrame分割ではなく元の文字組みへ戻す。
+
+### 5.3 論理境界
+
+テキストの論理境界は次の構造にする。
 
 ```text
 __text_bounds_debug__
-└── <text-key>       # テキストごとの境界
+├── property_type
+├── price
+├── room_name
+└── ...
+```
 
+各target境界は次を満たす。
+
+- `__text_bounds_debug__`配下にあるPathItemである。
+- `closed = true`、`guides = false`、`clipping = false`である。
+- path pointが4個の軸平行長方形である。
+- 幅、高さがともに0より大きい。
+- target名が空でなく、同じ名前が1個だけ存在する。
+- 実際に使用できる文字表示領域を表し、隣の動的targetや固定文字を不用意に含まない。
+- 境界は現在のサンプル文字のglyph幅ではなく、そのtargetへ許容する入力領域全体を表す。左右寄せの向き、固定separator、隣接targetとの間隔まで含めて設計する。
+- fixed decorationや印刷対象をdebugレイヤーに置かない。
+
+builderの`requireName`は`true`であり、無名PathItemはtargetとして扱えない。
+
+### 5.4 元TextFrame
+
+direct bindingの元TextFrameは次を満たす。
+
+- アウトラインではなく編集可能なTextFrameである。
+- target名とTextFrame名が完全一致する。
+- 宣言・抽出された`sourceTextFrame.layerPath`上に、同名TextFrameが正確に1個存在する。
+- `__text_bounds_debug__`配下には置かない。
+- 本番で使うfont、サイズ、tracking、kerning、leading、横倍率、縦倍率、baseline shift、塗り、線、線幅、文字runを保持する。
+- 空のダミーではなく、意図する文字組みとrunを抽出できるサンプル文字を持つ。
+- dynamic target同士の領域を重ねない。runtimeはtarget境界と重なるTextFrameを削除対象として収集するため、固定文字との重なりも避ける。
+- canonical値の間にある固定separatorはdynamic TextFrameへ混在させない。変更しないseparatorはoutline化した固定vectorなど、text cleanupの所有外へ置く。
+- `背景`配下のTextFrameは保護される特殊挙動がある。これを通常のdynamic target解決に利用しない。
+
+strictテンプレートでは`text_layout_policy.config.json`の既定または各itemに、次を明示する。
+
+```json
+{
+  "requireExactSourceFrameName": true
+}
+```
+
+この指定がある場合、runtimeはtarget名とsource layer pathが一致するTextFrameを正確に1個要求し、0個または複数なら失敗する。
+
+### 5.5 fallbackの扱い
+
+現行コードには既存テンプレート用の互換fallbackが残っている。
+
+- exporter: 完全一致の次にoverlap area、center distanceを使用できる。
+- runtime: 名前が無い場合に内容、座標、collection indexから元TextFrameを推定できる。
+- API: `price`、生活情報キーなど一部aliasを変換できる。
+
+これらはlegacy互換であり、新規・改版strictテンプレートの設計手段ではない。受入時は次を要求する。
+
+- 全targetが名前とlayerで解決される。
+- spatial、contents、collection index fallbackが0件である。
+- missing、duplicate、multi-write、unknown target、fallback WARNが0件である。
+
+### 5.6 レイアウトと文字収まり
+
+AIは、sidecarのlayout policyが成立するだけの物理構造を持たなければならない。
+
+- 1行項目はPoint Text、複数行本文はArea Textを基本とする。
+- `detail`などArea Textは、実glyph composition、全文字保持、overset、実行数で判定できる面積を持つ。
+- `maxLines`は表示可能行数、`maxInputLines`は入力切り捨て上限であり、同じ意味ではない。
+- 入力を切り捨てる仕様は明示し、施設名と距離など対になる列で行数を一致させる。
+- `fitToLogicalBounds`や`validateToLogicalBounds`を使う場合、論理枠を実デザイン上の安全領域に合わせる。
+- validation用の論理枠を元TextFrameの配置anchorとして暗黙利用しない。元位置を保持するか、論理枠へ再配置するかをpolicyで明示し、右寄せ・中央寄せを含むsource-referenceで確認する。
+- 数字と単位、prefix/suffix、路線ペアなど複数styleが必要な場合は、TextFrame内の文字runまたは宣言済み`templateValuePattern`、`linkedSuffix`、`combinedLinePair`を使う。
+- 固定prefix/suffixをcanonical値と二重表示しない。
+- 空値では元文字とtarget境界が除去される。空値後に固定サンプル文字を残さない。
+- 最終的に各dynamic TextFrame名は1個だけでなければならない。
+
+### 5.7 フォント
+
+- dynamic TextFrameの全PostScript名をDEV/PROD VMのIllustratorで解決できること。
+- MacとWindowsで異なるPostScript名、`Pro`と`Pr6N`、類似familyを同一視しないこと。
+- 不足フォントの自動置換を合格にしないこと。
+- 複数文字run、横・縦倍率、特色のtintとbase colorまでmetadataと最終PDFで照合すること。
+- 固定文言をアウトラインにする場合、今後動的変更しないものに限る。canonical fieldの代用品として無名outlineを置かないこと。
+
+## 6. 写真枠
+
+写真を使うテンプレートは、枠数とslot keyをテンプレートごとに宣言する。4枠固定とは限らない。
+
+推奨構造:
+
+```text
+画像キャプション                # 写真に重ねる固定文字・前景装飾
+└── img_living__caption_en      # slot group外の固定TextFrame
+画像                            # 差し替え写真専用root layer
+└── img_living                 # clipped=trueのGroupItem
+    ├── clipping mask         # clipping=trueのPathItem 1個
+    └── placeholder           # RasterItemまたはPlacedItem 1個
+```
+
+要件:
+
+- 枠の祖先GroupItemを`img_<slot-key>`と命名する。
+- strict新規・改版では、差し替え写真のGroupItemを`画像`root layerへ集約する。
+- clipping maskを`img_<slot-key>__clip`、placeholderを`img_<slot-key>__placeholder`と命名し、各1個にする。
+- slot keyは`image_replace.config.json`のruleの`to`ファイル名stem、およびDBのproperty photo type keyと一致させる。
+- 同じslot名をancestor/descendantへ重複付与しない。
+- clipping maskは1個、置換対象画像は1個を基本とし、両方のboundsを正にする。
+- placeholderをクリッピング階層内へ置き、置換後のPlacedItemが同じ親と重なり順へ戻れる構造にする。
+- 写真上の固定キャプションや前景装飾はslot groupの外へ出し、`img_<slot-key>__caption[_<role>]`のように一意命名して固定前景レイヤーへ置く。写真差し替えcleanupへ巻き込まないこと。
+- 写真を`PlacedItem`または`RasterItem`としてruntimeが探索できること。
+- portrait、landscape、missing写真、連続ジョブでcropとclipを検証すること。
+- `preserveFullSource`を使う場合、source size、crop box、visible windowをmetadataから再現できる構造にすること。
+- 新規・改版で後からトリミング調整する可能性がある写真枠は、`preserveFullSource=true`を推奨する。元画像全体を埋め込み、見える範囲はclipping maskと`visibleWindow`で管理し、事前cropした画素だけに破壊的置換しない。
+- `画像`root layerへ固定ロゴ、人物の固定写真、背景RasterItem、plan、帯、QR、制作参照を置かないこと。
+- runtimeの画像探索対象に入る固定RasterItemは、画像置換candidateから明示除外できる名前・layer contractを持たせる。固定画像が`[IMG][UNMATCHED]`として残る構造はstrict不合格とする。
+- 固定RasterItemのobject名を`image_replace.config.json.protectedCandidates`へ完全一致で列挙し、`fixed_raster_contract.json`の`replaceable=false`項目と相互一致させる。protected項目は置換ruleより先に除外し、`[IMG][FIXED]`として監査可能にする。
+- `画像`root layerと固定キャプションのz-orderをsidecarまたはmanifestへ記録し、背景より前、固定キャプション・前景装飾・文字より後ろであることを監査すること。
+
+現行runtimeはobject名、file名、layer名、layer path、祖先名、英字label位置からもruleを探せる。しかしstrict受入では、`img_<slot-key>`の一意な名前によるmatchを正とし、label位置や元file名だけに依存しない。
+
+## 7. 間取り
+
+現行runtime configは次を使用する。
+
+```text
+targetLayer      = __plan_bounds_debug__
+targetName       = plan
+cleanupLayer     = 図面
+destinationLayer = 図面
+fitMode          = cover
+alignAnchor      = CENTER
+```
+
+AI要件:
+
+```text
 __plan_bounds_debug__
-└── plan             # 間取りの配置境界
+└── plan                       # 閉じた4点PathItem 1個
+
+図面                            # 置換前図面と、必要なら保持注記
 ```
 
-各境界PathItemは次を満たす。
+- `plan`は名前付き、非guide、非clipping、正の幅・高さを持つ長方形PathItemとする。
+- `plan`を正確に1個だけ置く。
+- `図面`レイヤーを1個だけ用意し、置換時に消してよい旧図面をまとめる。
+- 保持する注記は現在、次の完全な文言を含むTextFrameだけがcleanup時に保持される。
 
-- 閉じた4点の軸平行長方形である。
-- `guides = false`、`clipping = false` である。
-- 幅と高さが0より大きい。
-- 名前が空でなく、同一用途内で一意である。
-- 実際に文字または間取りを表示できる範囲を表す。
-- 最終出力ではdebugレイヤーごと削除でき、固定デザインを含まない。
+```text
+※図面と現況が相違する場合は現況を優先致します。
+※設置されているインテリア家具はディスプレイ用になります。
+```
 
-回転長方形、ガイド化したパス、グループの奥に隠れた同名境界は使用しない。
+- 上記以外の固定要素を`図面`cleanup対象へ混在させない。
+- portrait、landscapeのplan AI、clip、回転、重なり順、連続ジョブを検証する。
 
-### 3.4 動的TextFrame
+現行configは`requireName=false`で、対象名が見つからなければ先頭guideへfallbackできる。これは互換挙動であり、strict受入では`plan`の完全一致1件を要求する。
 
-- 可変文字はアウトライン化せず、編集可能なTextFrameとして残す。
-- 非表示・ロック状態にしない。
-- 境界PathItemと視覚的に重なる位置へ置く。
-- 本番で使うフォント、色、サイズ、行送り、文字組み、揃えを設定する。
-- 空文字ではなく、想定長に近いサンプル文字列を入れる。
-- 可変長項目はArea Textを優先し、1行の短い項目だけPoint Textを検討する。
-- 動的領域内へ、削除されると困る固定文言を重ねない。
-- 文字を0.1ptへ縮小して隠す、初期文字を残す、といった回避を行わない。
+## 8. 帯とQR
 
-原本でアウトライン化済みの固定装飾文字は、動的TextFrameと同一視しない。原フォントを特定できず、かつ文言が業務上不変な場合は、元アウトラインを固定装飾として保持し、宣言的入力変換で対応キーの文字注入を無効化する。不可視TextFrame、極小TextFrame、同一文言の二重表示は使用しない。
+### 8.1 帯
 
-新システムでは、TextFrameにも境界と同じ論理名を明示する。旧抽出処理は重なり面積による推定も行えるが、新規テンプレートの本流では推定へ依存しない。
+`supports_band_override=true`のテンプレートでは、runtimeは`帯`レイヤーの内容をすべて消してから帯AIを読み込む。
 
-### 3.5 フォント
+- `帯`へ消してはいけない固定ロゴ、本文、背景を置かない。
+- 帯と一緒に差し替える要素だけを`帯`へ置く。
+- root layer名に`帯`を含む別レイヤーは、帯差し替え成功後に非表示化される。類似名を残さない。
+- 帯のartboardとテンプレートのactive artboardで位置合わせできるよう、用紙サイズと原点を一致させる。
+- 帯非対応テンプレートはDBで`supports_band_override=false`を明示する。
 
-- 動的TextFrameの全フォントを、DEV/PROD Workerから同じPostScript名で解決できるようにする。
-- MacとWindowsで異なるPostScript名、類似ファミリー、`Pro`/`Pr6N`違いを混同しない。
-- 不足フォントの自動置換を合格にしない。
-- 固定文字は、Worker導入済みフォントのTextFrameか、今後変更・検索・色変更しないことを確認したアウトラインにする。
-- PDF互換部分にフォントが見えていても、Illustrator再保存時の置換は防げないため、AI private data側を実機確認する。
-- アウトライン化済み文字の原フォントが不明なときは、「近いフォント」で置き換えない。動的化が必要なら原フォントの入手または正式な代替グリフ資産を必須とし、入手できない状態では動的TextFrame版を合格にしない。
-- `base_text_bounds.json` の代表スタイル値だけをフォントサイズの正本にしない。複数文字runや抽出時のマッチ誤差があるため、原AIから取得した `base_templete_text_frame_metadata.json` の `fontSizes`、文字run、同一dpiの実画像を相互照合する。
+### 8.2 QR
 
-### 3.6 静的デザインの保全
+QR位置はAI内のslotではなく、選択した帯の`qrSlotMeta`から決まる。
 
-- 原本の配色、座標、透明、マスク、トリミング、文字揃えを維持する。
-- デバッグレイヤーを除いた原本と変換後を、side-by-sideと重ね合わせ差分の両方で確認する。
-- 座標だけでなく、可視アウトライン、CMYK/特色、tracking、kerning、横・縦倍率、baseline shift、leadingも監査する。
-- 固定の会社情報、支店、担当者、電話、QR、帯が物件データと矛盾しないことを確認する。
+- `supports_qr=true`の場合、`qrSlotMeta`が示すartboard左上基準の矩形を空ける。
+- QRは`帯`または`qrSlotMeta.destinationLayer`へ配置される。
+- QRの下に白背景が作成されることを前提にデザインする。
+- QR領域に既存RasterItemを置く場合、runtimeの占有率判定で削除される可能性がある。
+- QR非対応テンプレートはDBで`supports_qr=false`を明示する。
 
-### 3.7 文字組み・タイポグラフィーの視覚忠実度
+## 9. `property_version` vector capability
 
-`fits = true`、`styleMatchedCount`の一致、PDF生成成功は必要条件にすぎず、原本デザインを再現できたことの証明にはならない。文字が枠内に収まっていても、フォント、文字サイズ、文字幅、位置、改行、大小関係が原本と異なる場合は不合格とする。
+`property_version_slot_contract.json`を使う場合、`property_version`はTextFrameではなく埋め込みoutlineを描画できる。
 
-原本画像または原本AIのレンダリングを、文字表現に関する視覚上の正本として扱う。各TextFrameについて、少なくとも次を原本と照合する。
+必須構造:
 
-- フォントファミリーとPostScript名
-- 大文字・小文字、全角・半角、記号、接頭辞、接尾辞
-- フォントサイズと、同一文言内にある数字・単位・補足文字のサイズ比
-- tracking、kerning、横倍率、縦倍率
-- leading、baseline shift、行数、改行位置
-- 左右中央揃え、アンカー位置、TextFrameの幅と高さ
-- X/Y座標、回転角、周辺要素との間隔
-- 塗り、線、線幅、透明度
+```text
+__property_version_library__    # variant原本
+__property_version_slots__      # named slot
+__property_version_output__     # base AIでは空
+```
 
-フォント名、大小文字、行数、揃えは原本と一致させる。数値で取得できるサイズ、字間、行送り、座標、回転角は原本値を既定値とし、差を許容する場合はテンプレート固有の根拠と許容値をリリース資料へ記録する。原本が画像しかなく数値を取得できない場合は、同一解像度の重ね合わせで文字輪郭、ベースライン、占有幅、占有高を合わせる。
+要件:
 
-フォントサイズが一致していても、原本TextFrameまたは文字runに横倍率・縦倍率が設定されていれば字幅と間隔は一致しない。フレーム全体と文字runごとの `horizontalScale` / `verticalScale` を原AIから採取し、置換後に100%へ初期化せず引き継ぐ。`normal_02` では、間取り種別と専有面積の数値が横・縦130%である。完成予定、訴求2・3、鉄道路線は原本の複合TextFrameを保持し、フレーム全体は100%のまま扱う。これらをフォントサイズとは独立した必須値として検査する。
+- 3レイヤーを互いに異なる名前のroot layerとして各1個だけ置く。
+- contractの`sourceMode`を`embedded_outline_slots_v1`とする。
+- `targetName`に対応するlogical boundを`__text_bounds_debug__`に1個持つ。
+- source reference、各variant、slotをcontractどおりの名前で各1個だけ置く。
+- slotのvisible boundsをcontractの`boundsPt`と0.02pt以内で一致させる。
+- variantはruntimeで拡大縮小せず、slot中心へ平行移動するだけで収まる寸法にする。
+- output layerを空にする。
+- libraryとslotはbase PDFに印刷されない状態にする。
+- variant出力をactive artboard内へ収める。
+- `RENOVATION`、`REFORM`、空値を検証し、未知値はerrorにする。
+- 実行後にsource reference、library、slotがすべて除去され、outputだけが残ること。
 
-同じ表示文字列でも、原本の1つのTextFrameを複数フレームへ分割したり、複数フレームから再構築したり、同じ文字列を再代入したりすると、字間、文字run、アンチエイリアス、クリッピング、重なり順が変わる。元ネタ同一情報ケースでは、原本と内容が同じTextFrameへ文字列・スタイル・座標を再設定せず、そのオブジェクト自体を無変更で保持する。複数入力キーが原本では1つのTextFrameになっている場合は、宣言的変換で入力を結合し、従属キーを仮想入力として扱う。`normal_02` では、`completion_date + is_it_done`、`point2 + point3`、`railway + line` がこの対象である。
+vectorを使わず、`property_type`だけで見出しを表現するテンプレートでは、`property_version`を`non_rendered_control`として宣言する。意味の異なる固定見出しへ誤bindingしない。
 
-AIから境界JSONを生成する際は、動的オブジェクト名の完全一致を座標の重なり・近接判定より優先する。広い論理枠が隣のTextFrameへ重なる場合、近接判定だけでは別キーを誤対応させるためである。原本オブジェクトを別レイヤーへ復元する場合は、親グループのクリッピングと重なり順も検査し、レンダリング画像の対象領域に必要量の実画素が存在することを確認する。
+## 10. 設備 capability
 
-Point Textの縦位置は、原本TextFrameの幾何上端またはベースラインを明示的なアンカーとして固定する。塗りと同色の線がある文字を可視境界で左上へ再配置すると、線幅の半分だけX/Yがずれるため、左・上アンカーは幾何境界、右揃え端は用途に応じて可視境界を使い分ける。`MIDDLE` で論理枠へ再配置すると、文字列の字形、行数、縮小後の実寸高によってY座標が変わるため、原本再現を要求する動的文字には使用しない。行数増加用のlayout directiveも、忠実度固定のアンカーを無断で上書きしてはならない。
+設備はテンプレートごとに、DB asset配置方式またはAI内embedded library方式のどちらを使うか宣言する。
 
-収まり判定には、元サンプル文字列の実幅ではなく、そのテンプレートで利用可能な論理枠を使う。短い元文言の実幅を上限にすると、2桁の徒歩分数、長い物件名、駅名、生活情報だけが不要に縮小される。原本の行数上限を超える入力は、原本の見出しやY座標を動かして押し込まず、表示件数制限、入力選定、または根拠を記録した縮小で処理する。
+### 10.1 embedded library方式
 
-原本再現対象の1行文字は、収まりだけを理由にポイント数を下げてはならない。ポイント数の縮小は文字高と周辺要素との大小関係も変えるためである。論理枠を使っても長い入力が収まらず、改行も許容できない場合は、テンプレート固有の要件として明記した範囲内で横倍率を調整し、ポイント数、上端Y、行数を維持する。横倍率の下限は実データで重ね合わせ検証し、無制限な長体化は許可しない。
+`equipment_slot_contract.json`の`sourceMode = embedded_library_slots_v1`を使う場合、次が必要である。
 
-複数行のArea Textも同様に、原本ポイント数を先に固定する。長い本文に横倍率調整を認める場合は1行文字より厳しい下限を設定し、文字高、行送り、領域、見出しを維持した状態で全実データの収まりを検証する。
+```text
+__equipment_library__           # component原本
+__equipment_slots__             # count別named slot
+__equipment_output__            # base AIでは空
+```
 
-外接矩形の一致だけでは合格にしない。別フォントでも幅と高さは合わせられるが、大文字の形、ストローク、線幅、文字内の空白は一致しない。固定色の装飾文字は、外接矩形に加えて、同一dpiでの塗りピクセル数、シルエット差分、線幅を検査する。`normal_02` の `Renovation` は今回の文字座標・サイズ修正の対象外とする。枠外にある `Reform` 候補（メタデータ上の文言は `リフォームver`、位置 `[520.783, 133.459]`）の再利用可否を別途確認し、それまでは既存表現を変更しない。
+- 3レイヤーを異なる名前のroot layerとして各1個だけ置く。
+- library内のgroup layer、component layer、slot group、slot itemをcontractどおりの名前で一意にする。
+- componentに実描画itemを1個以上含める。
+- outputを完全に空にする。
+- libraryとslotを非表示・非印刷とし、library artworkはartboard外へ置く。
+- runtimeは拡大縮小せず、componentのvisible bounds中心をslot中心へ移動するだけで配置できるようにする。
+- count別slot数と選択component数を一致させる。
+- すべての出力をcontractのregionとactive artboard内へ収める。
+- 許可したpair以外を重ねない。
+- 空グループのlabelを出さない。
+- 未知component、capacity不足、duplicate、collision、overflowをerrorにする。
+- 実行後にlibraryとslotが完全に削除されること。
 
-ランタイム契約へ合わせるためであっても、原本の文字組みを無断で再設計してはならない。1行を2行にする、2枠を3項目で共有する、連続した文言を離れた列へ分割する、見出しを削除する、といった変更が必要な場合は、AIを歪めて納品せず、先に入力変換または宣言的なランタイムcapabilityを実装する。
+改修済み設備を紙面上のグループとして持つ場合も、固定outlineの寄せ集めではなく
+embedded componentとしてレイヤー管理する。normal-03の標準groupは次のとおりである。
 
-`normal_02`の原本画像と3件の生成PDFを透過比較した際、次の差異を見逃していた。これらは今後すべて不合格例として扱う。
+- `new_exchange`: システムキッチン、ユニットバス、洗面化粧台、トイレ、建具、食洗機、`pipe_update`
+- `new_replace`: 全室クロス、フローリング
+- `other`: ハウスクリーニング
+- `pipe_update`の表示名は「配管更新」とし、他の交換済み設備と同じpalette、slot、count別配置規則を使う。
+- 各groupのlabel、component原本、count別slotを一意名のchild layerで管理し、選択されていない設備や空group labelを出力しない。
 
-| 対象 | 原本で維持すべき特徴 | 不合格例 |
-| --- | --- | --- |
-| `Renovation`見出し | 青色、title case、手書き調、所定の大きさ・角度・位置 | 全大文字の`RENOVATION`へ変更、白塗り＋青線へ変更、別フォント、縮小、位置ずれ、または欠落 |
-| 完成状態・完成日 | 連続した1行として読めるサイズ、ベースライン、間隔 | 項目を離して配置し、不自然な空白を作る、文字を小さくする、基準線をずらす |
-| 物件種別 | 大きな1行見出しとして中央付近に配置 | 小さな2行へ変更し、右または下へ寄せる |
-| 物件名 | 原本と同じフォントサイズ、ベースライン、開始位置 | 枠に収まることを優先して過度に縮小し、位置をずらす |
-| 訴求ポイント | 2つの均衡した枠、原本どおりの文字量と余白 | 3項目を2枠へ押し込み、極小化、区切り消失、衝突、欠けを起こす |
-| アクセス・徒歩 | 鉄道会社・路線・駅・徒歩分数が自然な連続性と大小比を持つ | 鉄道会社と路線を離れた列へ分割する、徒歩分数と単位のサイズ比・間隔を失う |
-| `Life Information` | 見出し、本文のサイズ、行送り、点線リーダーを維持 | 見出しや本文のサイズ変更、行送りのずれ、点線リーダーの長さ・位置ずれ |
-| 間取り表示 | 畳数・間取り種別・単位の大小関係を維持 | 全文字を同じ大きさにする、または原本と異なる比率へ縮小する |
-| 物件概要 | `【物件概要】`見出し、本文サイズ、行送り、折返し、箇条書きを維持 | 見出しの欠落、フォント縮小、不自然な折返し、行間・記号の変更 |
+### 10.2 DB asset方式
 
-写真、間取り図、物件値そのものが原本と異なる比較では、それらの内容差を評価対象から除外してよい。ただし、文字枠の骨格、文字スタイル、固定見出し、基準位置は一致させる。可能な限り、原本と同じ文字列を注入する「原本再現用fixture」も用意し、文字輪郭そのものを比較する。
+外部設備AIを使う場合は、AI内に最大件数を収める領域と、設定が参照するdestination/cleanup layerを用意する。固定デザインをcleanup対象に置かない。座標、順序、最大数、row、pitchはDBまたは配置profileと同じversionで検証する。
 
-## 4. 新システムで必須となるランタイム契約
+設備は0件、1件、部分選択、最大件数、未知ID、連続ジョブを検証する。
 
-### 4.1 標準18テキストキー
+## 11. 色相変更と固定要素
 
-完全な通常テンプレートは、次の18キーを1キー対1境界対1TextFrameで持つ。
+`templateHueShiftDeg`が0以外の場合、runtimeはAI内のvector色を広く変更する。既定で除外されるlayer prefixは次だけである。
 
-| 分類 | キー |
+```text
+__text_bounds_debug__
+__plan_bounds_debug__
+帯
+図面
+```
+
+- 色相変更するテンプレートは、基準色とDBの`base_hue`を一致させる。
+- ロゴ、認証マーク、ブランド色、人物写真、色変更不可の装飾を色相変更対象へ混在させない。
+- 現行runtimeにはテンプレート別の追加除外layer sidecarがないため、上記4prefix以外のvectorは変更され得る。
+- 特色、gradient、pattern、text runを含む代表fixtureで色相変更後の見た目を確認する。
+
+## 12. AIと一緒に必要なsource bundle
+
+`base_templete.ai`単体では本番挙動を決定できない。source bundleの基本形は次とする。
+
+```text
+base_templete.ai
+text_layout_policy.config.json
+image_replace.config.json
+thumbnail.jpg
+manifest.json
+canonical_render_contract.json       # 1対1以外のbindingを使う場合
+image_layer_contract.json            # strict QAで画像root・slot・固定画像を宣言する場合
+property_version_slot_contract.json  # vectorを使う場合
+equipment_slot_contract.json         # embedded設備を使う場合
+```
+
+- `manifest.json`へtemplate ID、version、source commit、各fileのSHA-256を記録する。
+- AIまたはsidecarを変更したら新しい不変versionにする。
+- source bundleへ次の派生物を入れない。
+
+```text
+base_text_bounds.json
+base_templete_text_frame_metadata.json
+adjusted_text_bounds.json
+inspection.json
+final_templete.ai
+final_output.ai
+```
+
+これらは`residential-flyer`のtemplate-build/VM laneで、凍結したAIから再生成する。
+
+DB側では少なくとも次を同じversionとして登録する。
+
+- `base_ai_file_path`
+- `text_bounds_file_path`
+- `image_replace_config_file_path`
+- `thumbnail_blob_key`
+- `image_slot_count`とproperty photo slot関連
+- `floorplan_shape`、`life_info_slot_count`、`orientation`
+- `photo_selection_mode`、`base_hue`
+- `supports_band_override`、`supports_qr`
+- 設備profileまたは設備placement
+
+## 13. 受入基準
+
+### 13.1 構造
+
+- 1 artboard、A4横、PDF互換である。
+- AI SHA-256とmanifestが一致する。
+- 全logical fieldがdirect、derived、non-rendered、vectorのいずれかへ一意に解決される。
+- 全direct targetで、境界PathItem 1個、同名・同layer TextFrame 1個である。
+- missing、duplicate、nested duplicate、multi-write、ownership collisionが0件である。
+- `__plan_bounds_debug__/plan`が1個である。
+- 宣言した画像rootが1個、写真slot group、clip、placeholderが各slotにつき1個であり、固定キャプションは宣言した固定前景レイヤーに一意に存在し、固定画像とcleanup対象が混在しない。
+- 宣言した写真枠、設備component/slot、property version variantの個数がAI実数と一致する。
+- dynamic targetの全PostScript名をVMで解決できる。
+- PDF互換ページへdebug、library、slot、制作参照が出ない。
+
+### 13.2 runtime
+
+- API → Worker → Illustrator → AI/PDF/adjusted JSON/logが完走する。
+- 全targetで`fits=true`、全文保持、想定行数一致、overflowなしである。
+- WARN、ERROR、fallback、missing target/file/layer/font、cleanup失敗が0件である。
+- 最終dynamic TextFrameがtargetごとに1個である。
+- 写真、plan、帯、QR、設備、vectorが宣言どおり配置・clip・cleanupされる。
+- 最終AIに未埋め込みPlacedItemとリンク切れがない。
+- 同一ジョブを連続実行して前jobの内容が残らない。
+- source-referenceは、元ネタと同一の物件情報、写真、間取り、設備選択、`property_version`、改行、半角・全角空白を入力する。比較を通すためだけのproperty別の座標補正や0差分layout directiveをfixtureへ追加しない。
+- source-referenceで元ネタの写真・間取りを維持する場合は、置換を無効化したことをconfigとreportへ記録する。置換経路の検証は別のnormal fixtureで必ず行う。
+
+最低限、次のfixtureを含める。
+
+- source-reference
+- normal
+- long text
+- empty
+- negative: missing/duplicate/unknown
+- portrait/landscape写真
+- portrait/landscape plan
+- 設備0件/部分/最大/未知ID
+- `property_version`: RENOVATION/REFORM/空/未知値
+- sequential job
+
+### 13.3 視覚
+
+- base AIのPDF互換ページとruntime clean PDFを同じDPIでrenderする。
+- source-referenceでは元ネタと同一データをruntimeへ流し、元ネタrenderとruntime出力を同一pixel size・同一DPI・同一color spaceで比較する。
+- 元ネタAIにPDF互換ページがない場合は、ローカルIllustratorで一時PDFを書き出す。書き出し前後の元ネタAIのSHA-256が一致し、元ネタを保存しておらず、Illustratorのopen documentが0件へ戻ったことを記録する。
+- source、candidate、50% overlay、absolute diff、`黒=一致・白=差分`の二値mask、文字・写真・plan・設備・固定装飾のcropを保存する。
+- 二値maskは完全一致用threshold 0と、アンチエイリアス差を分離する実用thresholdの両方を保存し、threshold、差分pixel数、総pixel数、RMSEまたは同等の画像距離をreportへ記録する。
+- font、字形、文字run、tracking、scale、baseline、改行、写真crop、重なり順を目視する。
+- API/Workerの完走や`fits=true`だけで視覚合格にしない。
+- 白く出た領域をtargetまたは固定要素ごとに分類し、base AI、sidecar、runtime、意図した構造差のいずれに属するか記録してから修正する。
+- 許容する構造差は、結合fieldの分割描画など理由・対象・cropをallowlist化する。説明されていない差分、新規WARN、fallback、欠落が1件でもあればrelease不可とする。
+
+## 14. 実装上の「許容」とrelease要件の差
+
+| 現行コードが継続できる状態 | 新規strictテンプレートの判定 |
 | --- | --- |
-| 見出し・状態 | `property_version`, `property_type`, `is_it_done`, `completion_date` |
-| 価格・間取り | `price`, `room_size`, `room_type` |
-| 生活情報 | `life_information_distance`, `life_information_name` |
-| アクセス | `walking_time`, `station_name`, `line`, `railway` |
-| 本文・訴求 | `detail`, `point1`, `point2`, `point3` |
-| 物件名 | `room_name` |
-
-新規テンプレートでは価格キーを `price` とする。旧テンプレートの `prise` は互換aliasとして扱われるが、新規命名には使用しない。
-
-例外として、原本でアウトライン化済み、原フォント不明、かつ業務上不変の固定装飾文字は、1キー対1TextFrameにしない。この場合は対応境界と元アウトラインを残し、テンプレートmanifestに固定文言・レイヤーパス・座標を記録し、宣言的変換で入力値を空文字化する。ランタイムがこの変換に対応し、固定アウトラインを削除しないことをE2Eで確認した場合に限り採用する。`normal_02` の `property_version = Renovation` はこの例外を適用する。
-
-次の構造は、新システム側に宣言的なマッピングcapabilityが実装されるまで採用しない。
-
-- `completion_date` と `is_it_done` を1枠へ結合する。
-- `railway` と `line` を `walk_route` へ結合する。
-- `room_name` を1行専用の `room_name_inline` へ置き換える。
-- `walking_time` を接頭辞、数字、接尾辞へ分割する。ただし、各静的オブジェクトを名前で解決し、可変桁数に応じて接尾辞を追従させ、その座標を検証ログへ残すランタイムcapabilityがある場合を除く。
-- `room_size` を数値と `㎡` に分け、数値だけを動的キーにする。
-
-固定単位を別の静的オブジェクトとして置くこと自体は可能だが、APIが渡す値と重複させない。見た目を再現するために結合・分割が不可欠なら、AI納品前に多対多マッピング、空値処理、部分スタイルをランタイムへ実装して検証する。
-
-`normal_02` の徒歩欄は上記capabilityを実装済みである。数値は23.847ptと原本上端Yを固定し、1桁では原本字間300、2桁以上では字間0を用いる。接尾辞 `分` は数値の可視右端との重なり3.648ptを保って移動し、接尾辞の可視右端を140.2pt以内にする。少なくとも1桁・2桁の実データで、字間、重なり、右端、`fits = true`をE2E検査する。
-
-### 4.2 レイヤー
-
-| レイヤー | 新システムでの位置づけ |
-| --- | --- |
-| `__text_bounds_debug__` | 必須 |
-| `__plan_bounds_debug__` | 間取り使用時に必須 |
-| `テキスト` | 動的TextFrameの配置先として推奨 |
-| `背景` | 差し替え写真の配置先として推奨 |
-| `図面` | 間取り使用時のcleanup対象として必須 |
-| `帯` | 動的な帯を使う場合に必須 |
-| `リフォームコンテンツ` | 動的設備アイコンを使う場合に必須 |
-
-予約レイヤーと同名のレイヤーを複数作らず、全角半角、前後空白、`copy`、日付付きの類似名を残さない。
-
-### 4.3 写真枠
-
-新システムでは、差し替え対象を次の構造にする。
-
-```text
-背景
-└── img_living            # clipped=true の名前付きGroupItem
-    ├── clipping mask     # clipping=true のPathItem 1個
-    └── placeholder       # RasterItemまたはPlacedItem 1個
-```
-
-- 親クリッピンググループを `img_<slot-key>` と命名する。
-- 同じslot-keyを重複させない。
-- グループ内のマスクと画像は各1個にする。
-- マスクと画像の幅・高さを0より大きくする。
-- マスクを画像のvisible bounds内へ収める。
-- プレースホルダーはリンク切れのない状態にし、埋め込みを推奨する。
-- 既定slot-keyは `living`, `kitchen`, `bathroom`, `powderroom` とする。
-- 追加slotは、AI作成前に写真種別とテンプレート写真枠の関連マスターを登録する。
-
-旧フローは画像オブジェクト名またはレイヤーパスでもマッチできるため、両対応にする場合は親GroupItemと画像オブジェクトの両方へ同じ `img_<slot-key>` を付ける。
-
-### 4.4 間取り
-
-- `__plan_bounds_debug__/plan` を閉じた4点の長方形PathItemとして用意する。
-- 置換前に削除する既存図面を `図面` レイヤーへまとめる。
-- 残す注意書きはcleanup対象外へ移すか、保持条件で明示する。
-- 方位記号や固定注記を入力間取り側へ含めるか、テンプレート側へ残すか決める。
-- `cover` と `contain` のどちらを使うか、AIの見た目だけで暗黙に決めず、テンプレート設定へ明記する。
-
-添付要件の新システム既定は`cover`、既存の横展開仕様は`contain`推奨である。これはAI構造の矛盾ではなく、配置設定の違いである。図面を切らないことを優先する通常チラシでは`contain`を第一候補とし、余白を許容できないデザインだけ`cover`を検討する。
-
-### 4.5 帯・設備・色相変更
-
-- `帯`には実行時に削除してはいけない固定要素を混在させない。
-- `リフォームコンテンツ`には最大設備件数を配置できる領域を確保する。
-- 動的設備の開始座標、基準Y、ピッチ、行、最大数はDBへ登録する。
-- cleanup対象に固定デザインを置かない。
-- 基準色を`templates.base_hue`と対応させる。
-- `__text_bounds_debug__`, `__plan_bounds_debug__`, `帯`, `図面`は既定の色相変更対象外とする。
-- ロゴ、認証マーク、人物写真、再配色に向かないグラデーション・パターン・特色は除外または実機確認する。
-
-## 5. 新システムと旧フローの差分
-
-| 論点 | 新システム | `legacy/basic-flow` |
-| --- | --- | --- |
-| テキストスロット | 標準18キーを必須 | manifestに実在スロットを列挙 |
-| 実例のスロット数 | 18固定 | `normal_01`: 14、`normal_02`: 15、`grace_vista_design_01`: 20 |
-| 価格キー | 新規は`price` | 基準例は`prise`、コードは両方を解決可能 |
-| 結合・分割枠 | capabilityなしでは不可 | `room_name_inline`、`walk_minutes_number`等を実装済み |
-| 元TextFrameとの対応 | 同名を必須 | 重なり面積と中心距離による推定も可能 |
-| 写真の識別 | 親クリッピングGroupItem名 | 画像名、ファイル名、レイヤー名、レイヤーパス |
-| 図面設定 | Template/関連設定 | `template_manifest.json`からworkspace設定へ転記 |
-| 設備配置 | DBの`equipment_icon_placements` | component manifestとテンプレート設定 |
-| 配置場所 | Blobのversion付きslug | `legacy/basic-flow/data/templates/<templateId>/` |
-| ジョブAI | Workerが正本をコピー | `base_templete.ai`を`final_templete.ai`へコピー |
-
-既存成果物が14〜20スロットで正常生成できていることは、旧フローの柔軟性を示す。一方で、新システムの18キー契約を満たす証拠にはならない。
-
-## 6. 推奨する両対応構造
-
-新規AIを両ランタイムで扱う場合は、次の上位互換構造を採用する。
-
-1. テキストは新システムの標準18キーを使用する。
-2. 境界PathItemと元TextFrameの両方を同じ名前にする。
-3. 価格は`price`を使う。旧フローも`price`をaliasとして解決できる。
-4. 18個の値をAI内で結合・分割しない。
-5. 写真は親GroupItemと中の画像オブジェクトをともに`img_<slot-key>`と命名する。
-6. `__text_bounds_debug__`, `__plan_bounds_debug__`, `テキスト`, `背景`, `図面`を予約どおり用意する。
-7. 旧フロー用`template_manifest.json`にも、AI内の18スロットと写真スロットを完全一致で記載する。
-8. `fitMode`、cleanupレイヤー、色相除外をmanifestと新システム登録情報の両方へ同じ値で設定する。
-
-デザイン再現上、数字と単位のサイズ差などが標準18枠では表現できない場合は、次の順で判断する。
-
-1. 1つのTextFrame内の文字runスタイルで表現できるか確認する。
-2. API値と重複しない固定装飾として分離できるか確認する。
-3. どちらも難しい場合は、テンプレート名分岐ではなく宣言的なマッピング/capabilityを設計する。
-
-## 7. AI以外の必須成果物
-
-### 7.1 新システム
-
-```text
-storage/blob-assets/templates/<versioned-template-slug>/
-├── base_templete.ai
-├── base_text_bounds.json
-├── base_templete_text_frame_metadata.json
-├── adjusted_text_bounds.json
-├── image_replace.config.json       # 写真使用時
-└── thumbnail.jpg
-```
-
-併せて次を登録する。
-
-- Templateレコードと`base_ai_file_path`, `text_bounds_file_path`等のパス
-- 写真枠数、写真種別、`template_property_photo_slots`
-- `base_hue`, `photo_selection_mode`
-- 間取り形状、向き、生活情報枠数などの検索属性
-- 設備を使う場合の`equipment_icon_placements`
-
-### 7.2 旧フロー
-
-```text
-legacy/basic-flow/data/templates/<templateId>/
-├── base_templete.ai
-├── base_text_bounds.json
-├── base_templete_text_frame_metadata.json
-├── export_text_bounds.config.json
-├── export_text_frame_metadata.config.json
-├── text_layout_policy.config.json
-└── template_manifest.json
-```
-
-派生JSONはAIの座標とスタイルから生成し、別テンプレートのJSONコピーや手修正で差異を隠さない。
-
-## 8. 受け入れ基準
-
-### 8.1 静的検査
-
-- PDF互換AIとして認識できる。
-- 1ページ、A4横、回転0、暗号化なしである。
-- Illustrator private dataがある。
-- レンダリングに欠け、黒塗り、文字化けがない。
-- リンク切れ、不要な外部依存、不要な非表示要素がない。
-
-### 8.2 構造検査
-
-- 新システム向けでは`textBoundsCount = 18`で、標準18キーの不足・重複がない。
-- `styleMatchedCount = 18`、`styleUnmatchedCount = 0`である。
-- 意図しない`skippedItems`がない。
-- 全`sourceTextFrame.name`が対象キーと一致する。
-- 全境界が閉じた4点PathItemで、幅・高さが正である。
-- 写真枠ごとに親グループ、マスク1個、画像1個が検出される。
-- `__plan_bounds_debug__/plan`が1個だけ存在する。
-- 使用PostScript名をWorker VMですべて解決できる。
-
-### 8.3 生成検査
-
-添付要件の最低条件として、DEVで代表データ1件のE2Eを成功させる。リリース判定では既存知見を反映し、次を含む3件以上を推奨する。
-
-- 長い物件名・路線名・学校名
-- 1桁と2桁の徒歩分数
-- `LDK`以外の間取り接尾辞
-- 短い完成日と長い完成日
-- 空の任意項目
-- 縦長、横長、余白の多い間取り
-- 設備0件と最大件数
-- 写真の異なる縦横比
-
-各出力で次を確認する。
-
-- ジョブが成功し、最終AI/PDFを取得できる。
-- `fits = false`、重大overflow、極小文字がない。
-- 写真、間取り、帯、設備が正しい位置にある。
-- 固定初期文字や旧図面が残らない。
-- フォント置換、missing frame/layer/font/target fileログがない。
-- 色相変更後もコントラストとブランド要素を維持する。
-- 原本とのside-by-sideおよび重ね合わせ差分に重大な崩れがない。
-- 入力した複数行文字と最終TextFrameの行数・各行文字列が一致し、`maxInputLines`等による黙示的な切り捨てがない。
-
-`fits = true`、PDF生成成功、差し込みログの`[OK]`だけでは、入力行の欠落を検出できない。特に`life_information_name`と`life_information_distance`は対になる全行を比較し、施設名または距離の片方だけを含め、1行でも欠落した出力を不合格とする。
-
-### 8.4 視覚忠実度検査
-
-リリース前に、原本画像と代表データ3件以上の生成PDFを同じページ寸法・同じ解像度のPNGへ変換し、次の比較物を保存する。
-
-- 原本と各生成結果のside-by-side
-- 原本50%＋各生成結果50%の2枚重ね
-- 原本と生成結果3件を各25%でまとめた4枚重ね
-- 上部見出し、中央の物件情報、下部の物件概要、右側固定情報など、文字密度の高い領域の拡大画像
-- アウトライン化済み装飾文字の外接矩形、塗りピクセル数、シルエット差分、線幅の比較
-- 各テキストキーについて、フォント、サイズ、位置、行数、揃え、色、線、回転を記録した比較表
-
-代表データとは別に、原本と同じ文字情報を `base_templete.ai` へ差し込む「元ネタ同一情報ケース」を必須とする。このケースでは原本の写真と間取りを保持して差し替えを無効化し、元画像と最終PDFの差を文字中心に判定できる状態にする。次を検証材料として保存する。
-
-- 元画像と最終PDFの50%透過重ね
-- 生の絶対差分画像と、微小差を確認する強調差分画像
-- 差が2%を超える画素だけを白、一致画素を黒にした二値差分マスクと、白い差分だけを残した透過版
-- 上部、物件名・訴求文、下部アクセス・価格、右側物件概要の領域別side-by-side・透過重ね・差分
-- 各キーの入力文字、最終文字、PostScript名、ポイント数、複数文字runのサイズ、実効CMYK/RGB色、X/Y座標、右揃え端、フレームおよび文字runの横倍率・縦倍率、Area Text可視境界の比較JSON
-- 全体および領域別の平均絶対画素差と、2%・5%を超える差分画素率
-
-文字以外の内容差が避けられない領域は、座標付きの評価マスクで明示的に除外する。除外は差分画像を見て都合よく後付けせず、テンプレート固有要件として対象名と矩形を記録する。`normal_02` では間取り図と、今回保留する `Renovation` だけを除外し、その他の画素を評価対象にする。差が2%を超える評価対象画素の割合を合否指標とし、release_v3の上限は0.15%とする。分母は除外後の評価対象画素数を使い、全ページ画素数に対する割合も監査用に併記する。
-
-文字列が同じであるため、このケースでは内容差を理由に文字輪郭の分離を許容しない。数字と単位など複数サイズを含むTextFrameは最大サイズだけでなく、文字runごとのサイズと横倍率・縦倍率も原本と一致させる。特色は名称だけでなく、tintとベースカラーを記録して実効色を比較する。複数行のArea Textは開始座標だけで合格にせず、原本の可視枠四辺と改行位置も一致させる。
-
-原本と生成結果で文字列が異なる場合でも、フォント形状、ベースライン、文字の占有幅・占有高、サイズ比、アンカー位置、改行方針を比較する。固定文言と原本再現用fixtureは、文字輪郭が重なることを確認する。
-
-次のいずれかがあれば不合格とする。
-
-- フォント置換、大小文字の変更、見出しの欠落または追加
-- 原本にない改行、分割、結合、過度な字間、過度な縮小
-- 文字同士または罫線との衝突、欠け、枠外へのはみ出し
-- 数字と単位、見出しと本文など、原本の視覚的な大小関係の消失
-- 原本と異なる基準位置、ベースライン、回転、揃えにより、4枚重ねで輪郭が明確に分離する状態
-- `fits = true`や生成成功だけを根拠にした合格判定
-
-自動検査に加え、4枚重ねと領域別拡大画像を人が目視し、文字のフォント、サイズ、位置、改行が原本を再現していることを承認する。内容差の大きい写真や間取り図に引きずられず、文字と固定レイアウトを独立して判定する。
-
-透過重ね、絶対差分、2%閾値の白色二値差分、透過白差分、除外領域マスク、白画素率の計算方法は `docs/base_templete_visual_evaluation_guide.md` を正本とする。
-
-### 8.5 リリース
-
-- 既存Blobパスを上書きせず、`standard-1-v2`のようなversion付きパスを使う。
-- DEVで派生資産生成、登録、E2Eを完了してからPRODへ移す。
-- PRODでは無効状態で登録し、スモークテスト後に有効化する。
-- AI、JSON、サムネイル、DB設定を同一versionとしてロールバック可能にする。
-
-## 9. `standard-1` 評価の解釈
-
-添付要件に記載された`standard-1`は、新システムへそのまま登録できないという判定で妥当である。主因は次のとおり。
-
-- 15枠で、標準18キー契約ではない。
-- 完成日、徒歩、路線、物件名などが新APIと異なる単位で結合・分割されている。
-- 親クリッピンググループではなく画像オブジェクト側だけが命名されている。
-- Workerで解決できないフォントがある。
-- 実行時JSONとサムネイルが不足している。
-
-ただし、15枠の独自キーは旧フローでは実装済みであり、同型の`normal_02`はmanifest上`qa_passed`、`15/15`スタイル一致、PDF 3件合格になっている。このため、`standard-1`のAI構造を一般論として「不正」とみなすのではなく、**新システムの契約に非適合**と表現するのが正確である。
-
-なお、このワークスペースには添付要件が参照する`storage/blob-assets/templates/standard-1/`、新システムのbackend、DB、VM検査ログは存在しない。そのため、添付に記載された`standard-1`そのものの再検査は行っていない。ここで確認できたのは、既存リポジトリにある同型キーと旧フローの対応実装である。
-
-移行方法は次の2案になる。
-
-1. **AIを標準18キーへ直す（推奨）**
-   - 現行APIと1対1になり、テンプレート固有コードが不要になる。
-2. **宣言的マッピングcapabilityを先に実装する**
-   - 独自デザインを維持できるが、単純aliasでは足りない。
-   - 例: `walk_route`から`railway`/`line`への分解、3つの徒歩枠と`walking_time`の対応、完成日と状態の結合、空値、固定単位、部分スタイルまで扱う必要がある。
-
-## 10. 実装時チェックリスト
+| TextFrameを座標・内容・indexで推定 | 不合格。名前とlayerの完全一致を要求 |
+| plan名が無く先頭guideを使用 | 不合格。`plan`を1個要求 |
+| 写真を元file名や英字label位置でmatch | 不合格。`img_<slot-key>`を一意に要求 |
+| 写真file欠落をWARNにして続行 | 不合格 |
+| plan asset欠落をskipして続行 | plan使用テンプレートでは不合格 |
+| 帯/QR asset欠落をskipして続行 | capability有効時は不合格 |
+| display keyに対応するtext bounds不足をAPI warning | 不合格 |
+| legacy aliasの`prise`を解決 | 既存互換のみ。新規は`price` |
+| 複数artboardをIllustratorがopen/save | 通常チラシ契約では不合格 |
+
+## 15. 制作時チェックリスト
 
 ### AI
 
 - [ ] `base_templete.ai`、PDF互換、A4横1面
-- [ ] 外部リンク切れ・不要な非表示要素なし
-- [ ] 予約レイヤー名が一意
-- [ ] 標準18キーの境界PathItemと同名TextFrame
-- [ ] 動的文字は未アウトライン、編集可能
-- [ ] `__plan_bounds_debug__/plan`
-- [ ] 写真の親GroupItemと画像を`img_<slot-key>`で命名
-- [ ] 全PostScript名をWorkerで解決可能
+- [ ] static link切れなし、不要候補なし
+- [ ] canonical 18 fieldのbinding表を作成
+- [ ] `__text_bounds_debug__`のtargetが一意
+- [ ] direct targetの同名TextFrameが同layerに1個
+- [ ] `requireExactSourceFrameName=true`
+- [ ] dynamic targetと固定文字の不要な重なりなし
+- [ ] `__plan_bounds_debug__/plan`が1個
+- [ ] `画像`rootが1個で、宣言どおりの写真slot、clip、placeholder
+- [ ] `画像`は背景より上・`画像キャプション`等の固定前景と文字より下で、固定画像やcleanup対象の混在なし
+- [ ] 写真キャプションはslot group外に一意命名され、差し替え前後で表示とz-orderが不変
+- [ ] capability使用時のvector/equipment library、slot、空output
+- [ ] 全PostScript名がVM解決可能
+- [ ] base PDFにdebug/library/slotが出ない
 
-### 派生資産・登録
+### bundle・登録
 
-- [ ] AI変更後にbounds/metadata/adjusted boundsを再生成
-- [ ] 写真使用時に`image_replace.config.json`を生成
-- [ ] サムネイルを作成
-- [ ] version付きBlobへアップロード
-- [ ] Template、写真枠、設備配置、色相設定を登録
+- [ ] source bundleに派生JSONを混在させない
+- [ ] manifestのversion、commit、SHA-256が一致
+- [ ] AI/sidecar変更ごとに新version
+- [ ] 写真slot、設備、capability、`base_hue`をDBと一致
+- [ ] template-buildで派生資産を再生成
 
 ### QA
 
-- [ ] 構造検査合格
-- [ ] DEV E2E合格
-- [ ] 3件以上の通常・長文・空値検証
-- [ ] 原本と代表3出力を同一解像度でレンダリング
-- [ ] side-by-side、50%の2枚重ね、各25%の4枚重ねを保存
-- [ ] 同一情報ケースの白色二値差分・透過白差分・評価対象マスク・白画素率を保存
-- [ ] 文字密度の高い領域を拡大し、フォント・サイズ・位置・改行を目視確認
-- [ ] 各テキストキーのタイポグラフィー比較表を保存
-- [ ] `fits = true`とは独立した視覚忠実度の目視承認
-- [ ] Workerログにmissing系エラーなし
-- [ ] PRODスモーク後に有効化
+- [ ] source-reference、normal、long、empty、negative
+- [ ] 元ネタと同一の情報・写真・間取り・設備状態を流したsource-referenceを実行
+- [ ] 写真・planの縦横fixture
+- [ ] 設備とproperty versionの全分岐
+- [ ] 全fits、全文保持、WARN/ERROR/fallback 0
+- [ ] source/candidate/overlay/absolute diff/白差分mask/cropを同一DPIで目視
+- [ ] 差分threshold、差分pixel数、画像距離、差分分類、allowlistをreportへ記録
+- [ ] 元ネタをIllustrator書き出しした場合、AI hash不変・未保存・open document 0件を確認
+- [ ] ユーザー承認前に有効化・PROD反映しない
 
-## 11. 根拠にした既存資料・実装
+## 16. 実装根拠
 
-- `legacy/basic-flow/docs/ai_template_conversion_spec.md`
-- `legacy/basic-flow/docs/ai_template_creation_notes.md`
-- `legacy/basic-flow/docs/text_bounds_workflow.md`
-- `legacy/basic-flow/docs/final_template_text_injection_algorithm.md`
-- `legacy/basic-flow/B2_content_display_rules.py`
-- `legacy/basic-flow/setup_current_workspace.py`
-- `legacy/basic-flow/inject_content_to_final_template.jsx`
-- `docs/base_templete_visual_evaluation_guide.md`
-- `例/チサンマンション一乗寺307号室/base_text_bounds.json`
-- `output/normal_02/template_manifest.json`
-- `output/normal_02/base_text_bounds.json`
+主に次の現行実装を根拠とした。
+
+- `packages/backend/api/app/calc_modules/content_resolution/resolver.py`
+- `packages/backend/api/app/services/illustrator_jobs.py`
+- `packages/backend/worker/worker/job_processor.py`
+- `packages/backend/illustrator/deploy/inject_content_to_final_output.config.json`
+- `packages/backend/illustrator/src/inject_content_to_final_output.ts`
+- `packages/backend/illustrator/src/inject/features/text-injection/`
+- `packages/backend/illustrator/src/inject/features/image-replace/`
+- `packages/backend/illustrator/src/inject/features/plan-placement/`
+- `packages/backend/illustrator/src/inject/features/property-version-placement/`
+- `packages/backend/illustrator/src/inject/features/equipment-placement/`
+- `scripts/vm_test/lib/template_asset_builder.rb`
+- `scripts/vm_test/exporters/named-contract-v2/export_text_bounds.jsx`
+- `documents/notes/template-intake-runtime-validation.md`
+- `documents/specification/template_change_regression_rules.md`

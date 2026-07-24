@@ -1,0 +1,86 @@
+{
+  "inputAi": "base_templete.ai",
+  "outputJson": "../evidence/source-bundle-v4/equipment-contract-audit.json",
+  "layers": {
+    "library": "__equipment_library__",
+    "slots": "__equipment_slots__",
+    "output": "__equipment_output__"
+  },
+  "groupNames": [
+    "new_exchange",
+    "new_replace",
+    "other"
+  ],
+  "componentsByGroup": {
+    "new_exchange": [
+      "new_exchange_label",
+      "system_kitchen",
+      "unit_bath",
+      "washstand",
+      "toilet",
+      "fittings",
+      "dishwasher",
+      "pipe_update",
+      "system_kitchen__layout_7_compact",
+      "unit_bath__layout_7_compact",
+      "washstand__layout_7_compact",
+      "toilet__layout_7_compact",
+      "fittings__layout_7_compact",
+      "dishwasher__layout_7_compact",
+      "pipe_update__layout_7_compact"
+    ],
+    "new_replace": [
+      "new_replace_label",
+      "all_wallpaper",
+      "flooring"
+    ],
+    "other": [
+      "other_label",
+      "house_cleaning"
+    ]
+  },
+  "slotsByGroup": {
+    "new_exchange": [
+      "new_exchange.label",
+      "new_exchange.item.01",
+      "new_exchange.item.02",
+      "new_exchange.item.03",
+      "new_exchange.item.04",
+      "new_exchange.item.05",
+      "new_exchange.item.06",
+      "new_exchange.layout.1.item.01",
+      "new_exchange.layout.2.item.01",
+      "new_exchange.layout.2.item.02",
+      "new_exchange.layout.3.item.01",
+      "new_exchange.layout.3.item.02",
+      "new_exchange.layout.3.item.03",
+      "new_exchange.layout.4.item.01",
+      "new_exchange.layout.4.item.02",
+      "new_exchange.layout.4.item.03",
+      "new_exchange.layout.4.item.04",
+      "new_exchange.layout.5.item.01",
+      "new_exchange.layout.5.item.02",
+      "new_exchange.layout.5.item.03",
+      "new_exchange.layout.5.item.04",
+      "new_exchange.layout.5.item.05",
+      "new_exchange.layout.7.item.01",
+      "new_exchange.layout.7.item.02",
+      "new_exchange.layout.7.item.03",
+      "new_exchange.layout.7.item.04",
+      "new_exchange.layout.7.item.05",
+      "new_exchange.layout.7.item.06",
+      "new_exchange.layout.7.item.07"
+    ],
+    "new_replace": [
+      "new_replace.label",
+      "new_replace.item.01",
+      "new_replace.item.02",
+      "new_replace.layout.1.item.01"
+    ],
+    "other": [
+      "other.label",
+      "other.item.01"
+    ]
+  },
+  "expectedOutputItemCount": 0
+}

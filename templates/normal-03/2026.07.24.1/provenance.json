@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-03-v1",
+  "version": "2026.07.24.1",
+  "sourceAi": "work/normal-03-2026.07.24.1-dev-candidate/input/base_templete-current.ai",
+  "sourceAiSha256": "48b19b8caa0072594fb48d227a8fbd39193dc2a44328d7df78b3d5ffb4eb5e58",
+  "candidateAiSha256": "7c406a477abec571bf2aaeeb073e5e48750314735bff361e277288e6e2008eab",
+  "authoringScripts": [
+    "scripts/20260724_patch_normal_03_optional_point3.jsx",
+    "scripts/20260724_patch_normal_03_source_faithful_text_contract.jsx",
+    "scripts/20260724_outline_normal_03_static_walk_suffix.jsx"
+  ],
+  "authoringReports": [
+    "evidence/patch-optional-point3-v2.json",
+    "evidence/patch-source-faithful-text.json",
+    "evidence/outline-static-walk-suffix.json"
+  ],
+  "strictAudit": "evidence/strict-source-faithful.json",
+  "sourceVisualDiff": "evidence/base-vs-source-current/source-vs-v4-white-diff-12pct.png",
+  "localRuntimeReport": "evidence/source-faithful-local-runtime/report.md",
+  "vmRuntimeReport": "evidence/source-faithful-vm-runtime/runtime-0590e96/run-report.json",
+  "predecessorRuntimeBundle": "residential-flyer/storage/blob-assets/templates/normal-03-v1-2026.07.22.3",
+  "commonRuntimeChanged": true,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeRepository": "residential-flyer",
+  "runtimeCommit": "0590e96b09eb2d1c2a19dfafe838183f9765e239",
+  "runtimeSha256": "3d99275f9e39c02b8fb9bf59ec03c8146e7453146feda97f4dcee8236235126b"
+}
