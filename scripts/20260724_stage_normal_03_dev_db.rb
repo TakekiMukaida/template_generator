@@ -58,6 +58,8 @@ PYTHON_UPDATE = <<~'PYTHON'
   import json
   import uuid
 
+  # FastAPIのroute importを通し、relationshipを含む全ORM modelをregistryへ登録する。
+  import app.main  # noqa: F401
   from app.core.database import SessionLocal
   from app.models.template import Template
 
