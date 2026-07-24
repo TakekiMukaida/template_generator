@@ -80,6 +80,7 @@ adjusted["canonicalRenderContract"] = read_json(
 adjusted["fixedTextClearanceContract"] = read_json(
   File.join(SOURCE_DIR, "fixed_text_clearance_contract.json"),
 )
+adjusted["runtimeProfile"] = predecessor.fetch("runtimeProfile")
 
 point_bound = adjusted.fetch("textBounds").find do |entry|
   entry["name"] == "point2_point3_display"
