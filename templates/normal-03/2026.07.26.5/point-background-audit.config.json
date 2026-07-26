@@ -1,0 +1,5 @@
+{
+  "inputAi": "base_templete.ai",
+  "contractJson": "fixed_text_clearance_contract.json",
+  "outputJson": "../evidence/source-bundle-v5/point-background-audit.json"
+}
