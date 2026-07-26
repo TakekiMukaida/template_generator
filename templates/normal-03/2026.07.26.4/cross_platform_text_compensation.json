@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "targetName": "detail",
+  "appliesTo": "adjusted_text_bounds.logicalBounds",
+  "referenceRenderer": "Windows DEV VM Adobe Illustrator",
+  "referenceDpi": 300,
+  "boundsOffsetPt": {
+    "x": 0.038,
+    "y": -0.475
+  },
+  "requiredLayoutPolicy": {
+    "textType": "AREATEXT",
+    "reuseSourceFrame": true,
+    "preserveSourceFramePlacement": false,
+    "preserveSourceTextRuns": true
+  },
+  "reason": "Windows Illustrator creates a new Area Text frame for detail and uses a platform-specific glyph origin. The fixed offset aligns the same 274-character, 13-line source text without moving the authored visible frame."
+}

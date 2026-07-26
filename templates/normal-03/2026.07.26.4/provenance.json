@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-03",
+  "runtimeTemplateKey": "normal-03-v1",
+  "version": "2026.07.26.4",
+  "sourceAi": "テンプレート/通常/【通常】作成イメージ②.ai",
+  "sourceAiSha256": "eac6d2dc259b904bbfb9cbab56cf1914ee911905c12613559d9a9b0c1c2e02d3",
+  "candidateAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+  "sourceAiUnchanged": true,
+  "predecessorVersion": "2026.07.26.3",
+  "repairLineage": [
+    "2026.07.25.18",
+    "2026.07.25.19",
+    "2026.07.25.20",
+    "2026.07.25.21",
+    "2026.07.26.1",
+    "2026.07.26.2",
+    "2026.07.26.3",
+    "2026.07.26.4"
+  ],
+  "sourceRepositoryCommitAtAuthoring": "8fff388437492e157bf6c157d9b89f5aeeb5124e",
+  "sourceCommitBacked": true,
+  "authoringEnvironment": "local macOS Adobe Illustrator 30.4.0",
+  "authoringScripts": [
+    "scripts/20260725_set_normal_03_station_bound_bottom.jsx",
+    "scripts/20260725_restore_normal_03_authoring_layer_state.jsx",
+    "scripts/20260726114121_patch_normal_03_access_layout.jsx",
+    "scripts/20260726143000_shift_normal_03_station_bound_for_optical_bottom.jsx",
+    "scripts/20260726160500_copy_normal_03_with_restored_layer_state.jsx"
+  ],
+  "authoringReports": [
+    "work/normal-03-2026.07.25.19-candidate/authoring/station-range-report.json",
+    "work/normal-03-2026.07.25.21-candidate/authoring/restore-layer-state-report.json",
+    "work/normal-03-2026.07.26.1-candidate/authoring/access-layout-patch-report.json",
+    "work/normal-03-2026.07.26.2-candidate/authoring/station-bound-shift-report.json",
+    "work/normal-03-2026.07.26.3-candidate/authoring/station-bound-resize-report.json",
+    "work/normal-03-2026.07.26.4-candidate/authoring/restore-layer-state-report.json"
+  ],
+  "templateChanges": {
+    "stationName": {
+      "predecessorLogicalBoundsPt": {
+        "left": 41.815,
+        "top": -475.447,
+        "right": 93.165,
+        "bottom": -500.018
+      },
+      "logicalBoundsPt": {
+        "left": 41.815,
+        "top": -474.11,
+        "right": 93.165,
+        "bottom": -501.355
+      },
+      "logicalCenterTranslateYPtFrom2026.07.26.1": -1.337,
+      "verticalAlign": "MIDDLE",
+      "opticalBottomTolerancePt": 0.4
+    },
+    "walkingTime": {
+      "fixtureMinutes": [
+        8,
+        10,
+        12,
+        19,
+        99
+      ],
+      "oneDigitFontSizePt": 23.847,
+      "twoDigitMinimumFontSizePt": 23.847,
+      "numericSuffixOpticalBottomTolerancePt": 0.75,
+      "twoDigitSuffixShift": "dynamic_right"
+    },
+    "point1": {
+      "horizontalAlign": "CENTER"
+    },
+    "newReplace": {
+      "singleItemSlot": "new_replace.item.01",
+      "allWallpaperCenterXPt": 450.019
+    },
+    "authoringLayerState": {
+      "textBoundsHidden": true,
+      "textBoundsPrintable": false,
+      "capabilityLibrariesHidden": true,
+      "capabilityLibrariesPrintable": false
+    }
+  },
+  "localIllustratorRuntime": {
+    "status": "pass",
+    "fixtureReport": "work/normal-03-2026.07.26.4-candidate/evidence/access-layout/fixture-report-station-outline-r3.json",
+    "fixtureIds": [
+      "walk-8-station-3",
+      "walk-10-station-4",
+      "walk-12-station-5",
+      "walk-19-station-4",
+      "walk-99-station-5",
+      "eclair-komatsushima-301",
+      "chisan-ichijoji-307"
+    ],
+    "warningCount": 0,
+    "errorCount": 0,
+    "fallbackCount": 0,
+    "overflowCount": 0,
+    "sourceAiUnchanged": true,
+    "sourceAiSha256": "11f5ff08c70252171cbd1e1d48513977fb389db2ece239d709d80bf136be4846"
+  },
+  "visualValidation": {
+    "status": "pass",
+    "dpi": 300,
+    "accessComparison": "output/pdf/normal-03-access-layout-base-shift-final-v4-20260726/normal-03-access-source-before-after-base-shift-300dpi.png",
+    "fixtureComparison": "output/pdf/normal-03-access-layout-base-shift-final-v4-20260726/normal-03-access-fixtures-base-shift-300dpi.png",
+    "eclairPdf": "output/pdf/normal-03-access-layout-base-shift-final-v4-20260726/normal-03-eclair-komatsushima-301-base-shift.pdf",
+    "chisanPdf": "output/pdf/normal-03-access-layout-base-shift-final-v4-20260726/normal-03-chisan-ichijoji-307-base-shift.pdf",
+    "observedDefects": []
+  },
+  "staticEvidence": {
+    "gate1": {
+      "status": "pass",
+      "issues": 0,
+      "path": "work/normal-03-2026.07.26.4-candidate/evidence/source-bundle-v4/gate1-static-illustrator-audit.json"
+    },
+    "strictAudit": {
+      "status": "pass",
+      "issues": 0,
+      "path": "work/normal-03-2026.07.26.4-candidate/evidence/source-bundle-v4/strict-illustrator-audit.json"
+    }
+  },
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeRepository": "residential-flyer",
+  "runtimeRepositoryCommit": "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
+  "commonRuntimeChanged": true,
+  "commonRuntimeChangeScope": "normal-03 policy opt-in; templates without respectConfiguredAccessVerticalAlign retain legacy TOP alignment",
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false
+}
