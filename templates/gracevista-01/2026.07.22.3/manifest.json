@@ -3,7 +3,7 @@
   "templateId": "gracevista-01",
   "runtimeTemplateKey": "gracevista-01",
   "version": "2026.07.22.3",
-  "sourceCommit": "c888250b87bb8114f5883d524170f61864b9e9ed",
+  "sourceCommit": "c88825038a1df2735f83b3c9defa38ca9f81233a",
   "adoptedSourceCommit": "5b5eb65b27164afb4a190a3aa38edea643a3588a",
   "files": {
     "base_templete.ai": "ca86db899cef08040f3b9b47f001434d758e940eee222d497e048ef05a225b6e",
