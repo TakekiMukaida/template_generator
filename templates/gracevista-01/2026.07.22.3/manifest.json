@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-01",
+  "runtimeTemplateKey": "gracevista-01",
+  "version": "2026.07.22.3",
+  "sourceCommit": "c888250b87bb8114f5883d524170f61864b9e9ed",
+  "adoptedSourceCommit": "5b5eb65b27164afb4a190a3aa38edea643a3588a",
+  "files": {
+    "base_templete.ai": "ca86db899cef08040f3b9b47f001434d758e940eee222d497e048ef05a225b6e",
+    "image_replace.config.json": "4e702ed729fb50b69de009cd9abc14a68417fb812744192ecbd15675515939e3",
+    "text_layout_policy.config.json": "7e4bd67cb1522a0d6f8641cec42c0390dfa5176522acb5a78f960b4a1e620896",
+    "thumbnail.jpg": "de3967783ed32dc10b40258a462b5ef7936d11b10cb1e4110e2c0baf8f2ac1bc"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "a7dd154b6492874aba64a298341733e7d7f8120a8f81d94b1647493a0714bc79",
+    "equipment_slot_contract.json": "4e4b81748ee82fcd160870f24a8bc918b1ad3449e7e94fca6e9ccf63cc8a1e2a",
+    "provenance.json": "6eb67ab3ac513af0a287079ffa3493c923591904cdd92cf27f4cee7efbc2f7a4",
+    "qa/required_fonts.json": "e578fd8c9a2ca9a026137dfb32cc23a395f9bb01d20c23f97aecf38db110834c",
+    "release-notes.md": "0e969728dbc097bf7f25d8dda61e9c1e81055e3ba01460eff3ce101cb6402f3a"
+  },
+  "capabilities": {
+    "canonicalLogicalFields": 16,
+    "physicalTextFrames": 16,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "dynamicEquipment": true,
+    "externalBandOverride": true,
+    "runtimeProfile": "strict-named-contract-v1"
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "activationPerformed": false,
+  "releaseState": "SOURCE_CANDIDATE",
+  "knownGateFailures": [
+    "sourceCommit-backed manifest validation is pending",
+    "local and DEV strict runtime validation is pending",
+    "same-version user visual approval is pending"
+  ]
+}
