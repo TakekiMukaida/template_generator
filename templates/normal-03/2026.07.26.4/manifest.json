@@ -1,0 +1,98 @@
+{
+  "templateId": "normal-03",
+  "runtimeTemplateKey": "normal-03-v1",
+  "version": "2026.07.26.4",
+  "schemaVersion": 1,
+  "sourceCommit": "5d4416b2030117e8b051471d3ec7f8081f8d2b29",
+  "sourceAiSha256": "eac6d2dc259b904bbfb9cbab56cf1914ee911905c12613559d9a9b0c1c2e02d3",
+  "files": {
+    "base_templete.ai": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+    "text_layout_policy.config.json": "10d669ad2164cb7608aff142f3e11e10e0b8a0cd345968bfebd5158df3cd2fa6",
+    "image_replace.config.json": "e2feae6c72b212dc029a83bd7cec31a65b4624ff65f771176375f0e1965029ee",
+    "thumbnail.jpg": "d4409e721eab7f5f93f12a53819c44f3128f6373bf913ffe40720a5d4a0bf0da"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "75179f94e8e9556126e1add94fa94f65b8f245d5ad05467d7d1a5338fc3ccf7c",
+    "cross_platform_text_compensation.json": "67c0d33306b337950c2de3abc16d610fc97cf867b5067ad584da9533190c18cd",
+    "equipment-audit.config.json": "d8d81eb9680c8d53347715bf6e2fffbd3562169ee038d2ac1d8adc5332a45449",
+    "equipment-color-audit.config.json": "199d7c12c99de33043d1bfcf7fd168544340df237c75f5499c4d3f6198b656f4",
+    "equipment-fixtures.config.json": "b0e93039103c6939a105d85a25bbd621862ec1d7d50960ee34710b46d7dfb35d",
+    "equipment_slot_contract.json": "54335fbc1ece5d8114bcb85975ab0b0a1657ff72c6b925e49eea683d459ae46a",
+    "export-clean-pdf.config.json": "cc175dcf0a6a2cae4d1213c7ff333e02584ff9b9540e10583cd745016c2c59d3",
+    "fixed_raster_contract.json": "5c9dc846738f47a795fedc313b57b96f7e9af4538122b3f7949ad9cc0a238f4a",
+    "fixed_text_clearance_contract.json": "d5bdc2c7fd1190e51c6aa2e46abb7287aa2bfc989dd8cd25f03d524f6a960b78",
+    "gate1.config.json": "2f2ec1b42f6cf3e69ed926a99c923203b74b0e15396663c507c197485bb0977c",
+    "image_layer_contract.json": "b6de23bc8a21c48758a070bd47da468c574ed0f22ee8f731215d73d44eaceb00",
+    "property-version-audit.config.json": "573e7396e82a7b67fe295fb92d61e057dcadeb757e1579a2563d4a70527b5a7b",
+    "property_version_slot_contract.json": "30e0fa3d7252cc56d16bba813bd7046e86e57ef1bdc149c782587df85bb3cad4",
+    "provenance.json": "590fe3d6b0809718c5a3c7a54e758481961944528507430e2b61c2fe6f57485b",
+    "release-notes.md": "c81468ea7599080ad456e22f05ee944b622c77b040b0cad55ad177e1e31542ec",
+    "strict-audit.config.json": "524d91eef91e18ebb113dcf4bb5ad9eb681bec6db5d43720d65ab74880bbf154"
+  },
+  "evidenceArtifacts": {
+    "accessFixtureReport": {
+      "path": "work/normal-03-2026.07.26.4-candidate/evidence/access-layout/fixture-report-station-outline-r3.json",
+      "sha256": "e4c2dd03be6c721fc5c178163bcca184c06d0d7cb415ccafab7c668da8a350a0"
+    },
+    "gate1": {
+      "path": "work/normal-03-2026.07.26.4-candidate/evidence/source-bundle-v4/gate1-static-illustrator-audit.json",
+      "sha256": "e95b81fdc7ed743db8afd49dd5447fa8ab4500619b8fa9a1a787b1e00a263e17"
+    },
+    "strictAudit": {
+      "path": "work/normal-03-2026.07.26.4-candidate/evidence/source-bundle-v4/strict-illustrator-audit.json",
+      "sha256": "2abb7a5da24cf6fd04e281a1fe7a17c269a9c0996a3c69520cd20c39a669bfc1"
+    },
+    "accessComparison300Dpi": {
+      "path": "output/pdf/normal-03-access-layout-base-shift-final-v4-20260726/normal-03-access-source-before-after-base-shift-300dpi.png",
+      "sha256": "514ad7237f7848c1f410781959d40e60abb688b6318fd211fc0172cbbc02a6ec"
+    },
+    "accessFixtures300Dpi": {
+      "path": "output/pdf/normal-03-access-layout-base-shift-final-v4-20260726/normal-03-access-fixtures-base-shift-300dpi.png",
+      "sha256": "d24244830399451708eb81457b6abe3fc191db809f09455032c1f63d548322ba"
+    },
+    "eclairPdf": {
+      "path": "output/pdf/normal-03-access-layout-base-shift-final-v4-20260726/normal-03-eclair-komatsushima-301-base-shift.pdf",
+      "sha256": "099fa60ea5fdeda38b4545fef1d2f9112a9cafe6b8e6453f08399eb8a0e92e8e"
+    },
+    "chisanPdf": {
+      "path": "output/pdf/normal-03-access-layout-base-shift-final-v4-20260726/normal-03-chisan-ichijoji-307-base-shift.pdf",
+      "sha256": "584e27013c9c10966b2cfbf03be43dd974827ace63639e4d55897fee03a45328"
+    }
+  },
+  "capabilities": {
+    "canonicalLogicalFields": 15,
+    "physicalTextFrames": 14,
+    "photoSlots": 4,
+    "optionalPoint3": true,
+    "point3EmptyBehavior": "join_nonempty_without_separator",
+    "propertyVersion": true,
+    "dynamicEquipment": true,
+    "pipeUpdate": true,
+    "imageLayerManagement": true,
+    "fixedRasterClassification": true,
+    "fixedRoomSizeUnit": true,
+    "staticDetailHeadingOutline": true,
+    "crossPlatformAreaTextCompensation": true,
+    "runtimeProfile": "strict-named-contract-v1"
+  },
+  "validation": {
+    "stationOpticalBottom": "pass",
+    "localIllustratorFixtures": "pass",
+    "gate1StaticIllustratorAudit": "pass",
+    "strictIllustratorAudit": "pass",
+    "pdfVisualInspection300Dpi": "pass",
+    "runtimePackageRegression": "pass_335_tests",
+    "windowsVmIllustrator": "pending"
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "activationPerformed": false,
+  "runtimeCommit": "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
+  "devValidationStatus": "generator_local_pass_dev_vm_blob_db_api_e2e_pending",
+  "releaseState": "GENERATOR_VISUAL_PASS",
+  "knownGateFailures": [
+    "Windows DEV VM Illustrator validation is pending",
+    "DEV Blob/DB/API E2E and same-version user approval are pending"
+  ]
+}
