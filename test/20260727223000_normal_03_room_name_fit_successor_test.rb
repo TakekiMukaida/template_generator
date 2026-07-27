@@ -16,6 +16,15 @@ class Normal03RoomNameFitSuccessorTest < Minitest::Test
   EXPECTED_AI_SHA256 =
     "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589"
   EXPECTED_SOURCE_COMMIT = "e78efab1edb7478424287e149458d6ac010b4216"
+  EXPECTED_RUNTIME_IDENTITY = {
+    "runtimeCommit" => "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
+    "workerBundleSha256" =>
+      "04a41be194b1902ce8ee75980a468a7b120d99294b96dfa42c4ea70e2ba89226",
+    "illustratorJsxSha256" =>
+      "ba51d5f34124b75e822fc4ecc5b05a6f569297fc4b7adcde97ec89c81fff38d8",
+    "runnerComSha256" =>
+      "0722f1479b3d86e3b87a4bfc17118e5123fe227eec5518613ed3d918cbc0f05a",
+  }.freeze
   UNCHANGED_SOURCE_PARITY_FILES = %w[
     base_templete.ai
     canonical_render_contract.json
@@ -188,6 +197,9 @@ class Normal03RoomNameFitSuccessorTest < Minitest::Test
         "templates/normal-03/#{VERSION}/text_layout_policy.config.json",
       ),
     )
+    EXPECTED_RUNTIME_IDENTITY.each do |key, value|
+      assert_equal value, manifest.fetch(key), key
+    end
   end
 
   private

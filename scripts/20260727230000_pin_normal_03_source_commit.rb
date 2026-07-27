@@ -20,6 +20,15 @@ PROVENANCE_PATH = TEMPLATE.join("provenance.json")
 AI_PATH = "templates/normal-03/#{VERSION}/base_templete.ai"
 POLICY_PATH =
   "templates/normal-03/#{VERSION}/text_layout_policy.config.json"
+RUNTIME_IDENTITY = {
+  "runtimeCommit" => "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
+  "workerBundleSha256" =>
+    "04a41be194b1902ce8ee75980a468a7b120d99294b96dfa42c4ea70e2ba89226",
+  "illustratorJsxSha256" =>
+    "ba51d5f34124b75e822fc4ecc5b05a6f569297fc4b7adcde97ec89c81fff38d8",
+  "runnerComSha256" =>
+    "0722f1479b3d86e3b87a4bfc17118e5123fe227eec5518613ed3d918cbc0f05a",
+}.freeze
 
 def read_json(path)
   JSON.parse(path.read)
@@ -73,6 +82,7 @@ abort("local provenance differs from the source commit") unless
 
 manifest = read_json(MANIFEST_PATH)
 manifest["sourceCommit"] = SOURCE_COMMIT
+manifest.merge!(RUNTIME_IDENTITY)
 manifest.fetch("files").each_key do |filename|
   path = TEMPLATE.join(filename)
   abort("manifest file is missing: #{path}") unless path.file?
