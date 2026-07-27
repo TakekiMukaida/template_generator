@@ -3,7 +3,7 @@
   "runtimeTemplateKey": "normal-03-v1",
   "version": "2026.07.27.3",
   "schemaVersion": 1,
-  "sourceCommit": null,
+  "sourceCommit": "43652c9a0f3afaaff65b01bc808c80117ecbab1c",
   "sourceAiSha256": "eac6d2dc259b904bbfb9cbab56cf1914ee911905c12613559d9a9b0c1c2e02d3",
   "files": {
     "base_templete.ai": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
@@ -25,7 +25,7 @@
     "image_layer_contract.json": "b6de23bc8a21c48758a070bd47da468c574ed0f22ee8f731215d73d44eaceb00",
     "property-version-audit.config.json": "573e7396e82a7b67fe295fb92d61e057dcadeb757e1579a2563d4a70527b5a7b",
     "property_version_slot_contract.json": "30e0fa3d7252cc56d16bba813bd7046e86e57ef1bdc149c782587df85bb3cad4",
-    "provenance.json": "986560e2a155f9d5b6ab9e7f9dc2300a0cd881971ebec65be29f95546a1d1fc5",
+    "provenance.json": "7623365a4a73ecd3b7290e7ecb17e5da78b3b7e7e629e7a93041e473ad15030c",
     "release-notes.md": "82af35cba7f8eb07a8b955d5f51100f556fe5d5517800201bc10968c5da2d1f7",
     "strict-audit.config.json": "524d91eef91e18ebb113dcf4bb5ad9eb681bec6db5d43720d65ab74880bbf154"
   },

@@ -20,7 +20,7 @@
     "2026.07.27.1"
   ],
   "sourceRepositoryCommitAtAuthoring": "8fff388437492e157bf6c157d9b89f5aeeb5124e",
-  "sourceCommitBacked": false,
+  "sourceCommitBacked": true,
   "authoringEnvironment": "local macOS Adobe Illustrator 30.4.0",
   "authoringScripts": [
     "scripts/20260728001500_prepare_normal_03_room_type_source_placement_successor.rb"

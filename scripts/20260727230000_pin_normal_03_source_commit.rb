@@ -80,6 +80,10 @@ committed_provenance_sha = Digest::SHA256.hexdigest(
 abort("local provenance differs from the source commit") unless
   committed_provenance_sha == sha256(PROVENANCE_PATH)
 
+provenance = read_json(PROVENANCE_PATH)
+provenance["sourceCommitBacked"] = true
+write_json(PROVENANCE_PATH, provenance)
+
 manifest = read_json(MANIFEST_PATH)
 manifest["sourceCommit"] = SOURCE_COMMIT
 manifest.merge!(RUNTIME_IDENTITY)
