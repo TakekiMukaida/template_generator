@@ -29,6 +29,15 @@ class Gracevista01StrictProfileCandidateTest < Minitest::Test
     "evidence",
     "local-strict",
   )
+  RUNTIME_IDENTITY = {
+    "runtimeCommit" => "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
+    "workerBundleSha256" =>
+      "04a41be194b1902ce8ee75980a468a7b120d99294b96dfa42c4ea70e2ba89226",
+    "illustratorJsxSha256" =>
+      "ba51d5f34124b75e822fc4ecc5b05a6f569297fc4b7adcde97ec89c81fff38d8",
+    "runnerComSha256" =>
+      "0722f1479b3d86e3b87a4bfc17118e5123fe227eec5518613ed3d918cbc0f05a",
+  }.freeze
 
   def test_candidateは旧正本のAIをbyte同一で再利用する
     manifest = read_json(CANDIDATE.join("manifest.json"))
@@ -113,6 +122,14 @@ class Gracevista01StrictProfileCandidateTest < Minitest::Test
     )
     assert_equal true, report.fetch("visualDiffWithinAllowedRegion")
     assert_operator report.fetch("absoluteErrorPixels"), :>, 0
+  end
+
+  def test_共有runtimeは変更せず実体のcommitとSHAを固定する
+    manifest = read_json(CANDIDATE.join("manifest.json"))
+
+    RUNTIME_IDENTITY.each do |key, value|
+      assert_equal value, manifest.fetch(key), key
+    end
   end
 
   private

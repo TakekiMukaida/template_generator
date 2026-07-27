@@ -43,6 +43,15 @@ class Normal03LayerStateSuccessorTest < Minitest::Test
     text_layout_policy.config.json
     thumbnail.jpg
   ].freeze
+  RUNTIME_IDENTITY = {
+    "runtimeCommit" => "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
+    "workerBundleSha256" =>
+      "04a41be194b1902ce8ee75980a468a7b120d99294b96dfa42c4ea70e2ba89226",
+    "illustratorJsxSha256" =>
+      "ba51d5f34124b75e822fc4ecc5b05a6f569297fc4b7adcde97ec89c81fff38d8",
+    "runnerComSha256" =>
+      "0722f1479b3d86e3b87a4bfc17118e5123fe227eec5518613ed3d918cbc0f05a",
+  }.freeze
 
   def test_candidateは失敗候補を上書きしないimmutable_successorである
     manifest = read_json(CANDIDATE.join("manifest.json"))
@@ -142,6 +151,14 @@ class Normal03LayerStateSuccessorTest < Minitest::Test
     assert_equal 14, report.fetch("comparisons").length
     assert report.fetch("comparisons").all? do |comparison|
       comparison["absoluteErrorPixels"].zero?
+    end
+  end
+
+  def test_共有runtimeは変更せず実体のcommitとSHAを固定する
+    manifest = read_json(CANDIDATE.join("manifest.json"))
+
+    RUNTIME_IDENTITY.each do |key, value|
+      assert_equal value, manifest.fetch(key), key
     end
   end
 
