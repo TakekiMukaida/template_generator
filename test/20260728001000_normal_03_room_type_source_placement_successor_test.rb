@@ -14,7 +14,7 @@ class Normal03RoomTypeSourcePlacementSuccessorTest < Minitest::Test
   WORK = ROOT.join("work", "normal-03-#{VERSION}-candidate")
   EXPECTED_AI_SHA256 =
     "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589"
-  EXPECTED_SOURCE_COMMIT = "43652c9a0f3afaaff65b01bc808c80117ecbab1c"
+  EXPECTED_SOURCE_COMMIT = "35e7d06cffaa152b4ba1e60daf5a5a6466cf83e9"
   EXPECTED_ROOM_TYPE_LEFT = 528.971
   ROOM_TYPE_LOGICAL_RIGHT = 563.0
   GLYPH_OPTICAL_LEFT_TOLERANCE = 0.1
