@@ -1,0 +1,31 @@
+{
+  "inputAi": "base_templete.ai",
+  "outputJson": "../evidence/source-bundle-v4/property-version-library-audit.json",
+  "targetName": "property_version",
+  "layers": {
+    "library": "__property_version_library__",
+    "slots": "__property_version_slots__",
+    "output": "__property_version_output__"
+  },
+  "sourceReferenceGroup": "property_version__source_reference_outline",
+  "variants": {
+    "RENOVATION": "property_version__renovation_outline",
+    "REFORM": "property_version__reform_outline"
+  },
+  "expectedDirectCompoundPathCounts": {
+    "RENOVATION": 10,
+    "REFORM": 6
+  },
+  "expectedSourceReferenceDirectCompoundPathCount": 10,
+  "slot": {
+    "name": "property_version.slot",
+    "boundsPt": {
+      "left": 349.823665915636,
+      "top": -12.9891586076747,
+      "right": 730.100275719613,
+      "bottom": -135.529249077656
+    },
+    "tolerancePt": 0.01
+  },
+  "forbiddenHelperContents": "リフォームver"
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "sourceMode": "embedded_outline_slots_v1",
+  "targetName": "property_version",
+  "layers": {
+    "library": "__property_version_library__",
+    "slots": "__property_version_slots__",
+    "output": "__property_version_output__"
+  },
+  "sourceReferenceGroup": "property_version__source_reference_outline",
+  "variants": {
+    "RENOVATION": "property_version__renovation_outline",
+    "REFORM": "property_version__reform_outline"
+  },
+  "slot": {
+    "name": "property_version.slot",
+    "alignment": "visible_bounds_center",
+    "boundsPt": {
+      "left": 349.823665915636,
+      "top": -12.9891586076747,
+      "right": 730.100275719613,
+      "bottom": -135.529249077656,
+      "width": 380.276609803977,
+      "height": 122.540090469981,
+      "centerX": 539.961970817625,
+      "centerY": -74.259203842665
+    }
+  },
+  "outputGroupName": "property_version__rendered_outline",
+  "rules": {
+    "runtimeScaling": false,
+    "emptyValue": "omit",
+    "unknownValue": "error",
+    "exactVariantMatchRequired": true,
+    "removeSourceReference": true,
+    "cleanupLayers": [
+      "__property_version_library__",
+      "__property_version_slots__"
+    ],
+    "artboardContainmentRequired": true
+  }
+}

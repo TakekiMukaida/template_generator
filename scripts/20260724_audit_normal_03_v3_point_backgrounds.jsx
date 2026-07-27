@@ -107,9 +107,10 @@
   var inputFile = new File(resolvePath(config.inputAi, configFile.parent));
   var contractFile = new File(resolvePath(config.contractJson, configFile.parent));
   var outputFile = new File(resolvePath(config.outputJson, configFile.parent));
-  var contract = readJson(contractFile);
-  var pointContract = contract.pointHighlights;
-  var documentRef = null;
+    var contract = readJson(contractFile);
+    var pointContract = contract.pointHighlights;
+    var sourceParityMode = Boolean(contract.sourceParityMode);
+    var documentRef = null;
   var issues = [];
   var records = [];
   try {
@@ -164,6 +165,7 @@
 
       var backgroundBounds = boundsRecord(backgrounds[0].visibleBounds);
       var targetBounds = boundsRecord(logicalBounds[0].visibleBounds);
+      var textVisibleBounds = boundsRecord(textFrames[0].visibleBounds);
       var declared = expected.visibleBounds;
       var dimensions = ["left", "top", "right", "bottom"];
       for (var dimensionIndex = 0; dimensionIndex < dimensions.length; dimensionIndex++) {
@@ -180,11 +182,44 @@
         backgroundBounds.top >= targetBounds.top &&
         backgroundBounds.right >= targetBounds.right &&
         backgroundBounds.bottom <= targetBounds.bottom;
-      if (!containsLogicalBounds) {
+      var sourceParityTextMatches = null;
+      if (sourceParityMode) {
+        var sourceTextBounds = expected.sourceTextVisibleBounds;
+        var sourceTolerance = Number(
+          pointContract.sourceReferenceVisibleBoundsTolerancePt || 0.1
+        );
+        sourceParityTextMatches = Boolean(sourceTextBounds);
+        if (!sourceTextBounds) {
+          issues.push(expected.targetName + " sourceTextVisibleBounds is missing");
+        } else {
+          for (
+            var sourceDimensionIndex = 0;
+            sourceDimensionIndex < dimensions.length;
+            sourceDimensionIndex++
+          ) {
+            var sourceDimension = dimensions[sourceDimensionIndex];
+            if (!close(
+              textVisibleBounds[sourceDimension],
+              sourceTextBounds[sourceDimension],
+              sourceTolerance
+            )) {
+              sourceParityTextMatches = false;
+              issues.push(
+                expected.targetName + " text " + sourceDimension + "=" +
+                  textVisibleBounds[sourceDimension] + " expected=" +
+                  sourceTextBounds[sourceDimension]
+              );
+            }
+          }
+        }
+      } else if (!containsLogicalBounds) {
         issues.push(expected.fixedBackgroundName + " does not contain logical bounds");
       }
       var bottomPadding = targetBounds.bottom - backgroundBounds.bottom;
-      if (bottomPadding < pointContract.minimumBottomPaddingPt) {
+      if (
+        !sourceParityMode &&
+        bottomPadding < pointContract.minimumBottomPaddingPt
+      ) {
         issues.push(
           expected.fixedBackgroundName + " bottom padding=" + round(bottomPadding)
         );
@@ -204,7 +239,9 @@
         fixedBackgroundName: expected.fixedBackgroundName,
         backgroundBounds: backgroundBounds,
         logicalBounds: targetBounds,
+        textVisibleBounds: textVisibleBounds,
         containsLogicalBounds: containsLogicalBounds,
+        sourceParityTextMatches: sourceParityTextMatches,
         bottomPaddingPt: round(bottomPadding),
         bandClearancePt: round(bandClearance)
       });

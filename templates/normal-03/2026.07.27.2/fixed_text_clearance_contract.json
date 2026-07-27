@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0",
+  "sourceParityMode": true,
+  "fixedSuffixes": {
+    "room_size": {
+      "display": "m²",
+      "objectName": "fixed_room_size_unit",
+      "rootLayer": "固定文字",
+      "layerName": "room_size_unit",
+      "layerPath": "固定文字/room_size_unit",
+      "itemType": "CompoundPathItem",
+      "outlined": true,
+      "runtimeReplaceable": false,
+      "cleanupOwner": null,
+      "visibleBounds": {
+        "left": 612.196,
+        "top": -437.704,
+        "right": 619.919,
+        "bottom": -445.712
+      },
+      "sourceJoin": {
+        "dynamicTarget": "room_size",
+        "numericOnly": true,
+        "horizontalOverlapPt": 0.352,
+        "tolerancePt": 0.03
+      }
+    }
+  },
+  "pointHighlights": {
+    "blueBandTop": -420.477,
+    "minimumBandClearancePt": 14.5,
+    "sourceReferenceVisibleBoundsTolerancePt": 1.25,
+    "items": [
+      {
+        "targetName": "point1",
+        "fixedBackgroundName": "fixed_point1_background",
+        "visibleBounds": {
+          "left": 204.222,
+          "top": -389.744,
+          "right": 327.17,
+          "bottom": -405.637
+        },
+        "sourceTextVisibleBounds": {
+          "left": 219.486,
+          "top": -393.105,
+          "right": 311.905,
+          "bottom": -406.756
+        }
+      },
+      {
+        "targetName": "point2_point3_display",
+        "fixedBackgroundName": "fixed_point2_point3_background",
+        "visibleBounds": {
+          "left": 329.805,
+          "top": -389.954,
+          "right": 494.106,
+          "bottom": -405.427
+        },
+        "sourceTextVisibleBounds": {
+          "left": 353.96,
+          "top": -393.104,
+          "right": 471.372,
+          "bottom": -406.755
+        }
+      }
+    ]
+  }
+}

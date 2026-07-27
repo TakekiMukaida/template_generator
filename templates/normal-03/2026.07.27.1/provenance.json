@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-03",
+  "runtimeTemplateKey": "normal-03-v1",
+  "version": "2026.07.27.1",
+  "sourceAi": "テンプレート/通常/【通常】作成イメージ②.ai",
+  "sourceAiSha256": "eac6d2dc259b904bbfb9cbab56cf1914ee911905c12613559d9a9b0c1c2e02d3",
+  "candidateAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+  "sourceAiUnchanged": true,
+  "predecessorVersion": "2026.07.26.6",
+  "repairLineage": [
+    "2026.07.25.18",
+    "2026.07.25.19",
+    "2026.07.25.20",
+    "2026.07.25.21",
+    "2026.07.26.1",
+    "2026.07.26.2",
+    "2026.07.26.3",
+    "2026.07.26.4",
+    "2026.07.27.1"
+  ],
+  "sourceRepositoryCommitAtAuthoring": "8fff388437492e157bf6c157d9b89f5aeeb5124e",
+  "sourceCommitBacked": true,
+  "authoringEnvironment": "local macOS Adobe Illustrator 30.4.0",
+  "authoringScripts": [
+    "scripts/20260727211000_prepare_normal_03_source_parity_recovery.rb"
+  ],
+  "authoringReports": [
+    "work/normal-03-2026.07.27.1-candidate/recovery-source-report.json"
+  ],
+  "templateChanges": {
+    "stationName": {
+      "predecessorLogicalBoundsPt": {
+        "left": 41.815,
+        "top": -475.447,
+        "right": 93.165,
+        "bottom": -500.018
+      },
+      "logicalBoundsPt": {
+        "left": 41.815,
+        "top": -474.11,
+        "right": 93.165,
+        "bottom": -501.355
+      },
+      "logicalCenterTranslateYPtFrom2026.07.26.1": -1.337,
+      "verticalAlign": "MIDDLE",
+      "opticalBottomTolerancePt": 0.4
+    },
+    "walkingTime": {
+      "fixtureMinutes": [
+        8,
+        10,
+        12,
+        19,
+        99
+      ],
+      "oneDigitFontSizePt": 23.847,
+      "twoDigitMinimumFontSizePt": 23.847,
+      "numericSuffixOpticalBottomTolerancePt": 0.75,
+      "twoDigitSuffixShift": "dynamic_right"
+    },
+    "point1": {
+      "horizontalAlign": "CENTER"
+    },
+    "newReplace": {
+      "singleItemSlot": "new_replace.item.01",
+      "allWallpaperCenterXPt": 450.019
+    },
+    "authoringLayerState": {
+      "textBoundsHidden": true,
+      "textBoundsPrintable": false,
+      "capabilityLibrariesHidden": true,
+      "capabilityLibrariesPrintable": false
+    }
+  },
+  "localIllustratorRuntime": {
+    "status": "pending"
+  },
+  "visualValidation": {
+    "status": "pending"
+  },
+  "staticEvidence": {
+    "status": "pending"
+  },
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeRepository": "residential-flyer",
+  "runtimeRepositoryCommit": "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
+  "commonRuntimeChanged": false,
+  "commonRuntimeChangeScope": "normal-03 policy opt-in; templates without respectConfiguredAccessVerticalAlign retain legacy TOP alignment",
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false,
+  "predecessorAiSha256": "1a81e5b50266865e4b57e2f833a5aca4d1469527e3ee9b3689684f55f8182ad0",
+  "recoverySourceVersion": "2026.07.26.4",
+  "recoverySourceAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+  "commonRuntimeChangedForThisVersion": false
+}

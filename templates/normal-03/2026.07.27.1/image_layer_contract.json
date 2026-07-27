@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "status": "static_pass_vm_pending",
+  "templateId": "normal-03",
+  "sourceMode": "named_clipped_groups_v1",
+  "layers": {
+    "replaceableImages": "画像",
+    "fixedCaptions": "画像キャプション",
+    "fixedBackground": "背景"
+  },
+  "zOrder": {
+    "topToBottom": ["画像キャプション", "画像", "背景"],
+    "rule": "固定キャプションは画像より上、差し替え画像は固定背景より上に置く",
+    "visualRegressionRequired": true
+  },
+  "slots": [
+    {"key": "living", "group": "img_living", "clip": "img_living__clip", "placeholder": "img_living__placeholder", "placeholderType": "RasterItem"},
+    {"key": "bathroom", "group": "img_bathroom", "clip": "img_bathroom__clip", "placeholder": "img_bathroom__placeholder", "placeholderType": "RasterItem"},
+    {"key": "powderroom", "group": "img_powderroom", "clip": "img_powderroom__clip", "placeholder": "img_powderroom__placeholder", "placeholderType": "RasterItem"},
+    {"key": "kitchen", "group": "img_kitchen", "clip": "img_kitchen__clip", "placeholder": "img_kitchen__placeholder", "placeholderType": "RasterItem"}
+  ],
+  "fixedCaptions": [
+    {"name": "img_living__caption_ja", "contents": "※当社施工例", "slot": "img_living"},
+    {"name": "img_living__caption_en", "contents": "Living", "slot": "img_living"},
+    {"name": "img_powderroom__caption", "contents": "Powder\rroom", "slot": "img_powderroom"},
+    {"name": "img_bathroom__caption", "contents": "Bathroom", "slot": "img_bathroom"},
+    {"name": "img_kitchen__caption", "contents": "Kitchen", "slot": "img_kitchen"}
+  ],
+  "fixedImages": [
+    {
+      "name": "fixed_kids_support_photo",
+      "contract": "fixed_raster_contract.json",
+      "replaceable": false,
+      "cleanupOwner": null
+    }
+  ],
+  "rules": {
+    "replaceableRootCount": 1,
+    "groupCount": 4,
+    "fixedCaptionCount": 5,
+    "clipCountPerGroup": 1,
+    "placeholderCountPerGroup": 1,
+    "fixedImagesInReplaceableRootAllowed": false,
+    "cleanupTargetsInReplaceableRootAllowed": false,
+    "ancestorDescendantDuplicateNamesAllowed": false
+  },
+  "runtimeReady": false,
+  "releaseReady": false
+}

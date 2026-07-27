@@ -1,0 +1,168 @@
+{
+  "templateId": "normal-03",
+  "runtimeTemplateKey": "normal-03-v1",
+  "version": "2026.07.27.2",
+  "schemaVersion": 1,
+  "sourceCommit": null,
+  "sourceAiSha256": "eac6d2dc259b904bbfb9cbab56cf1914ee911905c12613559d9a9b0c1c2e02d3",
+  "files": {
+    "base_templete.ai": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+    "text_layout_policy.config.json": "3359e5b003df906d11e12a3c5f4f814af8e229141dd1363e1b4517ec71bf0dea",
+    "image_replace.config.json": "e2feae6c72b212dc029a83bd7cec31a65b4624ff65f771176375f0e1965029ee",
+    "thumbnail.jpg": "d4409e721eab7f5f93f12a53819c44f3128f6373bf913ffe40720a5d4a0bf0da"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "75179f94e8e9556126e1add94fa94f65b8f245d5ad05467d7d1a5338fc3ccf7c",
+    "cross_platform_text_compensation.json": "67c0d33306b337950c2de3abc16d610fc97cf867b5067ad584da9533190c18cd",
+    "equipment-audit.config.json": "d8d81eb9680c8d53347715bf6e2fffbd3562169ee038d2ac1d8adc5332a45449",
+    "equipment-color-audit.config.json": "199d7c12c99de33043d1bfcf7fd168544340df237c75f5499c4d3f6198b656f4",
+    "equipment-fixtures.config.json": "b0e93039103c6939a105d85a25bbd621862ec1d7d50960ee34710b46d7dfb35d",
+    "equipment_slot_contract.json": "54335fbc1ece5d8114bcb85975ab0b0a1657ff72c6b925e49eea683d459ae46a",
+    "export-clean-pdf.config.json": "cc175dcf0a6a2cae4d1213c7ff333e02584ff9b9540e10583cd745016c2c59d3",
+    "fixed_raster_contract.json": "5c9dc846738f47a795fedc313b57b96f7e9af4538122b3f7949ad9cc0a238f4a",
+    "fixed_text_clearance_contract.json": "d5bdc2c7fd1190e51c6aa2e46abb7287aa2bfc989dd8cd25f03d524f6a960b78",
+    "gate1.config.json": "2f2ec1b42f6cf3e69ed926a99c923203b74b0e15396663c507c197485bb0977c",
+    "image_layer_contract.json": "b6de23bc8a21c48758a070bd47da468c574ed0f22ee8f731215d73d44eaceb00",
+    "property-version-audit.config.json": "573e7396e82a7b67fe295fb92d61e057dcadeb757e1579a2563d4a70527b5a7b",
+    "property_version_slot_contract.json": "30e0fa3d7252cc56d16bba813bd7046e86e57ef1bdc149c782587df85bb3cad4",
+    "provenance.json": "0cca59c0151f4102ba0a3ede32b3fc3863b07ed5b886dcc1f9004720aa7ca70f",
+    "release-notes.md": "05439447c9c4245be73cf8683aecd9de3d69c55d002172522c882cecdcae179b",
+    "strict-audit.config.json": "524d91eef91e18ebb113dcf4bb5ad9eb681bec6db5d43720d65ab74880bbf154"
+  },
+  "evidenceArtifacts": {
+    "derivedAdjustedTextBounds": {
+      "path": "work/normal-03-2026.07.27.2-candidate/derived/adjusted_text_bounds.json",
+      "sha256": "e30272a8e76b43c6f3019d95570347094e68b551345696f391d067f1ea916912"
+    },
+    "accessFixtureReport": {
+      "path": "work/normal-03-2026.07.27.2-candidate/evidence/source-parity-recovery/access-fixture-report.json",
+      "sha256": "9780d8b0b1c9dc0bff83bcb35742a6705310dd506b693a51e6cbe536cfc0d768"
+    },
+    "issueFixReport": {
+      "path": "work/normal-03-2026.07.27.2-candidate/evidence/source-parity-recovery/issue-fix-report.json",
+      "sha256": "498bf7d809b3f709e617f87f65ad21a331a378f285361af691b9364a791ac34a"
+    },
+    "visualReport": {
+      "path": "work/normal-03-2026.07.27.2-candidate/evidence/source-parity-recovery/visual-report.json",
+      "sha256": "f3cc6ffd33d536674318851e588a554abad3a0d9ecb7e88efc634a6107498ff1"
+    },
+    "characterStyles": {
+      "path": "work/normal-03-2026.07.27.2-candidate/evidence/source-parity-recovery/character-styles.json",
+      "sha256": "7656853e984e3b22ba18e4504f37e083913681d2dbf6ca50cb1d7be81819ca72"
+    },
+    "chisanOutputMetadata": {
+      "path": "work/normal-03-2026.07.27.2-candidate/evidence/source-parity-recovery/chisan-output-metadata.json",
+      "sha256": "fb9480f832bf99c2bc91c59d4d09ca3d2053f574453e7f61b48526cc555cb87a"
+    },
+    "eclairOutputMetadata": {
+      "path": "work/normal-03-2026.07.27.2-candidate/evidence/source-parity-recovery/eclair-output-metadata.json",
+      "sha256": "7107b6ba4b32459951dbbb18956212c738d11b3e3e3070c5ba1e6a84172485c2"
+    },
+    "gate1StaticAudit": {
+      "path": "work/normal-03-2026.07.27.2-candidate/evidence/local-static/gate1-static-illustrator-audit.json",
+      "sha256": "d817b236dae5c388c0c16111e2fa91bed5c64a71b606daddfa27bd6d1633affd"
+    },
+    "strictAudit": {
+      "path": "work/normal-03-2026.07.27.2-candidate/evidence/local-static/strict-illustrator-audit.json",
+      "sha256": "b2f69360cc41f54cf58a59483b1806c830aa3ed29e5dc21a5332201de1cc9b84"
+    },
+    "pointBackgroundAudit": {
+      "path": "work/normal-03-2026.07.27.2-candidate/evidence/local-static/point-background-audit.json",
+      "sha256": "6b29142e1d5cff85f0693bfebd077d742d2df48590495a4738bc1d1fb48cd26d"
+    },
+    "equipmentContractAudit": {
+      "path": "work/normal-03-2026.07.27.2-candidate/evidence/local-static/equipment-contract-audit.json",
+      "sha256": "339416f63c4bd1e91a427337f9aa974b2597069e59ad76231b457f8e53a9b2be"
+    },
+    "equipmentColorAudit": {
+      "path": "work/normal-03-2026.07.27.2-candidate/evidence/local-static/equipment-color-audit.json",
+      "sha256": "ca374e561370fbf508dd514ecdcccbdcd8126e27f11e54349e55e26709bd34d1"
+    },
+    "propertyVersionAudit": {
+      "path": "work/normal-03-2026.07.27.2-candidate/evidence/local-static/property-version-library-audit.json",
+      "sha256": "7ff881327246fd431f2c0075eb5eeef3a53141975c6546f6eb5ade08458932c9"
+    },
+    "eclairPdf": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.2/normal-03-eclair-komatsushima-301.pdf",
+      "sha256": "85772d1c27d6e4a2e51d3dbad2065943138467a86935fa3026d1abeaa9034884"
+    },
+    "chisanPdf": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.2/normal-03-chisan-ichijoji-307.pdf",
+      "sha256": "a8cca83715d5252a10bb6154b45aa113fbb5dadc653a9f8987b45c72293ef434"
+    },
+    "fullSourceBeforeAfter300Dpi": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.2/normal-03-full-source-before-after-300dpi.png",
+      "sha256": "4be465a13842fedd4a84217cb4bedc12f3a34c9c49a7cd2500915ed9d0dd0ea8"
+    },
+    "roomPointsSourceBeforeAfter300Dpi": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.2/normal-03-room-points-source-before-after-300dpi.png",
+      "sha256": "6a1d7081e325e3c6a2bc76ea185dcc59a4bf5a46fcaca664599626e6fbf39dda"
+    },
+    "roomTypePriceSourceBeforeAfter300Dpi": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.2/normal-03-roomtype-price-source-before-after-300dpi.png",
+      "sha256": "e36c7db2f26e3ccc8ed2f4293511ff77afc835f69457fa9353c48ff99c085eab"
+    },
+    "completionSourceBeforeAfter300Dpi": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.2/normal-03-completion-source-before-after-300dpi.png",
+      "sha256": "e1d348b78b3fdde2e97e12e684492bf192ecc1b7a0dc4dff5a3f1568dc96c888"
+    },
+    "accessSourceBeforeAfter300Dpi": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.2/normal-03-access-source-before-after-300dpi.png",
+      "sha256": "aabd1daf8dc71de9d048b27217fb4229ef7e638b1e7f2d8a767a81e380e1b13f"
+    },
+    "accessFixtures300Dpi": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.2/normal-03-access-fixtures-300dpi.png",
+      "sha256": "bd2de396784a7d44b658167bba72a1a6d1513d3749937adb11e71c960c5b36bf"
+    },
+    "eclairBeforeAfterOverlay50": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.2/normal-03-eclair-before-after-overlay-50.png",
+      "sha256": "cc3ba92a83b0402aa84c8c1640b3dcec11019af152ab84e59ff74ead5108e75e"
+    },
+    "eclairBeforeAfterAbsoluteDiff": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.2/normal-03-eclair-before-after-absolute-diff.png",
+      "sha256": "bd1c72deafcb85b1cba7e4139c1bed71ed81aefa42774f106b82e5ffbb37ed9c"
+    }
+  },
+  "capabilities": {
+    "canonicalLogicalFields": 15,
+    "physicalTextFrames": 14,
+    "photoSlots": 4,
+    "optionalPoint3": true,
+    "point3EmptyBehavior": "join_nonempty_without_separator",
+    "propertyVersion": true,
+    "dynamicEquipment": true,
+    "pipeUpdate": true,
+    "imageLayerManagement": true,
+    "fixedRasterClassification": true,
+    "fixedRoomSizeUnit": true,
+    "staticDetailHeadingOutline": true,
+    "crossPlatformAreaTextCompensation": true,
+    "runtimeProfile": "strict-named-contract-v1"
+  },
+  "validation": {
+    "localIllustratorFixtures": "pass",
+    "gate1StaticIllustratorAudit": "pass",
+    "strictIllustratorAudit": "pass",
+    "pdfVisualInspection300Dpi": "pass",
+    "windowsVmIllustrator": "pending",
+    "publicRouteSmoke": "pending"
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "activationPerformed": false,
+  "runtimeCommit": "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
+  "devValidationStatus": "local_pass_vm_pending_user_approval",
+  "releaseState": "LOCAL_PASS_VM_PENDING_USER_APPROVAL",
+  "knownGateFailures": [
+    "DEV VM normal-03/gracevista-01/demo-standard regression is pending",
+    "public-route smoke is pending",
+    "same-version user visual approval is pending"
+  ],
+  "derivedArtifacts": {
+    "adjustedTextBounds": {
+      "path": "work/normal-03-2026.07.27.2-candidate/derived/adjusted_text_bounds.json",
+      "sha256": "e30272a8e76b43c6f3019d95570347094e68b551345696f391d067f1ea916912"
+    }
+  }
+}
