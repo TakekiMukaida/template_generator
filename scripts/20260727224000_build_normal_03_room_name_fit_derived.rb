@@ -1,7 +1,7 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# byte同一AIの監査結果を継承し、新policyでstrict derivedを再構築する。
+# byte同一AIの監査結果を継承し、指定版のpolicyでstrict derivedを再構築する。
 
 require "digest"
 require "fileutils"
@@ -17,8 +17,11 @@ require File.join(
   "template_asset_builder",
 )
 
-PREDECESSOR_VERSION = "2026.07.27.1"
-VERSION = "2026.07.27.2"
+PREDECESSOR_VERSION = ENV.fetch(
+  "NORMAL03_PREDECESSOR_VERSION",
+  "2026.07.27.1",
+)
+VERSION = ENV.fetch("NORMAL03_VERSION", "2026.07.27.2")
 SOURCE_DIR = File.join(ROOT, "templates", "normal-03", VERSION)
 PREDECESSOR_DERIVED = File.join(
   ROOT,

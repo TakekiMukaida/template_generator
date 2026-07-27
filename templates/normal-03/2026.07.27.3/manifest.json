@@ -1,0 +1,183 @@
+{
+  "templateId": "normal-03",
+  "runtimeTemplateKey": "normal-03-v1",
+  "version": "2026.07.27.3",
+  "schemaVersion": 1,
+  "sourceCommit": null,
+  "sourceAiSha256": "eac6d2dc259b904bbfb9cbab56cf1914ee911905c12613559d9a9b0c1c2e02d3",
+  "files": {
+    "base_templete.ai": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+    "text_layout_policy.config.json": "fd37e0f46490a9d30ff429c96929954cb3607ec2184bc366a61023d9feab6672",
+    "image_replace.config.json": "e2feae6c72b212dc029a83bd7cec31a65b4624ff65f771176375f0e1965029ee",
+    "thumbnail.jpg": "d4409e721eab7f5f93f12a53819c44f3128f6373bf913ffe40720a5d4a0bf0da"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "75179f94e8e9556126e1add94fa94f65b8f245d5ad05467d7d1a5338fc3ccf7c",
+    "cross_platform_text_compensation.json": "67c0d33306b337950c2de3abc16d610fc97cf867b5067ad584da9533190c18cd",
+    "equipment-audit.config.json": "d8d81eb9680c8d53347715bf6e2fffbd3562169ee038d2ac1d8adc5332a45449",
+    "equipment-color-audit.config.json": "199d7c12c99de33043d1bfcf7fd168544340df237c75f5499c4d3f6198b656f4",
+    "equipment-fixtures.config.json": "b0e93039103c6939a105d85a25bbd621862ec1d7d50960ee34710b46d7dfb35d",
+    "equipment_slot_contract.json": "54335fbc1ece5d8114bcb85975ab0b0a1657ff72c6b925e49eea683d459ae46a",
+    "export-clean-pdf.config.json": "cc175dcf0a6a2cae4d1213c7ff333e02584ff9b9540e10583cd745016c2c59d3",
+    "fixed_raster_contract.json": "5c9dc846738f47a795fedc313b57b96f7e9af4538122b3f7949ad9cc0a238f4a",
+    "fixed_text_clearance_contract.json": "d5bdc2c7fd1190e51c6aa2e46abb7287aa2bfc989dd8cd25f03d524f6a960b78",
+    "gate1.config.json": "2f2ec1b42f6cf3e69ed926a99c923203b74b0e15396663c507c197485bb0977c",
+    "image_layer_contract.json": "b6de23bc8a21c48758a070bd47da468c574ed0f22ee8f731215d73d44eaceb00",
+    "property-version-audit.config.json": "573e7396e82a7b67fe295fb92d61e057dcadeb757e1579a2563d4a70527b5a7b",
+    "property_version_slot_contract.json": "30e0fa3d7252cc56d16bba813bd7046e86e57ef1bdc149c782587df85bb3cad4",
+    "provenance.json": "986560e2a155f9d5b6ab9e7f9dc2300a0cd881971ebec65be29f95546a1d1fc5",
+    "release-notes.md": "82af35cba7f8eb07a8b955d5f51100f556fe5d5517800201bc10968c5da2d1f7",
+    "strict-audit.config.json": "524d91eef91e18ebb113dcf4bb5ad9eb681bec6db5d43720d65ab74880bbf154"
+  },
+  "evidenceArtifacts": {
+    "derivedAdjustedTextBounds": {
+      "path": "work/normal-03-2026.07.27.3-candidate/derived/adjusted_text_bounds.json",
+      "sha256": "050dee18bbf1619536ab9e908b9c9dcd706abea4eca16b7552072c6a321f147c"
+    },
+    "accessFixtureReport": {
+      "path": "work/normal-03-2026.07.27.3-candidate/evidence/source-parity-recovery/access-fixture-report.json",
+      "sha256": "8f3420bafea88916de87db13e08f3d83d8441885e5859b46f7b3861d553e2fba"
+    },
+    "issueFixReport": {
+      "path": "work/normal-03-2026.07.27.3-candidate/evidence/source-parity-recovery/issue-fix-report.json",
+      "sha256": "802fe5eaf2b0d0e665ceb547c50b7ae05ef3a455603da8ca967ee1fdbb303044"
+    },
+    "visualReport": {
+      "path": "work/normal-03-2026.07.27.3-candidate/evidence/source-parity-recovery/visual-report.json",
+      "sha256": "9fd251d171e8bd4649b3c82d5cce4d3164b9cfe18931964433fc1028995bad89"
+    },
+    "characterStyles": {
+      "path": "work/normal-03-2026.07.27.3-candidate/evidence/source-parity-recovery/character-styles.json",
+      "sha256": "e0fd5b7b6f4937deb32f4925eb7ed9414fff890496a9ffaf27ad17258f931cb3"
+    },
+    "chisanOutputMetadata": {
+      "path": "work/normal-03-2026.07.27.3-candidate/evidence/source-parity-recovery/chisan-output-metadata.json",
+      "sha256": "856bd3f346ba1ec9d202a1d7d122b8d4c9decf93fb0e3f7103924b5a561bd844"
+    },
+    "eclairOutputMetadata": {
+      "path": "work/normal-03-2026.07.27.3-candidate/evidence/source-parity-recovery/eclair-output-metadata.json",
+      "sha256": "1df21a0e6791df8cb1235b1956e97131bed72d0eecac20cb7f11fb162a9e64a3"
+    },
+    "gate1StaticAudit": {
+      "path": "work/normal-03-2026.07.27.3-candidate/evidence/local-static/gate1-static-illustrator-audit.json",
+      "sha256": "87c8dc1256f8c468dde2cc08904825201175311497f922d7014dc3418e8ae85f"
+    },
+    "strictAudit": {
+      "path": "work/normal-03-2026.07.27.3-candidate/evidence/local-static/strict-illustrator-audit.json",
+      "sha256": "acd97dd30a33c0f013e8bc7e9db308b641f62d498181759d11f754644c6f1f36"
+    },
+    "pointBackgroundAudit": {
+      "path": "work/normal-03-2026.07.27.3-candidate/evidence/local-static/point-background-audit.json",
+      "sha256": "aafda4821ba543abeda0a5668451dac60b6fba2dd1fffd56acf26e80daedf141"
+    },
+    "equipmentContractAudit": {
+      "path": "work/normal-03-2026.07.27.3-candidate/evidence/local-static/equipment-contract-audit.json",
+      "sha256": "3a5baa57be0547d7702a40272b95c2c094f7967520017b3dbc9aa5f6fe28fa0c"
+    },
+    "equipmentColorAudit": {
+      "path": "work/normal-03-2026.07.27.3-candidate/evidence/local-static/equipment-color-audit.json",
+      "sha256": "ce4db713f5b3731c55280c3d2eee7c657f8f69e9b257b4678f9336954b7a18b7"
+    },
+    "propertyVersionAudit": {
+      "path": "work/normal-03-2026.07.27.3-candidate/evidence/local-static/property-version-library-audit.json",
+      "sha256": "08d53ff35f330c06714a0582257be8b85369484bcf9610fc8022759fa6c2591d"
+    },
+    "eclairPdf": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-eclair-komatsushima-301.pdf",
+      "sha256": "d0819b113f17d220cb51bcf83bdc247a9c15c9a57301992eaa129356bbe93161"
+    },
+    "chisanPdf": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-chisan-ichijoji-307.pdf",
+      "sha256": "e505ad29b35a40c10393a6a71068745c49f7eea1c6bd88fd349d0d12b0bd82db"
+    },
+    "fullSourceBeforeAfter300Dpi": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-full-source-before-after-300dpi.png",
+      "sha256": "d89f05239830f22b468ae24bb42078c1cbbc57fe38cbd8205bbcb980b83332b7"
+    },
+    "roomPointsSourceBeforeAfter300Dpi": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-room-points-source-before-after-300dpi.png",
+      "sha256": "0b5e0b46fff12ff1a7bf41bac2bca2cdb8be74285c7c5e577ea0dda8ccb0632b"
+    },
+    "roomTypePriceSourceBeforeAfter300Dpi": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-roomtype-price-source-before-after-300dpi.png",
+      "sha256": "d729f20e48e76c92d8fd1231de7af4009734e3931fe42ab389fb52b4e5a4a714"
+    },
+    "completionSourceBeforeAfter300Dpi": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-completion-source-before-after-300dpi.png",
+      "sha256": "c7ce47bef6a91d8db427aba091a3fbe99521bbb9c9e8a0d97757cdbd5c8fd6e1"
+    },
+    "accessSourceBeforeAfter300Dpi": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-access-source-before-after-300dpi.png",
+      "sha256": "f3cf9dda61b6a29803581ff6ccf597bf6a17454bf9246b6b78ac1995c5b5c8df"
+    },
+    "accessFixtures300Dpi": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-access-fixtures-300dpi.png",
+      "sha256": "a47b10ed8b816f0022c8ab99462532d191fdc1c62e0f9bc6c44087299948e9fe"
+    },
+    "eclairBeforeAfterOverlay50": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-eclair-before-after-overlay-50.png",
+      "sha256": "95487491d8ecafc1182041489f9b8e84ef914a3be13eee01e92f3872839d4967"
+    },
+    "eclairBeforeAfterAbsoluteDiff": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-eclair-before-after-absolute-diff.png",
+      "sha256": "905f36f1eaef3aaae536f1bb2c91c966d82c2acee41262325d4552017e3f122a"
+    },
+    "roomTypeSourceRejectedFixed300Dpi": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-roomtype-source-v272-v273-300dpi.png",
+      "sha256": "21018ecdd6331d38f124bf837b92a6a9077f77ac64f5699a2ae6febaa6610b2c"
+    },
+    "roomTypeRejectedFixedOverlay50": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-roomtype-v272-v273-overlay-50.png",
+      "sha256": "105a82e7606387264f8b28a6615f7408f116d9b0f8672e90d587f1cec883759c"
+    },
+    "roomTypeRejectedFixedAbsoluteDiff": {
+      "path": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-roomtype-v272-v273-absolute-diff.png",
+      "sha256": "df25ad05f8a2e7ff2841120067aaaabbebc45fbe5980a13bec45ae62240715cb"
+    }
+  },
+  "capabilities": {
+    "canonicalLogicalFields": 15,
+    "physicalTextFrames": 14,
+    "photoSlots": 4,
+    "optionalPoint3": true,
+    "point3EmptyBehavior": "join_nonempty_without_separator",
+    "propertyVersion": true,
+    "dynamicEquipment": true,
+    "pipeUpdate": true,
+    "imageLayerManagement": true,
+    "fixedRasterClassification": true,
+    "fixedRoomSizeUnit": true,
+    "staticDetailHeadingOutline": true,
+    "crossPlatformAreaTextCompensation": true,
+    "runtimeProfile": "strict-named-contract-v1"
+  },
+  "validation": {
+    "localIllustratorFixtures": "pass",
+    "gate1StaticIllustratorAudit": "pass",
+    "strictIllustratorAudit": "pass",
+    "pdfVisualInspection300Dpi": "pass",
+    "windowsVmIllustrator": "pending",
+    "publicRouteSmoke": "pending"
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "activationPerformed": false,
+  "runtimeCommit": "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
+  "devValidationStatus": "local_pass_vm_pending_user_approval",
+  "releaseState": "LOCAL_PASS_VM_PENDING_USER_APPROVAL",
+  "knownGateFailures": [
+    "DEV VM normal-03/gracevista-01/demo-standard regression is pending",
+    "public-route smoke is pending",
+    "same-version user visual approval is pending"
+  ],
+  "derivedArtifacts": {
+    "adjustedTextBounds": {
+      "path": "work/normal-03-2026.07.27.3-candidate/derived/adjusted_text_bounds.json",
+      "sha256": "050dee18bbf1619536ab9e908b9c9dcd706abea4eca16b7552072c6a321f147c"
+    }
+  },
+  "workerBundleSha256": "04a41be194b1902ce8ee75980a468a7b120d99294b96dfa42c4ea70e2ba89226",
+  "illustratorJsxSha256": "ba51d5f34124b75e822fc4ecc5b05a6f569297fc4b7adcde97ec89c81fff38d8",
+  "runnerComSha256": "0722f1479b3d86e3b87a4bfc17118e5123fe227eec5518613ed3d918cbc0f05a"
+}

@@ -61,7 +61,16 @@ EVIDENCE_ARTIFACTS = {
     OUTPUT.join("normal-03-eclair-before-after-overlay-50.png"),
   "eclairBeforeAfterAbsoluteDiff" =>
     OUTPUT.join("normal-03-eclair-before-after-absolute-diff.png"),
-}.freeze
+}.tap do |artifacts|
+  next unless VERSION == "2026.07.27.3"
+
+  artifacts["roomTypeSourceRejectedFixed300Dpi"] =
+    OUTPUT.join("normal-03-roomtype-source-v272-v273-300dpi.png")
+  artifacts["roomTypeRejectedFixedOverlay50"] =
+    OUTPUT.join("normal-03-roomtype-v272-v273-overlay-50.png")
+  artifacts["roomTypeRejectedFixedAbsoluteDiff"] =
+    OUTPUT.join("normal-03-roomtype-v272-v273-absolute-diff.png")
+end.freeze
 STATIC_REPORTS = %w[
   equipment-color-audit.json
   equipment-contract-audit.json

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-03",
+  "runtimeTemplateKey": "normal-03-v1",
+  "version": "2026.07.27.3",
+  "sourceAi": "テンプレート/通常/【通常】作成イメージ②.ai",
+  "sourceAiSha256": "eac6d2dc259b904bbfb9cbab56cf1914ee911905c12613559d9a9b0c1c2e02d3",
+  "candidateAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+  "sourceAiUnchanged": true,
+  "predecessorVersion": "2026.07.27.2",
+  "repairLineage": [
+    "2026.07.25.18",
+    "2026.07.25.19",
+    "2026.07.25.20",
+    "2026.07.25.21",
+    "2026.07.26.1",
+    "2026.07.26.2",
+    "2026.07.26.3",
+    "2026.07.26.4",
+    "2026.07.27.1"
+  ],
+  "sourceRepositoryCommitAtAuthoring": "8fff388437492e157bf6c157d9b89f5aeeb5124e",
+  "sourceCommitBacked": false,
+  "authoringEnvironment": "local macOS Adobe Illustrator 30.4.0",
+  "authoringScripts": [
+    "scripts/20260728001500_prepare_normal_03_room_type_source_placement_successor.rb"
+  ],
+  "authoringReports": [
+    "work/normal-03-2026.07.27.3-candidate/room-type-source-placement-report.json"
+  ],
+  "templateChanges": {
+    "stationName": {
+      "predecessorLogicalBoundsPt": {
+        "left": 41.815,
+        "top": -475.447,
+        "right": 93.165,
+        "bottom": -500.018
+      },
+      "logicalBoundsPt": {
+        "left": 41.815,
+        "top": -474.11,
+        "right": 93.165,
+        "bottom": -501.355
+      },
+      "logicalCenterTranslateYPtFrom2026.07.26.1": -1.337,
+      "verticalAlign": "MIDDLE",
+      "opticalBottomTolerancePt": 0.4
+    },
+    "walkingTime": {
+      "fixtureMinutes": [
+        8,
+        10,
+        12,
+        19,
+        99
+      ],
+      "oneDigitFontSizePt": 23.847,
+      "twoDigitMinimumFontSizePt": 23.847,
+      "numericSuffixOpticalBottomTolerancePt": 0.75,
+      "twoDigitSuffixShift": "dynamic_right"
+    },
+    "point1": {
+      "horizontalAlign": "CENTER"
+    },
+    "newReplace": {
+      "singleItemSlot": "new_replace.item.01",
+      "allWallpaperCenterXPt": 450.019
+    },
+    "authoringLayerState": {
+      "textBoundsHidden": true,
+      "textBoundsPrintable": false,
+      "capabilityLibrariesHidden": true,
+      "capabilityLibrariesPrintable": false
+    }
+  },
+  "localIllustratorRuntime": {
+    "status": "pass",
+    "illustratorVersion": "30.4.0",
+    "caseCount": 7,
+    "guardedRunReports": {
+      "chisan-ichijoji-307": "work/normal-03-2026.07.27.3-candidate/local-layout-jobs/chisan-ichijoji-307/output/guarded-run-report.json",
+      "eclair-komatsushima-301": "work/normal-03-2026.07.27.3-candidate/local-layout-jobs/eclair-komatsushima-301/output/guarded-run-report.json",
+      "walk-8-station-3": "work/normal-03-2026.07.27.3-candidate/local-layout-jobs/walk-8-station-3/output/guarded-run-report.json",
+      "walk-10-station-4": "work/normal-03-2026.07.27.3-candidate/local-layout-jobs/walk-10-station-4/output/guarded-run-report.json",
+      "walk-12-station-5": "work/normal-03-2026.07.27.3-candidate/local-layout-jobs/walk-12-station-5/output/guarded-run-report.json",
+      "walk-19-station-4": "work/normal-03-2026.07.27.3-candidate/local-layout-jobs/walk-19-station-4/output/guarded-run-report.json",
+      "walk-99-station-5": "work/normal-03-2026.07.27.3-candidate/local-layout-jobs/walk-99-station-5/output/guarded-run-report.json"
+    },
+    "sourceTemplateVersion": "2026.07.26.6",
+    "sourceTemplateAiSha256": "1a81e5b50266865e4b57e2f833a5aca4d1469527e3ee9b3689684f55f8182ad0",
+    "candidateAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+    "openDocumentsBeforeAndAfter": 0,
+    "warnings": 0,
+    "errors": 0,
+    "fallbacks": 0,
+    "overflows": 0
+  },
+  "visualValidation": {
+    "status": "pass",
+    "dpi": 300,
+    "report": "work/normal-03-2026.07.27.3-candidate/evidence/source-parity-recovery/visual-report.json",
+    "issueFixReport": "work/normal-03-2026.07.27.3-candidate/evidence/source-parity-recovery/issue-fix-report.json",
+    "comparison": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-full-source-before-after-300dpi.png",
+    "overlay50": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-eclair-before-after-overlay-50.png",
+    "absoluteDiff": "output/pdf/normal-03-source-parity-recovery-2026.07.27.3/normal-03-eclair-before-after-absolute-diff.png",
+    "observedDefects": [
+
+    ]
+  },
+  "staticEvidence": {
+    "status": "pass",
+    "gate1": "pass",
+    "strict": "pass",
+    "equipmentContract": "pass",
+    "equipmentColor": "pass",
+    "propertyVersion": "pass",
+    "pointBackgroundSourceParity": "pass",
+    "characterStyles": "pass"
+  },
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeRepository": "residential-flyer",
+  "runtimeRepositoryCommit": "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
+  "commonRuntimeChanged": false,
+  "commonRuntimeChangeScope": "normal-03 policy opt-in; templates without respectConfiguredAccessVerticalAlign retain legacy TOP alignment",
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false,
+  "predecessorAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+  "recoverySourceVersion": "2026.07.26.4",
+  "recoverySourceAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+  "commonRuntimeChangedForThisVersion": false,
+  "policyChanges": {
+    "room_type.preserveSourceFramePlacement": {
+      "before": false,
+      "after": true,
+      "reason": "place 4LDK at the source AI frame left edge instead of logical-bound centering"
+    }
+  }
+}
