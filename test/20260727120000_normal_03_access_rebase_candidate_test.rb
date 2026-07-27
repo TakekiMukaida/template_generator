@@ -13,6 +13,12 @@ class Normal03AccessRebaseCandidateTest < Minitest::Test
   CANDIDATE = ROOT.join("templates", "normal-03", VERSION)
   WORK = ROOT.join("work", "normal-03-#{VERSION}-candidate")
   DERIVED = WORK.join("derived")
+  FIXTURE_REPORT = WORK.join(
+    "evidence",
+    "access-layout",
+    "fixture-report-station-outline-r3.json",
+  )
+  STATIC_EVIDENCE = WORK.join("evidence", "local-static")
   ACCESS_POLICY_NAMES = %w[walking_time station_name].freeze
   EXPECTED_UNCHANGED_FILES = %w[
     canonical_render_contract.json
@@ -146,6 +152,74 @@ class Normal03AccessRebaseCandidateTest < Minitest::Test
     )
     assert_in_delta(-501.355, station_name.dig("bounds", "bottom"), 0.002)
     assert_equal "MIDDLE", station_name.dig("layoutPolicy", "verticalAlign")
+  end
+
+  def test_徒歩8_10_12_19_99分と駅名3_4_5文字が光学下端Gateを通る
+    report = read_json(FIXTURE_REPORT)
+    fixtures = report.fetch("fixtures").to_h do |fixture|
+      [fixture.fetch("id"), fixture]
+    end
+
+    assert_equal "pass", report.fetch("status")
+    assert_equal(
+      %w[
+        walk-10-station-4
+        walk-12-station-5
+        walk-19-station-4
+        walk-8-station-3
+        walk-99-station-5
+      ],
+      fixtures.keys.sort,
+    )
+    assert_equal [], report.fetch("warnings")
+    assert_equal [], report.fetch("errors")
+    assert_equal [], report.fetch("fallbacks")
+    assert_equal [], report.fetch("overflows")
+    assert_equal [], report.fetch("stationOpticalAlignmentFailures")
+    fixtures.each do |id, fixture|
+      walking_time = fixture.fetch("walkingTime")
+      station_name = fixture.fetch("stationName")
+      assert_equal true, walking_time.fetch("fits"), id
+      assert_equal true, station_name.fetch("fits"), id
+      assert_equal 1, walking_time.fetch("staticWalkPrefixCount"), id
+      assert_equal 0, walking_time.fetch("staticWalkSuffixCount"), id
+      assert_operator(
+        walking_time.fetch("numericSuffixBottomDelta").abs,
+        :<=,
+        0.75,
+        id,
+      )
+    end
+    assert_in_delta(
+      23.847,
+      fixtures.fetch("walk-8-station-3").dig("walkingTime", "fontSize"),
+      0.01,
+    )
+    %w[
+      walk-10-station-4
+      walk-12-station-5
+      walk-19-station-4
+      walk-99-station-5
+    ].each do |id|
+      assert_operator(
+        fixtures.fetch(id).dig("walkingTime", "fontSize"),
+        :>=,
+        17.0,
+        id,
+      )
+    end
+  end
+
+  def test_strict監査でデバッグ層可視を検出した失敗候補として固定する
+    report = read_json(
+      STATIC_EVIDENCE.join("strict-illustrator-audit.json"),
+    )
+
+    assert_equal "fail", report.fetch("status")
+    assert_includes(
+      report.fetch("issues"),
+      "text bounds layer must be hidden",
+    )
   end
 
   private

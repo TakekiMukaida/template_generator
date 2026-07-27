@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-03-v1",
+  "version": "2026.07.26.6",
+  "sourceAi": "templates/normal-03/2026.07.26.6/base_templete.ai",
+  "sourceAiSha256": "1a81e5b50266865e4b57e2f833a5aca4d1469527e3ee9b3689684f55f8182ad0",
+  "predecessorVersion": "2026.07.26.5",
+  "predecessorAiSha256": "3ec37b797d34badb23a2e0bc5bdc84f3afa2520431318561a56def1547620354",
+  "authoringScripts": [
+    "scripts/20260726114121_patch_normal_03_access_layout.jsx",
+    "scripts/20260725_set_normal_03_station_bound_bottom.jsx",
+    "scripts/20260726160500_copy_normal_03_with_restored_layer_state.jsx"
+  ],
+  "authoringReports": [
+    "work/normal-03-2026.07.26.5-candidate/authoring/access-layout-patch-report.json",
+    "work/normal-03-2026.07.26.5-candidate/authoring/station-bound-resize-report.json",
+    "work/normal-03-2026.07.26.6-candidate/authoring/restore-layer-state-report.json"
+  ],
+  "derivedBundleBuilder": "scripts/20260727131000_build_normal_03_layer_state_derived.rb",
+  "localStaticAudit": {
+    "status": "pending"
+  },
+  "sourceVisualDiff": {
+    "status": "pending"
+  },
+  "localRuntime": {
+    "status": "pending"
+  },
+  "predecessorDevVmLongRuntime": {
+    "runId": "20260724084928-7fdbb6",
+    "outputAiSha256": "52db8072aa8758165e07f8353acfc12fb16897185d198c025b850d9168533038",
+    "outputPdfSha256": "5aad1cdbeb35fc04ea5262e9ed84233d8c3b9fe4aa5a3970d7c0786c695a9822"
+  },
+  "devVmRuntime": {
+    "status": "pending"
+  },
+  "pointHighlightBackgroundFix": {
+    "targetVisibleBottom": -419,
+    "blueBandTop": -420.477,
+    "minimumBandClearancePt": 1.25,
+    "report": "work/normal-03-2026.07.24.3-candidate/evidence/point-background-patch.json"
+  },
+  "commonRuntimeChangedForThisVersion": false,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeRepository": "residential-flyer",
+  "runtimeCommit": "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
+  "workerBundleSha256": "458b61569f2c56afe03a0b487dc12c2fb7ae22a048c61bb750a68cfe0e1ef5c5",
+  "illustratorJsxSha256": "7d3c497b9a38f579d5f23b63ad8b982ddf69d2261a179620f7d896baa1345a9a",
+  "runnerComSha256": "0722f1479b3d86e3b87a4bfc17118e5123fe227eec5518613ed3d918cbc0f05a"
+}

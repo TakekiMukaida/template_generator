@@ -23,6 +23,12 @@ class Gracevista01StrictProfileCandidateTest < Minitest::Test
     "2026.07.22.2",
   )
   STRICT_PROFILE = "strict-named-contract-v1"
+  LOCAL_EVIDENCE = ROOT.join(
+    "work",
+    "gracevista-01-#{VERSION}-candidate",
+    "evidence",
+    "local-strict",
+  )
 
   def test_candidateは旧正本のAIをbyte同一で再利用する
     manifest = read_json(CANDIDATE.join("manifest.json"))
@@ -79,6 +85,34 @@ class Gracevista01StrictProfileCandidateTest < Minitest::Test
       predecessor_fonts.except("version"),
       candidate_fonts.except("version"),
     )
+  end
+
+  def test_同一入力local_runtimeがstrict_Gateと300dpi同一性を満たす
+    report = read_json(LOCAL_EVIDENCE.join("report.json"))
+    adjusted = read_json(
+      LOCAL_EVIDENCE.join(
+        "candidate",
+        "output",
+        "adjusted_text_bounds.json",
+      ),
+    )
+
+    assert_equal "pass", report.fetch("status")
+    assert_equal STRICT_PROFILE, report.fetch("runtimeProfile")
+    assert adjusted.fetch("items").values.all? do |item|
+      item.fetch("fits") == true
+    end
+    assert_equal [], report.fetch("warnings")
+    assert_equal [], report.fetch("errors")
+    assert_equal [], report.fetch("fallbacks")
+    assert_equal [], report.fetch("overflows")
+    assert_equal ["detail"], report.fetch("changedItems")
+    assert_equal(
+      %w[lineCount validation],
+      report.fetch("changedFields").fetch("detail"),
+    )
+    assert_equal true, report.fetch("visualDiffWithinAllowedRegion")
+    assert_operator report.fetch("absoluteErrorPixels"), :>, 0
   end
 
   private

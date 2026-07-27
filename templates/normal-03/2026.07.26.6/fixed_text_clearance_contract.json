@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0",
+  "roomType": {
+    "targetName": "room_type",
+    "safeBounds": {
+      "left": 511,
+      "top": -432.176,
+      "right": 563,
+      "bottom": -450.747
+    },
+    "sourceCharacterTransform": {
+      "horizontalScale": 85,
+      "verticalScale": 100
+    },
+    "fixedSeparator": {
+      "name": "fixed_room_type_room_size_separator",
+      "minimumGapPt": 1.5
+    },
+    "fixedRoomSizeLabel": {
+      "name": "fixed_room_size_label",
+      "minimumGapPt": 7
+    }
+  },
+  "pointHighlights": {
+    "blueBandTop": -420.477,
+    "minimumBandClearancePt": 1.25,
+    "minimumBottomPaddingPt": 1.25,
+    "items": [
+      {
+        "targetName": "point1",
+        "fixedBackgroundName": "fixed_point1_background",
+        "visibleBounds": {
+          "left": 204.222,
+          "top": -389.744,
+          "right": 330.2,
+          "bottom": -419
+        }
+      },
+      {
+        "targetName": "point2_point3_display",
+        "fixedBackgroundName": "fixed_point2_point3_background",
+        "visibleBounds": {
+          "left": 329.805,
+          "top": -389.954,
+          "right": 494.106,
+          "bottom": -419
+        }
+      }
+    ]
+  }
+}
