@@ -3,7 +3,7 @@
   "runtimeTemplateKey": "normal-03-v1",
   "version": "2026.07.27.2",
   "schemaVersion": 1,
-  "sourceCommit": null,
+  "sourceCommit": "e78efab1edb7478424287e149458d6ac010b4216",
   "sourceAiSha256": "eac6d2dc259b904bbfb9cbab56cf1914ee911905c12613559d9a9b0c1c2e02d3",
   "files": {
     "base_templete.ai": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",

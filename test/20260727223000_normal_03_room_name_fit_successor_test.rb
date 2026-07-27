@@ -3,6 +3,7 @@
 require "digest"
 require "json"
 require "minitest/autorun"
+require "open3"
 require "pathname"
 
 class Normal03RoomNameFitSuccessorTest < Minitest::Test
@@ -14,6 +15,7 @@ class Normal03RoomNameFitSuccessorTest < Minitest::Test
   WORK = ROOT.join("work", "normal-03-#{VERSION}-candidate")
   EXPECTED_AI_SHA256 =
     "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589"
+  EXPECTED_SOURCE_COMMIT = "e78efab1edb7478424287e149458d6ac010b4216"
   UNCHANGED_SOURCE_PARITY_FILES = %w[
     base_templete.ai
     canonical_render_contract.json
@@ -158,6 +160,36 @@ class Normal03RoomNameFitSuccessorTest < Minitest::Test
     assert_equal false, provenance.fetch("activated")
   end
 
+  def test_source_commitは候補AIとpolicyを含む実コミットである
+    manifest = read_json(CANDIDATE.join("manifest.json"))
+    provenance = read_json(CANDIDATE.join("provenance.json"))
+    source_commit = manifest.fetch("sourceCommit")
+
+    assert_equal EXPECTED_SOURCE_COMMIT, source_commit
+    assert_equal true, provenance.fetch("sourceCommitBacked")
+    assert_equal(
+      sha256(CANDIDATE.join("provenance.json")),
+      sha256_at_commit(
+        source_commit,
+        "templates/normal-03/#{VERSION}/provenance.json",
+      ),
+    )
+    assert_equal(
+      EXPECTED_AI_SHA256,
+      lfs_oid_at_commit(
+        source_commit,
+        "templates/normal-03/#{VERSION}/base_templete.ai",
+      ),
+    )
+    assert_equal(
+      sha256(CANDIDATE.join("text_layout_policy.config.json")),
+      sha256_at_commit(
+        source_commit,
+        "templates/normal-03/#{VERSION}/text_layout_policy.config.json",
+      ),
+    )
+  end
+
   private
 
   def read_json(path)
@@ -166,5 +198,25 @@ class Normal03RoomNameFitSuccessorTest < Minitest::Test
 
   def sha256(path)
     Digest::SHA256.file(path).hexdigest
+  end
+
+  def git_show(commit, path)
+    output, error, status = Open3.capture3(
+      "git",
+      "show",
+      "#{commit}:#{path}",
+      chdir: ROOT.to_s,
+    )
+    raise error unless status.success?
+
+    output
+  end
+
+  def lfs_oid_at_commit(commit, path)
+    git_show(commit, path).match(/oid sha256:([0-9a-f]{64})/)[1]
+  end
+
+  def sha256_at_commit(commit, path)
+    Digest::SHA256.hexdigest(git_show(commit, path))
   end
 end
