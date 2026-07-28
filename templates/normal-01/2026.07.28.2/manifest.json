@@ -3,8 +3,8 @@
   "runtimeTemplateKey": "normal-01",
   "version": "2026.07.28.2",
   "schemaVersion": 1,
-  "sourceCommit": null,
-  "sourceCommitPending": true,
+  "sourceCommit": "322adb56ca0d8bf9707528c1608a04c4e3a448b9",
+  "sourceCommitPending": false,
   "sourceAiSha256": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
   "files": {
     "base_templete.ai": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
@@ -21,7 +21,7 @@
     "font-audit.config.json": "26225fa7e3cd1202eae4536237f1593decaf1de9dacba5b453dbb8df3dff2335",
     "property-version-audit.config.json": "d89cd0aa267ef9e034f28dc54353c5b1fb4bea602a70aa86beb1fa06872cd0b8",
     "property_version_slot_contract.json": "d477cf4c32c35a064f5df3dd75f7f6edcd7dc28d797d89829ccdb65f81761e79",
-    "provenance.json": "df4df20de2933e19d12270145a6b946db017e653612bd72b5566fc799a770157",
+    "provenance.json": "99434c8b428930158d36b73e5c6383740315f0c52e11584fd45e0a4d4be251ee",
     "release-notes.md": "f0fc1c34c10b59686cc6e467c469deadf38ef2130e2a635ae82235b2dd8381f8",
     "strict-audit.config.json": "951b869ba6e8a77965ef71b442ab40d3d8d2fe6a0dd14a27647b6b0248636c74"
   },
@@ -69,10 +69,9 @@
   "illustratorJsxSha256": "ba51d5f34124b75e822fc4ecc5b05a6f569297fc4b7adcde97ec89c81fff38d8",
   "exporterProfile": "named-contract-v2",
   "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935",
-  "devValidationStatus": "local_gates_pass",
-  "releaseState": "LOCAL_GATES_PASS_SOURCE_COMMIT_PENDING_VM_PENDING",
+  "devValidationStatus": "manifest_pass_local_gates_pass",
+  "releaseState": "MANIFEST_PASS_LOCAL_GATES_PASS_VM_PENDING",
   "knownGateFailures": [
-    "source commit is not pinned yet",
     "Blob staging is not performed",
     "Windows DEV VM validation is pending",
     "user visual approval is pending"

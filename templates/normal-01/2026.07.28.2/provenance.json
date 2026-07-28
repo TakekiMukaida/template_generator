@@ -10,8 +10,8 @@
   "candidateAi": "templates/normal-01/2026.07.28.2/base_templete.ai",
   "candidateAiSha256": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
   "sourceAiUnchanged": false,
-  "sourceCommitBacked": false,
-  "sourceCommit": null,
+  "sourceCommitBacked": true,
+  "sourceCommit": "322adb56ca0d8bf9707528c1608a04c4e3a448b9",
   "authoringEnvironment": {
     "application": "Adobe Illustrator",
     "version": "30.4.0",
