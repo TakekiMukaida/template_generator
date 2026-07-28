@@ -15,4 +15,14 @@
   Illustratorへ取り込まれ、300dpi PDF下端への反映を確認した。
 - normal-03再現性、gracevista-01 strict回帰、demo-standard legacy同一入力回帰は
   すべてPASS。WARN / ERROR / fallback / overflowは0。
-- DEV公開経路の有効化と公開後smokeは、同版300dpi目視のユーザー承認待ち。
+- ユーザーによる同版300dpi目視承認
+  `normal-03 2026.07.28.1 のDEV有効化を承認` を受け、
+  公開UUID `019f727d-e018-7202-b321-979254b88c56` を
+  `2026.07.28.1` へ有効化した。
+- 公開UUIDでnormal-03、gracevista-01、demo-standardを再実行し、
+  JSON・診断ログ・AI/PDF 300dpi比較を確認した。3テンプレートとも
+  候補Gateに対する差分は0 pxで、WARN / ERROR / fallback / overflowは0。
+- normal-03公開出力では色相shift `152.63585269282893`、
+  `bandOverride=true`、選択帯1 item取込を再確認した。
+- DEV公開経路smokeはPASSし、release stateは
+  `DEV_ACTIVE_PUBLIC_SMOKE_PASS`。

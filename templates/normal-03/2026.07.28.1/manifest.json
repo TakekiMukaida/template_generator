@@ -27,7 +27,7 @@
     "property-version-audit.config.json": "573e7396e82a7b67fe295fb92d61e057dcadeb757e1579a2563d4a70527b5a7b",
     "property_version_slot_contract.json": "30e0fa3d7252cc56d16bba813bd7046e86e57ef1bdc149c782587df85bb3cad4",
     "provenance.json": "eef34b2fdcb5f038afc070c873232f155e46179f526b57e59404b65ca997fd36",
-    "release-notes.md": "fa0db3b3f5b5ef052b5a3c8042dbadcd681cc5a11a281983949eecaa5d557683",
+    "release-notes.md": "05c7a432ee4bc598cf23fcce286bf6efe9cfd5ff7972f75ef4cc41121bffcdc5",
     "strict-audit.config.json": "524d91eef91e18ebb113dcf4bb5ad9eb681bec6db5d43720d65ab74880bbf154"
   },
   "designMetadata": {
@@ -61,11 +61,20 @@
     "baseHueVisual300Dpi": "pass",
     "bandOverrideVisual300Dpi": "pass",
     "windowsVmIllustrator": "pass",
-    "publicRouteSmoke": "pending-after-activation",
+    "publicRouteSmoke": "pass",
     "evidence": {
       "releaseGate": "../residential-flyer/output/pdf/normal-03-v281-vm-gate/release-gate.json",
       "bandContact300Dpi": "../residential-flyer/output/pdf/normal-03-v281-vm-gate/visual-review/normal-03-public-candidate-band-300dpi.png",
       "fullContact300Dpi": "../residential-flyer/output/pdf/normal-03-v281-vm-gate/visual-review/normal-grace-demo-vm-contact-sheet-300dpi.png",
+      "activationReport": "../residential-flyer/output/qa/template-dev-candidates-20260728-normal03281/activation-report.json",
+      "publicSmokeReleaseGate": "../residential-flyer/output/pdf/normal-03-v281-public-smoke/release-gate.json",
+      "publicSmokeReleaseGateSha256": "bc4937e3e43b6553e923bee968abeb5d057e6d473feb3053886bf5b7e2db87c4",
+      "publicSmokeFullContact300Dpi": "../residential-flyer/output/pdf/normal-03-v281-public-smoke/visual-review/normal-grace-demo-public-smoke-300dpi.png",
+      "publicSmokeFullContact300DpiSha256": "28b333123f0d6e0b45ea6eb00d0c4a0d142ea786d51113f93b191794e77cdc2a",
+      "userApproval": {
+        "approvedAt": "2026-07-28T21:10:11+09:00",
+        "text": "normal-03 2026.07.28.1 のDEV有効化を承認"
+      },
       "normalCandidateJobIds": [
         "019fa87b-1942-75f8-a703-1550dc85257f",
         "019fa884-1965-7b0e-a6a7-9a4ffb0732b3"
@@ -74,20 +83,23 @@
       "demoExactInputJobIds": [
         "019fa86d-2ec3-7736-bfc0-674f6c221560",
         "019fa86e-bbf5-70a6-9fd5-8c213216426a"
+      ],
+      "publicSmokeJobIds": [
+        "019fa8a5-1968-78ab-95c5-a2fed3802292",
+        "019fa8ac-cfb4-7044-a23f-114a5fb0788b",
+        "019fa8af-c968-7d41-842c-285aa2b1769e"
       ]
     }
   },
   "releaseEligibility": true,
-  "releaseReady": false,
-  "releaseApproved": false,
-  "activationPerformed": false,
+  "releaseReady": true,
+  "releaseApproved": true,
+  "activationPerformed": true,
   "runtimeCommit": "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
   "sharedRuntimeChanged": false,
-  "devValidationStatus": "vm_pass_user_approval_pending",
-  "releaseState": "VM_PASS_USER_APPROVAL_PENDING",
-  "knownGateFailures": [
-    "same-version user visual approval is pending"
-  ],
+  "devValidationStatus": "dev_active_public_smoke_pass",
+  "releaseState": "DEV_ACTIVE_PUBLIC_SMOKE_PASS",
+  "knownGateFailures": [],
   "workerBundleSha256": "04a41be194b1902ce8ee75980a468a7b120d99294b96dfa42c4ea70e2ba89226",
   "illustratorJsxSha256": "ba51d5f34124b75e822fc4ecc5b05a6f569297fc4b7adcde97ec89c81fff38d8",
   "runnerComSha256": "0722f1479b3d86e3b87a4bfc17118e5123fe227eec5518613ed3d918cbc0f05a"
