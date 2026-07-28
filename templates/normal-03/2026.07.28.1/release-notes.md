@@ -9,4 +9,10 @@
 - QR能力は無効のまま維持する。
 - `base_templete.ai`、共有API、Worker、Illustrator runtime、
   gracevista-01、demo-standardは変更しない。
-- DEV VM、300dpi色相・帯目視、公開経路、有効化は未実施。
+- DEV VMではnormal-03を2回連続実行し、指定色相4.0358526928度に対して
+  期待・実値とも152.6358526928度のshiftを確認した。
+- 選択帯 `bands/01-ikebukuro-aizawa/band.ai` は2回とも1 itemとして
+  Illustratorへ取り込まれ、300dpi PDF下端への反映を確認した。
+- normal-03再現性、gracevista-01 strict回帰、demo-standard legacy同一入力回帰は
+  すべてPASS。WARN / ERROR / fallback / overflowは0。
+- DEV公開経路の有効化と公開後smokeは、同版300dpi目視のユーザー承認待ち。

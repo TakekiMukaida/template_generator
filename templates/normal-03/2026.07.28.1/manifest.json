@@ -27,7 +27,7 @@
     "property-version-audit.config.json": "573e7396e82a7b67fe295fb92d61e057dcadeb757e1579a2563d4a70527b5a7b",
     "property_version_slot_contract.json": "30e0fa3d7252cc56d16bba813bd7046e86e57ef1bdc149c782587df85bb3cad4",
     "provenance.json": "eef34b2fdcb5f038afc070c873232f155e46179f526b57e59404b65ca997fd36",
-    "release-notes.md": "1250dfdb8d465bf8d965f0f156f23992be793f9eb7960925b915ad06d6e2595b",
+    "release-notes.md": "fa0db3b3f5b5ef052b5a3c8042dbadcd681cc5a11a281983949eecaa5d557683",
     "strict-audit.config.json": "524d91eef91e18ebb113dcf4bb5ad9eb681bec6db5d43720d65ab74880bbf154"
   },
   "designMetadata": {
@@ -55,26 +55,37 @@
   },
   "validation": {
     "sourceAiUnchangedFromPredecessor": true,
-    "localIllustratorFixtures": "pending",
-    "gate1StaticIllustratorAudit": "pending",
-    "strictIllustratorAudit": "pending",
-    "baseHueVisual300Dpi": "pending",
-    "bandOverrideVisual300Dpi": "pending",
-    "windowsVmIllustrator": "pending",
-    "publicRouteSmoke": "pending"
+    "localIllustratorFixtures": "inherited-pass-source-ai-identical-to-2026.07.27.3",
+    "gate1StaticIllustratorAudit": "inherited-pass-source-ai-identical-to-2026.07.27.3",
+    "strictIllustratorAudit": "pass",
+    "baseHueVisual300Dpi": "pass",
+    "bandOverrideVisual300Dpi": "pass",
+    "windowsVmIllustrator": "pass",
+    "publicRouteSmoke": "pending-after-activation",
+    "evidence": {
+      "releaseGate": "../residential-flyer/output/pdf/normal-03-v281-vm-gate/release-gate.json",
+      "bandContact300Dpi": "../residential-flyer/output/pdf/normal-03-v281-vm-gate/visual-review/normal-03-public-candidate-band-300dpi.png",
+      "fullContact300Dpi": "../residential-flyer/output/pdf/normal-03-v281-vm-gate/visual-review/normal-grace-demo-vm-contact-sheet-300dpi.png",
+      "normalCandidateJobIds": [
+        "019fa87b-1942-75f8-a703-1550dc85257f",
+        "019fa884-1965-7b0e-a6a7-9a4ffb0732b3"
+      ],
+      "gracevistaJobId": "019fa88c-3b0f-74dc-acfe-d7ec61307a8a",
+      "demoExactInputJobIds": [
+        "019fa86d-2ec3-7736-bfc0-674f6c221560",
+        "019fa86e-bbf5-70a6-9fd5-8c213216426a"
+      ]
+    }
   },
-  "releaseEligibility": false,
+  "releaseEligibility": true,
   "releaseReady": false,
   "releaseApproved": false,
   "activationPerformed": false,
   "runtimeCommit": "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
   "sharedRuntimeChanged": false,
-  "devValidationStatus": "source_received",
-  "releaseState": "SOURCE_RECEIVED",
+  "devValidationStatus": "vm_pass_user_approval_pending",
+  "releaseState": "VM_PASS_USER_APPROVAL_PENDING",
   "knownGateFailures": [
-    "baseHue visual validation is pending",
-    "band override visual validation is pending",
-    "DEV VM regression is pending",
     "same-version user visual approval is pending"
   ],
   "workerBundleSha256": "04a41be194b1902ce8ee75980a468a7b120d99294b96dfa42c4ea70e2ba89226",
