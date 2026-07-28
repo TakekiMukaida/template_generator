@@ -20,9 +20,15 @@
   },
   "runtimeProfile": "strict-named-contract-v1",
   "runtimeRepository": "residential-flyer",
-  "runtimeRepositoryCommit": "1a4b4b8195d1f677d70232795d16ea3f5b2c17a5",
+  "runtimeRepositoryCommit": "c5e07d9ad399cd62928bf3df4fb37277689b8fe4",
   "commonRuntimeChangedForThisVersion": false,
-  "windowsVmValidation": "pending",
-  "uploaded": false,
+  "windowsVmValidation": "pass",
+  "devBlobPrefix": "templates/normal-03-v1-2026.07.28.2/",
+  "devCandidateTemplateUuid": "019fa8df-d531-75d3-8db0-c5a0423cdbea",
+  "devCandidateJobIds": [
+    "019fa8f0-ae4e-76fd-962f-a2bc9c8db4cc",
+    "019fa8f8-02b4-7b46-93b8-4339cae9e3ec"
+  ],
+  "uploaded": true,
   "activated": false
 }

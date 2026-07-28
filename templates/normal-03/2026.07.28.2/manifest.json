@@ -26,8 +26,8 @@
     "image_layer_contract.json": "b6de23bc8a21c48758a070bd47da468c574ed0f22ee8f731215d73d44eaceb00",
     "property-version-audit.config.json": "573e7396e82a7b67fe295fb92d61e057dcadeb757e1579a2563d4a70527b5a7b",
     "property_version_slot_contract.json": "30e0fa3d7252cc56d16bba813bd7046e86e57ef1bdc149c782587df85bb3cad4",
-    "provenance.json": "1b2813eac1e873067fb3a05bdb43c4a54c45dba17d760255cf37a4e7b5fd09c5",
-    "release-notes.md": "86c71893e3f6df68b7c617f24a3a1db4db97ee1b78fc12478deebaa17a4e9fb4",
+    "provenance.json": "549efffc9351ce757c7a910fdb333db62b01633b0b18dff0a2aa7e81398080f4",
+    "release-notes.md": "eeee8d9aa3ef696a6f4430c3582f5497a367d13fea71e8db71dc0d2658154d2b",
     "strict-audit.config.json": "524d91eef91e18ebb113dcf4bb5ad9eb681bec6db5d43720d65ab74880bbf154"
   },
   "designMetadata": {
@@ -57,27 +57,29 @@
     "sourceAiUnchangedFromPredecessor": true,
     "localIllustratorFixtures": "inherited-pass-source-ai-identical-to-2026.07.28.1",
     "gate1StaticIllustratorAudit": "inherited-pass-source-ai-identical-to-2026.07.28.1",
-    "strictIllustratorAudit": "pending",
+    "strictIllustratorAudit": "pass-windows-vm",
     "baseHueVisual300Dpi": "inherited-pass-2026.07.28.1",
     "bandOverrideVisual300Dpi": "inherited-pass-2026.07.28.1",
-    "qrVisual300Dpi": "pending",
-    "windowsVmIllustrator": "pending",
+    "qrVisual300Dpi": "pass-real-qr-in-slot",
+    "windowsVmIllustrator": "pass",
     "publicRouteSmoke": "not-run",
     "evidence": {
       "predecessorReleaseGate": "../residential-flyer/output/pdf/normal-03-v281-public-smoke/release-gate.json",
-      "predecessorPublicVisual300Dpi": "../residential-flyer/output/pdf/normal-03-v281-public-smoke/visual-review/normal-grace-demo-public-smoke-300dpi.png"
+      "predecessorPublicVisual300Dpi": "../residential-flyer/output/pdf/normal-03-v281-public-smoke/visual-review/normal-grace-demo-public-smoke-300dpi.png",
+      "vmReleaseGate": "../residential-flyer/output/pdf/normal-03-v282-vm-gate/release-gate.json",
+      "qrComparison300Dpi": "../residential-flyer/output/pdf/normal-03-v282-vm-gate/visual-review/qr-diff/public-candidate-qr-evidence-300dpi.png",
+      "fullVmContactSheet300Dpi": "../residential-flyer/output/pdf/normal-03-v282-vm-gate/visual-review/normal-grace-demo-vm-contact-sheet-300dpi.png"
     }
   },
-  "releaseEligibility": false,
+  "releaseEligibility": true,
   "releaseReady": false,
   "releaseApproved": false,
   "activationPerformed": false,
   "runtimeCommit": "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
   "sharedRuntimeChanged": false,
-  "devValidationStatus": "manifest_pass",
-  "releaseState": "MANIFEST_PASS",
+  "devValidationStatus": "vm_pass_user_approval_pending",
+  "releaseState": "VM_PASS_USER_APPROVAL_PENDING",
   "knownGateFailures": [
-    "QR-enabled DEV VM visual validation is pending",
     "same-version user visual approval is pending"
   ],
   "workerBundleSha256": "04a41be194b1902ce8ee75980a468a7b120d99294b96dfa42c4ea70e2ba89226",
