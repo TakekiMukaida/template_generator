@@ -15,7 +15,7 @@ class Normal03BaseHueBandSuccessorTest < Minitest::Test
     "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589"
   EXPECTED_BASE_HUE = 211.4
 
-  def test_candidateは公開済みaiを変えないimmutable_successorである
+  def test_dev有効化済みversionは公開済みaiを変えないimmutable_successorである
     manifest = read_json(CANDIDATE.join("manifest.json"))
     provenance = read_json(CANDIDATE.join("provenance.json"))
 
@@ -23,9 +23,9 @@ class Normal03BaseHueBandSuccessorTest < Minitest::Test
     assert_equal PREDECESSOR_VERSION, provenance.fetch("predecessorVersion")
     assert_equal EXPECTED_AI_SHA256, sha256(PREDECESSOR.join("base_templete.ai"))
     assert_equal EXPECTED_AI_SHA256, sha256(CANDIDATE.join("base_templete.ai"))
-    assert_equal false, manifest.fetch("releaseReady")
-    assert_equal false, manifest.fetch("releaseApproved")
-    assert_equal false, manifest.fetch("activationPerformed")
+    assert_equal true, manifest.fetch("releaseReady")
+    assert_equal true, manifest.fetch("releaseApproved")
+    assert_equal true, manifest.fetch("activationPerformed")
     assert_equal false, provenance.fetch("commonRuntimeChangedForThisVersion")
   end
 
