@@ -3,8 +3,8 @@
   "runtimeTemplateKey": "normal-03-v1",
   "version": "2026.07.28.1",
   "schemaVersion": 1,
-  "sourceCommit": null,
-  "sourceCommitPending": true,
+  "sourceCommit": "dc9c4f85cd23166cffbf5932fb621a1e9a2e5f4b",
+  "sourceCommitPending": false,
   "sourceAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
   "files": {
     "base_templete.ai": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
@@ -72,7 +72,6 @@
   "devValidationStatus": "source_received",
   "releaseState": "SOURCE_RECEIVED",
   "knownGateFailures": [
-    "sourceCommit is pending",
     "baseHue visual validation is pending",
     "band override visual validation is pending",
     "DEV VM regression is pending",
