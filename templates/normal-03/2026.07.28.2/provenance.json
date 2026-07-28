@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-03",
+  "runtimeTemplateKey": "normal-03-v1",
+  "version": "2026.07.28.2",
+  "predecessorVersion": "2026.07.28.1",
+  "sourceAi": "templates/normal-03/2026.07.28.1/base_templete.ai",
+  "sourceAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+  "candidateAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+  "sourceAiUnchanged": true,
+  "sourceCommitBacked": true,
+  "authoringEnvironment": "metadata-only successor; Illustrator asset unchanged",
+  "authoringScripts": [],
+  "templateChanges": {
+    "qr": {
+      "before": false,
+      "after": true,
+      "reason": "既存の共通機能は原則有効とし、選択帯のQR枠へ登録済みQR画像を配置する"
+    }
+  },
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeRepository": "residential-flyer",
+  "runtimeRepositoryCommit": "1a4b4b8195d1f677d70232795d16ea3f5b2c17a5",
+  "commonRuntimeChangedForThisVersion": false,
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false
+}

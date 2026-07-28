@@ -1,0 +1,87 @@
+{
+  "templateId": "normal-03",
+  "runtimeTemplateKey": "normal-03-v1",
+  "version": "2026.07.28.2",
+  "schemaVersion": 1,
+  "sourceCommit": null,
+  "sourceCommitPending": true,
+  "sourceAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+  "files": {
+    "base_templete.ai": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+    "text_layout_policy.config.json": "fd37e0f46490a9d30ff429c96929954cb3607ec2184bc366a61023d9feab6672",
+    "image_replace.config.json": "e2feae6c72b212dc029a83bd7cec31a65b4624ff65f771176375f0e1965029ee",
+    "thumbnail.jpg": "d4409e721eab7f5f93f12a53819c44f3128f6373bf913ffe40720a5d4a0bf0da"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "c688fb23a6442041d49c2b51933d52713124b1676253df5e340f5336c3900201",
+    "cross_platform_text_compensation.json": "67c0d33306b337950c2de3abc16d610fc97cf867b5067ad584da9533190c18cd",
+    "equipment-audit.config.json": "d8d81eb9680c8d53347715bf6e2fffbd3562169ee038d2ac1d8adc5332a45449",
+    "equipment-color-audit.config.json": "199d7c12c99de33043d1bfcf7fd168544340df237c75f5499c4d3f6198b656f4",
+    "equipment-fixtures.config.json": "b0e93039103c6939a105d85a25bbd621862ec1d7d50960ee34710b46d7dfb35d",
+    "equipment_slot_contract.json": "54335fbc1ece5d8114bcb85975ab0b0a1657ff72c6b925e49eea683d459ae46a",
+    "export-clean-pdf.config.json": "cc175dcf0a6a2cae4d1213c7ff333e02584ff9b9540e10583cd745016c2c59d3",
+    "fixed_raster_contract.json": "5c9dc846738f47a795fedc313b57b96f7e9af4538122b3f7949ad9cc0a238f4a",
+    "fixed_text_clearance_contract.json": "d5bdc2c7fd1190e51c6aa2e46abb7287aa2bfc989dd8cd25f03d524f6a960b78",
+    "gate1.config.json": "2f2ec1b42f6cf3e69ed926a99c923203b74b0e15396663c507c197485bb0977c",
+    "image_layer_contract.json": "b6de23bc8a21c48758a070bd47da468c574ed0f22ee8f731215d73d44eaceb00",
+    "property-version-audit.config.json": "573e7396e82a7b67fe295fb92d61e057dcadeb757e1579a2563d4a70527b5a7b",
+    "property_version_slot_contract.json": "30e0fa3d7252cc56d16bba813bd7046e86e57ef1bdc149c782587df85bb3cad4",
+    "provenance.json": "1b2813eac1e873067fb3a05bdb43c4a54c45dba17d760255cf37a4e7b5fd09c5",
+    "release-notes.md": "86c71893e3f6df68b7c617f24a3a1db4db97ee1b78fc12478deebaa17a4e9fb4",
+    "strict-audit.config.json": "524d91eef91e18ebb113dcf4bb5ad9eb681bec6db5d43720d65ab74880bbf154"
+  },
+  "designMetadata": {
+    "baseHue": 211.4,
+    "baseHueEvidence": {
+      "method": "300dpi shift-zero PDF raster primary-band color sampling",
+      "sourceVersion": "2026.07.27.3",
+      "sampleHexColors": [
+        "#6EA0D4",
+        "#5184C3",
+        "#96B8E0"
+      ],
+      "sampleHues": {
+        "#6EA0D4": 210.59,
+        "#5184C3": 213.16,
+        "#96B8E0": 212.42
+      },
+      "representativeHue": 211.4
+    }
+  },
+  "capabilities": {
+    "runtimeProfile": "strict-named-contract-v1",
+    "bandOverride": true,
+    "qr": true
+  },
+  "validation": {
+    "sourceAiUnchangedFromPredecessor": true,
+    "localIllustratorFixtures": "inherited-pass-source-ai-identical-to-2026.07.28.1",
+    "gate1StaticIllustratorAudit": "inherited-pass-source-ai-identical-to-2026.07.28.1",
+    "strictIllustratorAudit": "pending",
+    "baseHueVisual300Dpi": "inherited-pass-2026.07.28.1",
+    "bandOverrideVisual300Dpi": "inherited-pass-2026.07.28.1",
+    "qrVisual300Dpi": "pending",
+    "windowsVmIllustrator": "pending",
+    "publicRouteSmoke": "not-run",
+    "evidence": {
+      "predecessorReleaseGate": "../residential-flyer/output/pdf/normal-03-v281-public-smoke/release-gate.json",
+      "predecessorPublicVisual300Dpi": "../residential-flyer/output/pdf/normal-03-v281-public-smoke/visual-review/normal-grace-demo-public-smoke-300dpi.png"
+    }
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "activationPerformed": false,
+  "runtimeCommit": "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
+  "sharedRuntimeChanged": false,
+  "devValidationStatus": "source_received",
+  "releaseState": "SOURCE_RECEIVED",
+  "knownGateFailures": [
+    "sourceCommit is pending",
+    "QR-enabled DEV VM visual validation is pending",
+    "same-version user visual approval is pending"
+  ],
+  "workerBundleSha256": "04a41be194b1902ce8ee75980a468a7b120d99294b96dfa42c4ea70e2ba89226",
+  "illustratorJsxSha256": "ba51d5f34124b75e822fc4ecc5b05a6f569297fc4b7adcde97ec89c81fff38d8",
+  "runnerComSha256": "0722f1479b3d86e3b87a4bfc17118e5123fe227eec5518613ed3d918cbc0f05a"
+}

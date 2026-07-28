@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "sourceMode": "fixed_decorations_v1",
+  "purpose": "Classify the one embedded raster in the kids-support advertisement; it is not a photo replacement target.",
+  "items": [
+    {
+      "id": "fixed_kids_support_photo",
+      "sourceName": "fixed_kids_support_photo",
+      "role": "fixed-decoration",
+      "embedded": true,
+      "replaceable": false,
+      "visibleBounds": {
+        "left": 730.487,
+        "top": -261.483,
+        "right": 797.939,
+        "bottom": -298.985,
+        "width": 67.451,
+        "height": 37.501
+      },
+      "tolerancePt": 0.01
+    }
+  ],
+  "runtimeInterpretation": {
+    "expectedImageReplacementRules": 4,
+    "allowedFixedRasterCandidates": [
+      "fixed_kids_support_photo"
+    ],
+    "unclassifiedRasterCandidatesAllowed": false
+  }
+}

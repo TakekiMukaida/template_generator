@@ -1,0 +1,81 @@
+{
+  "inputAi": "base_templete.ai",
+  "outputJson": "../evidence/source-bundle-v4/strict-illustrator-audit.json",
+  "canonicalFields": [
+    "property_version",
+    "property_type",
+    "completion_date_and_is_it_done",
+    "price",
+    "room_size",
+    "room_type",
+    "life_information_distance",
+    "life_information_name",
+    "walking_time",
+    "station_name",
+    "route_display",
+    "detail",
+    "point1",
+    "point2_point3_display",
+    "room_name"
+  ],
+  "textFrameFields": [
+    "property_type",
+    "completion_date_and_is_it_done",
+    "price",
+    "room_size",
+    "room_type",
+    "life_information_distance",
+    "life_information_name",
+    "walking_time",
+    "station_name",
+    "route_display",
+    "detail",
+    "point1",
+    "point2_point3_display",
+    "room_name"
+  ],
+  "vectorField": "property_version",
+  "photoSlots": [
+    "img_living",
+    "img_bathroom",
+    "img_powderroom",
+    "img_kitchen"
+  ],
+  "layers": {
+    "text": "テキスト",
+    "textBounds": "__text_bounds_debug__",
+    "planBounds": "__plan_bounds_debug__"
+  },
+  "imageManagement": {
+    "layer": "画像",
+    "captionLayer": "画像キャプション",
+    "backgroundLayer": "背景",
+    "fixedCaptions": [
+      "img_living__caption_ja",
+      "img_living__caption_en",
+      "img_powderroom__caption",
+      "img_bathroom__caption",
+      "img_kitchen__caption"
+    ],
+    "clipNameSuffix": "__clip",
+    "placeholderNameSuffix": "__placeholder"
+  },
+  "plan": {
+    "name": "plan",
+    "cleanupLayer": "図面"
+  },
+  "capabilityLayers": [
+    "__property_version_library__",
+    "__property_version_slots__",
+    "__property_version_output__",
+    "__equipment_library__",
+    "__equipment_slots__",
+    "__equipment_output__"
+  ],
+  "propertyVersion": {
+    "enabled": true
+  },
+  "equipment": {
+    "enabled": true
+  }
+}
