@@ -1,0 +1,451 @@
+{
+  "inputAi": "base_templete.ai",
+  "reportJson": "../evidence/source-bundle-v4/equipment-fixtures/run-report.json",
+  "pngScalePercent": 416.667,
+  "rejectUnknownSelection": true,
+  "layers": {
+    "library": "__equipment_library__",
+    "slots": "__equipment_slots__",
+    "output": "__equipment_output__"
+  },
+  "groups": [
+    {
+      "key": "new_exchange",
+      "labelComponentId": "new_exchange_label",
+      "orderedItemComponentIds": [
+        "system_kitchen",
+        "unit_bath",
+        "washstand",
+        "toilet",
+        "fittings",
+        "dishwasher",
+        "pipe_update"
+      ],
+      "labelSlot": {
+        "name": "new_exchange.label",
+        "center": {
+          "x": 314.387,
+          "y": -465.501
+        }
+      },
+      "itemSlots": [
+        {
+          "name": "new_exchange.item.01",
+          "center": {
+            "x": 338.017,
+            "y": -450.625
+          }
+        },
+        {
+          "name": "new_exchange.item.02",
+          "center": {
+            "x": 368.3,
+            "y": -450.625
+          }
+        },
+        {
+          "name": "new_exchange.item.03",
+          "center": {
+            "x": 398.583,
+            "y": -450.625
+          }
+        },
+        {
+          "name": "new_exchange.item.04",
+          "center": {
+            "x": 338.017,
+            "y": -480.213
+          }
+        },
+        {
+          "name": "new_exchange.item.05",
+          "center": {
+            "x": 368.3,
+            "y": -480.213
+          }
+        },
+        {
+          "name": "new_exchange.item.06",
+          "center": {
+            "x": 398.583,
+            "y": -480.213
+          }
+        },
+        {
+          "name": "new_exchange.layout.1.item.01",
+          "center": {
+            "x": 368.3,
+            "y": -465.419
+          }
+        },
+        {
+          "name": "new_exchange.layout.2.item.01",
+          "center": {
+            "x": 353.158,
+            "y": -465.419
+          }
+        },
+        {
+          "name": "new_exchange.layout.2.item.02",
+          "center": {
+            "x": 383.441,
+            "y": -465.419
+          }
+        },
+        {
+          "name": "new_exchange.layout.3.item.01",
+          "center": {
+            "x": 338.017,
+            "y": -465.419
+          }
+        },
+        {
+          "name": "new_exchange.layout.3.item.02",
+          "center": {
+            "x": 368.3,
+            "y": -465.419
+          }
+        },
+        {
+          "name": "new_exchange.layout.3.item.03",
+          "center": {
+            "x": 398.583,
+            "y": -465.419
+          }
+        },
+        {
+          "name": "new_exchange.layout.4.item.01",
+          "center": {
+            "x": 353.158,
+            "y": -450.625
+          }
+        },
+        {
+          "name": "new_exchange.layout.4.item.02",
+          "center": {
+            "x": 383.441,
+            "y": -450.625
+          }
+        },
+        {
+          "name": "new_exchange.layout.4.item.03",
+          "center": {
+            "x": 353.158,
+            "y": -480.213
+          }
+        },
+        {
+          "name": "new_exchange.layout.4.item.04",
+          "center": {
+            "x": 383.441,
+            "y": -480.213
+          }
+        },
+        {
+          "name": "new_exchange.layout.5.item.01",
+          "center": {
+            "x": 338.017,
+            "y": -450.625
+          }
+        },
+        {
+          "name": "new_exchange.layout.5.item.02",
+          "center": {
+            "x": 368.3,
+            "y": -450.625
+          }
+        },
+        {
+          "name": "new_exchange.layout.5.item.03",
+          "center": {
+            "x": 398.583,
+            "y": -450.625
+          }
+        },
+        {
+          "name": "new_exchange.layout.5.item.04",
+          "center": {
+            "x": 353.158,
+            "y": -480.213
+          }
+        },
+        {
+          "name": "new_exchange.layout.5.item.05",
+          "center": {
+            "x": 383.441,
+            "y": -480.213
+          }
+        },
+        {
+          "name": "new_exchange.layout.7.item.01",
+          "center": {
+            "x": 338.017,
+            "y": -447.3
+          }
+        },
+        {
+          "name": "new_exchange.layout.7.item.02",
+          "center": {
+            "x": 368.3,
+            "y": -447.3
+          }
+        },
+        {
+          "name": "new_exchange.layout.7.item.03",
+          "center": {
+            "x": 398.583,
+            "y": -447.3
+          }
+        },
+        {
+          "name": "new_exchange.layout.7.item.04",
+          "center": {
+            "x": 338.017,
+            "y": -471.4
+          }
+        },
+        {
+          "name": "new_exchange.layout.7.item.05",
+          "center": {
+            "x": 368.3,
+            "y": -471.4
+          }
+        },
+        {
+          "name": "new_exchange.layout.7.item.06",
+          "center": {
+            "x": 398.583,
+            "y": -471.4
+          }
+        },
+        {
+          "name": "new_exchange.layout.7.item.07",
+          "center": {
+            "x": 368.3,
+            "y": -495.5
+          }
+        }
+      ],
+      "itemSlotLayoutsByCount": {
+        "1": [
+          "new_exchange.layout.1.item.01"
+        ],
+        "2": [
+          "new_exchange.layout.2.item.01",
+          "new_exchange.layout.2.item.02"
+        ],
+        "3": [
+          "new_exchange.layout.3.item.01",
+          "new_exchange.layout.3.item.02",
+          "new_exchange.layout.3.item.03"
+        ],
+        "4": [
+          "new_exchange.layout.4.item.01",
+          "new_exchange.layout.4.item.02",
+          "new_exchange.layout.4.item.03",
+          "new_exchange.layout.4.item.04"
+        ],
+        "5": [
+          "new_exchange.layout.5.item.01",
+          "new_exchange.layout.5.item.02",
+          "new_exchange.layout.5.item.03",
+          "new_exchange.layout.5.item.04",
+          "new_exchange.layout.5.item.05"
+        ],
+        "6": [
+          "new_exchange.item.01",
+          "new_exchange.item.02",
+          "new_exchange.item.03",
+          "new_exchange.item.04",
+          "new_exchange.item.05",
+          "new_exchange.item.06"
+        ],
+        "7": [
+          "new_exchange.layout.7.item.01",
+          "new_exchange.layout.7.item.02",
+          "new_exchange.layout.7.item.03",
+          "new_exchange.layout.7.item.04",
+          "new_exchange.layout.7.item.05",
+          "new_exchange.layout.7.item.06",
+          "new_exchange.layout.7.item.07"
+        ]
+      },
+      "componentVariantSuffixBySelectedCount": {
+        "7": "__layout_7_compact"
+      },
+      "overflowReserveSlots": [
+
+      ]
+    },
+    {
+      "key": "new_replace",
+      "labelComponentId": "new_replace_label",
+      "orderedItemComponentIds": [
+        "all_wallpaper",
+        "flooring"
+      ],
+      "labelSlot": {
+        "name": "new_replace.label",
+        "center": {
+          "x": 426.364,
+          "y": -450.621
+        }
+      },
+      "itemSlots": [
+        {
+          "name": "new_replace.item.01",
+          "center": {
+            "x": 450.019,
+            "y": -450.625
+          }
+        },
+        {
+          "name": "new_replace.item.02",
+          "center": {
+            "x": 480.302,
+            "y": -450.625
+          }
+        },
+        {
+          "name": "new_replace.layout.1.item.01",
+          "center": {
+            "x": 465.16,
+            "y": -450.625
+          }
+        }
+      ],
+      "itemSlotLayoutsByCount": {
+        "1": [
+          "new_replace.item.01"
+        ],
+        "2": [
+          "new_replace.item.01",
+          "new_replace.item.02"
+        ]
+      }
+    },
+    {
+      "key": "other",
+      "labelComponentId": "other_label",
+      "orderedItemComponentIds": [
+        "house_cleaning"
+      ],
+      "labelSlot": {
+        "name": "other.label",
+        "center": {
+          "x": 426.348,
+          "y": -480.605
+        }
+      },
+      "itemSlots": [
+        {
+          "name": "other.item.01",
+          "center": {
+            "x": 450.019,
+            "y": -480.154
+          }
+        }
+      ],
+      "itemSlotLayoutsByCount": {
+        "1": [
+          "other.item.01"
+        ]
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "empty",
+      "kind": "empty",
+      "selection": {
+      },
+      "expectedOutputComponentCount": 0,
+      "outputs": {
+        "ai": "../evidence/source-bundle-v4/equipment-fixtures/empty/final_output.ai",
+        "pdf": "../evidence/source-bundle-v4/equipment-fixtures/empty/final_output.pdf",
+        "png": "../evidence/source-bundle-v4/equipment-fixtures/empty/final_output-300dpi.png"
+      }
+    },
+    {
+      "id": "pipe-only",
+      "kind": "one",
+      "selection": {
+        "pipe_update": true
+      },
+      "expectedOutputComponentCount": 2,
+      "outputs": {
+        "ai": "../evidence/source-bundle-v4/equipment-fixtures/pipe-only/final_output.ai",
+        "pdf": "../evidence/source-bundle-v4/equipment-fixtures/pipe-only/final_output.pdf",
+        "png": "../evidence/source-bundle-v4/equipment-fixtures/pipe-only/final_output-300dpi.png"
+      }
+    },
+    {
+      "id": "partial",
+      "kind": "partial",
+      "selection": {
+        "system_kitchen": true,
+        "dishwasher": true,
+        "flooring": true,
+        "house_cleaning": true
+      },
+      "expectedOutputComponentCount": 7,
+      "outputs": {
+        "ai": "../evidence/source-bundle-v4/equipment-fixtures/partial/final_output.ai",
+        "pdf": "../evidence/source-bundle-v4/equipment-fixtures/partial/final_output.pdf",
+        "png": "../evidence/source-bundle-v4/equipment-fixtures/partial/final_output-300dpi.png"
+      }
+    },
+    {
+      "id": "maximum",
+      "kind": "maximum",
+      "selection": {
+        "system_kitchen": true,
+        "unit_bath": true,
+        "washstand": true,
+        "toilet": true,
+        "fittings": true,
+        "dishwasher": true,
+        "pipe_update": true,
+        "all_wallpaper": true,
+        "flooring": true,
+        "house_cleaning": true
+      },
+      "expectedOutputComponentCount": 13,
+      "outputs": {
+        "ai": "../evidence/source-bundle-v4/equipment-fixtures/maximum/final_output.ai",
+        "pdf": "../evidence/source-bundle-v4/equipment-fixtures/maximum/final_output.pdf",
+        "png": "../evidence/source-bundle-v4/equipment-fixtures/maximum/final_output-300dpi.png"
+      }
+    },
+    {
+      "id": "unknown",
+      "kind": "negative",
+      "selection": {
+        "unknown_component": true
+      },
+      "expectedErrorContains": "Unknown selected equipment ID"
+    },
+    {
+      "id": "repeat-maximum",
+      "kind": "repeat",
+      "selection": {
+        "system_kitchen": true,
+        "unit_bath": true,
+        "washstand": true,
+        "toilet": true,
+        "fittings": true,
+        "dishwasher": true,
+        "pipe_update": true,
+        "all_wallpaper": true,
+        "flooring": true,
+        "house_cleaning": true
+      },
+      "expectedOutputComponentCount": 13,
+      "outputs": {
+        "ai": "../evidence/source-bundle-v4/equipment-fixtures/repeat-maximum/final_output.ai",
+        "pdf": "../evidence/source-bundle-v4/equipment-fixtures/repeat-maximum/final_output.pdf",
+        "png": "../evidence/source-bundle-v4/equipment-fixtures/repeat-maximum/final_output-300dpi.png"
+      }
+    }
+  ]
+}

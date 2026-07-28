@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-03",
+  "runtimeTemplateKey": "normal-03-v1",
+  "version": "2026.07.28.1",
+  "predecessorVersion": "2026.07.27.3",
+  "sourceAi": "templates/normal-03/2026.07.27.3/base_templete.ai",
+  "sourceAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+  "candidateAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
+  "sourceAiUnchanged": true,
+  "sourceCommitBacked": true,
+  "authoringEnvironment": "metadata-only successor; Illustrator asset unchanged",
+  "authoringScripts": [],
+  "templateChanges": {
+    "baseHue": {
+      "before": 96.0,
+      "after": 211.4,
+      "reason": "normal-03の主要ベクター色は青系であり、normal-02由来の96度は誤設定"
+    },
+    "bandOverride": {
+      "before": false,
+      "after": true,
+      "reason": "選択済み帯をnormal-03の帯レイヤーへ配置する"
+    },
+    "qr": {
+      "before": false,
+      "after": false,
+      "reason": "normal-03のQR能力は今回の対象外"
+    }
+  },
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeRepository": "residential-flyer",
+  "runtimeRepositoryCommit": "f619d7a5a254fb2e8244567ee28734d58cd03d1c",
+  "commonRuntimeChangedForThisVersion": false,
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false
+}
