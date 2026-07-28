@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "runtimeTemplateKey": "normal-01",
+  "version": "2026.07.28.2",
+  "predecessorVersion": "2026.07.21.5",
+  "failedLocalCandidate": "2026.07.28.1_uncommitted_offboard_helper_detected",
+  "sourceAi": "templates/normal-01/2026.07.21.5/base_templete.ai",
+  "sourceAiSha256": "c0518b17da57105191c95c47e1a7cecaee246c061667c4834f262f5344190c65",
+  "candidateAi": "templates/normal-01/2026.07.28.2/base_templete.ai",
+  "candidateAiSha256": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
+  "sourceAiUnchanged": false,
+  "sourceCommitBacked": false,
+  "sourceCommit": null,
+  "authoringEnvironment": {
+    "application": "Adobe Illustrator",
+    "version": "30.4.0",
+    "buildNumber": "226R",
+    "os": "macOS"
+  },
+  "transformation": {
+    "hiddenNonprintingContractLayers": [
+      "__text_bounds_debug__",
+      "__plan_bounds_debug__",
+      "__property_version_library__",
+      "__property_version_slots__",
+      "__equipment_library__",
+      "__equipment_slots__"
+    ],
+    "removedDuplicatePropertyVersionTextFrame": true,
+    "removedOffboardHelperTextFrame": {
+      "contents": "リフォームver",
+      "layerPath": "背景"
+    },
+    "offboardTextFrameCountAfter": 0,
+    "normalizedPhotoSlots": [
+      "img_living",
+      "img_bathroom",
+      "img_powderroom",
+      "img_kitchen"
+    ],
+    "outlinedStaticTextFrameCount": 25,
+    "outlinedPostScriptNames": [
+      "PA1MinchoStdN-Bold",
+      "PAotoGothicStdN-Regular"
+    ],
+    "dynamicTextFramesOutlined": false,
+    "textBoundsOrderFixed": true
+  },
+  "runtime": {
+    "repository": "residential-flyer",
+    "observedCommit": "c5e07d9ad399cd62928bf3df4fb37277689b8fe4",
+    "worktreeClean": false,
+    "overlappingRuntimeChangesDetected": false,
+    "commonRuntimeChangedForThisVersion": false,
+    "runtimeProfile": "strict-named-contract-v1",
+    "illustratorJsxSha256": "ba51d5f34124b75e822fc4ecc5b05a6f569297fc4b7adcde97ec89c81fff38d8",
+    "exporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935"
+  },
+  "localValidation": {
+    "strictIllustratorAudit": "pass_issues_0",
+    "equipmentContractAudit": "pass_issues_0",
+    "propertyVersionAudit": "pass_issues_0",
+    "fontAudit": "pass_required_absent",
+    "offboardTextFrameAudit": "pass_count_0",
+    "pdfCompatibleSource": "pass_a4_landscape_one_page",
+    "currentExporter": "pass_19_of_19_style_matches",
+    "canonicalFixtures": "pass_5_of_5",
+    "fullCapabilityFixture": "pass",
+    "textFit": "pass_114_of_114",
+    "warnings": 0,
+    "errors": 0,
+    "fallbacks": 0,
+    "visualReview": "pass_6_outputs_and_source",
+    "visualDiffFromHelperRemoval": "0_pixels"
+  },
+  "evidence": {
+    "strictAudit": "work/normal-01-pre-vm-repair-20260728/evidence/strict-audit-candidate-v4.json",
+    "equipmentAudit": "work/normal-01-pre-vm-repair-20260728/evidence/equipment-audit-candidate-v4.json",
+    "propertyVersionAudit": "work/normal-01-pre-vm-repair-20260728/evidence/property-version-audit-candidate-v4.json",
+    "fontAudit": "work/normal-01-pre-vm-repair-20260728/evidence/font-inventory-candidate-v4.json",
+    "offboardTextFrameAudit": "work/normal-01-pre-vm-repair-20260728/evidence/offboard-text-frames-candidate-v4.json",
+    "exportedTextBounds": "work/normal-01-pre-vm-repair-20260728/evidence/exported-base_text_bounds-candidate-v4.json",
+    "isolatedRuns": "work/normal-01-pre-vm-repair-20260728/evidence/isolated-strict-jobs-v8.json",
+    "runtimeSummary": "work/normal-01-pre-vm-repair-20260728/evidence/strict-text-summary-v8.json",
+    "contactSheet": "tmp/pdfs/normal-01-pre-vm-20260728/rendered-v8/contact-sheet.png",
+    "fullCapabilityPng": "tmp/pdfs/normal-01-pre-vm-20260728/rendered-v8/full.png"
+  },
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false
+}

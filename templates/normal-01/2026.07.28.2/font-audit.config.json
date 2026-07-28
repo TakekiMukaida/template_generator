@@ -1,0 +1,10 @@
+{
+  "overwriteOutputs": false,
+  "label": "normal-01-2026.07.28.2",
+  "inputAi": "base_templete.ai",
+  "outputJson": "../../../work/normal-01-pre-vm-repair-20260728/evidence/source-bundle-v282-font-audit.json",
+  "requiredAbsent": [
+    "PA1MinchoStdN-Bold",
+    "PAotoGothicStdN-Regular"
+  ]
+}
