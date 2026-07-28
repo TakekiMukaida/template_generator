@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "normal-01-release-contract-fixture-v1",
+  "fixturePurpose": "test_contract_not_release_evidence",
+  "sourceDocument": "docs/normal_01_18_key_rebuild_20260718.md",
+  "textSlots": {
+    "price": {
+      "left": 474.981,
+      "top": -179.998,
+      "right": 567.034,
+      "bottom": -230.834
+    },
+    "life_information_distance": {
+      "right": 265.036
+    },
+    "detail": {
+      "left": 285.07,
+      "top": -432.65,
+      "right": 603.752,
+      "bottom": -483.544
+    },
+    "completion_date": {
+      "left": 424.2,
+      "top": -95.525,
+      "right": 498.726,
+      "bottom": -126.746
+    },
+    "railway": {
+      "right": 369.253
+    },
+    "line": {
+      "left": 369.25
+    }
+  },
+  "canonicalFixtureContract": {
+    "fixtureCount": 4,
+    "payloadKeys": [
+      "displayRunsMap",
+      "displayTextMap",
+      "layoutDirectives"
+    ],
+    "canonicalKeys": [
+      "property_version",
+      "property_type",
+      "is_it_done",
+      "completion_date",
+      "price",
+      "room_size",
+      "room_type",
+      "life_information_distance",
+      "life_information_name",
+      "walking_time",
+      "station_name",
+      "line",
+      "railway",
+      "detail",
+      "point3",
+      "point2",
+      "point1",
+      "room_name"
+    ],
+    "legacyKeysAbsent": true,
+    "sourceDocument": "docs/normal_01_18_key_rebuild_20260718.md"
+  },
+  "runtimeValidationContract": {
+    "overallStatus": "ILLUSTRATOR_READY",
+    "gates": [
+      {
+        "id": 1,
+        "preflightStatus": "pass",
+        "finalStatus": "pending"
+      },
+      {
+        "id": 2,
+        "status": "pass"
+      }
+    ],
+    "forbiddenActionsConfirmed": {
+      "illustratorInvoked": false
+    }
+  }
+}

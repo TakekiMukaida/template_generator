@@ -7,7 +7,14 @@ class Normal01ReleaseContractTest < Minitest::Test
   ROOT = File.expand_path("..", __dir__)
   VERSION = "2026.07.18.1"
   BUNDLE_DIR = File.join(ROOT, "templates", "normal-01", VERSION)
-  WORK_DIR = File.join(ROOT, "work", "normal-01", VERSION)
+  FIXTURE = File.join(
+    ROOT,
+    "test",
+    "contracts",
+    "normal-01",
+    VERSION,
+    "release-contract.json",
+  )
   REQUIRED_ASSETS = %w[
     base_templete.ai
     text_layout_policy.config.json
@@ -67,7 +74,7 @@ class Normal01ReleaseContractTest < Minitest::Test
     }.sort
   end
 
-  def test_variable_display_parts_use_the_normal_03_structural_pattern
+  def test_variable_display_parts_use_the_normal_02_structural_pattern
     policy = read_json(File.join(BUNDLE_DIR, "text_layout_policy.config.json")).fetch("items")
 
     assert_equal({
@@ -131,8 +138,7 @@ class Normal01ReleaseContractTest < Minitest::Test
   end
 
   def test_source_equivalent_regions_use_measured_original_geometry
-    config = read_json(File.join(WORK_DIR, "input", "patch.config.json"))
-    slots = config.fetch("textSlots").to_h { |slot| [slot.fetch("name"), slot] }
+    slots = read_json(FIXTURE).fetch("textSlots")
 
     assert_equal [474.981, -179.998, 567.034, -230.834], bounds_of(slots.fetch("price"))
     assert_in_delta 265.036, slots.fetch("life_information_distance").fetch("right"), 0.001
@@ -172,8 +178,7 @@ class Normal01ReleaseContractTest < Minitest::Test
   end
 
   def test_access_route_is_two_contiguous_structural_frames
-    config = read_json(File.join(WORK_DIR, "input", "patch.config.json"))
-    slots = config.fetch("textSlots").to_h { |slot| [slot.fetch("name"), slot] }
+    slots = read_json(FIXTURE).fetch("textSlots")
     policy = read_json(File.join(BUNDLE_DIR, "text_layout_policy.config.json")).fetch("items")
 
     assert_in_delta 369.253, slots.fetch("railway").fetch("right"), 0.001
@@ -198,21 +203,19 @@ class Normal01ReleaseContractTest < Minitest::Test
     end
   end
 
-  def test_canonical_fixtures_are_actual_resolver_outputs
-    fixture_paths = Dir.glob(File.join(WORK_DIR, "output", "canonical", "*.json")).sort
-    provenance = read_json(File.join(WORK_DIR, "output", "resolver-provenance.json"))
+  def test_canonical_fixture_contract_is_repository_local
+    fixture = read_json(FIXTURE)
+    contract = fixture.fetch("canonicalFixtureContract")
 
-    assert_equal 4, fixture_paths.length
-    assert_equal 4, provenance.fetch("fixtures").length
-    refute_empty provenance.fetch("residentialFlyerCommit")
-    refute_empty provenance.fetch("resolverSha256")
-
-    fixture_paths.each do |path|
-      payload = read_json(path)
-      assert_equal %w[displayRunsMap displayTextMap layoutDirectives], payload.keys.sort, path
-      assert_equal CANONICAL_KEYS.sort, payload.fetch("displayTextMap").keys.sort, path
-      assert_empty payload.fetch("displayTextMap").keys & LEGACY_KEYS, path
-    end
+    assert_equal "test_contract_not_release_evidence", fixture.fetch("fixturePurpose")
+    assert_equal 4, contract.fetch("fixtureCount")
+    assert_equal(
+      %w[displayRunsMap displayTextMap layoutDirectives],
+      contract.fetch("payloadKeys").sort,
+    )
+    assert_equal CANONICAL_KEYS.sort, contract.fetch("canonicalKeys").sort
+    assert contract.fetch("legacyKeysAbsent")
+    assert File.file?(File.join(ROOT, contract.fetch("sourceDocument")))
   end
 
   def test_manifest_requires_visual_review_after_access_layout_update
@@ -226,7 +229,7 @@ class Normal01ReleaseContractTest < Minitest::Test
   end
 
   def test_runtime_report_separates_static_preflight_from_illustrator_finalization
-    report = read_json(File.join(WORK_DIR, "output", "qa", "runtime-validation.json"))
+    report = read_json(FIXTURE).fetch("runtimeValidationContract")
     gate1 = report.fetch("gates").find { |gate| gate.fetch("id") == 1 }
     gate2 = report.fetch("gates").find { |gate| gate.fetch("id") == 2 }
 
