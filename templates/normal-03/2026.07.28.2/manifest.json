@@ -3,8 +3,8 @@
   "runtimeTemplateKey": "normal-03-v1",
   "version": "2026.07.28.2",
   "schemaVersion": 1,
-  "sourceCommit": null,
-  "sourceCommitPending": true,
+  "sourceCommit": "05a0b20dd1196fcf030522ec3af10b9455d26f3a",
+  "sourceCommitPending": false,
   "sourceAiSha256": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
   "files": {
     "base_templete.ai": "97eb6cb45eaba8477d06d24be0f6d1a059fc972ebe7638b3bf8b5f896d1f6589",
@@ -74,10 +74,9 @@
   "activationPerformed": false,
   "runtimeCommit": "28f3895fe27e70ae117e91972b9e1ae0efa56ae6",
   "sharedRuntimeChanged": false,
-  "devValidationStatus": "source_received",
-  "releaseState": "SOURCE_RECEIVED",
+  "devValidationStatus": "manifest_pass",
+  "releaseState": "MANIFEST_PASS",
   "knownGateFailures": [
-    "sourceCommit is pending",
     "QR-enabled DEV VM visual validation is pending",
     "same-version user visual approval is pending"
   ],
