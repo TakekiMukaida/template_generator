@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "status": "executed_saved_closed_and_reopened",
+  "templateId": "gracevista-4",
+  "version": "2026.07.29.1",
+  "originalFrozenInput": {
+    "version": "2026.07.23.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-4/2026.07.23.1/base_templete.ai",
+    "sha256": "97a881dfef377e34c82b5ae1f5fea56b52261a375932e5ab47ed57989de01780",
+    "sizeBytes": 30891803,
+    "modifiedAt": "2026-07-23T09:37:20+0900"
+  },
+  "repair": {
+    "script": "../../../scripts/20260729213500_repair_gracevista_04_v291_source.jsx",
+    "changeScope": "bus-exact-name-and-life-information-template-only-physical-split",
+    "busRenames": {
+      "primary_access_time": "bus_ride_time_display",
+      "secondary_station_name": "bus_stop_quoted",
+      "secondary_walking_time": "bus_stop_walking_time"
+    },
+    "lifeSplit": {
+      "source": "life_information_full",
+      "dynamicTargets": [
+        "life_information_name",
+        "life_information_distance"
+      ],
+      "fixedDecoration": "life_information_bullets_fixed",
+      "actualAiMaximumRows": 4
+    },
+    "saveCount": 1,
+    "closedAfterSave": true,
+    "reopenedForVerification": true
+  },
+  "sourceCandidate": {
+    "path": "base_templete.ai",
+    "sha256": "ecc8286a76e081dd48f02aadccd71d0c21a887903fd504fccea4f11c6b37a97b",
+    "status": "repaired_and_reopened"
+  },
+  "mustPreserve": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 16,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28,
+    "artboardCount": 1,
+    "pdfCompatible": true
+  },
+  "runtime": {
+    "commit": "7b05bebb179edb5c5595b1b51028d42da58a4d59",
+    "jsxSha256": "74174826c27d27dd02a9df7637752da37b9e4c224cf24f1fd6f60f292eb271ac",
+    "changed": false
+  },
+  "releaseReady": false
+}

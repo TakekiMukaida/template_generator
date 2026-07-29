@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-4",
+  "version": "2026.07.29.3",
+  "runtimeProfile": "strict-named-contract-v1",
+  "artboard": {
+    "count": 1,
+    "widthPt": 841.89,
+    "heightPt": 595.276,
+    "tolerancePt": 0.05
+  },
+  "textLayer": "テキスト",
+  "textBoundsLayer": "__text_bounds_debug__",
+  "textTargets": [
+    "room_name",
+    "renovation_summary_inline",
+    "detail",
+    "price",
+    "room_size",
+    "room_type",
+    "bus_ride_time_display",
+    "station_name",
+    "route_display",
+    "bus_stop_quoted",
+    "bus_stop_walking_time",
+    "life_information_name",
+    "life_information_distance",
+    "point1",
+    "point2",
+    "point3"
+  ],
+  "fixedTextTargets": [
+    "station_name_suffix",
+    "life_information_bullets_fixed"
+  ],
+  "photoSlots": [
+    "img_living"
+  ],
+  "plan": {
+    "targetLayer": "__plan_bounds_debug__",
+    "targetName": "plan",
+    "cleanupLayer": "図面"
+  },
+  "equipmentContract": "equipment_slot_contract.json",
+  "requirePdfCompatible": true,
+  "releaseReady": false
+}

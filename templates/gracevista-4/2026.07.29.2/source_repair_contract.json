@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "status": "executed_saved_closed_and_reopened",
+  "templateId": "gracevista-4",
+  "version": "2026.07.29.2",
+  "originalFrozenInput": {
+    "version": "2026.07.23.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-4/2026.07.23.1/base_templete.ai",
+    "sha256": "97a881dfef377e34c82b5ae1f5fea56b52261a375932e5ab47ed57989de01780",
+    "sizeBytes": 30891803,
+    "modifiedAt": "2026-07-23T09:37:20+0900"
+  },
+  "failedImmutableVersions": [
+    {
+      "version": "2026.07.29.1",
+      "sha256": "ecc8286a76e081dd48f02aadccd71d0c21a887903fd504fccea4f11c6b37a97b",
+      "reason": "Gate1 300dpi visual rejected life name/distance inheriting the source bullet 50% H/V scale"
+    }
+  ],
+  "immediatePredecessor": {
+    "version": "2026.07.29.1",
+    "sha256": "ecc8286a76e081dd48f02aadccd71d0c21a887903fd504fccea4f11c6b37a97b"
+  },
+  "repair": {
+    "script": "../../../scripts/20260729220500_repair_gracevista_04_v292_life_style.jsx",
+    "changeScope": "life-information-body-scale-and-source-measured-x-anchors-only",
+    "lifeBodyScalePercent": {
+      "horizontal": 100,
+      "vertical": 100
+    },
+    "fixedBulletScalePercent": {
+      "horizontal": 50,
+      "vertical": 50
+    },
+    "xAnchorsPt": {
+      "life_information_name": 43.662,
+      "life_information_distance": 68.662
+    },
+    "fontSizeChanged": false,
+    "leadingChanged": false,
+    "boundsChanged": false,
+    "saveCount": 1,
+    "closedAfterSave": true,
+    "reopenedForVerification": true
+  },
+  "sourceCandidate": {
+    "path": "base_templete.ai",
+    "sha256": "db97370390a4453657733449376e61bc48ee0e5f71fa08828b4fbd3ca07869a2",
+    "status": "repaired_and_reopened"
+  },
+  "mustPreserve": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 16,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28,
+    "artboardCount": 1,
+    "pdfCompatible": true
+  },
+  "runtime": {
+    "commit": "7b05bebb179edb5c5595b1b51028d42da58a4d59",
+    "jsxSha256": "74174826c27d27dd02a9df7637752da37b9e4c224cf24f1fd6f60f292eb271ac",
+    "changed": false
+  },
+  "releaseReady": false
+}

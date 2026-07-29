@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "status": "executed_saved_closed_and_reopened",
+  "templateId": "gracevista-4",
+  "version": "2026.07.29.7",
+  "originalFrozenInput": {
+    "version": "2026.07.23.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-4/2026.07.23.1/base_templete.ai",
+    "sha256": "97a881dfef377e34c82b5ae1f5fea56b52261a375932e5ab47ed57989de01780",
+    "sizeBytes": 30891803,
+    "modifiedAt": "2026-07-23T09:37:20+0900"
+  },
+  "failedImmutableVersions": [
+    {
+      "version": "2026.07.29.1",
+      "sha256": "ecc8286a76e081dd48f02aadccd71d0c21a887903fd504fccea4f11c6b37a97b",
+      "reason": "life name/distance inherited source bullet 50% H/V scale"
+    },
+    {
+      "version": "2026.07.29.2",
+      "sha256": "db97370390a4453657733449376e61bc48ee0e5f71fa08828b4fbd3ca07869a2",
+      "reason": "life name/distance retained bullet blue SpotColor"
+    },
+    {
+      "version": "2026.07.29.3",
+      "sha256": "ec9406da10921759309af747719135cfb9e8b2ef504747e8c840887bdfe50adb",
+      "reason": "life name inherited bullet 1pt stroke and wrong y anchors"
+    },
+    {
+      "version": "2026.07.29.4",
+      "sha256": "98e0860e1bd373ab3c18b1f7f6804b3f4902f0c429a9edb851b7789fd129039e",
+      "reason": "life name/distance retained bullet 2.27375pt baseline shift"
+    },
+    {
+      "version": "2026.07.29.5",
+      "sha256": "eee3c3fe5e2a652de1c94b731d22329570c89c34c98c09f6ce5ba07f79ea4e1e",
+      "reason": "old pinned runtime could not create the explicit AreaText detail shell"
+    },
+    {
+      "version": "2026.07.29.6",
+      "sha256": "b4b0027412518ff064044f2523e463168d049fb0617af91ed361cf79b609a8ca",
+      "reason": "actual Illustrator long bus name failed minSize 7 and equipment-all detected one hidden new_replace slot collision"
+    }
+  ],
+  "immediatePredecessor": {
+    "version": "2026.07.29.6",
+    "sha256": "b4b0027412518ff064044f2523e463168d049fb0617af91ed361cf79b609a8ca"
+  },
+  "repair": {
+    "script": "../../../scripts/20260729235000_repair_gracevista_04_v297_slots.jsx",
+    "changeScope": [
+      "bus_stop_quoted template minSize 7 to 4",
+      "move two hidden new_replace count-2 slots to non-colliding centers"
+    ],
+    "intentionalAiContentChange": true,
+    "visibleSourceArtworkChange": false,
+    "saveCount": 1,
+    "closedAfterSave": true,
+    "reopenedForVerification": true
+  },
+  "sourceCandidate": {
+    "path": "base_templete.ai",
+    "sha256": "af94d377959755f503f0f3ede5c674a6aef0cca8da7ef44bcc047df0b7d190f5",
+    "status": "template_boundary_repair_saved_and_reopened"
+  },
+  "mustPreserve": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 16,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28,
+    "artboardCount": 1,
+    "pdfCompatible": true
+  },
+  "runtime": {
+    "commit": "5561e47537c4de6588c38ce59b20e8a76e1a2b29",
+    "jsxSha256": "be42857cb86225ab85579c21deb30018ecc4c73ecc5576c96dd46fea71f40dc2",
+    "changedForThisSuccessor": false
+  },
+  "releaseReady": false
+}

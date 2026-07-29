@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-4",
+  "version": "2026.07.29.3",
+  "frozenInput": {
+    "version": "2026.07.23.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-4/2026.07.23.1/base_templete.ai",
+    "sha256": "97a881dfef377e34c82b5ae1f5fea56b52261a375932e5ab47ed57989de01780",
+    "sizeBytes": 30891803,
+    "modifiedAt": "2026-07-23T09:37:20+0900"
+  },
+  "existingVersionsObserved": [
+    "2026.07.22.1",
+    "2026.07.23.1",
+    "2026.07.29.1",
+    "2026.07.29.2"
+  ],
+  "sourceCandidate": {
+    "relativePath": "templates/gracevista-4/2026.07.29.3/base_templete.ai",
+    "sha256": "ec9406da10921759309af747719135cfb9e8b2ef504747e8c840887bdfe50adb",
+    "sizeBytes": 30884688,
+    "status": "repaired_saved_closed_and_reopened"
+  },
+  "conversion": {
+    "mode": "template_only_bus_exact_key_life_split_source_body_scale_anchor_and_color_match",
+    "sourceSaved": false,
+    "candidateSaveCountForThisVersion": 1,
+    "reopened": true,
+    "canonicalMeaningChanged": false,
+    "busExtension": "bus_access_v1",
+    "busExtensionInputPolicy": "all_or_none",
+    "lifeInformationPhysicalTargets": 2,
+    "lifeInformationFixedDecoration": "life_information_bullets_fixed",
+    "sharedRuntimeChanged": false,
+    "lifeBodyScalePercent": {
+      "horizontal": 100,
+      "vertical": 100
+    },
+    "lifeXAnchorsPt": {
+      "life_information_name": 43.662,
+      "life_information_distance": 68.662
+    },
+    "lifeBodySpotColor": "C=0 M=0 Y=0 K=90"
+  },
+  "runtime": {
+    "repository": "/Users/takekimukaida/.codex/worktrees/gracevista-runtime-capabilities-20260729/residential-flyer",
+    "branch": "codex/gracevista-runtime-capabilities-20260729",
+    "commit": "7b05bebb179edb5c5595b1b51028d42da58a4d59",
+    "jsxSha256": "74174826c27d27dd02a9df7637752da37b9e4c224cf24f1fd6f60f292eb271ac",
+    "templateBranchOrPositionFallbackAdded": false
+  },
+  "generator": {
+    "startingCommit": "b6c2f7b43616894a1dc300d545c06fc5330c780b",
+    "branch": "codex/gracevista-04-20260729-v293",
+    "sourceCommit": null
+  },
+  "illustrator": {
+    "application": "Adobe Illustrator 2026",
+    "version": "30.4.0",
+    "openDocumentsBefore": 0,
+    "openDocumentsAfter": 0,
+    "sourceChangedDuringDiagnostics": false
+  },
+  "scope": {
+    "templateOnly": true,
+    "gracevista02And03Changed": false,
+    "gracevista05Through16Changed": false,
+    "windowsVmUsed": false,
+    "uploadPerformed": false,
+    "activationPerformed": false,
+    "pushPerformed": false
+  },
+  "releaseReady": false,
+  "failedImmutableVersions": [
+    {
+      "version": "2026.07.29.1",
+      "sha256": "ecc8286a76e081dd48f02aadccd71d0c21a887903fd504fccea4f11c6b37a97b",
+      "reason": "life name/distance inherited source bullet 50% H/V scale"
+    },
+    {
+      "version": "2026.07.29.2",
+      "sha256": "db97370390a4453657733449376e61bc48ee0e5f71fa08828b4fbd3ca07869a2",
+      "reason": "life name/distance retained source bullet blue SpotColor instead of body K90"
+    }
+  ],
+  "immediatePredecessor": {
+    "version": "2026.07.29.2",
+    "sha256": "db97370390a4453657733449376e61bc48ee0e5f71fa08828b4fbd3ca07869a2"
+  }
+}
