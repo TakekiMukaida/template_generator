@@ -9,8 +9,8 @@
   "candidateAi": "templates/normal-01/2026.07.29.2/base_templete.ai",
   "candidateAiSha256": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
   "sourceAiUnchanged": true,
-  "sourceCommitBacked": false,
-  "sourceCommit": null,
+  "sourceCommitBacked": true,
+  "sourceCommit": "0230a9de6e529ce3983983529f914fbb82c4ed7f",
   "transformation": {
     "kind": "sidecar_only_combined_line_pair_contract_key",
     "combinedLinePairKey": "name",

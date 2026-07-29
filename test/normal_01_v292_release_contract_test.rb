@@ -12,6 +12,7 @@ class Normal01V292ReleaseContractTest < Minitest::Test
   PREDECESSOR_DIR = File.join(ROOT, "templates", "normal-01", PREDECESSOR_VERSION)
   SOURCE_AI_SHA256 = "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39"
   RUNTIME_COMMIT = "12882467722a93f8e3da011f2c4d62d200dfedd6"
+  SOURCE_COMMIT = "0230a9de6e529ce3983983529f914fbb82c4ed7f"
 
   def test_release_identity_and_runtime_are_pinned
     manifest = read_json("manifest.json")
@@ -21,6 +22,8 @@ class Normal01V292ReleaseContractTest < Minitest::Test
     assert_equal VERSION, manifest.fetch("version")
     assert_equal SOURCE_AI_SHA256, manifest.fetch("sourceAiSha256")
     assert_equal RUNTIME_COMMIT, manifest.fetch("runtimeCommit")
+    assert_equal SOURCE_COMMIT, manifest.fetch("sourceCommit")
+    assert_equal false, manifest.fetch("sourceCommitPending")
     assert_equal "strict-named-contract-v1", manifest.dig("capabilities", "runtimeProfile")
     assert_equal "named-contract-v2", manifest.fetch("exporterProfile")
     assert_equal false, manifest.fetch("releaseReady")

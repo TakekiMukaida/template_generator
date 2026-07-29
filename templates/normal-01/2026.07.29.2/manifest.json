@@ -3,8 +3,8 @@
   "runtimeTemplateKey": "normal-01",
   "version": "2026.07.29.2",
   "schemaVersion": 1,
-  "sourceCommit": null,
-  "sourceCommitPending": true,
+  "sourceCommit": "0230a9de6e529ce3983983529f914fbb82c4ed7f",
+  "sourceCommitPending": false,
   "sourceAiSha256": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
   "files": {
     "base_templete.ai": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
@@ -21,7 +21,7 @@
     "font-audit.config.json": "0c17fa32ce7101b1aaf0594ba23eb5ad74195af5f323f31a7c7a82e1b98eed9b",
     "property-version-audit.config.json": "d0352578f33bbfdc7f87edbeefdd4f18d78313534b6d81b55f1b043c14ec4af2",
     "property_version_slot_contract.json": "d477cf4c32c35a064f5df3dd75f7f6edcd7dc28d797d89829ccdb65f81761e79",
-    "provenance.json": "740ec585871646945ccd286c2f8c7bb0245ee1abd887eab62232493977f911bf",
+    "provenance.json": "fd7afa608d8821bb2d9465c7ad6eb1fa2fbb9b633e3efb37121cd9115bd7ca8f",
     "release-notes.md": "a87e976b957ba3b76b28842419c95fa564405345530aceb3f18db322c31bbd71",
     "strict-audit.config.json": "2dab518165ec3990d3e50a2bc7be71e906134a54575390527b768a57064ac6b9"
   },
