@@ -2,7 +2,7 @@
   "templateId": "gracevista-3",
   "version": "2026.07.29.13",
   "sourceVersion": "gracevista-3/2026.07.29.12@0c2c1249015dbae9ce05884c03902728902bf64435311fdd6fc6f80b70725abd",
-  "sourceCommit": null,
+  "sourceCommit": "57f7ad4229a95d619e2f4d692ad95b735af967cb",
   "schemaVersion": 1,
   "runtimeProfile": "strict-named-contract-v1",
   "runtimeCommit": "7b05bebb179edb5c5595b1b51028d42da58a4d59",
@@ -20,7 +20,7 @@
     "fixed_equipment_layer_contract.json": "dede9a7d6afe3fab3d0ddec57bf44d8f3fcb4306c1247219d08413f8ae130630",
     "equipment_slot_contract.json": "840897aeb3a0e1611840e1b74253a4bb6ace2d0384652f9b70aeaec9e5a88e95",
     "gate1.config.json": "9693d4b84f117b4c700a4862c758ed42aab9f5b5b67ab7d372e595fe16791e56",
-    "provenance.json": "783524a4e5934cde762816d4af9d0953edb720970e201f01f928468d30f6a6e9",
+    "provenance.json": "fd1cabf01e47e423995b82556510a641e3210b4550a21d905423b48c865411f3",
     "release-notes.md": "5fb6423f1ea848638b202d3cfd08f3a2b0422bc4a33fd69c3303212b9006cf0d",
     "source_repair_contract.json": "c9813bd609f7838e6d5540cab7a5384943218a26c7ef930079250d7f6bd2e9c7"
   },
@@ -54,8 +54,7 @@
   "releaseState": "STATIC_PASS_VM_PENDING",
   "knownGateFailures": [
     "Windows VM Gate 4 is intentionally deferred until gracevista-02 through gracevista-16 all pass local Gates 1-3",
-    "same-version user visual approval has not been requested",
-    "sourceCommit remains pending until the first local source commit"
+    "same-version user visual approval has not been requested"
   ],
   "allowedNextStep": "parent may continue gracevista-04 local Gates 1-3; do not push, upload, activate, run Windows VM Gate4, or update golden",
   "validation": {
