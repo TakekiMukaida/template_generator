@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-6",
+  "version": "2026.07.30.1",
+  "frozenInput": {
+    "version": "2026.07.22.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-6/2026.07.22.1/base_templete.ai",
+    "sha256": "6c5df513d34bf0273f75c3e69886a1f8592099fc8f1806de1f05ce311e44d2fd",
+    "sizeBytes": 58084160
+  },
+  "existingVersionsObserved": [
+    "2026.07.22.1"
+  ],
+  "sourceCandidate": {
+    "relativePath": "templates/gracevista-6/2026.07.30.1/base_templete.ai",
+    "sha256": "c9d675a2742e1db50be34c401b80e2eec18946c63d6a972981333eb17368bea4",
+    "sizeBytes": 58086253,
+    "status": "repaired_saved_closed_and_reopened"
+  },
+  "conversion": {
+    "mode": "template_only_exact_layer_move_and_additional_selling_point_key_rename",
+    "sourceSaved": false,
+    "candidateSaveCountForThisVersion": 1,
+    "reopened": true,
+    "canonicalMeaningChanged": false,
+    "joinNonemptyFanoutCapability": "supported_but_semantically_rejected",
+    "joinNonemptyFanoutRejectionReason": "source point3 and extra_point are independent third/fourth values",
+    "additionalSellingPointsExtension": "additional_selling_points_v1",
+    "additionalSellingPointsMaxPointCount": 4,
+    "sharedRuntimeChangedForGracevista06": false
+  },
+  "runtime": {
+    "repository": "/Users/takekimukaida/.codex/worktrees/gracevista-runtime-capabilities-20260729/residential-flyer",
+    "branch": "codex/gracevista-runtime-capabilities-20260729",
+    "commit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
+    "jsxSha256": "1afd50468e99c7c37ebd49a49753227c98bb3e5bb2b39aa034bec60a728004f5",
+    "templateBranchOrPositionFallbackAdded": false
+  },
+  "generator": {
+    "startingCommit": "803db6ef4b7db1a5083fd1df34938658cd6f95ce",
+    "branch": "codex/gracevista-06-20260730-v301",
+    "sourceCommit": null
+  },
+  "illustrator": {
+    "application": "Adobe Illustrator 2026",
+    "openDocumentsBefore": 0,
+    "openDocumentsAfter": 0,
+    "sourceChangedDuringDiagnostics": false
+  },
+  "scope": {
+    "templateOnlyAiRepair": true,
+    "gracevista02Through05Changed": false,
+    "gracevista07Through16Changed": false,
+    "windowsVmUsed": false,
+    "residentialIntakeChanged": false,
+    "uploadPerformed": false,
+    "activationPerformed": false,
+    "pushPerformed": false,
+    "goldenUpdated": false
+  },
+  "releaseReady": false
+}

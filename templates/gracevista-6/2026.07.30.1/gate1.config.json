@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-6",
+  "version": "2026.07.30.1",
+  "runtimeProfile": "strict-named-contract-v1",
+  "artboard": {
+    "count": 1,
+    "widthPt": 841.89,
+    "heightPt": 595.276,
+    "tolerancePt": 0.05
+  },
+  "textLayer": "テキスト",
+  "textBoundsLayer": "__text_bounds_debug__",
+  "textTargets": [
+    "room_name",
+    "property_type",
+    "completion_date_status_inline",
+    "detail",
+    "price",
+    "room_size",
+    "room_type",
+    "walking_time",
+    "station_name",
+    "route_display",
+    "life_information_name",
+    "life_information_distance",
+    "point1",
+    "point2",
+    "point3",
+    "additional_selling_point_4"
+  ],
+  "fixedTextTargets": [
+
+  ],
+  "photoSlots": [
+    "img_living"
+  ],
+  "plan": {
+    "targetLayer": "__plan_bounds_debug__",
+    "targetName": "plan",
+    "cleanupLayer": "図面"
+  },
+  "equipmentContract": "equipment_slot_contract.json",
+  "requirePdfCompatible": true,
+  "releaseReady": false
+}

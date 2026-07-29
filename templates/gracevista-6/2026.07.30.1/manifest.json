@@ -1,0 +1,61 @@
+{
+  "templateId": "gracevista-6",
+  "version": "2026.07.30.1",
+  "sourceVersion": "gracevista-6/2026.07.22.1@6c5df513d34bf0273f75c3e69886a1f8592099fc8f1806de1f05ce311e44d2fd",
+  "sourceCommit": null,
+  "schemaVersion": 1,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeCommit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
+  "runtimeJsxSha256": "1afd50468e99c7c37ebd49a49753227c98bb3e5bb2b39aa034bec60a728004f5",
+  "exporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "c9d675a2742e1db50be34c401b80e2eec18946c63d6a972981333eb17368bea4",
+    "text_layout_policy.config.json": "ea2c53b04831714beacb3a20971c79644cbfb5d6537df664734dbf614f7a63cf",
+    "image_replace.config.json": "8931b0b202510bd26e168048fe61cdfd7e1c6d2749f161fbd7a43b15b4efb35e",
+    "thumbnail.jpg": "2d5911012e8bd175ef2e0709331d056c4acbd39080c37bd047250fbd96ef9917"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "e048ee676e43518ed1b097e218a9c52c54255b281f0ba83bcca0aec27b339329",
+    "image_layer_contract.json": "e69b6ab86e98c47c253e3c73089a44e9e3ff30f3c3653eebe718fecf97365916",
+    "fixed_equipment_layer_contract.json": "0e67c8c492ce9f3fc62d8dd356c5b846d4767c868bc1173c39edaa8fef2940ed",
+    "equipment_slot_contract.json": "39dd5df97be00ab0e957eb64f39f13dd64972be1bb39b5aa6c5a997cdcd3528f",
+    "gate1.config.json": "b55eef26e09a2df11aa4ad7b3934bec1e984c84f6beda45c1f83cf4f8383375b",
+    "provenance.json": "f81d82a511fb21d4879d13f08081dd1e0e4af069a8ad0ca372204adbe5c7708b",
+    "release-notes.md": "3010be76caf429147a581e596792c97afaf840025edb45b82fe5b42de06cc172",
+    "source_repair_contract.json": "02046d1aac12e7dffc8911d8567712d5a48fd39b323d146cc612c9bd6a525395"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-6/2026.07.22.1/base_templete.ai",
+    "sourceAiSha256": "6c5df513d34bf0273f75c3e69886a1f8592099fc8f1806de1f05ce311e44d2fd",
+    "copyMode": "read_only_illustrator_input_with_immutable_repair"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 16,
+    "propertyVersionPhysicalTarget": false,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28,
+    "additionalSellingPointsV1": true,
+    "additionalSellingPointsMaxPointCount": 4,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": false,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "prohibited_for_this_task",
+  "releaseState": "LOCAL_GATE_IN_PROGRESS_VM_PROHIBITED",
+  "knownGateFailures": [
+    "local Gates 1 through 3 are not complete",
+    "Windows VM Gate 4 is prohibited for this task",
+    "sourceCommit is not pinned until local STATIC_PASS"
+  ],
+  "allowedNextStep": "run local Gates 1 through 3 against this exact AI SHA without intake, upload, activation, push, or golden updates"
+}

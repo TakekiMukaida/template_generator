@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "1.0",
+  "sourceMode": "canonical_named_with_derived_v1+non_rendered_control_v1+embedded_library_slots_v1+additional_selling_points_v1",
+  "contentProfile": "residential-normal-18-v1",
+  "canonicalLogicalFields": [
+    "property_version",
+    "property_type",
+    "is_it_done",
+    "completion_date",
+    "price",
+    "room_size",
+    "room_type",
+    "life_information_distance",
+    "life_information_name",
+    "walking_time",
+    "station_name",
+    "line",
+    "railway",
+    "detail",
+    "point1",
+    "point2",
+    "point3",
+    "room_name"
+  ],
+  "physicalRenderTargets": {
+    "textFrames": [
+      "room_name",
+      "property_type",
+      "completion_date_status_inline",
+      "detail",
+      "price",
+      "room_size",
+      "room_type",
+      "walking_time",
+      "station_name",
+      "route_display",
+      "life_information_name",
+      "life_information_distance",
+      "point1",
+      "point2",
+      "point3",
+      "additional_selling_point_4"
+    ],
+    "fixedDecorations": [
+      "equipment_section_fixed_frame",
+      "company_footer"
+    ],
+    "nonRenderedCanonicalFields": [
+      "property_version"
+    ]
+  },
+  "physicalTextLayersByName": {
+    "room_name": "テキスト",
+    "property_type": "テキスト",
+    "completion_date_status_inline": "テキスト",
+    "detail": "テキスト",
+    "price": "テキスト",
+    "room_size": "テキスト",
+    "room_type": "テキスト",
+    "walking_time": "間取り",
+    "station_name": "間取り",
+    "route_display": "間取り",
+    "life_information_name": "テキスト",
+    "life_information_distance": "テキスト",
+    "point1": "テキスト",
+    "point2": "テキスト",
+    "point3": "テキスト",
+    "extra_point": "テキスト"
+  },
+  "photoSlots": {
+    "count": 1,
+    "targets": [
+      "img_living"
+    ],
+    "contract": "image_replace.config.json",
+    "structureContract": "image_layer_contract.json"
+  },
+  "plan": {
+    "enabled": true,
+    "targetLayer": "__plan_bounds_debug__",
+    "targetName": "plan",
+    "sourceLayer": "間取り",
+    "cleanupLayer": "図面",
+    "destinationLayer": "図面",
+    "fitMode": "cover",
+    "alignAnchor": "CENTER",
+    "clipToBounds": true
+  },
+  "fixedEquipment": {
+    "enabled": true,
+    "contract": "fixed_equipment_layer_contract.json"
+  },
+  "dynamicEquipment": {
+    "enabled": true,
+    "contract": "equipment_slot_contract.json",
+    "sourceMode": "embedded_library_slots_v1",
+    "groups": [
+      "new_exchange",
+      "new_replace",
+      "other"
+    ],
+    "selectionBehavior": "selected_ids_only",
+    "emptyGroupLabel": "omit",
+    "crossGroupCompaction": false,
+    "runtimeScaling": false
+  },
+  "canonicalBindings": {
+    "property_version": {
+      "kind": "non_rendered_control",
+      "consumedBy": "property_type",
+      "renderBehavior": "omit"
+    },
+    "property_type": {
+      "kind": "text_frame",
+      "textFrame": "property_type",
+      "bounds": "property_type"
+    },
+    "is_it_done": {
+      "kind": "derived_input",
+      "derivedTarget": "completion_date_status_inline"
+    },
+    "completion_date": {
+      "kind": "derived_input",
+      "derivedTarget": "completion_date_status_inline"
+    },
+    "price": {
+      "kind": "text_frame",
+      "textFrame": "price",
+      "bounds": "price"
+    },
+    "room_size": {
+      "kind": "text_frame",
+      "textFrame": "room_size",
+      "bounds": "room_size"
+    },
+    "room_type": {
+      "kind": "text_frame",
+      "textFrame": "room_type",
+      "bounds": "room_type"
+    },
+    "life_information_distance": {
+      "kind": "text_frame",
+      "textFrame": "life_information_distance",
+      "bounds": "life_information_distance"
+    },
+    "life_information_name": {
+      "kind": "text_frame",
+      "textFrame": "life_information_name",
+      "bounds": "life_information_name"
+    },
+    "walking_time": {
+      "kind": "text_frame",
+      "textFrame": "walking_time",
+      "bounds": "walking_time"
+    },
+    "station_name": {
+      "kind": "text_frame",
+      "textFrame": "station_name",
+      "bounds": "station_name"
+    },
+    "line": {
+      "kind": "derived_input",
+      "derivedTargets": [
+        "route_display"
+      ]
+    },
+    "railway": {
+      "kind": "derived_input",
+      "derivedTargets": [
+        "route_display"
+      ]
+    },
+    "detail": {
+      "kind": "text_frame",
+      "textFrame": "detail",
+      "bounds": "detail"
+    },
+    "point1": {
+      "kind": "text_frame",
+      "textFrame": "point1",
+      "bounds": "point1"
+    },
+    "point2": {
+      "kind": "text_frame",
+      "textFrame": "point2",
+      "bounds": "point2"
+    },
+    "point3": {
+      "kind": "text_frame",
+      "textFrame": "point3",
+      "bounds": "point3"
+    },
+    "room_name": {
+      "kind": "text_frame",
+      "textFrame": "room_name",
+      "bounds": "room_name"
+    }
+  },
+  "derivedBindings": {
+    "completion_date_status_inline": {
+      "kind": "text_frame",
+      "sources": [
+        "completion_date",
+        "is_it_done"
+      ],
+      "target": "completion_date_status_inline",
+      "bounds": "completion_date_status_inline",
+      "operation": "join_nonempty",
+      "separator": "\n",
+      "finalOwner": "completion_date_status_inline",
+      "consumeSources": false,
+      "emptyBehavior": "clear",
+      "horizontalAlign": "CENTER"
+    },
+    "route_display": {
+      "kind": "text_frame",
+      "sources": [
+        "railway",
+        "line"
+      ],
+      "target": "route_display",
+      "bounds": "route_display",
+      "operation": "join_nonempty",
+      "separator": "",
+      "finalOwner": "route_display",
+      "consumeSources": false,
+      "emptyBehavior": "clear",
+      "horizontalAlign": "CENTER"
+    }
+  },
+  "resolutionRules": {
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false,
+    "contentSearchFallback": false,
+    "duplicateTargetBehavior": "hard_error",
+    "missingTargetBehavior": "hard_error",
+    "unknownCanonicalFieldBehavior": "hard_error"
+  },
+  "templateExtensions": {
+    "additional_selling_points_v1": {
+      "status": "enabled",
+      "inputPolicy": "ordered_contiguous",
+      "maxPointCount": 4,
+      "logicalFields": [
+        "additional_selling_point_4"
+      ],
+      "bindings": {
+        "additional_selling_point_4": {
+          "kind": "text_frame",
+          "textFrame": "additional_selling_point_4",
+          "bounds": "additional_selling_point_4",
+          "sourceSortOrder": 3
+        }
+      }
+    }
+  }
+}

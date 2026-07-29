@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "status": "executed_saved_closed_and_reopened",
+  "templateId": "gracevista-6",
+  "version": "2026.07.30.1",
+  "originalFrozenInput": {
+    "version": "2026.07.22.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-6/2026.07.22.1/base_templete.ai",
+    "sha256": "6c5df513d34bf0273f75c3e69886a1f8592099fc8f1806de1f05ce311e44d2fd",
+    "sizeBytes": 58084160
+  },
+  "repair": {
+    "script": "../../../scripts/20260730021000_repair_gracevista_06_v301_source.jsx",
+    "changeScope": "exact-text-layer-move-and-additional-selling-point-exact-key-rename",
+    "movedFrames": [
+      "walking_time",
+      "station_name",
+      "route_display"
+    ],
+    "rename": {
+      "extra_point": "additional_selling_point_4"
+    },
+    "hiddenNonprintingLayers": [
+      "__text_bounds_debug__",
+      "__plan_bounds_debug__",
+      "__equipment_library__",
+      "__equipment_slots__"
+    ],
+    "saveCount": 1,
+    "closedAfterSave": true,
+    "reopenedForVerification": true
+  },
+  "mustPreserve": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 16,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28,
+    "artboardCount": 1,
+    "pdfCompatible": true
+  },
+  "runtime": {
+    "commit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
+    "jsxSha256": "1afd50468e99c7c37ebd49a49753227c98bb3e5bb2b39aa034bec60a728004f5",
+    "changedForGracevista06": false,
+    "genericCapability": "additional_selling_points_v1 strict opt-in"
+  },
+  "releaseReady": false
+}

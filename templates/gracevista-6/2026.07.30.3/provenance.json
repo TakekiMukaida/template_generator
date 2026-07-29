@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-6",
+  "version": "2026.07.30.3",
+  "frozenInput": {
+    "version": "2026.07.22.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-6/2026.07.22.1/base_templete.ai",
+    "sha256": "6c5df513d34bf0273f75c3e69886a1f8592099fc8f1806de1f05ce311e44d2fd",
+    "sizeBytes": 58084160
+  },
+  "existingVersionsObserved": [
+    "2026.07.22.1",
+    "2026.07.30.1",
+    "2026.07.30.2"
+  ],
+  "sourceCandidate": {
+    "relativePath": "templates/gracevista-6/2026.07.30.3/base_templete.ai",
+    "sha256": "4b3a97221cea9cf79367aa03a4a23d13a3e5552863cc852af5fce2046034135f",
+    "sizeBytes": 58084244,
+    "status": "repaired_saved_closed_and_reopened"
+  },
+  "conversion": {
+    "mode": "template_only_common_top_ancestor_group_exact_layer_move_and_additional_selling_point_key_rename",
+    "sourceSaved": false,
+    "candidateSaveCountForThisVersion": 1,
+    "reopened": true,
+    "canonicalMeaningChanged": false,
+    "joinNonemptyFanoutCapability": "supported_but_semantically_rejected",
+    "joinNonemptyFanoutRejectionReason": "source point3 and extra_point are independent third/fourth values",
+    "additionalSellingPointsExtension": "additional_selling_points_v1",
+    "additionalSellingPointsMaxPointCount": 4,
+    "equipmentAllowedOverlapComponentPairs": [
+      [
+        "all_wallpaper",
+        "flooring"
+      ]
+    ],
+    "equipmentAllowedOverlapPolicy": "strict_template_only_opt_in",
+    "sharedRuntimeChangedForGracevista06": false
+  },
+  "runtime": {
+    "repository": "/Users/takekimukaida/.codex/worktrees/gracevista-runtime-capabilities-20260729/residential-flyer",
+    "branch": "codex/gracevista-runtime-capabilities-20260729",
+    "commit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
+    "jsxSha256": "1afd50468e99c7c37ebd49a49753227c98bb3e5bb2b39aa034bec60a728004f5",
+    "templateBranchOrPositionFallbackAdded": false,
+    "change": "none; uses pinned existing generic strict capabilities"
+  },
+  "generator": {
+    "startingCommit": "803db6ef4b7db1a5083fd1df34938658cd6f95ce",
+    "branch": "codex/gracevista-06-20260730-v301",
+    "sourceCommit": null
+  },
+  "illustrator": {
+    "application": "Adobe Illustrator 2026",
+    "openDocumentsBefore": 0,
+    "openDocumentsAfter": 0,
+    "sourceChangedDuringDiagnostics": false
+  },
+  "scope": {
+    "templateOnlyAiRepair": true,
+    "gracevista02Through05Changed": false,
+    "gracevista07Through16Changed": false,
+    "windowsVmUsed": false,
+    "residentialIntakeChanged": false,
+    "uploadPerformed": false,
+    "activationPerformed": false,
+    "pushPerformed": false,
+    "goldenUpdated": false
+  },
+  "releaseReady": false,
+  "failedImmutableVersions": [
+    {
+      "version": "2026.07.30.1",
+      "aiSha256": "c9d675a2742e1db50be34c401b80e2eec18946c63d6a972981333eb17368bea4",
+      "reason": "traffic text frames were moved individually and detached from their shared access-artwork group; Gate1 visual failed"
+    },
+    {
+      "version": "2026.07.30.2",
+      "aiSha256": "2dc44de58a86974753cbd4f5a2c472f146605dfd78e161d15e14812493a542d5",
+      "reason": "actual pinned-runtime equipment-all RED failed closed on the all_wallpaper/flooring visible-bounds collision"
+    }
+  ],
+  "localValidation": {
+    "status": "STATIC_PASS",
+    "gate1": "pass",
+    "gate2": "pass",
+    "gate3": "pass",
+    "sourceAiSha256Before": "4b3a97221cea9cf79367aa03a4a23d13a3e5552863cc852af5fce2046034135f",
+    "sourceAiSha256After": "4b3a97221cea9cf79367aa03a4a23d13a3e5552863cc852af5fce2046034135f",
+    "sourceChangedDuringDiagnostics": false,
+    "actualApiPytest": "140 passed in 695.52s (0:11:35)",
+    "processFreshGate3Cases": 33,
+    "repeat": {
+      "selling": {
+        "rasterAe": 0,
+        "residualCount": 0
+      },
+      "photo": {
+        "rasterAe": 0,
+        "residualCount": 0
+      },
+      "plan": {
+        "rasterAe": 0,
+        "residualCount": 0
+      },
+      "equipment": {
+        "rasterAe": 0,
+        "residualCount": 0
+      }
+    },
+    "manualVisualReview300Dpi": "pass",
+    "unexpectedCounts": {
+      "warning": 0,
+      "error": 0,
+      "fallback": 0,
+      "missing": 0,
+      "duplicate": 0,
+      "cleanup": 0,
+      "overflow": 0
+    },
+    "planContainmentCases": [
+      "plan-portrait",
+      "plan-landscape",
+      "plan-cleanup",
+      "plan-repeat-a",
+      "plan-repeat-b"
+    ],
+    "equipmentAllowedOverlapComponentPairs": [
+      [
+        "all_wallpaper",
+        "flooring"
+      ]
+    ]
+  }
+}
