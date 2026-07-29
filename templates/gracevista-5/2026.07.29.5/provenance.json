@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-5",
+  "version": "2026.07.29.5",
+  "frozenInput": {
+    "version": "2026.07.22.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-5/2026.07.22.1/base_templete.ai",
+    "sha256": "cb50d61ad7d2d10c90e23ca4dba05d69a9a46465faff3ae47b94d783df4be83c",
+    "sizeBytes": 26092960
+  },
+  "existingVersionsObserved": [
+    "2026.07.22.1",
+    "2026.07.29.1",
+    "2026.07.29.2",
+    "2026.07.29.3",
+    "2026.07.29.4"
+  ],
+  "sourceCandidate": {
+    "relativePath": "templates/gracevista-5/2026.07.29.5/base_templete.ai",
+    "sha256": "4345a2c8eab099baa5eefedad85f989763a8956c6cfd390870bca0f8bc59b068",
+    "sizeBytes": 26090314,
+    "status": "template_repair_saved_closed_and_reopened"
+  },
+  "conversion": {
+    "mode": "immutable_save_once_successor_and_enable_bus_stop_two_line_policy",
+    "sourceSaved": false,
+    "candidateSaveCountForThisVersion": 1,
+    "reopened": true,
+    "canonicalMeaningChanged": false,
+    "busExtension": "bus_access_v1",
+    "busExtensionInputPolicy": "all_or_none",
+    "additionalSellingPointsExtension": "additional_selling_points_v1",
+    "additionalSellingPointsMaxPointCount": 4,
+    "sharedRuntimeChanged": false
+  },
+  "runtime": {
+    "repository": "/Users/takekimukaida/.codex/worktrees/gracevista-runtime-capabilities-20260729/residential-flyer",
+    "branch": "codex/gracevista-runtime-capabilities-20260729",
+    "commit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
+    "jsxSha256": "1afd50468e99c7c37ebd49a49753227c98bb3e5bb2b39aa034bec60a728004f5",
+    "templateBranchOrPositionFallbackAdded": false,
+    "change": "none for v293"
+  },
+  "generator": {
+    "startingCommit": "b29dded741fd51b120b9cdd45cffecd6f5558552",
+    "branch": "codex/gracevista-04-20260729-v298",
+    "sourceCommit": null
+  },
+  "illustrator": {
+    "application": "Adobe Illustrator 2026",
+    "openDocumentsBefore": 0,
+    "openDocumentsAfter": 0,
+    "sourceChangedDuringDiagnostics": false
+  },
+  "scope": {
+    "templateOnlyAiRepair": true,
+    "gracevista02Through04Changed": false,
+    "gracevista06Through16Changed": false,
+    "windowsVmUsed": false,
+    "uploadPerformed": false,
+    "activationPerformed": false,
+    "pushPerformed": false
+  },
+  "releaseReady": false,
+  "failedImmutableVersions": [
+    {
+      "version": "2026.07.29.1",
+      "sha256": "1460b85814bf3afb978a0dbb16165f719780b86fe6b9517fe68b193d1d9df9e8",
+      "reason": "actual canonical adapter accepted malformed non-object display maps"
+    },
+    {
+      "version": "2026.07.29.4",
+      "sha256": "f5d0f6e82773e46fae6c192fdcf95a6d33667481379164e881b5b090aa356df9",
+      "reason": "Gate3 long row4 self-fit failed; all-equipment probe also found all_wallpaper/flooring collision"
+    },
+    {
+      "version": "2026.07.29.3",
+      "sha256": "be99722bebac18ea744183a6f1d9a202a350da2bd779e987dcc9559388793d2c",
+      "reason": "source-authored sidecar builder failed before Gate1; partial bundle frozen"
+    },
+    {
+      "version": "2026.07.29.4",
+      "sha256": "f5d0f6e82773e46fae6c192fdcf95a6d33667481379164e881b5b090aa356df9",
+      "reason": "Gate3 bus-long failed physical self-fit for bus_stop_quoted"
+    }
+  ],
+  "immediatePredecessor": {
+    "version": "2026.07.29.4",
+    "sha256": "f5d0f6e82773e46fae6c192fdcf95a6d33667481379164e881b5b090aa356df9"
+  }
+}

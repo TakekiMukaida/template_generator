@@ -1,0 +1,64 @@
+{
+  "templateId": "gracevista-5",
+  "version": "2026.07.29.2",
+  "sourceVersion": "gracevista-5/2026.07.29.1@1460b85814bf3afb978a0dbb16165f719780b86fe6b9517fe68b193d1d9df9e8",
+  "sourceCommit": null,
+  "schemaVersion": 1,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeCommit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
+  "runtimeJsxSha256": "1afd50468e99c7c37ebd49a49753227c98bb3e5bb2b39aa034bec60a728004f5",
+  "exporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "1693c3de53e075c90208c9f9da7ac62de53eccd01e625276d6d38b2980e39a30",
+    "text_layout_policy.config.json": "df6d7e375b90624927279757467ba943a162e9ab764a2c201734579eb2f2c041",
+    "image_replace.config.json": "345917269840e9a1728ad53e4ed6cd2b5b16d6311764e0d31c265c2ca70f3637",
+    "thumbnail.jpg": "901404a45b1acbda4996e394c88f33d37189b81e770a5f8fa2ab6fa1a8d9b93d"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "13e1787cbe5034c19a14a4d2d7480e6d16f0ae1fe69032a5f675b832c6dbf9a0",
+    "image_layer_contract.json": "061716f82ae2a2302a15acfc9c02e02a16d99c23a1050a41819e4b295190af55",
+    "fixed_equipment_layer_contract.json": "147aa6fb68eb5cadaf4ac323da7663a325a472fd6beabc743d01ef83583203eb",
+    "equipment_slot_contract.json": "5f1e65ab209917a427b4e78b26ec7e27345cd7529536bdbec18951f1c9f06040",
+    "gate1.config.json": "14d3436a8b0ee66ab1404dff2ca82ccda1d43dc35a6f6c6b36a284e9dbbbe17f",
+    "provenance.json": "56418875c1d01f2e06dbb3d43b6f4d2a382440456f52973e11a910a9d7bd59fd",
+    "release-notes.md": "fa93b8c4c4254a3524e3e11841a7f65da9c0cadee5555ab9faedc299f71ac52c",
+    "source_repair_contract.json": "ac5c9eccce96eb8b13783f29fd13d877b8d685f25f2f4abb4774148801aabf29"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "templates/gracevista-5/2026.07.29.1/base_templete.ai",
+    "sourceAiSha256": "1460b85814bf3afb978a0dbb16165f719780b86fe6b9517fe68b193d1d9df9e8",
+    "originalSourceAiSha256": "cb50d61ad7d2d10c90e23ca4dba05d69a9a46465faff3ae47b94d783df4be83c",
+    "copyMode": "immutable-runtime-repin-save-once-successor"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 18,
+    "propertyVersionPhysicalTarget": false,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 13,
+    "equipmentNamedSlots": 35,
+    "busAccessV1": true,
+    "busAccessInputPolicy": "all_or_none",
+    "additionalSellingPointsV1": true,
+    "additionalSellingPointsMaxPointCount": 4,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": false,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "deferred_until_gracevista_02_through_16_local_static_pass",
+  "releaseState": "LOCAL_GATE_IN_PROGRESS_VM_DEFERRED",
+  "knownGateFailures": [
+    "local Gates 1 through 3 are not complete",
+    "Windows VM Gate 4 is intentionally deferred",
+    "sourceCommit is not pinned until local STATIC_PASS"
+  ],
+  "allowedNextStep": "run local Gates 1 through 3 against this exact AI SHA without upload, activation, push, or golden updates"
+}

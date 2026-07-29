@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "status": "executed_saved_closed_and_reopened",
+  "templateId": "gracevista-5",
+  "version": "2026.07.29.1",
+  "originalFrozenInput": {
+    "version": "2026.07.22.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-5/2026.07.22.1/base_templete.ai",
+    "sha256": "cb50d61ad7d2d10c90e23ca4dba05d69a9a46465faff3ae47b94d783df4be83c",
+    "sizeBytes": 26092960
+  },
+  "repair": {
+    "script": "../../../scripts/20260730011000_repair_gracevista_05_v291_source.jsx",
+    "changeScope": "bus-and-additional-selling-point-template-only-exact-key-rename",
+    "renames": {
+      "primary_access_time": "bus_ride_time_display",
+      "secondary_station_name": "bus_stop_quoted",
+      "secondary_walking_time": "bus_stop_walking_time",
+      "extra_point": "additional_selling_point_4"
+    },
+    "hiddenNonprintingLayers": [
+      "__text_bounds_debug__",
+      "__plan_bounds_debug__",
+      "__equipment_library__",
+      "__equipment_slots__"
+    ],
+    "saveCount": 1,
+    "closedAfterSave": true,
+    "reopenedForVerification": true
+  },
+  "sourceCandidate": {
+    "path": "base_templete.ai",
+    "sha256": "1460b85814bf3afb978a0dbb16165f719780b86fe6b9517fe68b193d1d9df9e8",
+    "status": "repaired_and_reopened"
+  },
+  "mustPreserve": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 18,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 13,
+    "equipmentNamedSlots": 35,
+    "artboardCount": 1,
+    "pdfCompatible": true
+  },
+  "runtime": {
+    "commit": "bc5b35421f590a5829bf743f80febc7a12cfd820",
+    "jsxSha256": "1afd50468e99c7c37ebd49a49753227c98bb3e5bb2b39aa034bec60a728004f5",
+    "changed": true,
+    "genericChange": "additional_selling_points_v1 strict opt-in"
+  },
+  "releaseReady": false
+}

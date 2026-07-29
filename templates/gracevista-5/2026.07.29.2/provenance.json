@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-5",
+  "version": "2026.07.29.2",
+  "frozenInput": {
+    "version": "2026.07.22.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-5/2026.07.22.1/base_templete.ai",
+    "sha256": "cb50d61ad7d2d10c90e23ca4dba05d69a9a46465faff3ae47b94d783df4be83c",
+    "sizeBytes": 26092960
+  },
+  "existingVersionsObserved": [
+    "2026.07.22.1",
+    "2026.07.29.1"
+  ],
+  "sourceCandidate": {
+    "relativePath": "templates/gracevista-5/2026.07.29.2/base_templete.ai",
+    "sha256": "1693c3de53e075c90208c9f9da7ac62de53eccd01e625276d6d38b2980e39a30",
+    "sizeBytes": 26097073,
+    "status": "runtime_repin_saved_closed_and_reopened"
+  },
+  "conversion": {
+    "mode": "immutable_runtime_repin_without_intentional_ai_content_change",
+    "sourceSaved": false,
+    "candidateSaveCountForThisVersion": 1,
+    "reopened": true,
+    "canonicalMeaningChanged": false,
+    "busExtension": "bus_access_v1",
+    "busExtensionInputPolicy": "all_or_none",
+    "additionalSellingPointsExtension": "additional_selling_points_v1",
+    "additionalSellingPointsMaxPointCount": 4,
+    "sharedRuntimeChanged": true
+  },
+  "runtime": {
+    "repository": "/Users/takekimukaida/.codex/worktrees/gracevista-runtime-capabilities-20260729/residential-flyer",
+    "branch": "codex/gracevista-runtime-capabilities-20260729",
+    "commit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
+    "jsxSha256": "1afd50468e99c7c37ebd49a49753227c98bb3e5bb2b39aa034bec60a728004f5",
+    "templateBranchOrPositionFallbackAdded": false,
+    "change": "generic strict canonical display-map object validation"
+  },
+  "generator": {
+    "startingCommit": "b29dded741fd51b120b9cdd45cffecd6f5558552",
+    "branch": "codex/gracevista-04-20260729-v298",
+    "sourceCommit": null
+  },
+  "illustrator": {
+    "application": "Adobe Illustrator 2026",
+    "openDocumentsBefore": 0,
+    "openDocumentsAfter": 0,
+    "sourceChangedDuringDiagnostics": false
+  },
+  "scope": {
+    "templateOnlyAiRepair": true,
+    "gracevista02Through04Changed": false,
+    "gracevista06Through16Changed": false,
+    "windowsVmUsed": false,
+    "uploadPerformed": false,
+    "activationPerformed": false,
+    "pushPerformed": false
+  },
+  "releaseReady": false,
+  "failedImmutableVersions": [
+    {
+      "version": "2026.07.29.1",
+      "sha256": "1460b85814bf3afb978a0dbb16165f719780b86fe6b9517fe68b193d1d9df9e8",
+      "reason": "actual canonical adapter passed through malformed non-object displayTextMap/displayRunsMap instead of failing closed"
+    }
+  ],
+  "immediatePredecessor": {
+    "version": "2026.07.29.1",
+    "sha256": "1460b85814bf3afb978a0dbb16165f719780b86fe6b9517fe68b193d1d9df9e8"
+  }
+}

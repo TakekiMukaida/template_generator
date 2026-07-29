@@ -109,11 +109,24 @@
         "Unexpected source center for " + move.name + ": " + before.x
       );
     }
+    if (
+      move.expectedCenterY !== undefined &&
+      !near(before.y, move.expectedCenterY)
+    ) {
+      throw new Error(
+        "Unexpected source center Y for " + move.name + ": " + before.y
+      );
+    }
+    var targetY =
+      move.targetCenterY === undefined ? before.y : Number(move.targetCenterY);
     path.locked = false;
     path.hidden = false;
-    path.translate(Number(move.targetCenterX) - before.x, 0);
+    path.translate(
+      Number(move.targetCenterX) - before.x,
+      targetY - before.y
+    );
     var after = center(path);
-    if (!near(after.x, move.targetCenterX) || !near(after.y, before.y)) {
+    if (!near(after.x, move.targetCenterX) || !near(after.y, targetY)) {
       throw new Error("Slot move did not reach target for " + move.name);
     }
     return {name: String(move.name), before: before, after: after};
@@ -167,7 +180,14 @@
         "__equipment_slots__/new_replace"
       );
       var verifiedCenter = center(verifiedPath);
-      if (!near(verifiedCenter.x, move.targetCenterX)) {
+      var expectedY =
+        move.targetCenterY === undefined ?
+          verifiedCenter.y :
+          Number(move.targetCenterY);
+      if (
+        !near(verifiedCenter.x, move.targetCenterX) ||
+        !near(verifiedCenter.y, expectedY)
+      ) {
         throw new Error("Reopen verification failed for " + move.name);
       }
       verified.push({name: String(move.name), center: verifiedCenter});

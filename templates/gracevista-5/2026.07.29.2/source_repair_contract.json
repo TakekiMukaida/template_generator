@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "status": "executed_saved_closed_and_reopened",
+  "templateId": "gracevista-5",
+  "version": "2026.07.29.2",
+  "originalFrozenInput": {
+    "version": "2026.07.22.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-5/2026.07.22.1/base_templete.ai",
+    "sha256": "cb50d61ad7d2d10c90e23ca4dba05d69a9a46465faff3ae47b94d783df4be83c",
+    "sizeBytes": 26092960
+  },
+  "failedImmutableVersions": [
+    {
+      "version": "2026.07.29.1",
+      "sha256": "1460b85814bf3afb978a0dbb16165f719780b86fe6b9517fe68b193d1d9df9e8",
+      "reason": "actual canonical adapter passed through malformed non-object displayTextMap/displayRunsMap instead of failing closed"
+    }
+  ],
+  "immediatePredecessor": {
+    "version": "2026.07.29.1",
+    "sha256": "1460b85814bf3afb978a0dbb16165f719780b86fe6b9517fe68b193d1d9df9e8"
+  },
+  "repair": {
+    "script": "../../../scripts/20260729233500_repin_gracevista_04_v296_source.jsx",
+    "changeScope": "runtime-pin-successor-only",
+    "intentionalAiContentChange": false,
+    "saveCount": 1,
+    "closedAfterSave": true,
+    "reopenedForVerification": true
+  },
+  "sourceCandidate": {
+    "path": "base_templete.ai",
+    "sha256": "1693c3de53e075c90208c9f9da7ac62de53eccd01e625276d6d38b2980e39a30",
+    "status": "runtime_repin_saved_and_reopened"
+  },
+  "mustPreserve": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 18,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 13,
+    "equipmentNamedSlots": 35,
+    "artboardCount": 1,
+    "pdfCompatible": true
+  },
+  "runtime": {
+    "commit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
+    "jsxSha256": "1afd50468e99c7c37ebd49a49753227c98bb3e5bb2b39aa034bec60a728004f5",
+    "changed": true,
+    "genericChange": "strict canonical displayTextMap/displayRunsMap type validation"
+  },
+  "releaseReady": false
+}

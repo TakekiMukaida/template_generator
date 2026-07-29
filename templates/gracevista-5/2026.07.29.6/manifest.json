@@ -1,0 +1,108 @@
+{
+  "templateId": "gracevista-5",
+  "version": "2026.07.29.6",
+  "sourceVersion": "gracevista-5/2026.07.29.5@4345a2c8eab099baa5eefedad85f989763a8956c6cfd390870bca0f8bc59b068",
+  "sourceCommit": null,
+  "schemaVersion": 1,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeCommit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
+  "runtimeJsxSha256": "1afd50468e99c7c37ebd49a49753227c98bb3e5bb2b39aa034bec60a728004f5",
+  "exporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "0b1174df20d942396884cfd8a85e78a8299b81e8421505ecac49ab163e93a8c9",
+    "text_layout_policy.config.json": "0b9748f4980f30e3011f6571a6dc642bb743bd6ca239bc906f8f9ce0687f8292",
+    "image_replace.config.json": "345917269840e9a1728ad53e4ed6cd2b5b16d6311764e0d31c265c2ca70f3637",
+    "thumbnail.jpg": "901404a45b1acbda4996e394c88f33d37189b81e770a5f8fa2ab6fa1a8d9b93d"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "13e1787cbe5034c19a14a4d2d7480e6d16f0ae1fe69032a5f675b832c6dbf9a0",
+    "image_layer_contract.json": "635ed28b4bab10ef12c145a63d34bc6554bf470b70470509ff1ae9f2bf080103",
+    "fixed_equipment_layer_contract.json": "fdc0e4dea9499d93a0f0b5c59360b47241c05e9591a5e9f5cedd96957ddc4dc1",
+    "equipment_slot_contract.json": "f937789beb9e7cfd1b5bec64a92cf7369acd23bc752036d32e698114f1b1712c",
+    "gate1.config.json": "7e738f42793cc2d8dc877f140d92cac4e75d3b6d7c3a027d86719272f1e117d3",
+    "provenance.json": "6dc11e2face9baf67d532856da6ddb19c92d5bb7693318088655c6b4026003bf",
+    "release-notes.md": "c9cb136668fe04fc6d9e4c853e040daf386f0202729eec05c032f063b30ba0e6",
+    "source_repair_contract.json": "b7ac9a4311db14e14a269d283263d8eacf98b691b5de068bb026f107ac0cab6e"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "templates/gracevista-5/2026.07.29.5/base_templete.ai",
+    "sourceAiSha256": "4345a2c8eab099baa5eefedad85f989763a8956c6cfd390870bca0f8bc59b068",
+    "originalSourceAiSha256": "cb50d61ad7d2d10c90e23ca4dba05d69a9a46465faff3ae47b94d783df4be83c",
+    "copyMode": "immutable-template-repair-save-once-successor"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 18,
+    "propertyVersionPhysicalTarget": false,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 13,
+    "equipmentNamedSlots": 35,
+    "busAccessV1": true,
+    "busAccessInputPolicy": "all_or_none",
+    "additionalSellingPointsV1": true,
+    "additionalSellingPointsMaxPointCount": 4,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": false,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "deferred_until_gracevista_02_through_16_local_static_pass",
+  "releaseState": "STATIC_PASS_VM_DEFERRED",
+  "knownGateFailures": [
+    "Windows VM Gate 4 is intentionally deferred until gracevista-02 through gracevista-16 all pass local Gates 1-3",
+    "release approval and user visual approval are not granted",
+    "sourceCommit remains pending until the first local source commit"
+  ],
+  "allowedNextStep": "return STATIC_PASS to parent and idle; do not upload, activate, push, run Windows VM Gate4, or update golden",
+  "validation": {
+    "gate1LocalIllustrator": "pass",
+    "sameAiShaAcrossGate1ThroughGate3": true,
+    "embeddedVsCleanPdf300DpiAe": 0,
+    "gate2ActualAdapter": "pass",
+    "apiPytest": "140 passed in 683.38s (0:11:23)",
+    "gate2AdapterCases": 8,
+    "gate2BusCases": 9,
+    "gate2SellingPointCases": 14,
+    "gate2DeclarationCases": 6,
+    "gate2FilterCases": 2,
+    "gate2PhotoCases": 4,
+    "gate2PlanCases": 3,
+    "gate2EquipmentCases": 7,
+    "nonOptInBusLeakage": 0,
+    "nonOptInAdditionalSellingPointLeakage": 0,
+    "gate3ProcessFreshCases": 45,
+    "gate3RepeatRasterAe": {
+      "bus": 0,
+      "selling": 0,
+      "equipment": 0
+    },
+    "gate3RepeatResidual": {
+      "bus": 0,
+      "selling": 0,
+      "equipment": 0
+    },
+    "manualVisualReview300Dpi": "pass",
+    "runtimeRegressionProfiles": [
+      "gracevista-02-v297-long",
+      "gracevista-03-v2913-normal",
+      "gracevista-04-v298-normal",
+      "normal-03-strict",
+      "demo-standard-pre-profile"
+    ],
+    "warningCount": 0,
+    "errorCount": 0,
+    "fallbackCount": 0,
+    "missingCount": 0,
+    "duplicateCount": 0,
+    "cleanupFailureCount": 0,
+    "overflowCount": 0,
+    "windowsVmIllustrator": "deferred_global_02_through_16_local_pass"
+  }
+}

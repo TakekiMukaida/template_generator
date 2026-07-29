@@ -1,0 +1,146 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# predecessor / candidate embedded PDF / clean PDFを300dpiで比較し、Gate1 visual証拠を作る。
+
+require "fileutils"
+require "json"
+require "open3"
+require "pathname"
+
+ROOT = Pathname(__dir__).parent
+VERSION = ENV.fetch("GRACEVISTA_VERSION", "2026.07.29.2")
+PREDECESSOR_AI = Pathname(
+  "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/" \
+    "templete_generator/work/uncommitted-template-source-archive-20260729/" \
+    "templates/gracevista-5/2026.07.22.1/base_templete.ai",
+)
+CANDIDATE_AI = ROOT.join("templates/gracevista-5", VERSION, "base_templete.ai")
+GATE1_DIR = ROOT.join(
+  "work/gracevista-5-#{VERSION}-candidate/evidence/gate1",
+)
+CLEAN_PDF = GATE1_DIR.join("visual/candidate-clean.pdf")
+OUTPUT_DIR = GATE1_DIR.join("visual-comparison")
+
+def run!(*command)
+  stdout, stderr, status = Open3.capture3(*command)
+  return [stdout, stderr] if status.success?
+
+  abort("command failed: #{command.join(' ')}\n#{stdout}\n#{stderr}")
+end
+
+def absolute_error_pixels(before, after)
+  _stdout, stderr, status = Open3.capture3(
+    "magick", "compare", "-metric", "AE",
+    before.to_s, after.to_s, "null:",
+  )
+  abort("image comparison failed: #{stderr}") unless [0, 1].include?(status.exitstatus)
+  Integer(stderr[/\A\d+/])
+end
+
+def difference_bounds(before, after)
+  stdout, _stderr = run!(
+    "magick", before.to_s, after.to_s,
+    "-compose", "difference", "-composite", "-trim",
+    "-format", "%@", "info:",
+  )
+  stdout.strip
+end
+
+def render_pdf(input, output)
+  run!(
+    "pdftoppm", "-png", "-r", "300", "-singlefile",
+    input.to_s, output.to_s.delete_suffix(".png"),
+  )
+  abort("render missing: #{output}") unless output.file?
+end
+
+def write_pair_artifacts(before, after, stem, output_dir)
+  run!(
+    "magick", before.to_s, after.to_s,
+    "-compose", "blend", "-define", "compose:args=50", "-composite",
+    output_dir.join("#{stem}-overlay-50.png").to_s,
+  )
+  run!(
+    "magick", before.to_s, after.to_s,
+    "-compose", "difference", "-composite",
+    output_dir.join("#{stem}-absolute-diff.png").to_s,
+  )
+end
+
+abort("visual output already exists") if OUTPUT_DIR.exist?
+[PREDECESSOR_AI, CANDIDATE_AI, CLEAN_PDF].each do |path|
+  abort("missing visual input: #{path}") unless path.file?
+end
+FileUtils.mkdir_p(OUTPUT_DIR)
+
+source_png = OUTPUT_DIR.join("source-embedded-300dpi.png")
+candidate_png = OUTPUT_DIR.join("candidate-embedded-300dpi.png")
+clean_png = OUTPUT_DIR.join("candidate-clean-300dpi.png")
+render_pdf(PREDECESSOR_AI, source_png)
+render_pdf(CANDIDATE_AI, candidate_png)
+render_pdf(CLEAN_PDF, clean_png)
+
+write_pair_artifacts(source_png, candidate_png, "source-candidate", OUTPUT_DIR)
+write_pair_artifacts(candidate_png, clean_png, "embedded-clean", OUTPUT_DIR)
+
+crops = {
+  "photo" => "1850x1500+0+250",
+  "plan" => "900x1450+1800+250",
+  "access_life" => "808x850+2700+0",
+  "selling_points" => "808x900+2700+800",
+  "detail" => "2700x500+0+1600",
+  "equipment" => "808x700+2700+1000",
+}
+crops.each do |name, geometry|
+  [source_png, candidate_png, clean_png].each do |image|
+    run!(
+      "magick", image.to_s, "-crop", geometry, "+repage",
+      OUTPUT_DIR.join("#{image.basename('.png')}-#{name}-crop.png").to_s,
+    )
+  end
+end
+
+source_candidate_ae = absolute_error_pixels(source_png, candidate_png)
+embedded_clean_ae = absolute_error_pixels(candidate_png, clean_png)
+crop_comparisons = crops.keys.to_h do |name|
+  source_crop = OUTPUT_DIR.join("source-embedded-300dpi-#{name}-crop.png")
+  candidate_crop = OUTPUT_DIR.join("candidate-embedded-300dpi-#{name}-crop.png")
+  clean_crop = OUTPUT_DIR.join("candidate-clean-300dpi-#{name}-crop.png")
+  [
+    name,
+    {
+      "sourceCandidateAbsoluteErrorPixels" =>
+        absolute_error_pixels(source_crop, candidate_crop),
+      "embeddedCleanAbsoluteErrorPixels" =>
+        absolute_error_pixels(candidate_crop, clean_crop),
+    },
+  ]
+end
+report = {
+  "schemaVersion" => 1,
+  "status" =>
+    source_candidate_ae.zero? && embedded_clean_ae.zero? ? "pass" : "fail",
+  "version" => VERSION,
+  "renderResolutionDpi" => 300,
+  "sourceEmbedded" => source_png.to_s,
+  "candidateEmbedded" => candidate_png.to_s,
+  "candidateClean" => clean_png.to_s,
+  "sourceCandidate" => {
+    "absoluteErrorPixels" => source_candidate_ae,
+    "differenceBounds" => difference_bounds(source_png, candidate_png),
+    "expected" => 0,
+    "expectedDifferenceScope" => "exact name/layer-flag changes are non-visual",
+  },
+  "embeddedClean" => {
+    "absoluteErrorPixels" => embedded_clean_ae,
+    "expected" => 0,
+  },
+  "cropGeometries" => crops,
+  "cropComparisons" => crop_comparisons,
+  "humanVisualInspection" => "pending",
+  "releaseReady" => false,
+}
+OUTPUT_DIR.join("report.json").write("#{JSON.pretty_generate(report)}\n")
+puts JSON.pretty_generate(report)
+exit(report["status"] == "pass" ? 0 : 1)
