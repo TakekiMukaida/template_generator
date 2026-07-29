@@ -1,0 +1,95 @@
+{
+  "templateId": "gracevista-3",
+  "version": "2026.07.29.13",
+  "sourceVersion": "gracevista-3/2026.07.29.12@0c2c1249015dbae9ce05884c03902728902bf64435311fdd6fc6f80b70725abd",
+  "sourceCommit": null,
+  "schemaVersion": 1,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeCommit": "7b05bebb179edb5c5595b1b51028d42da58a4d59",
+  "runtimeJsxSha256": "74174826c27d27dd02a9df7637752da37b9e4c224cf24f1fd6f60f292eb271ac",
+  "exporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "0c2c1249015dbae9ce05884c03902728902bf64435311fdd6fc6f80b70725abd",
+    "text_layout_policy.config.json": "3b57a143478615bc8423c260eaf6cf17778cbd2e9221d0f6008cda7de74a363d",
+    "image_replace.config.json": "8931b0b202510bd26e168048fe61cdfd7e1c6d2749f161fbd7a43b15b4efb35e",
+    "thumbnail.jpg": "7e4d8c47e77adcbe519bef349a8bf70e0d52e05a17c874109568313c3b9ee2e1"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "03c15204cad4a5ac671c8827248cc9a4bc3c0615afc2810636ce171a878c20bc",
+    "image_layer_contract.json": "bd678c409c96d7819cd7e5533879ebd9171a11db88f121bbcbb2749bdc8cd0e2",
+    "fixed_equipment_layer_contract.json": "dede9a7d6afe3fab3d0ddec57bf44d8f3fcb4306c1247219d08413f8ae130630",
+    "equipment_slot_contract.json": "840897aeb3a0e1611840e1b74253a4bb6ace2d0384652f9b70aeaec9e5a88e95",
+    "gate1.config.json": "9693d4b84f117b4c700a4862c758ed42aab9f5b5b67ab7d372e595fe16791e56",
+    "provenance.json": "783524a4e5934cde762816d4af9d0953edb720970e201f01f928468d30f6a6e9",
+    "release-notes.md": "5fb6423f1ea848638b202d3cfd08f3a2b0422bc4a33fd69c3303212b9006cf0d",
+    "source_repair_contract.json": "c9813bd609f7838e6d5540cab7a5384943218a26c7ef930079250d7f6bd2e9c7"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "templates/gracevista-3/2026.07.29.12/base_templete.ai",
+    "sourceAiSha256": "0c2c1249015dbae9ce05884c03902728902bf64435311fdd6fc6f80b70725abd",
+    "originalSourceAiSha256": "07df8799f6846b84ccce477c73456fa152b85d59a9890c96b6f3cb300c579005",
+    "copyMode": "immutable-byte-identical-runtime-pin-successor"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 14,
+    "propertyVersionPhysicalTarget": false,
+    "lifeInformationPhysicalTargets": 2,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": false,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "deferred_until_gracevista_02_through_16_local_static_pass",
+  "releaseState": "STATIC_PASS_VM_PENDING",
+  "knownGateFailures": [
+    "Windows VM Gate 4 is intentionally deferred until gracevista-02 through gracevista-16 all pass local Gates 1-3",
+    "same-version user visual approval has not been requested",
+    "sourceCommit remains pending until the first local source commit"
+  ],
+  "allowedNextStep": "parent may continue gracevista-04 local Gates 1-3; do not push, upload, activate, run Windows VM Gate4, or update golden",
+  "validation": {
+    "gate0ActualAdapter": "pass",
+    "negativeMutationDetection": {
+      "missing": true,
+      "duplicate": true,
+      "multiWrite": true,
+      "ownership": true
+    },
+    "gate1LocalIllustrator": "pass",
+    "sameAiShaAcrossGate1ThroughGate3": true,
+    "embeddedVsCleanPdf300DpiAe": 0,
+    "immediatePredecessorVsCandidateAiByteIdentical": true,
+    "gate2ActualAdapter": "pass",
+    "apiPytest": "128 passed, 1 warning in 687.25s (0:11:27)",
+    "gate2TextCases": 16,
+    "gate2PhotoCases": 4,
+    "gate2PlanCases": 3,
+    "gate2EquipmentCases": 7,
+    "gate3ProcessFreshCases": 15,
+    "gate3RepeatRasterAe": 0,
+    "runtimeRegressionProfiles": [
+      "gracevista-02-v297-long",
+      "normal-03-2026.07.28.2-strict",
+      "demo-standard-2026.07.20.6-pre-profile"
+    ],
+    "warningCount": 0,
+    "errorCount": 0,
+    "fallbackCount": 0,
+    "missingCount": 0,
+    "duplicateCount": 0,
+    "cleanupFailureCount": 0,
+    "overflowCount": 0,
+    "windowsVmIllustrator": "pending_global_02_through_16_local_pass"
+  }
+}
