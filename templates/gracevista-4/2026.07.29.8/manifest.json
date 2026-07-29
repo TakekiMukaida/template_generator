@@ -2,7 +2,7 @@
   "templateId": "gracevista-4",
   "version": "2026.07.29.8",
   "sourceVersion": "gracevista-4/2026.07.29.7@af94d377959755f503f0f3ede5c674a6aef0cca8da7ef44bcc047df0b7d190f5",
-  "sourceCommit": null,
+  "sourceCommit": "64d598f3bdabb70b30273cb85a474e4b693792f8",
   "schemaVersion": 1,
   "runtimeProfile": "strict-named-contract-v1",
   "runtimeCommit": "6312dbf520b854b20eec7ad04a65b9f8dea5e9d4",
@@ -20,8 +20,8 @@
     "fixed_equipment_layer_contract.json": "b0fdf0b77ece1d8699974412fbc3b63201470def7f133315395385b3b958c5cf",
     "equipment_slot_contract.json": "25f70a4c0a251f4852ba5516b787cefa281b01e5203d218c3c98c08aaa857d1f",
     "gate1.config.json": "33058bc49014a913101a131e6f900ef19ca68dbafb565b237184a0f531357585",
-    "provenance.json": "a406fa67497231eae5b7d6b8356b1f9d57de0df5b3025c68eaaddd6e6c1c9787",
-    "release-notes.md": "0807b4cc8fc1258feb447069bb1d807f9c0ce1925329e3a3d284680a2a6fe3d8",
+    "provenance.json": "65a6fed48d6fec29dcee1e536e0d08099d413418ba0a44cd718cb0f90c37cce2",
+    "release-notes.md": "49d1b1365cbf73311b907bf188926e25209be6554b46e9b283af6f000c16e870",
     "source_repair_contract.json": "0935e1159563ef41b2b616ed752af5d27c5aa41aeeaf107c4cafc1081284c104"
   },
   "sourceAssetProvenance": {
@@ -54,11 +54,10 @@
   "userVisualReviewApproved": false,
   "activationPerformed": false,
   "vmValidationStatus": "deferred_until_gracevista_02_through_16_local_static_pass",
-  "releaseState": "LOCAL_GATE_IN_PROGRESS_VM_DEFERRED",
+  "releaseState": "STATIC_PASS_VM_DEFERRED",
   "knownGateFailures": [
-    "local Gates 1 through 3 are not complete",
     "Windows VM Gate 4 is intentionally deferred",
-    "sourceCommit is not pinned until the first local source commit"
+    "release approval and user visual approval are not granted"
   ],
-  "allowedNextStep": "run local Gates 1 through 3 against this exact AI SHA without upload, activation, push, or golden updates"
+  "allowedNextStep": "return STATIC_PASS to parent; do not upload, activate, push, or update golden"
 }

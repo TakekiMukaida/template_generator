@@ -35,7 +35,7 @@ abort("source commit must be current HEAD") unless head == SOURCE_COMMIT
 abort("candidate AI SHA mismatch") unless
   sha256(TEMPLATE.join("base_templete.ai")) == AI_SHA
 
-gate1 = read_json(WORK.join("evidence/gate1/gate1-summary.json"))
+gate1 = read_json(WORK.join("evidence/gate1/gate1-illustrator-summary.json"))
 gate1_visual = read_json(
   WORK.join("evidence/gate1/visual-comparison/report.json"),
 )

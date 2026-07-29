@@ -58,7 +58,7 @@
   "generator": {
     "startingCommit": "b6c2f7b43616894a1dc300d545c06fc5330c780b",
     "branch": "codex/gracevista-04-20260729-v298",
-    "sourceCommit": null
+    "sourceCommit": "64d598f3bdabb70b30273cb85a474e4b693792f8"
   },
   "illustrator": {
     "application": "Adobe Illustrator 2026",
@@ -117,5 +117,54 @@
   "immediatePredecessor": {
     "version": "2026.07.29.7",
     "sha256": "af94d377959755f503f0f3ede5c674a6aef0cca8da7ef44bcc047df0b7d190f5"
+  },
+  "localStaticValidation": {
+    "status": "pass",
+    "sourceAiSha256": "54a3e00176f165aa7c3a719b7463171bf1f016f11086db80f3e5d4bcf06b1db9",
+    "gate1": {
+      "status": "pass",
+      "embeddedCleanAbsoluteErrorPixels": 0,
+      "humanVisualInspection": "pass"
+    },
+    "gate2": {
+      "status": "pass",
+      "actualApiPytest": "128 passed, 1 warning in 673.30s (0:11:13)",
+      "finalKeyIssues": [
+
+      ]
+    },
+    "gate3": {
+      "status": "pass",
+      "processFreshCaseCount": 28,
+      "repeatRasterAe": 0,
+      "unexpectedCounts": {
+        "warning": 0,
+        "error": 0,
+        "fallback": 0,
+        "missing": 0,
+        "duplicate": 0,
+        "cleanup": 0,
+        "overflow": 0
+      }
+    },
+    "sharedRuntimeRegression": {
+      "status": "pass",
+      "processFreshCaseCount": 4,
+      "cases": [
+        "gracevista-02-v297-long",
+        "gracevista-03-v2913-normal",
+        "normal-03-strict",
+        "demo-standard-pre-profile"
+      ],
+      "unexpectedCounts": {
+        "warning": 0,
+        "error": 0,
+        "fallback": 0,
+        "missing": 0,
+        "duplicate": 0,
+        "cleanup": 0,
+        "overflow": 0
+      }
+    }
   }
 }
