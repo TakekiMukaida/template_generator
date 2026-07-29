@@ -2,8 +2,8 @@
   "templateId": "gracevista-7",
   "version": "2026.07.30.4",
   "sourceVersion": "gracevista-7/2026.07.23.1@14aa03d5928485472c236e45c9b4766a5404d555e93664f481e8e45200e00332",
-  "sourceCommit": null,
-  "sourceBundleHash": "a791aaabb3e7e6753a45c2b90a853bba943289687f10279226e57f8114ea9fb7",
+  "sourceCommit": "e90957d804ed9ac9d106b1f5c9cd5d788f2afcff",
+  "sourceBundleHash": "5ce8caa7d5712d498e44daea788a0dfd1d0d09d450ab3f667ec8ad90c830b19a",
   "schemaVersion": 1,
   "runtimeProfile": "strict-named-contract-v1",
   "runtimeCommit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
@@ -21,7 +21,7 @@
     "fixed_equipment_layer_contract.json": "2d79dddf039111c963ec5dab0e5a4eee9a5c072c181dbfc7452deccc1a47b88c",
     "equipment_slot_contract.json": "557bd51dcefe90d0e64274928063b201d92b6279a227c5005be8aeaceb2f865e",
     "gate1.config.json": "241d3dbc45996c0425a4d83f24d46a48d2a3a016928d0405f68289eddc79a4b7",
-    "provenance.json": "2609037b47e93758c3a12ef720283b69beac9cdb07a05f7d3eadad62d4b60ea8",
+    "provenance.json": "3e853e5db74327481eb0f31e46df00e0a9bf72d72e59cb1d64bd4b40e2c89fef",
     "release-notes.md": "de4897109da2be170168aa2a5678dd27a22e9fdf170364481d89fe7960be0da1",
     "source_repair_contract.json": "d959a6b033efa6b52ef82a7ccbd8db19cf51a24d24129586218c9363dc7a99c5"
   },
@@ -63,8 +63,7 @@
   "releaseState": "STATIC_PASS_VM_PROHIBITED",
   "knownGateFailures": [
     "Windows VM Gate 4 is prohibited for this task",
-    "release approval and user visual approval are not granted",
-    "sourceCommit remains pending until the first local source commit"
+    "release approval and user visual approval are not granted"
   ],
   "allowedNextStep": "return STATIC_PASS to parent and idle; do not continue to gracevista-08 from this task, and do not run VM, intake, upload, activation, push, or golden updates",
   "validation": {
