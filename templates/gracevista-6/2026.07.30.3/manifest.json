@@ -2,7 +2,7 @@
   "templateId": "gracevista-6",
   "version": "2026.07.30.3",
   "sourceVersion": "gracevista-6/2026.07.22.1@6c5df513d34bf0273f75c3e69886a1f8592099fc8f1806de1f05ce311e44d2fd",
-  "sourceCommit": null,
+  "sourceCommit": "2377b935cf948499a76280d5c335e011ab2e2a00",
   "schemaVersion": 1,
   "runtimeProfile": "strict-named-contract-v1",
   "runtimeCommit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
@@ -20,7 +20,7 @@
     "fixed_equipment_layer_contract.json": "334700039557beca778215efa1f1581951d1ae5024abfd7c74587c419a154ab4",
     "equipment_slot_contract.json": "da92dfcd0d46f4cbcc414d670e965f6c92796382717707cbb035511e3ae40969",
     "gate1.config.json": "937f20804ff122aee11c9284e5d8f65c3ef02b67249bab823dbdbe8c96c8f9a6",
-    "provenance.json": "75efba07e85d95b21b207ac914fef715f1b2ed94fee67806b098f084084fc4d0",
+    "provenance.json": "346cb0b031a7b34509578248e4198915f3237bcae70e953a34f3b44cbe1041b8",
     "release-notes.md": "2d2f94a975da727498b3b15c46adee603b01304f157a16db94228fc2e4e36bb3",
     "source_repair_contract.json": "e7cffc1330dbe19c7ed34113114477763d52c8ee9c45fb10b3f190ad7857d0bf"
   },
@@ -60,8 +60,7 @@
   "releaseState": "STATIC_PASS_VM_PROHIBITED",
   "knownGateFailures": [
     "Windows VM Gate 4 is prohibited for this task",
-    "release approval and user visual approval are not granted",
-    "sourceCommit remains pending until the first local source commit"
+    "release approval and user visual approval are not granted"
   ],
   "allowedNextStep": "return STATIC_PASS to parent and idle; do not continue to gracevista-07 from this task, and do not run VM, intake, upload, activation, push, or golden updates",
   "validation": {
@@ -110,5 +109,5 @@
     "windowsVmIllustrator": "prohibited_for_this_task"
   },
   "sourceBundleHashAlgorithm": "sha256(sorted relative-name NUL file-sha LF), excluding manifest.json",
-  "sourceBundleHashSha256": "692d428385ee0075e36b114e1ae4fd38a0fd16bdc8f277b0194dda26884d786e"
+  "sourceBundleHashSha256": "fdef8e1fcbe30141b732afb422ca72292744a4fce86434ce17e63f434b9ba71f"
 }
