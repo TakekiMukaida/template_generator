@@ -3,8 +3,8 @@
   "templateId": "gracevista-2",
   "runtimeTemplateKey": "gracevista-2",
   "version": "2026.07.29.7",
-  "sourceCommit": null,
-  "sourceCommitPending": true,
+  "sourceCommit": "3f2c73b643d6317b83e3f005fc45617c5edfcbda",
+  "sourceCommitPending": false,
   "sourceAiSha256": "f0c90e1a9d4286a6da36564a0567e7d44f96814cbf785091187fafc4fc4564c3",
   "requiredExporterProfile": "named-contract-v2",
   "files": {
@@ -19,7 +19,7 @@
     "fixed_equipment_layer_contract.json": "1a8d02bff12664532a27ae0f150d9fbb2d374c44623265aaa8156348fc9e293b",
     "gate1.config.json": "097c5109c9a5302c39938b58870eab5d78458cf7721b4c296e01d26daab2fd30",
     "image_layer_contract.json": "cf81912790846f2040c89a53bec7cadc90bb18b21ec1aeefe2724864f006f47c",
-    "provenance.json": "221bbf1c0166294ef04c370890c9dd681c7c92a6a9bf641eae6459fdcf921fad",
+    "provenance.json": "1bdba8d754e3b30097cd29324f94072710582dbabe2863796d5f83e346cb8f27",
     "release-notes.md": "ce3b6006fcf20ad3aa63ec3fa5f0b6d30f6d6b92d597dbc466f1fe73c5cce0c1",
     "source_repair_contract.json": "f8723d69ccc13483a7019421872c17f72693fde68e5f70a656571ca10b3713fe"
   },

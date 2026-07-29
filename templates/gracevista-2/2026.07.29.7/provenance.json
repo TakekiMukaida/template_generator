@@ -43,7 +43,7 @@
     "sha256": "f0c90e1a9d4286a6da36564a0567e7d44f96814cbf785091187fafc4fc4564c3",
     "sizeBytes": 60845936,
     "status": "repaired_and_reopened",
-    "sourceCommit": null
+    "sourceCommit": "3f2c73b643d6317b83e3f005fc45617c5edfcbda"
   },
   "sourceRepair": {
     "contract": "source_repair_contract.json",
@@ -81,7 +81,7 @@
     "userOwnedDocumentsClosedOrSaved": false
   },
   "validation": {
-    "sourceBundleContract": "pending_manifest",
+    "sourceBundleContract": "pass_local_manifest_hashes",
     "gate1StaticIllustratorAudit": "pass_same_ai_sha",
     "canonicalFixtures": "pass_actual_adapter_and_local_illustrator",
     "generatorVisual300Dpi": "pass_source_normal_long_empty_reform_repeat",
