@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-7",
+  "version": "2026.07.30.1",
+  "frozenInput": {
+    "version": "2026.07.23.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-7/2026.07.23.1/base_templete.ai",
+    "sha256": "14aa03d5928485472c236e45c9b4766a5404d555e93664f481e8e45200e00332",
+    "sizeBytes": 44777059
+  },
+  "existingVersionsObserved": [
+    "2026.07.22.1",
+    "2026.07.23.1"
+  ],
+  "sourceCandidate": {
+    "relativePath": "templates/gracevista-7/2026.07.30.1/base_templete.ai",
+    "sha256": "27d78f62427822164e04c344d75143e427fa93dd10579961e25249042ca6c0f2",
+    "sizeBytes": 44773682,
+    "status": "repaired_saved_closed_and_reopened"
+  },
+  "conversion": {
+    "mode": "template_only_exact_composite_split_to_direct_canonical_frames",
+    "sourceSaved": false,
+    "candidateSaveCountForThisVersion": 1,
+    "reopened": true,
+    "canonicalMeaningChanged": false,
+    "lifeInformationPhysicalTargets": [
+      "life_information_name",
+      "life_information_distance"
+    ],
+    "fixedLifeDecoration": "life_information_bullets_fixed",
+    "additionalSellingPointsExtension": "additional_selling_points_v1",
+    "additionalSellingPointsMaxPointCount": 5,
+    "additionalSellingPointTargets": [
+      "additional_selling_point_4",
+      "additional_selling_point_5"
+    ],
+    "fixedSellingPointDecoration": "selling_point_bullets_fixed",
+    "planFitMode": "contain",
+    "equipmentAllowedOverlapComponentPairs": [
+      [
+        "all_wallpaper",
+        "flooring"
+      ]
+    ],
+    "sharedRuntimeChangedForGracevista07": false
+  },
+  "runtime": {
+    "repository": "/Users/takekimukaida/.codex/worktrees/gracevista-runtime-capabilities-20260729/residential-flyer",
+    "branch": "codex/gracevista-runtime-capabilities-20260729",
+    "commit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
+    "jsxSha256": "1afd50468e99c7c37ebd49a49753227c98bb3e5bb2b39aa034bec60a728004f5",
+    "templateBranchOrPositionFallbackAdded": false
+  },
+  "generator": {
+    "startingCommit": "bd1c31f55af59b6ad900a0ea5162ce79a269d1ab",
+    "branch": "codex/gracevista-07-20260730-v301",
+    "sourceCommit": null
+  },
+  "illustrator": {
+    "application": "Adobe Illustrator 2026",
+    "openDocumentsBefore": 0,
+    "openDocumentsAfter": 0,
+    "sourceChangedDuringDiagnostics": false
+  },
+  "scope": {
+    "templateOnlyAiRepair": true,
+    "gracevista02Through06Changed": false,
+    "gracevista08Through16Changed": false,
+    "windowsVmUsed": false,
+    "residentialIntakeChanged": false,
+    "uploadPerformed": false,
+    "activationPerformed": false,
+    "pushPerformed": false,
+    "goldenUpdated": false
+  },
+  "releaseReady": false
+}

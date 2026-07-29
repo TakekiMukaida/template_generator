@@ -1,0 +1,117 @@
+{
+  "templateId": "gracevista-7",
+  "version": "2026.07.30.4",
+  "sourceVersion": "gracevista-7/2026.07.23.1@14aa03d5928485472c236e45c9b4766a5404d555e93664f481e8e45200e00332",
+  "sourceCommit": null,
+  "sourceBundleHash": "a791aaabb3e7e6753a45c2b90a853bba943289687f10279226e57f8114ea9fb7",
+  "schemaVersion": 1,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeCommit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
+  "runtimeJsxSha256": "1afd50468e99c7c37ebd49a49753227c98bb3e5bb2b39aa034bec60a728004f5",
+  "exporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "35178883b19c8edbc470d349aefda04e8bc2a1dd639af683ce4ffec56c4f2440",
+    "text_layout_policy.config.json": "77c914592b2e504974356783ba2748976e00557ec0c7b6e01c13d81afa5a98a0",
+    "image_replace.config.json": "8931b0b202510bd26e168048fe61cdfd7e1c6d2749f161fbd7a43b15b4efb35e",
+    "thumbnail.jpg": "a7da7b9a36d12a882324b94271dbcb352214447ca74ad6f925232eac277bb2f7"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "734021ce78523f9d1773f5897b512c97e9263c581fc7f26ca8d610034fbf3788",
+    "image_layer_contract.json": "5fb2e8abd07a74ac79570f015c7540d3787844bf20751bd68fbc4b4380978bd5",
+    "fixed_equipment_layer_contract.json": "2d79dddf039111c963ec5dab0e5a4eee9a5c072c181dbfc7452deccc1a47b88c",
+    "equipment_slot_contract.json": "557bd51dcefe90d0e64274928063b201d92b6279a227c5005be8aeaceb2f865e",
+    "gate1.config.json": "241d3dbc45996c0425a4d83f24d46a48d2a3a016928d0405f68289eddc79a4b7",
+    "provenance.json": "2609037b47e93758c3a12ef720283b69beac9cdb07a05f7d3eadad62d4b60ea8",
+    "release-notes.md": "de4897109da2be170168aa2a5678dd27a22e9fdf170364481d89fe7960be0da1",
+    "source_repair_contract.json": "d959a6b033efa6b52ef82a7ccbd8db19cf51a24d24129586218c9363dc7a99c5"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-7/2026.07.23.1/base_templete.ai",
+    "sourceAiSha256": "14aa03d5928485472c236e45c9b4766a5404d555e93664f481e8e45200e00332",
+    "copyMode": "read_only_illustrator_input_with_immutable_repair"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 17,
+    "propertyVersionPhysicalTarget": false,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "planFitMode": "contain",
+    "equipmentComponents": 14,
+    "equipmentNamedSlots": 30,
+    "equipmentAllowedOverlapComponentPairs": [
+      [
+        "all_wallpaper",
+        "flooring"
+      ]
+    ],
+    "additionalSellingPointsV1": true,
+    "additionalSellingPointsMaxPointCount": 5,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": false,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false,
+    "contentFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "prohibited_for_this_task",
+  "releaseState": "STATIC_PASS_VM_PROHIBITED",
+  "knownGateFailures": [
+    "Windows VM Gate 4 is prohibited for this task",
+    "release approval and user visual approval are not granted",
+    "sourceCommit remains pending until the first local source commit"
+  ],
+  "allowedNextStep": "return STATIC_PASS to parent and idle; do not continue to gracevista-08 from this task, and do not run VM, intake, upload, activation, push, or golden updates",
+  "validation": {
+    "gate1LocalIllustrator": "pass",
+    "sameAiShaAcrossGate1ThroughGate3": true,
+    "embeddedVsCleanPdf300DpiAe": 0,
+    "apiPytest": "140 passed in 671.70s (0:11:11)",
+    "gate2AdapterCases": 8,
+    "gate2RenovationCases": 2,
+    "gate2SellingPointCases": 16,
+    "gate2DeclarationCases": 6,
+    "gate2FilterCases": 1,
+    "gate2PhotoCases": 5,
+    "gate2PlanCases": 6,
+    "gate2EquipmentCases": 7,
+    "nonOptInAdditionalSellingPointLeakage": 0,
+    "equipmentAllowedOverlapComponentPairs": [
+      [
+        "all_wallpaper",
+        "flooring"
+      ]
+    ],
+    "equipmentNonOptInOverlapLeakage": 0,
+    "gate3ProcessFreshCases": 42,
+    "gate3FreshSourceDetailCharacters": 283,
+    "gate3PlanContainmentCases": 6,
+    "gate3RepeatRasterAe": {
+      "selling": 0,
+      "photo": 0,
+      "plan": 0,
+      "equipment": 0
+    },
+    "gate3RepeatResidual": {
+      "selling": 0,
+      "photo": 0,
+      "plan": 0,
+      "equipment": 0
+    },
+    "manualVisualReview300Dpi": "pass",
+    "warningCount": 0,
+    "errorCount": 0,
+    "fallbackCount": 0,
+    "missingCount": 0,
+    "duplicateCount": 0,
+    "cleanupFailureCount": 0,
+    "overflowCount": 0,
+    "windowsVmIllustrator": "prohibited_for_this_task"
+  },
+  "sourceBundleHashAlgorithm": "sha256(sorted relative-name NUL file-sha LF), excluding manifest.json"
+}

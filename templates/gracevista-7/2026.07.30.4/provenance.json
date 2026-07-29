@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-7",
+  "version": "2026.07.30.4",
+  "frozenInput": {
+    "version": "2026.07.23.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-7/2026.07.23.1/base_templete.ai",
+    "sha256": "14aa03d5928485472c236e45c9b4766a5404d555e93664f481e8e45200e00332",
+    "sizeBytes": 44777059
+  },
+  "existingVersionsObserved": [
+    "2026.07.22.1",
+    "2026.07.23.1",
+    "2026.07.30.1",
+    "2026.07.30.2",
+    "2026.07.30.3"
+  ],
+  "sourceCandidate": {
+    "relativePath": "templates/gracevista-7/2026.07.30.4/base_templete.ai",
+    "sha256": "35178883b19c8edbc470d349aefda04e8bc2a1dd639af683ce4ffec56c4f2440",
+    "sizeBytes": 44771939,
+    "status": "repaired_saved_closed_and_reopened"
+  },
+  "conversion": {
+    "mode": "template_only_exact_composite_split_to_direct_canonical_frames",
+    "sourceSaved": false,
+    "candidateSaveCountForThisVersion": 1,
+    "reopened": true,
+    "canonicalMeaningChanged": false,
+    "lifeInformationPhysicalTargets": [
+      "life_information_name",
+      "life_information_distance"
+    ],
+    "fixedLifeDecoration": "life_information_bullets_fixed",
+    "additionalSellingPointsExtension": "additional_selling_points_v1",
+    "additionalSellingPointsMaxPointCount": 5,
+    "additionalSellingPointTargets": [
+      "additional_selling_point_4",
+      "additional_selling_point_5"
+    ],
+    "fixedSellingPointDecoration": "selling_point_bullets_fixed",
+    "planFitMode": "contain",
+    "renovationSummaryJoinSeparator": "U+241F",
+    "renovationSummaryDisplayValueNormalization": "gracevista_renovation_summary_inline_v1",
+    "renovationSummarySourceLayer": "テキスト",
+    "renovationSummaryEmptyRenderBehavior": "remove_source_frame",
+    "equipmentAllowedOverlapComponentPairs": [
+      [
+        "all_wallpaper",
+        "flooring"
+      ]
+    ],
+    "sharedRuntimeChangedForGracevista07": false
+  },
+  "runtime": {
+    "repository": "/Users/takekimukaida/.codex/worktrees/gracevista-runtime-capabilities-20260729/residential-flyer",
+    "branch": "codex/gracevista-runtime-capabilities-20260729",
+    "commit": "1de6fa2cf5ca0d801dbcd871ead2a0d577bc1d38",
+    "jsxSha256": "1afd50468e99c7c37ebd49a49753227c98bb3e5bb2b39aa034bec60a728004f5",
+    "templateBranchOrPositionFallbackAdded": false,
+    "change": "none; uses pinned existing generic strict capabilities"
+  },
+  "generator": {
+    "startingCommit": "bd1c31f55af59b6ad900a0ea5162ce79a269d1ab",
+    "branch": "codex/gracevista-07-20260730-v301",
+    "sourceCommit": null
+  },
+  "illustrator": {
+    "application": "Adobe Illustrator 2026",
+    "openDocumentsBefore": 0,
+    "openDocumentsAfter": 0,
+    "sourceChangedDuringDiagnostics": false
+  },
+  "scope": {
+    "templateOnlyAiRepair": true,
+    "gracevista02Through06Changed": false,
+    "gracevista08Through16Changed": false,
+    "windowsVmUsed": false,
+    "residentialIntakeChanged": false,
+    "uploadPerformed": false,
+    "activationPerformed": false,
+    "pushPerformed": false,
+    "goldenUpdated": false
+  },
+  "releaseReady": false,
+  "failedImmutableVersions": [
+    {
+      "version": "2026.07.30.1",
+      "aiSha256": "27d78f62427822164e04c344d75143e427fa93dd10579961e25249042ca6c0f2",
+      "reason": "actual derived renovation summary retained join newlines and failed the one-line point-text self-fit contract"
+    },
+    {
+      "version": "2026.07.30.2",
+      "aiSha256": "434169316408c52a579cec12b24e901bc71effe3686bed8034ab407c18784173",
+      "reason": "U+001F normalized the rendered value but the raw control character made the actual Illustrator result JSON invalid"
+    },
+    {
+      "version": "2026.07.30.3",
+      "aiSha256": "c42cd18b06f12090540f5aae37e143a7c2f95c7377e899b2a2c613122bd5dbbf",
+      "reason": "empty input left the source renovation frame in the 背景 layer; the process-fresh output audit rejected the retained shell"
+    }
+  ],
+  "localValidation": {
+    "status": "STATIC_PASS",
+    "gate1": "pass",
+    "gate2": "pass",
+    "gate3": "pass",
+    "sourceAiSha256Before": "35178883b19c8edbc470d349aefda04e8bc2a1dd639af683ce4ffec56c4f2440",
+    "sourceAiSha256After": "35178883b19c8edbc470d349aefda04e8bc2a1dd639af683ce4ffec56c4f2440",
+    "sourceChangedDuringDiagnostics": false,
+    "actualApiPytest": "140 passed in 671.70s (0:11:11)",
+    "processFreshGate3Cases": 42,
+    "freshSourceDetailCharacters": 283,
+    "repeat": {
+      "selling": {
+        "rasterAe": 0,
+        "residualCount": 0
+      },
+      "photo": {
+        "rasterAe": 0,
+        "residualCount": 0
+      },
+      "plan": {
+        "rasterAe": 0,
+        "residualCount": 0
+      },
+      "equipment": {
+        "rasterAe": 0,
+        "residualCount": 0
+      }
+    },
+    "manualVisualReview300Dpi": "pass",
+    "unexpectedCounts": {
+      "warning": 0,
+      "error": 0,
+      "fallback": 0,
+      "missing": 0,
+      "duplicate": 0,
+      "cleanup": 0,
+      "overflow": 0
+    },
+    "planContainmentCases": [
+      "plan-portrait",
+      "plan-landscape",
+      "plan-containment",
+      "plan-cleanup",
+      "plan-repeat-a",
+      "plan-repeat-b"
+    ],
+    "equipmentAllowedOverlapComponentPairs": [
+      [
+        "all_wallpaper",
+        "flooring"
+      ]
+    ]
+  }
+}
