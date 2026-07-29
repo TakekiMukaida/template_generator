@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-2",
+  "version": "2026.07.29.7",
+  "status": "executed_and_reopened",
+  "frozenInputAiSha256": "49c3dec79ec8df844a3d04e801407ec80cd9195bb5b674d757fb40f0ea8c3f97",
+  "outputAi": "base_templete.ai",
+  "outputAiSha256": "f0c90e1a9d4286a6da36564a0567e7d44f96814cbf785091187fafc4fc4564c3",
+  "repairChain": [
+    {
+      "version": "2026.07.29.2",
+      "inputAiSha256": "49c3dec79ec8df844a3d04e801407ec80cd9195bb5b674d757fb40f0ea8c3f97",
+      "outputAiSha256": "e945de392c5d1c211fb9069f39fcf1b298f9f0bc2ea6170888e97f253ffb345d",
+      "script": "../../../scripts/20260729131000_repair_gracevista_02_v292_source.jsx",
+      "scriptSha256": "4e3c64ffee02981914500c3266f23168b93bda4c672891fc0c33d9cd53a0d150",
+      "changes": [
+        "remove three fixed recommendation markers",
+        "set point2 tracking from 110 to 0"
+      ]
+    },
+    {
+      "version": "2026.07.29.3",
+      "inputAiSha256": "e945de392c5d1c211fb9069f39fcf1b298f9f0bc2ea6170888e97f253ffb345d",
+      "outputAiSha256": "05fd41468d4aa88d31bab45ff8fc76a23b7216c12ab87f089406b3f315bd1afe",
+      "script": "../../../scripts/20260729141000_repair_gracevista_02_v293_source.jsx",
+      "scriptSha256": "7b4c0dc3c61ef8009cac541c5198a5ba0dd63e3367440d196c7306c47b1eeede",
+      "changes": [
+        "move new_replace.item.01 slot center to 746.593,-353",
+        "move new_replace.item.02 slot center to 745.496,-382.5"
+      ]
+    },
+    {
+      "version": "2026.07.29.4",
+      "inputAiSha256": "05fd41468d4aa88d31bab45ff8fc76a23b7216c12ab87f089406b3f315bd1afe",
+      "outputAiSha256": "b112084e977e89ec19c598ed788485edcc5096fe7988d0db78a7dcea1d3b19e6",
+      "script": "../../../scripts/20260729142000_repair_gracevista_02_v294_source.jsx",
+      "scriptSha256": "5e07b358b449974c24506bb010d4db95b7ffe0eb1e6396529cbc0c3dc2c7f207",
+      "changes": [
+        "scale all_wallpaper and flooring component artwork to 92 percent",
+        "move new_replace.item.02 slot center to 745.496,-380.5"
+      ]
+    },
+    {
+      "version": "2026.07.29.5",
+      "inputAiSha256": "b112084e977e89ec19c598ed788485edcc5096fe7988d0db78a7dcea1d3b19e6",
+      "outputAiSha256": "97dde5c65a3870e10a5deef2e2e3712a45b1dee650e616e3cc2e52ef8dc1ddbc",
+      "script": "../../../scripts/20260729152000_repair_gracevista_02_v295_bus_columns.jsx",
+      "scriptSha256": "272ee907101d3ff5843926d25384557868e335ef48b58c9f358c90e8de04c72b",
+      "changes": [
+        "replace bus access frames with visually tested left/right column geometry",
+        "resize the three exact-named logical bounds to the tested columns"
+      ]
+    },
+    {
+      "version": "2026.07.29.6",
+      "inputAiSha256": "97dde5c65a3870e10a5deef2e2e3712a45b1dee650e616e3cc2e52ef8dc1ddbc",
+      "outputAiSha256": "871c61b62c1f0074214ed104ee4773a582b040588aa33851892ab5e6d40a4492",
+      "script": "../../../scripts/20260729153000_repair_gracevista_02_v296_preserve_bus_runs.jsx",
+      "scriptSha256": "3400476b4bbf2319ba816ef9acc6c7090204df4e4431665983fc6cd1ada141a1",
+      "changes": [
+        "restore reference mixed text runs for ride and walking time",
+        "avoid content reassignment when source and reference contents are identical"
+      ]
+    },
+    {
+      "version": "2026.07.29.7",
+      "inputAiSha256": "871c61b62c1f0074214ed104ee4773a582b040588aa33851892ab5e6d40a4492",
+      "outputAiSha256": "f0c90e1a9d4286a6da36564a0567e7d44f96814cbf785091187fafc4fc4564c3",
+      "script": "../../../scripts/20260729154000_repair_gracevista_02_v297_balance_source_bus_stop.jsx",
+      "scriptSha256": "cef93c257f0780a564e75778a34cc966e298f81d27b783fa48d0be05842e5f53",
+      "changes": [
+        "balance the short source bus stop placeholder at the semantic line boundary",
+        "preserve tested bus geometry and mixed time runs"
+      ]
+    }
+  ],
+  "textPolicyChanges": {
+    "bus_stop_quoted": {
+      "textType": "AREATEXT",
+      "maxLines": 3,
+      "allowWrap": true,
+      "minSize": 7,
+      "logicalBoundsPt": {
+        "left": 535,
+        "top": -151,
+        "right": 595,
+        "bottom": -196
+      }
+    },
+    "bus_ride_time_display": {
+      "textType": "POINTTEXT",
+      "logicalBoundsPt": {
+        "left": 595,
+        "top": -144,
+        "right": 648,
+        "bottom": -174
+      }
+    },
+    "bus_stop_walking_time": {
+      "textType": "POINTTEXT",
+      "logicalBoundsPt": {
+        "left": 595,
+        "top": -178,
+        "right": 648,
+        "bottom": -211
+      }
+    }
+  },
+  "mustPreserve": {
+    "busAccessTargets": [
+      "bus_ride_time_display",
+      "bus_stop_quoted",
+      "bus_stop_walking_time"
+    ],
+    "photoSlots": ["img_exterior", "img_living"],
+    "planSlots": ["plan"],
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28
+  },
+  "saveCountPerVersion": 1,
+  "taskDocumentClosedAfterEachSave": true,
+  "reopenAuditRequired": true,
+  "allInputsMustRemainUnchanged": true,
+  "eachOutputMustBeNewFile": true,
+  "releaseReady": false
+}

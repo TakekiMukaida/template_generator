@@ -80,13 +80,11 @@
   if (!inputFile.exists) throw new Error("Input AI not found: " + inputFile.fsName);
 
   var previousLevel = app.userInteractionLevel;
-  var previousDialogs = app.displayDialogs;
   var documentRef = null;
   var issues = [];
   var layers = {};
   try {
     app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
-    app.displayDialogs = DialogModes.NO;
     documentRef = app.open(inputFile);
 
     if (documentRef.artboards.length !== 1) {
@@ -133,6 +131,5 @@
   } finally {
     try { if (documentRef) documentRef.close(SaveOptions.DONOTSAVECHANGES); } catch (_) {}
     try { app.userInteractionLevel = previousLevel; } catch (_) {}
-    try { app.displayDialogs = previousDialogs; } catch (_) {}
   }
 })(typeof arguments !== "undefined" ? arguments : []);

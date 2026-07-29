@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-2",
+  "version": "2026.07.29.7",
+  "layer": "画像",
+  "resolution": "exact_name_and_layer_only",
+  "duplicateTargetBehavior": "hard_error",
+  "slots": [
+    {
+      "name": "img_exterior",
+      "groupPath": "画像/img_exterior",
+      "placeholderName": "img_exterior__placeholder",
+      "clipName": "img_exterior__clip",
+      "requiredCounts": {"ancestorGroup": 1, "placeholderRaster": 1, "clippingPath": 1}
+    },
+    {
+      "name": "img_living",
+      "groupPath": "画像/img_living",
+      "placeholderName": "img_living__placeholder",
+      "clipName": "img_living__clip",
+      "requiredCounts": {"ancestorGroup": 1, "placeholderRaster": 1, "clippingPath": 1}
+    }
+  ]
+}

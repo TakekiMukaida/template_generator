@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-2",
+  "version": "2026.07.29.7",
+  "predecessorVersion": "2026.07.25.2",
+  "predecessorAiSha256": "49c3dec79ec8df844a3d04e801407ec80cd9195bb5b674d757fb40f0ea8c3f97",
+  "frozenInput": {
+    "absolutePath": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-2/2026.07.25.2/base_templete.ai",
+    "sha256": "49c3dec79ec8df844a3d04e801407ec80cd9195bb5b674d757fb40f0ea8c3f97",
+    "sizeBytes": 60845437,
+    "modifiedAt": "2026-07-25T11:59:28+09:00",
+    "copyMode": "read_only_illustrator_input"
+  },
+  "intermediateImmutableCandidates": [
+    {
+      "version": "2026.07.29.2",
+      "sha256": "e945de392c5d1c211fb9069f39fcf1b298f9f0bc2ea6170888e97f253ffb345d",
+      "status": "gate2_failed_long_pointtext_and_equipment_all"
+    },
+    {
+      "version": "2026.07.29.3",
+      "sha256": "05fd41468d4aa88d31bab45ff8fc76a23b7216c12ab87f089406b3f315bd1afe",
+      "status": "superseded_before_gate_by_region_containment_calculation"
+    },
+    {
+      "version": "2026.07.29.4",
+      "sha256": "b112084e977e89ec19c598ed788485edcc5096fe7988d0db78a7dcea1d3b19e6",
+      "status": "gate3_failed_long_bus_cross_target_collision"
+    },
+    {
+      "version": "2026.07.29.5",
+      "sha256": "97dde5c65a3870e10a5deef2e2e3712a45b1dee650e616e3cc2e52ef8dc1ddbc",
+      "status": "source_visual_failed_mixed_time_runs_flattened"
+    },
+    {
+      "version": "2026.07.29.6",
+      "sha256": "871c61b62c1f0074214ed104ee4773a582b040588aa33851892ab5e6d40a4492",
+      "status": "superseded_by_balanced_source_bus_stop_line_break"
+    }
+  ],
+  "sourceCandidate": {
+    "relativePath": "templates/gracevista-2/2026.07.29.7/base_templete.ai",
+    "sha256": "f0c90e1a9d4286a6da36564a0567e7d44f96814cbf785091187fafc4fc4564c3",
+    "sizeBytes": 60845936,
+    "status": "repaired_and_reopened",
+    "sourceCommit": null
+  },
+  "sourceRepair": {
+    "contract": "source_repair_contract.json",
+    "finalScript": "scripts/20260729154000_repair_gracevista_02_v297_balance_source_bus_stop.jsx",
+    "finalScriptSha256": "cef93c257f0780a564e75778a34cc966e298f81d27b783fa48d0be05842e5f53",
+    "finalReport": "work/gracevista-2-2026.07.29.7-candidate/evidence/repair/repair-report.json",
+    "status": "pass",
+    "inputMustRemainUnchanged": true,
+    "outputMustBeNewFile": true
+  },
+  "sourceAuthoredSidecars": {
+    "busAccessPolicy": "all_or_none",
+    "busStopLayout": "left_three_line_area_text_with_right_time_column",
+    "equipmentAllSelection": "collision_and_region_overflow_zero",
+    "canonicalWalkingTimeBehavior": "non_rendered_control",
+    "runtimeProfile": "strict-named-contract-v1"
+  },
+  "runtimeEvidence": {
+    "branch": "codex/gracevista-runtime-capabilities-20260729",
+    "residentialFlyerCommit": "4e5acff22ea5da1b7a9f9dc8d40a9fd8052d0c53",
+    "runtimeProfile": "strict-named-contract-v1",
+    "requiredExporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935",
+    "workerBundleSha256": "04a41be194b1902ce8ee75980a468a7b120d99294b96dfa42c4ea70e2ba89226",
+    "illustratorJsxSha256": "5d8bad12f3f5996e50f7144085c58419772865423134719fd4bd8950ce16dd4b",
+    "runnerComSha256": "0722f1479b3d86e3b87a4bfc17118e5123fe227eec5518613ed3d918cbc0f05a",
+    "busRuntimeKeyStatus": "enabled_fail_closed",
+    "sharedRuntimeChangePerformed": true,
+    "pushPerformed": false
+  },
+  "diagnosticSafety": {
+    "sourceChangedDuringDiagnostics": false,
+    "illustratorOpenDocumentsBefore": 0,
+    "illustratorOpenDocumentsAfterRepair": 0,
+    "userOwnedDocumentsClosedOrSaved": false
+  },
+  "validation": {
+    "sourceBundleContract": "pending_manifest",
+    "gate1StaticIllustratorAudit": "pass_same_ai_sha",
+    "canonicalFixtures": "pass_actual_adapter_and_local_illustrator",
+    "generatorVisual300Dpi": "pass_source_normal_long_empty_reform_repeat",
+    "windowsVmIllustrator": "prohibited_until_all_02_through_16_local_pass",
+    "vmFontEvidence": "not_started"
+  },
+  "localGateEvidence": {
+    "root": "work/gracevista-2-2026.07.29.7-candidate/evidence",
+    "gate1Static": "gate1/gate1-static-illustrator-audit.json",
+    "gate1Structure": "gate1/strict-structure.json",
+    "gate1Layers": "gate1/strict-layer-state.json",
+    "gate1Equipment": "gate1/equipment-and-repair.json",
+    "gate1EmbeddedVsClean300DpiAe": "gate1/renders/embedded-vs-clean-ae.txt",
+    "gate2ActualAdapter": "gate2/api-adapter-matrix.json",
+    "gate3Matrix": "gate3/local-matrix-validation.json",
+    "gate3Repeat300DpiAe": "gate3/diffs/repeat-a-vs-repeat-b-ae.txt",
+    "counts": {
+      "warning": 0,
+      "error": 0,
+      "fallback": 0,
+      "missing": 0,
+      "duplicate": 0,
+      "cleanup": 0,
+      "overflow": 0
+    }
+  },
+  "releaseReady": false,
+  "uploaded": false,
+  "activated": false,
+  "notes": [
+    "Every predecessor and intermediate candidate remained byte-unchanged.",
+    "Derived JSON and Gate evidence are stored under work/, outside this source-authored bundle.",
+    "Windows VM, Blob, DB, upload, activation, PROD, push, and golden operations were not performed."
+  ]
+}

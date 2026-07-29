@@ -110,11 +110,8 @@
   var authorConfig = readJson(authorConfigFile);
   if (!inputFile.exists) throw new Error("Input AI not found: " + inputFile.fsName);
 
-  var previousLevel = app.userInteractionLevel;
   var documentRef = null;
   try {
-    app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
-    app.displayDialogs = DialogModes.NO;
     documentRef = app.open(inputFile);
     var issues = [];
     var expectedNames = [];
@@ -270,6 +267,5 @@
       " images=" + imageRecords.length + " plan=1";
   } finally {
     try { if (documentRef) documentRef.close(SaveOptions.DONOTSAVECHANGES); } catch (_) {}
-    try { app.userInteractionLevel = previousLevel; } catch (_) {}
   }
 })(typeof arguments !== "undefined" ? arguments : []);

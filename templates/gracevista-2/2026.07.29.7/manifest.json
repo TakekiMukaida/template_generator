@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-2",
+  "runtimeTemplateKey": "gracevista-2",
+  "version": "2026.07.29.7",
+  "sourceCommit": null,
+  "sourceCommitPending": true,
+  "sourceAiSha256": "f0c90e1a9d4286a6da36564a0567e7d44f96814cbf785091187fafc4fc4564c3",
+  "requiredExporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "f0c90e1a9d4286a6da36564a0567e7d44f96814cbf785091187fafc4fc4564c3",
+    "text_layout_policy.config.json": "aa366cd3487f584fcb88dc611887870a59b06aef09c8fac2a5d3fa7364de726e",
+    "image_replace.config.json": "14d1e801e41044e756f8641258c40ee317ce99af60962574950ca677cc1547cf",
+    "thumbnail.jpg": "196ce10da79c46c08f0f3aeb32bf1c3011704d23afb454fe00508791e5d4dcc5"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "a908720c0731fcec100fc4a4634deefe7e6e61690df2829f69b3b384a7227fb0",
+    "equipment_slot_contract.json": "e348f0c24fc7a29ecb68acf86cf0e5c531fa34afbaf3360447befa8cd9ef7d77",
+    "fixed_equipment_layer_contract.json": "1a8d02bff12664532a27ae0f150d9fbb2d374c44623265aaa8156348fc9e293b",
+    "gate1.config.json": "097c5109c9a5302c39938b58870eab5d78458cf7721b4c296e01d26daab2fd30",
+    "image_layer_contract.json": "cf81912790846f2040c89a53bec7cadc90bb18b21ec1aeefe2724864f006f47c",
+    "provenance.json": "221bbf1c0166294ef04c370890c9dd681c7c92a6a9bf641eae6459fdcf921fad",
+    "release-notes.md": "ce3b6006fcf20ad3aa63ec3fa5f0b6d30f6d6b92d597dbc466f1fe73c5cce0c1",
+    "source_repair_contract.json": "f8723d69ccc13483a7019421872c17f72693fde68e5f70a656571ca10b3713fe"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-2/2026.07.25.2/base_templete.ai",
+    "sourceAiSha256": "49c3dec79ec8df844a3d04e801407ec80cd9195bb5b674d757fb40f0ea8c3f97",
+    "copyMode": "read_only_illustrator_input_with_immutable_repair_chain"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 18,
+    "photoSlots": 2,
+    "planSlots": 1,
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28,
+    "busAccessV1": true,
+    "busAccessInputPolicy": "all_or_none",
+    "runtimeProfile": "strict-named-contract-v1",
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "validation": {
+    "gate1StaticIllustratorAudit": "pass",
+    "embeddedVsCleanPdf300DpiAe": 0,
+    "gate2ActualAdapter": "pass",
+    "gate2LocalIllustratorMatrix": "pass",
+    "gate3Visual300Dpi": "pass",
+    "repeatPixelAe": 0,
+    "warningCount": 0,
+    "errorCount": 0,
+    "fallbackCount": 0,
+    "missingCount": 0,
+    "duplicateCount": 0,
+    "cleanupFailureCount": 0,
+    "overflowCount": 0,
+    "windowsVmIllustrator": "pending_global_02_through_16_local_pass"
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "uploaded": false,
+  "runtimeCommit": "4e5acff22ea5da1b7a9f9dc8d40a9fd8052d0c53",
+  "runtimeBranch": "codex/gracevista-runtime-capabilities-20260729",
+  "sharedRuntimeChanged": true,
+  "workerBundleSha256": "04a41be194b1902ce8ee75980a468a7b120d99294b96dfa42c4ea70e2ba89226",
+  "illustratorJsxSha256": "5d8bad12f3f5996e50f7144085c58419772865423134719fd4bd8950ce16dd4b",
+  "runnerComSha256": "0722f1479b3d86e3b87a4bfc17118e5123fe227eec5518613ed3d918cbc0f05a",
+  "releaseState": "STATIC_PASS_VM_PENDING",
+  "knownGateFailures": [
+    "Windows VM Gate4 is intentionally deferred until gracevista-02 through gracevista-16 all pass local Gates 1-3",
+    "VM font evidence has not been captured",
+    "same-version user approval has not been requested"
+  ],
+  "allowedNextStep": "continue gracevista-03 local Gates 1-3; do not push, upload, activate, or start Windows VM Gate4"
+}
