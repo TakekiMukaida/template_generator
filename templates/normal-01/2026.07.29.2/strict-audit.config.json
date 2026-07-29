@@ -1,0 +1,75 @@
+{
+  "inputAi": "base_templete.ai",
+  "outputJson": "../../../work/normal-01-v292-20260729/evidence/source-bundle-v292-strict-audit.json",
+  "layers": {
+    "textBounds": "__text_bounds_debug__",
+    "planBounds": "__plan_bounds_debug__",
+    "text": "テキスト"
+  },
+  "canonicalFields": [
+    "property_version",
+    "property_type",
+    "is_it_done",
+    "completion_date",
+    "price",
+    "room_size",
+    "room_type",
+    "life_information_distance",
+    "life_information_name",
+    "walking_time",
+    "station_name",
+    "line",
+    "railway",
+    "detail",
+    "point3",
+    "point2",
+    "point1",
+    "room_name",
+    "address"
+  ],
+  "textFrameFields": [
+    "property_type",
+    "is_it_done",
+    "completion_date",
+    "price",
+    "room_size",
+    "room_type",
+    "life_information_distance",
+    "life_information_name",
+    "walking_time",
+    "station_name",
+    "line",
+    "railway",
+    "detail",
+    "point3",
+    "point2",
+    "point1",
+    "room_name",
+    "address"
+  ],
+  "vectorField": "property_version",
+  "photoSlots": [
+    "img_living",
+    "img_bathroom",
+    "img_powderroom",
+    "img_kitchen"
+  ],
+  "plan": {
+    "name": "plan",
+    "cleanupLayer": "図面"
+  },
+  "capabilityLayers": [
+    "__property_version_library__",
+    "__property_version_slots__",
+    "__property_version_output__",
+    "__equipment_library__",
+    "__equipment_slots__",
+    "__equipment_output__"
+  ],
+  "propertyVersion": {
+    "enabled": true
+  },
+  "equipment": {
+    "enabled": true
+  }
+}

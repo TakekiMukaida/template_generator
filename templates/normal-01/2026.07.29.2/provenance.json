@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "runtimeTemplateKey": "normal-01",
+  "version": "2026.07.29.2",
+  "predecessorVersion": "2026.07.29.1",
+  "sourceAi": "templates/normal-01/2026.07.29.1/base_templete.ai",
+  "sourceAiSha256": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
+  "candidateAi": "templates/normal-01/2026.07.29.2/base_templete.ai",
+  "candidateAiSha256": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
+  "sourceAiUnchanged": true,
+  "sourceCommitBacked": false,
+  "sourceCommit": null,
+  "transformation": {
+    "kind": "sidecar_only_combined_line_pair_contract_key",
+    "combinedLinePairKey": "name",
+    "replacedCombinedLinePairKey": "partner",
+    "runtimeProfileMaterializedFrom": "manifest.capabilities.runtimeProfile",
+    "photoMissingAssetPolicy": "remove-matched-item",
+    "planMissingAssetPolicy": "cleanup-source",
+    "templateNameBranchAdded": false,
+    "aiResaved": false
+  },
+  "runtime": {
+    "repository": "residential-flyer",
+    "observedCommit": "12882467722a93f8e3da011f2c4d62d200dfedd6",
+    "worktreeClean": true,
+    "overlappingRuntimeChangesDetected": false,
+    "commonRuntimeChangedForThisVersion": true,
+    "runtimeProfile": "strict-named-contract-v1",
+    "illustratorJsxSha256": "d50d3d63ad81b0aff965b77144278474bb77a2afd01c31edc8f0e5a24c5163b0",
+    "exporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935"
+  },
+  "localValidation": {
+    "releaseContract": "pass",
+    "strictIllustratorAudit": "pending",
+    "equipmentContractAudit": "pending",
+    "propertyVersionAudit": "pending",
+    "fontAudit": "pending",
+    "namedContractBuild": "pending",
+    "canonicalFixtures": "pending",
+    "fullCapabilityFixture": "pending",
+    "emptyOptionalFixture": "pending",
+    "visualReview": "pending"
+  },
+  "evidence": {
+    "root": "work/normal-01-v292-20260729/evidence",
+    "contactSheet": "work/normal-01-v292-20260729/evidence/visual/contact-sheet.png"
+  },
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false
+}
