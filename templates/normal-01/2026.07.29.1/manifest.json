@@ -3,8 +3,8 @@
   "runtimeTemplateKey": "normal-01",
   "version": "2026.07.29.1",
   "schemaVersion": 1,
-  "sourceCommit": "PENDING",
-  "sourceCommitPending": true,
+  "sourceCommit": "cee752d254777d3e4947ac837a682d2bbc7bc108",
+  "sourceCommitPending": false,
   "sourceAiSha256": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
   "files": {
     "base_templete.ai": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
@@ -21,7 +21,7 @@
     "font-audit.config.json": "4576cfa34c109618f4d43974c0d12afa652bf10686c18de1b4a0f788e3474520",
     "property-version-audit.config.json": "424c046cbbcc4bbf816f383f8a224e6e67f01876a5cf6cae701d66f0d02e934e",
     "property_version_slot_contract.json": "d477cf4c32c35a064f5df3dd75f7f6edcd7dc28d797d89829ccdb65f81761e79",
-    "provenance.json": "f3bf5f1a0a45f59a413fcf56d6fa77d1c284a509220596e69d3c62c7034ccc8b",
+    "provenance.json": "4aa58b9f3ce4a6ae8df0504815b67104894033768fdc010e2431f909df563854",
     "release-notes.md": "42c73570d44b2e7952ff03d511234151f1b462ffe4fc059a4affe5b1c840d9c8",
     "strict-audit.config.json": "9143c8e678a6c252c8891c39766ee1c1002d80e6beac0ad9e2657b4f464b4a6a"
   },
@@ -43,7 +43,7 @@
     "qr": false
   },
   "validation": {
-    "releaseContract": "pending",
+    "releaseContract": "pass",
     "strictIllustratorAudit": "pending",
     "equipmentContractAudit": "pending",
     "propertyVersionAudit": "pending",
@@ -69,10 +69,9 @@
   "illustratorJsxSha256": "d50d3d63ad81b0aff965b77144278474bb77a2afd01c31edc8f0e5a24c5163b0",
   "exporterProfile": "named-contract-v2",
   "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935",
-  "devValidationStatus": "source_received_runtime_committed",
-  "releaseState": "SOURCE_RECEIVED_BUILD_PENDING",
+  "devValidationStatus": "manifest_pass_build_pending",
+  "releaseState": "MANIFEST_PASS_BUILD_PENDING",
   "knownGateFailures": [
-    "source commit is not pinned",
     "local named-contract build is pending",
     "Windows DEV VM validation is pending",
     "user visual approval is pending"
