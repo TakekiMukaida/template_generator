@@ -106,6 +106,12 @@ unless test_source.sub!("SOURCE_COMMIT = nil", "SOURCE_COMMIT = \"#{SOURCE_COMMI
   abort("test source commit placeholder is missing")
 end
 unless test_source.sub!(
+  'assert_nil manifest.fetch("sourceCommit")',
+  'assert_equal SOURCE_COMMIT, manifest.fetch("sourceCommit")'
+)
+  abort("test sourceCommit assertion is missing")
+end
+unless test_source.sub!(
   'assert_equal true, manifest.fetch("sourceCommitPending")',
   'assert_equal false, manifest.fetch("sourceCommitPending")'
 )
