@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "sourceMode": "fixed_heading_with_dynamic_equipment_v1",
+  "templateId": "normal-01",
+  "version": "2026.07.21.3",
+  "layer": {
+    "name": "改修済み設備",
+    "topLevel": true,
+    "visible": true,
+    "printable": true,
+    "locked": false,
+    "stacking": {
+      "above": "背景",
+      "below": "パーツ"
+    }
+  },
+  "items": [
+    {
+      "name": "equipment_section_heading",
+      "typename": "GroupItem",
+      "role": "fixed_equipment_heading",
+      "bounds": {
+        "left": 40.946,
+        "top": -410.924,
+        "right": 72.237,
+        "bottom": -425.877
+      }
+    }
+  ],
+  "removedFixedItem": "equipment_content_fixed",
+  "runtimeReplacement": true,
+  "dynamicEquipmentCapability": true,
+  "dynamicContract": "equipment_slot_contract.json",
+  "notes": "The fixed Plan! heading remains on the dedicated visible layer. Equipment labels and authored vectors are supplied dynamically through the embedded library, named slots, and output layers."
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "runtimeTemplateKey": "normal-01",
+  "version": "2026.07.30.6",
+  "predecessorVersion": "2026.07.30.5",
+  "sourceAi": "templates/normal-01/2026.07.30.5/base_templete.ai",
+  "sourceAiSha256": "7b5d50b7bcb0bde5d484df9040925fa2277308ebba369773615c27d668603f00",
+  "candidateAi": "templates/normal-01/2026.07.30.6/base_templete.ai",
+  "candidateAiSha256": "7b5d50b7bcb0bde5d484df9040925fa2277308ebba369773615c27d668603f00",
+  "sourceAiUnchanged": true,
+  "sourceCommitBacked": false,
+  "sourceCommit": null,
+  "transformation": {
+    "kind": "use_source_text_frame_bounds_for_property_type_fit_validation",
+    "targetTextFrame": "property_type",
+    "validateToLogicalBounds": false,
+    "visualAssetChanged": false,
+    "sourceAiSha256": "7b5d50b7bcb0bde5d484df9040925fa2277308ebba369773615c27d668603f00",
+    "predecessorVmGateStatus": "fail",
+    "predecessorFailure": "property_type fits=false: live TextFrame height 24.49pt exceeded logical bound height 19.797pt while measured ink passed"
+  },
+  "runtime": {
+    "repository": "residential-flyer",
+    "observedCommit": "05eb8fbd07c93f6ed065a64f48a86d00daadef5b",
+    "worktreeClean": true,
+    "overlappingRuntimeChangesDetected": false,
+    "commonRuntimeChangedForThisVersion": false,
+    "runtimeProfile": "strict-named-contract-v1",
+    "illustratorJsxSha256": "40aea5c0dda57e6461ee46007fb6a020fbc1d541a42e0a42e73cf72b20875d62",
+    "exporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935"
+  },
+  "localValidation": {
+    "releaseContract": "pending",
+    "strictIllustratorAudit": "pending",
+    "equipmentContractAudit": "pending",
+    "propertyVersionAudit": "pending",
+    "fontAudit": "pending",
+    "namedContractBuild": "pending",
+    "canonicalFixtures": "pending",
+    "fullCapabilityFixture": "pending",
+    "emptyOptionalFixture": "pending",
+    "visualReview": "pending"
+  },
+  "evidence": {
+    "root": "work/normal-01-v305-20260730/evidence",
+    "sourceOutlineWhiteDifference": "work/normal-01-v305-20260730/evidence/white-difference/white-difference-contact-sheet-300dpi.png",
+    "sourceOutlineWhiteDifferenceReport": "work/normal-01-v305-20260730/evidence/white-difference/source-outline-white-difference-report.json"
+  },
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false
+}
