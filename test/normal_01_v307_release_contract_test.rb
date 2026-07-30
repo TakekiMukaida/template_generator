@@ -16,7 +16,7 @@ class Normal01V307ReleaseContractTest < Minitest::Test
     PREDECESSOR_VERSION,
   )
   RUNTIME_COMMIT = "972f92308047d710f9bd5177b26145d2f2467fe4"
-  SOURCE_COMMIT = nil
+  SOURCE_COMMIT = "9f9cc8ac5356dc6add13af932a3d7acb99cb3dc6"
 
   def test_release_identity_is_unpublished_and_source_commit_pending
     manifest = read_json("manifest.json")
@@ -24,8 +24,8 @@ class Normal01V307ReleaseContractTest < Minitest::Test
     assert_equal "normal-01", manifest.fetch("templateId")
     assert_equal VERSION, manifest.fetch("version")
     assert_equal RUNTIME_COMMIT, manifest.fetch("runtimeCommit")
-    assert_nil manifest.fetch("sourceCommit")
-    assert_equal true, manifest.fetch("sourceCommitPending")
+    assert_equal SOURCE_COMMIT, manifest.fetch("sourceCommit")
+    assert_equal false, manifest.fetch("sourceCommitPending")
     assert_equal false, manifest.fetch("releaseReady")
     assert_equal false, manifest.fetch("releaseApproved")
     assert_equal false, manifest.fetch("activationPerformed")
