@@ -9,8 +9,8 @@
   "candidateAi": "templates/normal-01/2026.07.30.2/base_templete.ai",
   "candidateAiSha256": "9f2f71d225aebd087be554bdfb9c1e0c6fb88d55b5eb47d3e58100ad73d0ed8e",
   "sourceAiUnchanged": false,
-  "sourceCommitBacked": false,
-  "sourceCommit": "pending",
+  "sourceCommitBacked": true,
+  "sourceCommit": "80279e9dec0177c9d5ac86b00d53d6313e013efc",
   "transformation": {
     "kind": "remove_stale_property_type_outline_and_inherit_display_contract",
     "removedGroupPath": "背景/property_type__renovation_outline",
