@@ -3,8 +3,8 @@
   "runtimeTemplateKey": "normal-01",
   "version": "2026.07.30.4",
   "schemaVersion": 1,
-  "sourceCommit": null,
-  "sourceCommitPending": true,
+  "sourceCommit": "1499dc762cf3bbf594e426c7376120934da5de87",
+  "sourceCommitPending": false,
   "sourceAiSha256": "ab39465a1e995c6564c0ed2e54e28d3a52a835d6e64191428d8de8a2ce2ae37a",
   "files": {
     "base_templete.ai": "ab39465a1e995c6564c0ed2e54e28d3a52a835d6e64191428d8de8a2ce2ae37a",
@@ -44,7 +44,7 @@
     "qr": false
   },
   "validation": {
-    "releaseContract": "pending",
+    "releaseContract": "pass",
     "strictIllustratorAudit": "pending",
     "equipmentContractAudit": "pending",
     "propertyVersionAudit": "pending",
@@ -73,7 +73,6 @@
   "devValidationStatus": "source_candidate",
   "releaseState": "SOURCE_CANDIDATE",
   "knownGateFailures": [
-    "sourceCommit-backed manifest validation is pending",
     "Windows DEV VM static and API E2E validation is pending",
     "strict regression and 300dpi visual comparison are pending",
     "same-version user visual approval is pending"

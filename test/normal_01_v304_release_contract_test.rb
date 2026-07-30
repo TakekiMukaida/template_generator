@@ -11,6 +11,7 @@ class Normal01V304ReleaseContractTest < Minitest::Test
   BUNDLE_DIR = File.join(ROOT, "templates", "normal-01", VERSION)
   PREDECESSOR_DIR = File.join(ROOT, "templates", "normal-01", PREDECESSOR_VERSION)
   RUNTIME_COMMIT = "05eb8fbd07c93f6ed065a64f48a86d00daadef5b"
+  SOURCE_COMMIT = "1499dc762cf3bbf594e426c7376120934da5de87"
 
   def test_release_identity_and_runtime_are_pinned
     manifest = read_json("manifest.json")
@@ -19,7 +20,8 @@ class Normal01V304ReleaseContractTest < Minitest::Test
     assert_equal "normal-01", manifest.fetch("runtimeTemplateKey")
     assert_equal VERSION, manifest.fetch("version")
     assert_equal RUNTIME_COMMIT, manifest.fetch("runtimeCommit")
-    assert_equal true, manifest.fetch("sourceCommitPending")
+    assert_equal SOURCE_COMMIT, manifest.fetch("sourceCommit")
+    assert_equal false, manifest.fetch("sourceCommitPending")
     assert_equal false, manifest.fetch("releaseReady")
     assert_equal false, manifest.fetch("releaseApproved")
     assert_equal false, manifest.fetch("activationPerformed")
