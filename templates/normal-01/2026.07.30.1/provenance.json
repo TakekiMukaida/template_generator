@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "runtimeTemplateKey": "normal-01",
+  "version": "2026.07.30.1",
+  "predecessorVersion": "2026.07.29.2",
+  "sourceAi": "templates/normal-01/2026.07.29.2/base_templete.ai",
+  "sourceAiSha256": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
+  "candidateAi": "templates/normal-01/2026.07.30.1/base_templete.ai",
+  "candidateAiSha256": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
+  "sourceAiUnchanged": true,
+  "sourceCommitBacked": false,
+  "sourceCommit": null,
+  "transformation": {
+    "kind": "sidecar_and_opt_in_api_display_contract",
+    "templateDerivedField": "property.address -> address",
+    "completionStatusTarget": "completion_date",
+    "pickupPlacementAligned": true,
+    "fullReformDisplay": "REFORM",
+    "runtimeProfileMaterializedFrom": "manifest.capabilities.runtimeProfile",
+    "photoMissingAssetPolicy": "remove-matched-item",
+    "planMissingAssetPolicy": "cleanup-source",
+    "templateNameBranchAdded": false,
+    "aiResaved": false
+  },
+  "runtime": {
+    "repository": "residential-flyer",
+    "observedCommit": "05eb8fbd07c93f6ed065a64f48a86d00daadef5b",
+    "worktreeClean": true,
+    "overlappingRuntimeChangesDetected": false,
+    "commonRuntimeChangedForThisVersion": true,
+    "runtimeProfile": "strict-named-contract-v1",
+    "illustratorJsxSha256": "40aea5c0dda57e6461ee46007fb6a020fbc1d541a42e0a42e73cf72b20875d62",
+    "exporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935"
+  },
+  "localValidation": {
+    "releaseContract": "pass",
+    "strictIllustratorAudit": "pending",
+    "equipmentContractAudit": "pending",
+    "propertyVersionAudit": "pending",
+    "fontAudit": "pending",
+    "namedContractBuild": "pending",
+    "canonicalFixtures": "pending",
+    "fullCapabilityFixture": "pending",
+    "emptyOptionalFixture": "pending",
+    "visualReview": "pending"
+  },
+  "evidence": {
+    "root": "work/normal-01-v301-20260730/evidence",
+    "contactSheet": "work/normal-01-v301-20260730/evidence/visual/contact-sheet.png"
+  },
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false
+}
