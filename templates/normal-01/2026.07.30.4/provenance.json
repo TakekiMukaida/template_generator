@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "runtimeTemplateKey": "normal-01",
+  "version": "2026.07.30.4",
+  "predecessorVersion": "2026.07.30.3",
+  "sourceAi": "templates/normal-01/2026.07.30.3/base_templete.ai",
+  "sourceAiSha256": "2059d93817a9a82f7997015c885327532c65bbdaeb4fd623a1f23a05078a5f1e",
+  "candidateAi": "templates/normal-01/2026.07.30.4/base_templete.ai",
+  "candidateAiSha256": "ab39465a1e995c6564c0ed2e54e28d3a52a835d6e64191428d8de8a2ce2ae37a",
+  "sourceAiUnchanged": false,
+  "sourceCommitBacked": false,
+  "sourceCommit": null,
+  "transformation": {
+    "kind": "restore_property_type_live_typography",
+    "targetTextFrame": "property_type",
+    "referenceText": "新規リノベーション物件",
+    "fontIdentification": "font_shape_comparison",
+    "fontPostScriptName": "GenWanMin2JP-SB",
+    "fontSizePt": 11.135,
+    "horizontalScale": 160,
+    "verticalScale": 100,
+    "tracking": 64,
+    "fillSpotName": "C=65 M=70 Y=35 K=0",
+    "fillTint": 100,
+    "referenceVisibleBounds": {
+      "left": 420.794,
+      "top": -155.978,
+      "right": 603.338,
+      "bottom": -171.912
+    },
+    "finalVisibleBounds": {
+      "left": 420.794,
+      "top": -155.978,
+      "right": 603.285,
+      "bottom": -171.912,
+      "width": 182.491,
+      "height": 15.934
+    },
+    "outlined": false,
+    "forbiddenOutlineGroup": "背景/property_type__renovation_outline",
+    "lineBreakJoiner": "",
+    "authoringScript": "scripts/20260730113100_repair_normal_01_property_type_typography.jsx",
+    "authoringScriptSha256": "91528d9507e62d3aca08f0fc0477d7298dc189830ebef69e5ebcb42c51c71625",
+    "authoringReport": "work/normal-01-v304-20260730/authoring/property-type-typography-report.json",
+    "aiResaved": true
+  },
+  "runtime": {
+    "repository": "residential-flyer",
+    "observedCommit": "05eb8fbd07c93f6ed065a64f48a86d00daadef5b",
+    "worktreeClean": true,
+    "overlappingRuntimeChangesDetected": false,
+    "commonRuntimeChangedForThisVersion": false,
+    "runtimeProfile": "strict-named-contract-v1",
+    "illustratorJsxSha256": "40aea5c0dda57e6461ee46007fb6a020fbc1d541a42e0a42e73cf72b20875d62",
+    "exporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935"
+  },
+  "localValidation": {
+    "releaseContract": "pending",
+    "strictIllustratorAudit": "pending",
+    "equipmentContractAudit": "pending",
+    "propertyVersionAudit": "pending",
+    "fontAudit": "pending",
+    "namedContractBuild": "pending",
+    "canonicalFixtures": "pending",
+    "fullCapabilityFixture": "pending",
+    "emptyOptionalFixture": "pending",
+    "visualReview": "pending"
+  },
+  "evidence": {
+    "root": "work/normal-01-v304-20260730/evidence",
+    "fontIdentification": "output/pdf/normal-01-property-type-font-analysis-20260730/glyph-font-comparison.png",
+    "sourceComparison": "output/pdf/normal-01-2026.07.30.4-typography-source-20260730/outline-v303-v304-source.png"
+  },
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "version": "2026.07.30.4",
+  "targetTextFrame": "property_type",
+  "referenceText": "新規リノベーション物件",
+  "requireLiveText": true,
+  "font": {
+    "family": "源雲明朝",
+    "style": "SB",
+    "postScriptName": "GenWanMin2JP-SB"
+  },
+  "fill": {
+    "spotName": "C=65 M=70 Y=35 K=0",
+    "tint": 100
+  },
+  "referenceVisibleBounds": {
+    "left": 420.794,
+    "top": -155.978,
+    "right": 603.338,
+    "bottom": -171.912
+  },
+  "visibleBoundsTolerancePt": 0.1,
+  "characterTransforms": {
+    "horizontalScale": 160,
+    "verticalScale": 100
+  },
+  "measuredTypography": {
+    "fontSizePt": 11.135,
+    "tracking": 64
+  },
+  "forbiddenOutlineGroup": "背景/property_type__renovation_outline",
+  "fontIdentification": {
+    "method": "normalized_glyph_raster_shape_comparison",
+    "selectedMeanRmse": 0.31745,
+    "alternatives": {
+      "HiraMinProN-W6": 0.335016,
+      "GenWanMin2JP-M": 0.339073,
+      "HiraMinProN-W3": 0.386079
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "embedAfterRelink": true,
+  "fitMode": "cover",
+  "preserveRotation": true,
+  "alignAnchor": "LEFT_TOP",
+  "rules": [
+    {
+      "match": "(?:^|/)img_living(?:/|$)",
+      "flags": "i",
+      "to": "./img/living.jpg",
+      "preprocess": {
+        "cropStrategy": "openai",
+        "analysisModel": "gpt-5.4-mini",
+        "analysisDetail": "low",
+        "analysisMaxSide": 768,
+        "widthPx": 2047,
+        "heightPx": 1365,
+        "visibleWindow": {
+          "x": 0.117355,
+          "y": 0.155183,
+          "width": 0.817649,
+          "height": 0.760176
+        }
+      }
+    },
+    {
+      "match": "(?:^|/)img_bathroom(?:/|$)",
+      "flags": "i",
+      "to": "./img/bathroom.jpg",
+      "preprocess": {
+        "cropStrategy": "openai",
+        "analysisModel": "gpt-5.4-mini",
+        "analysisDetail": "low",
+        "analysisMaxSide": 768,
+        "widthPx": 672,
+        "heightPx": 448,
+        "visibleWindow": {
+          "x": 0.20619,
+          "y": 0.11056,
+          "width": 0.639552,
+          "height": 0.774555
+        }
+      }
+    },
+    {
+      "match": "(?:^|/)img_powderroom(?:/|$)",
+      "flags": "i",
+      "to": "./img/powderroom.jpg",
+      "preprocess": {
+        "cropStrategy": "openai",
+        "analysisModel": "gpt-5.4-mini",
+        "analysisDetail": "low",
+        "analysisMaxSide": 768,
+        "widthPx": 438,
+        "heightPx": 584,
+        "visibleWindow": {
+          "x": 0.01272,
+          "y": 0.06824,
+          "width": 0.980616,
+          "height": 0.593804
+        }
+      }
+    },
+    {
+      "match": "(?:^|/)img_kitchen(?:/|$)",
+      "flags": "i",
+      "to": "./img/kitchen.jpg",
+      "preprocess": {
+        "cropStrategy": "openai",
+        "analysisModel": "gpt-5.4-mini",
+        "analysisDetail": "low",
+        "analysisMaxSide": 768,
+        "widthPx": 456,
+        "heightPx": 683,
+        "visibleWindow": {
+          "x": 0.042074,
+          "y": 0.257468,
+          "width": 0.943492,
+          "height": 0.507947
+        }
+      }
+    }
+  ]
+}
