@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "1.0",
+  "sourceMode": "canonical_named_with_template_display_rules_v1+embedded_outline_slots_v1",
+  "contentProfile": "residential-normal-18-v1",
+  "canonicalLogicalFields": [
+    "property_version",
+    "property_type",
+    "is_it_done",
+    "completion_date",
+    "price",
+    "room_size",
+    "room_type",
+    "life_information_distance",
+    "life_information_name",
+    "walking_time",
+    "station_name",
+    "line",
+    "railway",
+    "detail",
+    "point1",
+    "point2",
+    "point3",
+    "room_name"
+  ],
+  "physicalRenderTargets": {
+    "textFrames": [
+      "property_type",
+      "is_it_done",
+      "completion_date",
+      "price",
+      "room_size",
+      "room_type",
+      "life_information_distance",
+      "life_information_name",
+      "walking_time",
+      "station_name",
+      "line",
+      "railway",
+      "detail",
+      "point1",
+      "point2",
+      "point3",
+      "room_name",
+      "address"
+    ],
+    "embeddedOutlineTargets": [
+      "property_version"
+    ]
+  },
+  "canonicalBindings": {
+    "property_version": {
+      "kind": "embedded_outline",
+      "contract": "property_version_slot_contract.json",
+      "targetName": "property_version"
+    },
+    "property_type": {
+      "kind": "text_frame",
+      "textFrame": "property_type",
+      "bounds": "property_type"
+    },
+    "is_it_done": {
+      "kind": "text_frame",
+      "textFrame": "is_it_done",
+      "bounds": "is_it_done"
+    },
+    "completion_date": {
+      "kind": "text_frame",
+      "textFrame": "completion_date",
+      "bounds": "completion_date"
+    },
+    "price": {
+      "kind": "text_frame",
+      "textFrame": "price",
+      "bounds": "price"
+    },
+    "room_size": {
+      "kind": "text_frame",
+      "textFrame": "room_size",
+      "bounds": "room_size"
+    },
+    "room_type": {
+      "kind": "text_frame",
+      "textFrame": "room_type",
+      "bounds": "room_type"
+    },
+    "life_information_distance": {
+      "kind": "text_frame",
+      "textFrame": "life_information_distance",
+      "bounds": "life_information_distance"
+    },
+    "life_information_name": {
+      "kind": "text_frame",
+      "textFrame": "life_information_name",
+      "bounds": "life_information_name"
+    },
+    "walking_time": {
+      "kind": "text_frame",
+      "textFrame": "walking_time",
+      "bounds": "walking_time"
+    },
+    "station_name": {
+      "kind": "text_frame",
+      "textFrame": "station_name",
+      "bounds": "station_name"
+    },
+    "line": {
+      "kind": "text_frame",
+      "textFrame": "line",
+      "bounds": "line"
+    },
+    "railway": {
+      "kind": "text_frame",
+      "textFrame": "railway",
+      "bounds": "railway"
+    },
+    "detail": {
+      "kind": "text_frame",
+      "textFrame": "detail",
+      "bounds": "detail"
+    },
+    "point1": {
+      "kind": "text_frame",
+      "textFrame": "point1",
+      "bounds": "point1"
+    },
+    "point2": {
+      "kind": "text_frame",
+      "textFrame": "point2",
+      "bounds": "point2"
+    },
+    "point3": {
+      "kind": "text_frame",
+      "textFrame": "point3",
+      "bounds": "point3"
+    },
+    "room_name": {
+      "kind": "text_frame",
+      "textFrame": "room_name",
+      "bounds": "room_name"
+    }
+  },
+  "derivedBindings": {
+    "completionStatusDisplay": {
+      "target": "completion_date",
+      "sources": [
+        "completion_date",
+        "is_it_done"
+      ],
+      "operation": "join_nonempty",
+      "separator": "\n"
+    }
+  },
+  "templateDerivedFields": {
+    "address": {
+      "kind": "property_path",
+      "sourcePath": "property.address",
+      "target": "address",
+      "operation": "japaneseAddressOverview"
+    }
+  },
+  "photoSlots": {
+    "count": 4,
+    "rootLayer": "画像",
+    "targets": [
+      "img_living",
+      "img_bathroom",
+      "img_powderroom",
+      "img_kitchen"
+    ],
+    "contract": "image_replace.config.json",
+    "placementMode": "non_destructive_full_source",
+    "missingAssetPolicy": "remove-matched-item"
+  },
+  "plan": {
+    "enabled": true,
+    "targetLayer": "__plan_bounds_debug__",
+    "targetName": "plan",
+    "cleanupLayer": "図面",
+    "destinationLayer": "図面",
+    "fitMode": "cover",
+    "alignAnchor": "CENTER",
+    "clipToBounds": true,
+    "missingAssetPolicy": "cleanup-source"
+  },
+  "dynamicPropertyVersion": {
+    "enabled": true,
+    "contract": "property_version_slot_contract.json",
+    "sourceMode": "embedded_outline_slots_v1",
+    "variants": [
+      "RENOVATION",
+      "REFORM"
+    ],
+    "emptyValue": "omit",
+    "unknownValue": "error",
+    "runtimeScaling": false,
+    "alignment": "visible_bounds_center"
+  },
+  "dynamicEquipment": {
+    "enabled": true,
+    "contract": "equipment_slot_contract.json",
+    "sourceMode": "embedded_library_slots_v1",
+    "supportedItemIds": [
+      "system_kitchen",
+      "unit_bath",
+      "washstand",
+      "toilet",
+      "fittings",
+      "dishwasher",
+      "all_wallpaper",
+      "flooring",
+      "house_cleaning"
+    ],
+    "emptyGroupLabel": "omit",
+    "unknownValue": "error",
+    "runtimeScaling": false,
+    "alignment": "visible_bounds_center"
+  },
+  "optionalCapabilities": {
+    "bandOverride": true,
+    "qr": false
+  },
+  "resolutionRules": {
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false,
+    "contentSearchFallback": false,
+    "duplicateTargetBehavior": "hard_error",
+    "missingTargetBehavior": "hard_error",
+    "unknownCanonicalFieldBehavior": "hard_error"
+  }
+}

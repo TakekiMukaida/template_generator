@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "runtimeTemplateKey": "normal-01",
+  "version": "2026.07.31.1",
+  "predecessorVersion": "2026.07.30.6",
+  "sourceAi": "templates/normal-01/2026.07.30.6/base_templete.ai",
+  "sourceAiSha256": "7b5d50b7bcb0bde5d484df9040925fa2277308ebba369773615c27d668603f00",
+  "candidateAi": "templates/normal-01/2026.07.31.1/base_templete.ai",
+  "candidateAiSha256": "7b5d50b7bcb0bde5d484df9040925fa2277308ebba369773615c27d668603f00",
+  "sourceAiUnchanged": true,
+  "sourceCommitBacked": false,
+  "sourceCommit": null,
+  "transformation": {
+    "kind": "enable_optional_band_override",
+    "bandOverride": true,
+    "visualAssetChanged": false,
+    "sourceAiSha256": "7b5d50b7bcb0bde5d484df9040925fa2277308ebba369773615c27d668603f00",
+    "runtimeBehavior": {
+      "selectedBand": "import into layer 帯",
+      "unselectedBand": "skip without WARN"
+    },
+    "regressionCause": "v304 disabled the template capability to suppress a missing optional asset warning, which also blocked selected band assets"
+  },
+  "runtime": {
+    "repository": "residential-flyer",
+    "observedCommit": "972f92308047d710f9bd5177b26145d2f2467fe4",
+    "worktreeClean": true,
+    "overlappingRuntimeChangesDetected": false,
+    "commonRuntimeChangedForThisVersion": true,
+    "runtimeProfile": "strict-named-contract-v1",
+    "illustratorJsxSha256": "f81d0aacde53188ce1f6105519c504b59085d158d778cdc74f9a0419dc9cd891",
+    "exporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935"
+  },
+  "localValidation": {
+    "releaseContract": "pending",
+    "strictIllustratorAudit": "pending",
+    "equipmentContractAudit": "pending",
+    "propertyVersionAudit": "pending",
+    "fontAudit": "pending",
+    "namedContractBuild": "pending",
+    "canonicalFixtures": "pending",
+    "fullCapabilityFixture": "pending",
+    "emptyOptionalFixture": "pending",
+    "visualReview": "pending"
+  },
+  "evidence": {
+    "root": "work/normal-01-v307-20260731/evidence"
+  },
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false
+}
