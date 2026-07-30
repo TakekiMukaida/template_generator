@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "version": "2026.07.30.5",
+  "targetTextFrame": "property_type",
+  "referenceText": "新規リノベーション物件",
+  "requireLiveText": true,
+  "font": {
+    "family": "源雲明朝",
+    "style": "SB",
+    "postScriptName": "GenWanMin2JP-SB"
+  },
+  "fill": {
+    "spotName": "C=65 M=70 Y=35 K=0",
+    "tint": 100
+  },
+  "characterTransforms": {
+    "horizontalScale": 103.921,
+    "verticalScale": 100
+  },
+  "measuredTypography": {
+    "fontSizePt": 17.114,
+    "tracking": 76
+  },
+  "forbiddenOutlineGroup": "背景/property_type__renovation_outline",
+  "fontIdentification": {
+    "method": "normalized_glyph_raster_shape_comparison",
+    "selectedMeanRmse": 0.31745,
+    "alternatives": {
+      "HiraMinProN-W6": 0.335016,
+      "GenWanMin2JP-M": 0.339073,
+      "HiraMinProN-W3": 0.386079
+    }
+  },
+  "sourceOutline": {
+    "version": "2026.07.30.1",
+    "groupName": "property_type__renovation_outline",
+    "aiSha256": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
+    "inkBounds": {
+      "left": 420.794,
+      "top": -155.978,
+      "right": 603.338,
+      "bottom": -171.912,
+      "width": 182.545,
+      "height": 15.934
+    }
+  },
+  "inkBoundsTolerancePt": 0.1,
+  "sourceOutlineWhiteDifference": {
+    "status": "pass",
+    "sourceWhitePixelCount": 11341,
+    "candidateWhitePixelCount": 10711,
+    "exactOverlapPixelCount": 7692,
+    "absoluteDifferencePixelCount": 6668,
+    "intersectionOverUnionPercent": 53.5655,
+    "dicePercent": 69.7624,
+    "whitePixelRatioPercent": 94.4449,
+    "widthDeltaPx": 0,
+    "heightDeltaPx": 0,
+    "renderDpi": 300,
+    "thresholds": {
+      "minimumIntersectionOverUnionPercent": 50.0,
+      "minimumWhitePixelRatioPercent": 90.0,
+      "maximumWhitePixelRatioPercent": 110.0,
+      "maximumAbsoluteWidthDeltaPx": 4,
+      "maximumAbsoluteHeightDeltaPx": 2
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "runtimeTemplateKey": "normal-01",
+  "version": "2026.07.30.5",
+  "predecessorVersion": "2026.07.30.4",
+  "sourceAi": "templates/normal-01/2026.07.30.4/base_templete.ai",
+  "sourceAiSha256": "ab39465a1e995c6564c0ed2e54e28d3a52a835d6e64191428d8de8a2ce2ae37a",
+  "candidateAi": "templates/normal-01/2026.07.30.5/base_templete.ai",
+  "candidateAiSha256": "7b5d50b7bcb0bde5d484df9040925fa2277308ebba369773615c27d668603f00",
+  "sourceAiUnchanged": false,
+  "sourceCommitBacked": false,
+  "sourceCommit": null,
+  "transformation": {
+    "kind": "fit_property_type_live_text_to_source_outline_ink_bounds",
+    "targetTextFrame": "property_type",
+    "referenceText": "新規リノベーション物件",
+    "fontPostScriptName": "GenWanMin2JP-SB",
+    "fontSizePt": 17.114,
+    "horizontalScale": 103.921,
+    "verticalScale": 100,
+    "tracking": 76,
+    "fillSpotName": "C=65 M=70 Y=35 K=0",
+    "fillTint": 100,
+    "sourceOutlineVersion": "2026.07.30.1",
+    "sourceOutlineAiSha256": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
+    "sourceInkBounds": {
+      "left": 420.794,
+      "top": -155.978,
+      "right": 603.338,
+      "bottom": -171.912,
+      "width": 182.545,
+      "height": 15.934
+    },
+    "candidateInkBounds": {
+      "left": 420.793,
+      "top": -155.978,
+      "right": 603.413,
+      "bottom": -171.912,
+      "width": 182.62,
+      "height": 15.934
+    },
+    "outlined": false,
+    "forbiddenOutlineGroup": "背景/property_type__renovation_outline",
+    "lineBreakJoiner": "",
+    "authoringScript": "scripts/20260730131500_repair_normal_01_property_type_ink_bounds.jsx",
+    "authoringScriptSha256": "681cfc098d63c6b4263691a9353521b345ebdfd878b4d7d7db7a4eabf88ab164",
+    "evaluationScript": "scripts/20260730134000_evaluate_normal_01_property_type_white_difference.rb",
+    "evaluationScriptSha256": "e276f88ef12d8754da2cc772016b4a5143c5a1c80f9de15bc45e3a65d03cdb2f",
+    "whiteDifferenceMetrics": {
+      "status": "pass",
+      "failures": [
+
+      ],
+      "sourceWhitePixelCount": 11341,
+      "candidateWhitePixelCount": 10711,
+      "exactOverlapPixelCount": 7692,
+      "unionPixelCount": 14360,
+      "absoluteDifferencePixelCount": 6668,
+      "intersectionOverUnionPercent": 53.5655,
+      "dicePercent": 69.7624,
+      "whitePixelRatioPercent": 94.4449,
+      "widthDeltaPx": 0,
+      "heightDeltaPx": 0,
+      "thresholds": {
+        "minimumIntersectionOverUnionPercent": 50.0,
+        "minimumWhitePixelRatioPercent": 90.0,
+        "maximumWhitePixelRatioPercent": 110.0,
+        "maximumAbsoluteWidthDeltaPx": 4,
+        "maximumAbsoluteHeightDeltaPx": 2
+      }
+    },
+    "aiResaved": true
+  },
+  "runtime": {
+    "repository": "residential-flyer",
+    "observedCommit": "05eb8fbd07c93f6ed065a64f48a86d00daadef5b",
+    "worktreeClean": true,
+    "overlappingRuntimeChangesDetected": false,
+    "commonRuntimeChangedForThisVersion": false,
+    "runtimeProfile": "strict-named-contract-v1",
+    "illustratorJsxSha256": "40aea5c0dda57e6461ee46007fb6a020fbc1d541a42e0a42e73cf72b20875d62",
+    "exporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935"
+  },
+  "localValidation": {
+    "releaseContract": "pending",
+    "strictIllustratorAudit": "pending",
+    "equipmentContractAudit": "pending",
+    "propertyVersionAudit": "pending",
+    "fontAudit": "pending",
+    "namedContractBuild": "pending",
+    "canonicalFixtures": "pending",
+    "fullCapabilityFixture": "pending",
+    "emptyOptionalFixture": "pending",
+    "visualReview": "pending"
+  },
+  "evidence": {
+    "root": "work/normal-01-v305-20260730/evidence",
+    "sourceOutlineWhiteDifference": "work/normal-01-v305-20260730/evidence/white-difference/white-difference-contact-sheet-300dpi.png",
+    "sourceOutlineWhiteDifferenceReport": "work/normal-01-v305-20260730/evidence/white-difference/source-outline-white-difference-report.json"
+  },
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false
+}
