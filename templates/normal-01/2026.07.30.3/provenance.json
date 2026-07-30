@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "runtimeTemplateKey": "normal-01",
+  "version": "2026.07.30.3",
+  "predecessorVersion": "2026.07.30.2",
+  "sourceAi": "templates/normal-01/2026.07.30.2/base_templete.ai",
+  "sourceAiSha256": "9f2f71d225aebd087be554bdfb9c1e0c6fb88d55b5eb47d3e58100ad73d0ed8e",
+  "candidateAi": "templates/normal-01/2026.07.30.3/base_templete.ai",
+  "candidateAiSha256": "2059d93817a9a82f7997015c885327532c65bbdaeb4fd623a1f23a05078a5f1e",
+  "sourceAiUnchanged": false,
+  "sourceCommitBacked": false,
+  "sourceCommit": "pending",
+  "transformation": {
+    "kind": "make_property_type_text_frame_print_visible",
+    "removedGroupPath": "背景/property_type__renovation_outline",
+    "removedGroupCount": 1,
+    "targetTextFrame": "property_type",
+    "originalOpacity": 0,
+    "finalOpacity": 100,
+    "templateDerivedField": "property.address -> address",
+    "completionStatusTarget": "completion_date",
+    "pickupPlacementAligned": true,
+    "fullReformDisplay": "REFORM",
+    "runtimeProfileMaterializedFrom": "manifest.capabilities.runtimeProfile",
+    "photoMissingAssetPolicy": "remove-matched-item",
+    "planMissingAssetPolicy": "cleanup-source",
+    "templateNameBranchAdded": false,
+    "aiResaved": true
+  },
+  "runtime": {
+    "repository": "residential-flyer",
+    "observedCommit": "05eb8fbd07c93f6ed065a64f48a86d00daadef5b",
+    "worktreeClean": true,
+    "overlappingRuntimeChangesDetected": false,
+    "commonRuntimeChangedForThisVersion": true,
+    "runtimeProfile": "strict-named-contract-v1",
+    "illustratorJsxSha256": "40aea5c0dda57e6461ee46007fb6a020fbc1d541a42e0a42e73cf72b20875d62",
+    "exporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935"
+  },
+  "localValidation": {
+    "releaseContract": "pass",
+    "strictIllustratorAudit": "pending",
+    "equipmentContractAudit": "pending",
+    "propertyVersionAudit": "pending",
+    "fontAudit": "pending",
+    "namedContractBuild": "pending",
+    "canonicalFixtures": "pending",
+    "fullCapabilityFixture": "pending",
+    "emptyOptionalFixture": "pending",
+    "visualReview": "pending"
+  },
+  "evidence": {
+    "root": "work/normal-01-v303-20260730/evidence",
+    "contactSheet": "work/normal-01-v303-20260730/evidence/visual/contact-sheet.png"
+  },
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false
+}
