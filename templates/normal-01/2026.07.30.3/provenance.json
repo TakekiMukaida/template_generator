@@ -9,8 +9,8 @@
   "candidateAi": "templates/normal-01/2026.07.30.3/base_templete.ai",
   "candidateAiSha256": "2059d93817a9a82f7997015c885327532c65bbdaeb4fd623a1f23a05078a5f1e",
   "sourceAiUnchanged": false,
-  "sourceCommitBacked": false,
-  "sourceCommit": "pending",
+  "sourceCommitBacked": true,
+  "sourceCommit": "8360a89424636a69265a2d25a255968d291ec09c",
   "transformation": {
     "kind": "make_property_type_text_frame_print_visible",
     "removedGroupPath": "背景/property_type__renovation_outline",
