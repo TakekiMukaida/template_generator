@@ -9,8 +9,8 @@
   "candidateAi": "templates/normal-01/2026.07.30.1/base_templete.ai",
   "candidateAiSha256": "2d002285cc6df014d62d65d3d0e246a8e5388563228e790b3d2b2e5fcd647f39",
   "sourceAiUnchanged": true,
-  "sourceCommitBacked": false,
-  "sourceCommit": null,
+  "sourceCommitBacked": true,
+  "sourceCommit": "135add7d03f954216bc48079d33277b1138a0e99",
   "transformation": {
     "kind": "sidecar_and_opt_in_api_display_contract",
     "templateDerivedField": "property.address -> address",
