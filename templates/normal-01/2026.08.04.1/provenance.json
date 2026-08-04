@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "runtimeTemplateKey": "normal-01",
+  "version": "2026.08.04.1",
+  "predecessorVersion": "2026.07.31.1",
+  "sourceAi": "templates/normal-01/2026.07.31.1/base_templete.ai",
+  "sourceAiSha256": "7b5d50b7bcb0bde5d484df9040925fa2277308ebba369773615c27d668603f00",
+  "candidateAi": "templates/normal-01/2026.08.04.1/base_templete.ai",
+  "candidateAiSha256": "7b5d50b7bcb0bde5d484df9040925fa2277308ebba369773615c27d668603f00",
+  "sourceAiUnchanged": true,
+  "sourceCommitBacked": false,
+  "sourceCommit": null,
+  "transformation": {
+    "kind": "restore_qr_capability_without_ai_change",
+    "bandOverride": true,
+    "qr": true,
+    "visualAssetChanged": false,
+    "sourceAiSha256": "7b5d50b7bcb0bde5d484df9040925fa2277308ebba369773615c27d668603f00",
+    "runtimeBehavior": {
+      "selectedBand": "import into layer 帯",
+      "selectedQr": "place into the selected band's qr_slot_meta",
+      "unselectedBand": "skip band and QR without WARN"
+    },
+    "regressionCause": "2026.07.31.1 declared QR unsupported even though the predecessor AI and the existing band QR slot remained compatible"
+  },
+  "runtime": {
+    "repository": "residential-flyer",
+    "observedCommit": "427e061e3f2c34cf07fe2d693c2d40b0da69f6e3",
+    "worktreeClean": true,
+    "overlappingRuntimeChangesDetected": false,
+    "commonRuntimeChangedForThisVersion": false,
+    "runtimeProfile": "strict-named-contract-v1",
+    "illustratorJsxSha256": "dbec8cbf269dbc97be732714e0bd5c6a8d82a126ef83c9eec18145255d5b106d",
+    "exporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935"
+  },
+  "localValidation": {
+    "releaseContract": "pending",
+    "strictIllustratorAudit": "pending",
+    "equipmentContractAudit": "pending",
+    "propertyVersionAudit": "pending",
+    "fontAudit": "pending",
+    "namedContractBuild": "pending",
+    "canonicalFixtures": "pending",
+    "fullCapabilityFixture": "pending",
+    "emptyOptionalFixture": "pending",
+    "visualReview": "pending"
+  },
+  "evidence": {
+    "root": "work/normal-01-v308-20260804/evidence"
+  },
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false
+}
