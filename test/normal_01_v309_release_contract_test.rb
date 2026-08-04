@@ -19,16 +19,16 @@ class Normal01V309ReleaseContractTest < Minitest::Test
   SOURCE_ASSET_SHA256 =
     "0ac531144b9162afb211a02862209d55645272b871bf3aba7deb4b291d824761"
   RUNTIME_COMMIT = "427e061e3f2c34cf07fe2d693c2d40b0da69f6e3"
-  SOURCE_COMMIT = nil
+  SOURCE_COMMIT = "6b42e85e6cc655320f21bf9b398001d12b9fe6cd"
 
-  def test_release_identity_is_unpublished_and_source_commit_pending
+  def test_release_identity_is_unpublished_and_source_commit_pinned
     manifest = read_json("manifest.json")
 
     assert_equal "normal-01", manifest.fetch("templateId")
     assert_equal VERSION, manifest.fetch("version")
     assert_equal RUNTIME_COMMIT, manifest.fetch("runtimeCommit")
     assert_equal SOURCE_COMMIT, manifest.fetch("sourceCommit")
-    assert_equal true, manifest.fetch("sourceCommitPending")
+    assert_equal false, manifest.fetch("sourceCommitPending")
     assert_equal false, manifest.fetch("releaseReady")
     assert_equal false, manifest.fetch("releaseApproved")
     assert_equal false, manifest.fetch("activationPerformed")

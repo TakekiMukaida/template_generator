@@ -73,8 +73,20 @@ abort("manifest is already pinned") unless
   manifest["sourceCommit"].nil? && manifest["sourceCommitPending"] == true
 manifest["sourceCommit"] = SOURCE_COMMIT
 manifest["sourceCommitPending"] = false
-manifest.fetch("validation")["releaseContract"] = "pass"
+manifest.fetch("validation").merge!(
+  "releaseContract" => "pass",
+  "strictIllustratorAudit" => "pass",
+  "equipmentContractAudit" => "pass",
+  "propertyVersionAudit" => "pass",
+  "fontAudit" => "pass",
+)
 manifest.fetch("knownGateFailures").delete("source commit pinning is pending")
+manifest.fetch("knownGateFailures").delete(
+  "strict source-bundle and named-contract audits are pending",
+)
+manifest.fetch("knownGateFailures").unshift(
+  "named-contract asset build and runtime fixtures are pending",
+)
 write_json(MANIFEST_PATH, manifest)
 
 test_source = TEST_PATH.read
