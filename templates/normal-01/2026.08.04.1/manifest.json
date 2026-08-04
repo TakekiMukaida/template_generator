@@ -3,8 +3,8 @@
   "runtimeTemplateKey": "normal-01",
   "version": "2026.08.04.1",
   "schemaVersion": 1,
-  "sourceCommit": null,
-  "sourceCommitPending": true,
+  "sourceCommit": "ba3b4442498946b97669c632a5a2f90d49d67a3b",
+  "sourceCommitPending": false,
   "sourceAiSha256": "7b5d50b7bcb0bde5d484df9040925fa2277308ebba369773615c27d668603f00",
   "files": {
     "base_templete.ai": "7b5d50b7bcb0bde5d484df9040925fa2277308ebba369773615c27d668603f00",
@@ -44,7 +44,7 @@
     "qr": true
   },
   "validation": {
-    "releaseContract": "pending",
+    "releaseContract": "pass",
     "strictIllustratorAudit": "pending",
     "equipmentContractAudit": "pending",
     "propertyVersionAudit": "pending",
@@ -73,7 +73,6 @@
   "devValidationStatus": "source_candidate",
   "releaseState": "SOURCE_CANDIDATE",
   "knownGateFailures": [
-    "sourceCommit-backed manifest validation is pending",
     "Windows DEV VM selected-band QR E2E validation is pending",
     "Windows DEV VM no-band regression is pending",
     "normal-03 strict QR-disabled regression is pending",
