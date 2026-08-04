@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "runtimeTemplateKey": "normal-01",
+  "version": "2026.08.05.1",
+  "predecessorVersion": "2026.08.04.1",
+  "sourceAi": "templates/normal-01/2026.08.04.1/base_templete.ai",
+  "sourceAiSha256": "7b5d50b7bcb0bde5d484df9040925fa2277308ebba369773615c27d668603f00",
+  "candidateAi": "templates/normal-01/2026.08.05.1/base_templete.ai",
+  "candidateAiSha256": "e9395702f4165b5d2b047e5b45f1eb4c5f120ac175457a688c72daaf14282a5e",
+  "sourceAiUnchanged": false,
+  "sourceCommitBacked": false,
+  "sourceCommit": null,
+  "transformation": {
+    "kind": "add_embedded_pipe_update_and_seven_item_layout",
+    "pipeUpdateSourceRepository": "residential-flyer",
+    "pipeUpdateSourceAi": "storage/blob-assets/equipment-icons/pipe_update.ai",
+    "pipeUpdateSourceAiSha256": "0ac531144b9162afb211a02862209d55645272b871bf3aba7deb4b291d824761",
+    "pipeUpdateStyle": "remove source tile fill and normalize foreground vectors to CMYK white",
+    "sevenItemCompactScalePercent": 78.0,
+    "runtimeScaling": false,
+    "sharedRuntimeChanged": false
+  },
+  "runtime": {
+    "repository": "residential-flyer",
+    "observedCommit": "427e061e3f2c34cf07fe2d693c2d40b0da69f6e3",
+    "commonRuntimeChangedForThisVersion": false,
+    "runtimeProfile": "strict-named-contract-v1"
+  },
+  "localValidation": {
+    "releaseContract": "pass",
+    "authoringVmBuild": "pass",
+    "authoringVmReopenAudit": "pass",
+    "emptyBaseVisualRegression": {
+      "status": "pass",
+      "normalizedRmse": 1.63852e-05,
+      "psnrDb": 130.414,
+      "threshold8PercentChangedPixels": 0
+    },
+    "strictIllustratorAudit": "pending",
+    "equipmentContractAudit": "pending",
+    "propertyVersionAudit": "pending",
+    "fontAudit": "pending",
+    "namedContractBuild": "pending",
+    "runtimeFixtures": "pending",
+    "webApplicationE2e": "pending",
+    "visualApproval": "pending"
+  },
+  "evidence": {
+    "root": "work/normal-01-v309-20260805/evidence",
+    "authoringVmRunId": "20260804163002-d41c77"
+  },
+  "windowsVmValidation": "authoring_build_pass_runtime_e2e_pending",
+  "uploaded": false,
+  "activated": false
+}
