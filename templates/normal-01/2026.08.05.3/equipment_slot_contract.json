@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "local_illustrator_complete_vm_pending",
   "templateId": "normal-01",
-  "version": "2026.08.05.1",
+  "version": "2026.08.05.3",
   "sourceMode": "embedded_library_slots_v1",
   "componentArtworkSource": "normal-01 authored fixed equipment vectors extracted from 2026.07.21.1 without palette or geometry changes",
   "layers": {

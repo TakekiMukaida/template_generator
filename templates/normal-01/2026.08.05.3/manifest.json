@@ -1,13 +1,13 @@
 {
   "templateId": "normal-01",
   "runtimeTemplateKey": "normal-01",
-  "version": "2026.08.05.1",
+  "version": "2026.08.05.3",
   "schemaVersion": 1,
-  "sourceCommit": "6b42e85e6cc655320f21bf9b398001d12b9fe6cd",
-  "sourceCommitPending": false,
-  "sourceAiSha256": "e9395702f4165b5d2b047e5b45f1eb4c5f120ac175457a688c72daaf14282a5e",
+  "sourceCommit": null,
+  "sourceCommitPending": true,
+  "sourceAiSha256": "53bc7dc6eda09f4da95eaa1234868dd38e0efe9d439ed9ad149b84fbc654116d",
   "files": {
-    "base_templete.ai": "e9395702f4165b5d2b047e5b45f1eb4c5f120ac175457a688c72daaf14282a5e",
+    "base_templete.ai": "53bc7dc6eda09f4da95eaa1234868dd38e0efe9d439ed9ad149b84fbc654116d",
     "text_layout_policy.config.json": "0a3a42f64a5ebf614d33c9cf6290b74551b09f20ab922b464e5378badf24473c",
     "image_replace.config.json": "c8cf08f0c6adb956859e1a8a0c7050b7ad254e92f1c992aee7f625106315fe5b",
     "thumbnail.jpg": "f01ea77cee50d8b080f47fb64b54931e41f4fbe3a55612a0dcc3bf686206b352"
@@ -15,14 +15,14 @@
   "sidecarFiles": {
     "bounds_display_contract.json": "2950220bc2b5fc7e474e742b04940d2b7283bf1e000fe82b4e7b012610de0f81",
     "canonical_render_contract.json": "6a6861244bb56d876207c44c38ec6af1d9382370399e64b3e9169e3aed7db984",
-    "equipment-audit.config.json": "42a2c487daa4e927872c41818f2f62ce9f9b88c641c0116fdd273b99b32e443f",
-    "equipment_slot_contract.json": "9f9da646602352846d4e72250a1fefacfe7eed4f61d414e62cff7aa3787b2c40",
+    "equipment-audit.config.json": "dd6c48a64f6231335da7275ce2054decd771aae125e77fb70265f061f90064b6",
+    "equipment_slot_contract.json": "c3ac135dd9e9a7041a8f8a75617a39306e9e7a326f3a0b0f7b9c53ab5994d7f5",
     "fixed_equipment_layer_contract.json": "3d53a2a7d62b1de5eabb45612bf8bd27006c861b25614c198c7323c8030721d7",
     "font-audit.config.json": "7151d66bf2a3d9b0f34666a1fda007389e25797b5954cd425865a8f2f80c20a5",
     "property-version-audit.config.json": "caa0a1ccbc63a48ffeb6b3551722ff9df50a0034c109628b2066ed1765786d94",
     "property_version_slot_contract.json": "d477cf4c32c35a064f5df3dd75f7f6edcd7dc28d797d89829ccdb65f81761e79",
-    "provenance.json": "944d254d29a8ebf1fac5d3ef41a3e80c245b4496fa5041c33376eadb81142716",
-    "release-notes.md": "a033a76dfba0753ee838467cdf927bd5656c0f7e048b928233fdad75577094ed",
+    "provenance.json": "678624492798201e85b17771fc081c2e64e494f227494b784975b37936bbd4dd",
+    "release-notes.md": "ba5489c8ceb8dab2fa34abe32173a9bf8086989685b9345b542437e95193d94a",
     "strict-audit.config.json": "56346335eaffb922dd759b6d5cefc147cdbc148ba261eaf0dccc11eb5ea6edfc",
     "property_type_typography_contract.json": "f7d0593513a2748867371e32244cf543a1591f2f5ac606c3ca38904e299f8387"
   },
@@ -48,7 +48,7 @@
     "strictIllustratorAudit": "pass",
     "equipmentContractAudit": "pass",
     "propertyVersionAudit": "pass",
-    "fontAudit": "pass",
+    "fontAudit": "pending",
     "namedContractBuild": "pending",
     "canonicalFixtures": "pending",
     "fullCapabilityFixture": "pending",
@@ -56,7 +56,7 @@
     "warnings": null,
     "errors": null,
     "fallbacks": null,
-    "localVisualReview": "generator_static_pass",
+    "localVisualReview": "generator_empty_visual_pass",
     "windowsVmIllustrator": "authoring_build_pass_runtime_e2e_pending",
     "publicRouteSmoke": "not_run"
   },
@@ -73,9 +73,8 @@
   "devValidationStatus": "source_candidate",
   "releaseState": "SOURCE_CANDIDATE",
   "knownGateFailures": [
-    "named-contract asset build and runtime fixtures are pending",
-    "Windows DEV VM pipe_update=true runtime E2E is pending",
-    "Web application pipe_update=true E2E is pending",
+    "source commit pinning is pending",
+    "Windows DEV VM equipment matrix runtime E2E is pending",
     "same-version user visual approval is pending",
     "same-version DEV activation approval is pending"
   ]

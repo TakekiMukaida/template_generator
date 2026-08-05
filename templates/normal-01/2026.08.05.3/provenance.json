@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "runtimeTemplateKey": "normal-01",
+  "version": "2026.08.05.3",
+  "predecessorVersion": "2026.08.05.1",
+  "sourceAi": "templates/normal-01/2026.08.05.1/base_templete.ai",
+  "sourceAiSha256": "e9395702f4165b5d2b047e5b45f1eb4c5f120ac175457a688c72daaf14282a5e",
+  "candidateAi": "templates/normal-01/2026.08.05.3/base_templete.ai",
+  "candidateAiSha256": "53bc7dc6eda09f4da95eaa1234868dd38e0efe9d439ed9ad149b84fbc654116d",
+  "sourceAiUnchanged": false,
+  "sourceCommitBacked": false,
+  "sourceCommit": null,
+  "transformation": {
+    "kind": "scale_embedded_normal_equipment_safe_area",
+    "componentIds": [
+      "system_kitchen",
+      "unit_bath",
+      "washstand",
+      "toilet",
+      "fittings",
+      "dishwasher",
+      "pipe_update"
+    ],
+    "scalePercent": 90.0,
+    "allNormalComponentsPreScaled": true,
+    "sevenItemCompactVariantsUnchanged": true,
+    "runtimeScaling": false,
+    "sharedRuntimeChanged": false
+  },
+  "runtime": {
+    "repository": "residential-flyer",
+    "observedCommit": "427e061e3f2c34cf07fe2d693c2d40b0da69f6e3",
+    "commonRuntimeChangedForThisVersion": false,
+    "runtimeProfile": "strict-named-contract-v1"
+  },
+  "localValidation": {
+    "releaseContract": "pass",
+    "authoringVmBuild": "pass",
+    "authoringVmReopenAudit": "pass",
+    "emptyBaseVisualRegression": {
+      "status": "pass",
+      "threshold8PercentChangedPixels": 0
+    },
+    "equipmentMatrixRuntimeFixtures": "pending",
+    "strictIllustratorAudit": "pass",
+    "equipmentContractAudit": "pass",
+    "propertyVersionAudit": "pass",
+    "fontAudit": "pending",
+    "namedContractBuild": "pending",
+    "runtimeFixtures": "pending",
+    "webApplicationE2e": "user_operated_pending",
+    "visualApproval": "pending"
+  },
+  "evidence": {
+    "root": "work/normal-01-v311-20260805/evidence",
+    "authoringVmRunId": "20260805131102-a1cc1c",
+    "v310RuntimeMatrixReport": "../residential-flyer/output/pdf/normal-01-2026.08.05.2-equipment-matrix/release-gate.json",
+    "staticAuditRunId": "20260805132102-6b127a"
+  },
+  "windowsVmValidation": "authoring_build_pass_runtime_e2e_pending",
+  "uploaded": false,
+  "activated": false
+}

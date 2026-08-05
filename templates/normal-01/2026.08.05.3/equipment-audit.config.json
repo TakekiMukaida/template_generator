@@ -1,6 +1,6 @@
 {
   "inputAi": "base_templete.ai",
-  "outputJson": "../../../work/normal-01-v309-20260805/evidence/source-bundle-v309-equipment-audit.json",
+  "outputJson": "../../../work/normal-01-v311-20260805/evidence/static-audits/equipment-audit.json",
   "layers": {
     "library": "__equipment_library__",
     "slots": "__equipment_slots__",
