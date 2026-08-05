@@ -3,8 +3,8 @@
   "runtimeTemplateKey": "normal-01",
   "version": "2026.08.05.3",
   "schemaVersion": 1,
-  "sourceCommit": null,
-  "sourceCommitPending": true,
+  "sourceCommit": "3133ef77a6f97e508ef6f9e4697657818fa8510e",
+  "sourceCommitPending": false,
   "sourceAiSha256": "53bc7dc6eda09f4da95eaa1234868dd38e0efe9d439ed9ad149b84fbc654116d",
   "files": {
     "base_templete.ai": "53bc7dc6eda09f4da95eaa1234868dd38e0efe9d439ed9ad149b84fbc654116d",
@@ -73,7 +73,6 @@
   "devValidationStatus": "source_candidate",
   "releaseState": "SOURCE_CANDIDATE",
   "knownGateFailures": [
-    "source commit pinning is pending",
     "Windows DEV VM equipment matrix runtime E2E is pending",
     "same-version user visual approval is pending",
     "same-version DEV activation approval is pending"
