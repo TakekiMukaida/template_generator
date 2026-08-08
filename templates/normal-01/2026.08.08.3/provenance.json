@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-01",
+  "runtimeTemplateKey": "normal-01",
+  "version": "2026.08.08.3",
+  "predecessorVersion": "2026.08.08.2",
+  "sourceAi": "templates/normal-01/2026.08.08.2/base_templete.ai",
+  "sourceAiSha256": "f8f7f304640714480d71f6f3ace88228ca8f67623c1eb6e0e491236e569fe215",
+  "candidateAi": "templates/normal-01/2026.08.08.3/base_templete.ai",
+  "candidateAiSha256": "f8f7f304640714480d71f6f3ace88228ca8f67623c1eb6e0e491236e569fe215",
+  "sourceAiUnchanged": true,
+  "sourceCommitBacked": false,
+  "sourceCommit": null,
+  "transformation": {
+    "kind": "use_point3_logical_bound_for_runtime_placement",
+    "point3PreserveSourceFramePlacementBefore": true,
+    "point3PreserveSourceFramePlacementAfter": false,
+    "point3LogicalBoundWidth": 117.881,
+    "point3MinimumFontSize": 6,
+    "candidateAiBytes": 3740206,
+    "candidateAiUnchanged": true,
+    "sharedRuntimeChanged": false
+  },
+  "runtime": {
+    "repository": "residential-flyer",
+    "observedCommit": "7b83b5bbd9ca82427c90aee1e7037525e4c748ac",
+    "illustratorJsxSha256": "b9817bb18a3322efaa65d9ea6edca253a6a0020d074ef0325214331ae181c56a",
+    "commonRuntimeChangedForThisVersion": false,
+    "runtimeProfile": "strict-named-contract-v1"
+  },
+  "localValidation": {
+    "releaseContract": "pass",
+    "authoringAiInheritedUnchanged": "pass",
+    "strictIllustratorAuditInheritedFromIdenticalAi": "pass",
+    "point3PlacementWindowsVmExperiment": "pass",
+    "point3PlacementWindowsVmRunId": "20260808052820-faf1e4",
+    "point3PlacementWindowsVmFits": true,
+    "point3PlacementWindowsVmOverflow": 0,
+    "namedContractBuild": "pending",
+    "windowsVmMultiPropertyFixtures": "pending",
+    "windowsVmEquipmentFixtures": "pending",
+    "webApplicationE2e": "pending",
+    "visualApproval": "pending"
+  },
+  "evidence": {
+    "runtimeExperimentRepository": "residential-flyer",
+    "runtimeExperiment": "outputs/illustrator-adhoc/20260808052820-faf1e4/adjusted_text_bounds.json"
+  },
+  "windowsVmValidation": "pending",
+  "uploaded": false,
+  "activated": false
+}
