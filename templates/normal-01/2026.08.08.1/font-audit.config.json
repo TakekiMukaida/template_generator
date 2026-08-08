@@ -1,0 +1,10 @@
+{
+  "overwriteOutputs": false,
+  "label": "normal-01-2026.08.08.1",
+  "inputAi": "base_templete.ai",
+  "outputJson": "../../../work/normal-01-v313-20260808/attempt-05/evidence/static-audits/font-audit.json",
+  "requiredAbsent": [
+    "PA1MinchoStdN-Bold",
+    "PAotoGothicStdN-Regular"
+  ]
+}

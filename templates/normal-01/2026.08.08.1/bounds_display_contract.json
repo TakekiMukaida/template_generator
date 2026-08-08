@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "purpose": "runtime_contract_hidden_nonprinting",
+  "layers": {
+    "planBounds": {
+      "name": "__plan_bounds_debug__",
+      "visible": false,
+      "printable": false,
+      "itemCount": 1,
+      "itemNames": [
+        "plan"
+      ]
+    },
+    "textBounds": {
+      "name": "__text_bounds_debug__",
+      "visible": false,
+      "printable": false,
+      "itemCount": 19,
+      "itemOrder": [
+        "room_name",
+        "point1",
+        "point2",
+        "point3",
+        "detail",
+        "price",
+        "walking_time",
+        "station_name",
+        "room_size",
+        "room_type",
+        "property_type",
+        "life_information_name",
+        "life_information_distance",
+        "railway",
+        "line",
+        "completion_date",
+        "is_it_done",
+        "address",
+        "property_version"
+      ]
+    }
+  },
+  "rules": {
+    "preserveGeometricBounds": true,
+    "preserveNames": true,
+    "illustratorGuides": false,
+    "basePdfIncludesBounds": false,
+    "runtimeRemovesContractLayers": true
+  }
+}
