@@ -1,0 +1,83 @@
+{
+  "templateId": "normal-01",
+  "runtimeTemplateKey": "normal-01",
+  "version": "2026.08.08.2",
+  "schemaVersion": 1,
+  "sourceCommit": null,
+  "sourceCommitPending": true,
+  "sourceAiSha256": "f8f7f304640714480d71f6f3ace88228ca8f67623c1eb6e0e491236e569fe215",
+  "files": {
+    "base_templete.ai": "f8f7f304640714480d71f6f3ace88228ca8f67623c1eb6e0e491236e569fe215",
+    "text_layout_policy.config.json": "bb3c5edccde3dfa1071359390e1ee62942ecdb28571f518f59d2f2906f717fac",
+    "image_replace.config.json": "c5cf3095dc1f9816486207f943a4778dda888f08d96760a2487fb8de7dad7ab3",
+    "thumbnail.jpg": "f01ea77cee50d8b080f47fb64b54931e41f4fbe3a55612a0dcc3bf686206b352"
+  },
+  "sidecarFiles": {
+    "bounds_display_contract.json": "2950220bc2b5fc7e474e742b04940d2b7283bf1e000fe82b4e7b012610de0f81",
+    "canonical_render_contract.json": "6a6861244bb56d876207c44c38ec6af1d9382370399e64b3e9169e3aed7db984",
+    "equipment-audit.config.json": "e0ff2ae6fe352868a56b928d7808233f9f46a1d5d55b4014b96ccd4458bf2daf",
+    "equipment_slot_contract.json": "e16ec3472ae05a57f9eeb92dd64edcec1b3f3787577826071194cf28c8ba3202",
+    "fixed_equipment_layer_contract.json": "3d53a2a7d62b1de5eabb45612bf8bd27006c861b25614c198c7323c8030721d7",
+    "font-audit.config.json": "84fdca58331e7149ee83e92d83961e1a9e22b9b49967a5fc96ce7097cc71f762",
+    "property-version-audit.config.json": "a4313468b7c1e5661761972367019a624eda90f96b16ef420855299b239775be",
+    "property_version_slot_contract.json": "d477cf4c32c35a064f5df3dd75f7f6edcd7dc28d797d89829ccdb65f81761e79",
+    "provenance.json": "eb07fb018d7f15d7edab896631626c2b05c617cb8b2c6470d96d7ee11027e024",
+    "release-notes.md": "5335a78fde054d4e3ac22198fe0db66078f2f33620bd84793b16fb82147e3a19",
+    "strict-audit.config.json": "f2b8c0d6a1090ed46506606ba9954afcba2df83341f00fc6bb44d9f7e6e5ea46",
+    "property_type_typography_contract.json": "f7d0593513a2748867371e32244cf543a1591f2f5ac606c3ca38904e299f8387"
+  },
+  "capabilities": {
+    "runtimeProfile": "strict-named-contract-v1",
+    "canonicalLogicalFields": 18,
+    "derivedTextTargets": 2,
+    "physicalTextFrames": 18,
+    "vectorPropertyVersion": true,
+    "propertyVersionVariants": [
+      "RENOVATION",
+      "REFORM"
+    ],
+    "photoSlots": 4,
+    "plan": true,
+    "dynamicEquipment": true,
+    "supportedEquipmentItems": 10,
+    "bandOverride": true,
+    "qr": true
+  },
+  "validation": {
+    "releaseContract": "pass",
+    "strictIllustratorAudit": "pass",
+    "equipmentContractAudit": "pass",
+    "propertyVersionAudit": "pass",
+    "fontAudit": "pending",
+    "namedContractBuild": "pending",
+    "canonicalFixtures": "pending",
+    "fullCapabilityFixture": "pending",
+    "emptyOptionalFixture": "pending",
+    "multiPropertyFixtures": "pending",
+    "warnings": 0,
+    "errors": 0,
+    "fallbacks": 0,
+    "localVisualReview": "paired_300dpi_pass_no_visible_artwork_change",
+    "windowsVmIllustrator": "pending",
+    "publicRouteSmoke": "not_run"
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "activationPerformed": false,
+  "uploaded": false,
+  "sharedRuntimeChanged": false,
+  "runtimeCommit": "7b83b5bbd9ca82427c90aee1e7037525e4c748ac",
+  "illustratorJsxSha256": "b9817bb18a3322efaa65d9ea6edca253a6a0020d074ef0325214331ae181c56a",
+  "exporterProfile": "named-contract-v2",
+  "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935",
+  "devValidationStatus": "source_candidate",
+  "releaseState": "SOURCE_CANDIDATE",
+  "knownGateFailures": [
+    "source commit pinning is pending",
+    "named-contract build is pending",
+    "Windows DEV VM multi-property and equipment runtime E2E are pending",
+    "same-version user visual approval is pending",
+    "same-version DEV activation approval is pending"
+  ]
+}
