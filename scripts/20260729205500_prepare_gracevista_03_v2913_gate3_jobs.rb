@@ -9,18 +9,27 @@ require "json"
 require "pathname"
 
 ROOT = Pathname(__dir__).parent
-VERSION = "2026.07.29.13"
-AI_SHA = "0c2c1249015dbae9ce05884c03902728902bf64435311fdd6fc6f80b70725abd"
-RUNTIME_JSX_SHA = "74174826c27d27dd02a9df7637752da37b9e4c224cf24f1fd6f60f292eb271ac"
+VERSION = ENV.fetch("GRACEVISTA_VERSION", "2026.07.29.13")
+AI_SHA = ENV.fetch(
+  "GRACEVISTA_AI_SHA256",
+  "0c2c1249015dbae9ce05884c03902728902bf64435311fdd6fc6f80b70725abd",
+)
+RUNTIME_JSX_SHA = ENV.fetch(
+  "GRACEVISTA_RUNTIME_JSX_SHA256",
+  "74174826c27d27dd02a9df7637752da37b9e4c224cf24f1fd6f60f292eb271ac",
+)
 SOURCE_DIR = ROOT.join("templates/gracevista-3", VERSION)
 WORK_DIR = ROOT.join("work/gracevista-3-#{VERSION}-candidate")
 DERIVED_DIR = WORK_DIR.join("derived")
 GATE2_SUMMARY = WORK_DIR.join("evidence/gate2/gate2-summary.json")
 JOBS_DIR = WORK_DIR.join("evidence/gate3/jobs")
 RUNTIME_JSX = Pathname(
-  "/Users/takekimukaida/.codex/worktrees/" \
-    "gracevista-runtime-capabilities-20260729/residential-flyer/" \
-    "packages/backend/illustrator/dist/inject_content_to_final_output.jsx",
+  ENV.fetch(
+    "GRACEVISTA_RUNTIME_JSX",
+    "/Users/takekimukaida/.codex/worktrees/" \
+      "gracevista-runtime-capabilities-20260729/residential-flyer/" \
+      "packages/backend/illustrator/dist/inject_content_to_final_output.jsx",
+  ),
 )
 PHOTO_SOURCE = Pathname(
   "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/" \
@@ -51,10 +60,7 @@ CASE_SPECS = {
   },
   "long" => {
     text: "long",
-    equipment: %w[
-      system_kitchen unit_bath washstand toilet fittings dishwasher
-      all_wallpaper flooring house_cleaning
-    ],
+    equipment: :all,
     media: true,
   },
   "empty" => {text: "empty", equipment: [], media: false},
@@ -69,12 +75,6 @@ CASE_SPECS = {
     equipment: %w[unknown_component],
     media: false,
     expected_error: "equipment_embedded_unknown_component",
-  },
-  "equipment-malformed" => {
-    text: "normal-renovation",
-    equipment: :malformed,
-    media: false,
-    expected_error: "equipment_selection_invalid",
   },
   "repeat-a" => {
     text: "normal-renovation",
@@ -172,9 +172,10 @@ CASE_SPECS.each do |case_id, spec|
   adjusted["displayRunsMap"] = {}
   adjusted["layoutDirectives"] = {}
   selected = spec.fetch(:equipment)
-  if selected == :malformed
-    adjusted["equipmentSelection"] = "system_kitchen"
-    selected_for_manifest = ["malformed:string"]
+  if selected == :all
+    selected = item_ids
+    adjusted["equipmentSelection"] = item_ids.to_h { |id| [id, true] }
+    selected_for_manifest = selected
   else
     adjusted["equipmentSelection"] = item_ids.to_h { |id| [id, selected.include?(id)] }
     selected.each do |id|

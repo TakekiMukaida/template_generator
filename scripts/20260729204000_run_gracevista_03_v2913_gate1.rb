@@ -11,8 +11,11 @@ require "pathname"
 require_relative "../lib/residential_flyer_local"
 
 ROOT = Pathname(__dir__).parent
-VERSION = "2026.07.29.13"
-AI_SHA256 = "0c2c1249015dbae9ce05884c03902728902bf64435311fdd6fc6f80b70725abd"
+VERSION = ENV.fetch("GRACEVISTA_VERSION", "2026.07.29.13")
+AI_SHA256 = ENV.fetch(
+  "GRACEVISTA_AI_SHA256",
+  "0c2c1249015dbae9ce05884c03902728902bf64435311fdd6fc6f80b70725abd",
+)
 SOURCE_DIR = ROOT.join("templates", "gracevista-3", VERSION)
 EVIDENCE_DIR = ROOT.join(
   "work",
@@ -137,13 +140,27 @@ calls << {
 }
 
 equipment_output = EVIDENCE_DIR.join("equipment-audit.json")
+equipment_contract = JSON.parse(
+  SOURCE_DIR.join("equipment_slot_contract.json").read,
+)
+equipment_contract.fetch("groups").each_value do |group|
+  additional_component_ids = group.fetch("variants", {}).flat_map do |variant_id, variant|
+    variant.fetch("componentIds", []).map do |component_id|
+      "#{component_id}__#{variant_id}"
+    end
+  end
+  group["orderedItemComponentIds"] =
+    (group.fetch("orderedItemComponentIds") + additional_component_ids).uniq
+end
+equipment_audit_contract = EVIDENCE_DIR.join("equipment-audit-contract.json")
+write_json(equipment_audit_contract, equipment_contract)
 calls << {
   "id" => "equipment",
   "result" => run_jsx(
     EQUIPMENT_AUDIT_JSX,
     [
       INPUT_AI,
-      SOURCE_DIR.join("equipment_slot_contract.json"),
+      equipment_audit_contract,
       equipment_output,
     ],
   ),

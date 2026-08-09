@@ -14,8 +14,11 @@ require_relative "../lib/residential_flyer_local"
 $stdout.sync = true
 
 ROOT = Pathname(__dir__).parent
-VERSION = "2026.07.29.13"
-AI_SHA = "0c2c1249015dbae9ce05884c03902728902bf64435311fdd6fc6f80b70725abd"
+VERSION = ENV.fetch("GRACEVISTA_VERSION", "2026.07.29.13")
+AI_SHA = ENV.fetch(
+  "GRACEVISTA_AI_SHA256",
+  "0c2c1249015dbae9ce05884c03902728902bf64435311fdd6fc6f80b70725abd",
+)
 WORK_DIR = ROOT.join("work/gracevista-3-#{VERSION}-candidate")
 JOBS_DIR = WORK_DIR.join("evidence/gate3/jobs")
 SUMMARY_PATH = WORK_DIR.join("evidence/gate3/gate3-summary.json")
@@ -33,7 +36,6 @@ CASE_IDS = %w[
   life-4
   life-5
   equipment-unknown
-  equipment-malformed
   repeat-a
   repeat-b
 ].freeze
@@ -114,11 +116,18 @@ end
 
 def launch_fresh_illustrator
   quit_illustrator
-  _stdout, stderr, status = Open3.capture3(
-    "osascript",
-    "-e",
-    'tell application id "com.adobe.illustrator" to launch',
-  )
+  stderr = ""
+  status = nil
+  3.times do |attempt|
+    _stdout, stderr, status = Open3.capture3(
+      "osascript",
+      "-e",
+      'tell application id "com.adobe.illustrator" to launch',
+    )
+    break if status.success?
+
+    sleep(attempt + 1)
+  end
   raise "Illustrator launch failed: #{stderr}" unless status.success?
   raise "Illustrator did not launch" unless
     wait_for(-> { !illustrator_pid.nil? }, 30)
@@ -348,6 +357,10 @@ summary = {
   "sourceAiSha256After" => sha256(SOURCE_AI),
   "runtimeJsxSha256" =>
     JSON.parse(JOBS_DIR.join("source/job-manifest.json").read).fetch("runtimeJsxSha256"),
+  "apiInputValidation" =>
+    JSON.parse(
+      WORK_DIR.join("evidence/gate2/gate2-summary.json").read,
+    ).fetch("actualApiPytest"),
   "caseOrder" => CASE_IDS,
   "processFreshCaseCount" => case_results.length,
   "cases" => case_results,

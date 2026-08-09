@@ -10,10 +10,19 @@ require "open3"
 require "pathname"
 
 ROOT = Pathname(__dir__).parent
-VERSION = "2026.07.29.13"
-AI_SHA = "0c2c1249015dbae9ce05884c03902728902bf64435311fdd6fc6f80b70725abd"
-RUNTIME_COMMIT = "7b05bebb179edb5c5595b1b51028d42da58a4d59"
-RUNTIME_JSX_SHA = "74174826c27d27dd02a9df7637752da37b9e4c224cf24f1fd6f60f292eb271ac"
+VERSION = ENV.fetch("GRACEVISTA_VERSION", "2026.07.29.13")
+AI_SHA = ENV.fetch(
+  "GRACEVISTA_AI_SHA256",
+  "0c2c1249015dbae9ce05884c03902728902bf64435311fdd6fc6f80b70725abd",
+)
+RUNTIME_COMMIT = ENV.fetch(
+  "GRACEVISTA_RUNTIME_COMMIT",
+  "7b05bebb179edb5c5595b1b51028d42da58a4d59",
+)
+RUNTIME_JSX_SHA = ENV.fetch(
+  "GRACEVISTA_RUNTIME_JSX_SHA256",
+  "74174826c27d27dd02a9df7637752da37b9e4c224cf24f1fd6f60f292eb271ac",
+)
 SOURCE_DIR = ROOT.join("templates/gracevista-3", VERSION)
 EVIDENCE_DIR = ROOT.join("work/gracevista-3-#{VERSION}-candidate/evidence/gate2")
 RUNTIME_ROOT = Pathname(
@@ -118,6 +127,27 @@ def run_actual_adapter(contract_path, cases_path)
   raise "actual adapter matrix failed: #{stderr}" unless status.success?
 
   JSON.parse(stdout)
+end
+
+def run_api_pytest(runtime_root, evidence_dir)
+  command = [
+    "docker", "run", "--rm",
+    "-v", "#{runtime_root.join('packages/backend/api')}:/app:ro",
+    "-v", "residential-flyer_api_venv:/app/.venv",
+    "-w", "/app",
+    "residential-flyer-api:latest",
+    "uv", "run", "--no-sync", "pytest", "-q",
+    "tests/test_content_resolution_resolver.py",
+    "tests/test_illustrator_jobs_service.py",
+    "tests/test_equipment_icon_layout_prototype.py",
+    "tests/test_flyer_routes.py::UpdateFlyerEquipmentSelectionValidationTests",
+  ]
+  stdout, stderr, status = Open3.capture3(*command)
+  output = [stdout, stderr].reject(&:empty?).join("\n")
+  evidence_dir.join("pinned-api-pytest.txt").write(output)
+  raise "pinned API pytest failed: #{output}" unless status.success?
+
+  output
 end
 
 source_ai = SOURCE_DIR.join("base_templete.ai")
@@ -248,7 +278,10 @@ equipment_inputs = {
   "one" => [supported_equipment.first],
   "partial" => [supported_equipment[0], supported_equipment[3], supported_equipment[6]],
   "all" => supported_equipment,
-  "unknown" => ["pipe_update"],
+  "unknown" => [
+    equipment.dig("commonApi", "unsupportedItemIds")&.first ||
+      "unknown_component"
+  ],
   "malformed" => "system_kitchen",
   "repeat" => ["toilet", "toilet", "flooring"],
 }
@@ -293,8 +326,11 @@ final_key_issues = valid_text_outputs.flat_map do |entry|
   unknown = keys - physical
   unknown.map { |key| "#{entry.fetch('id')}: unknown final key #{key}" }
 end
-pytest_text = EVIDENCE_DIR.join("pinned-api-pytest.txt").read
-pytest_pass = pytest_text.include?("128 passed")
+pytest_text = run_api_pytest(RUNTIME_ROOT, EVIDENCE_DIR)
+pytest_summary = pytest_text.lines.grep(/\bpassed\b/).last&.strip
+pytest_pass = !pytest_summary.nil? &&
+  pytest_summary.match?(/\b\d+ passed\b/) &&
+  !pytest_summary.match?(/\b(?:failed|error)s?\b/)
 all_pass =
   text_results.all? { |entry| entry["pass"] } &&
   equipment_results.all? { |entry| entry["pass"] } &&
@@ -315,11 +351,12 @@ report = {
   "runtimeJsxSha256" => RUNTIME_JSX_SHA,
   "actualApiPytest" => {
     "status" => pytest_pass ? "pass" : "fail",
-    "summary" => pytest_text.lines.grep(/passed/).last&.strip,
+    "summary" => pytest_summary,
     "scope" => [
       "content_resolution_resolver",
       "illustrator_jobs_service",
       "equipment_icon_layout_prototype",
+      "flyer_equipment_selection_validation",
     ],
   },
   "textCases" => text_results,
