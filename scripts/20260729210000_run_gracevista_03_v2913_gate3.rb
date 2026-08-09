@@ -25,6 +25,7 @@ SUMMARY_PATH = WORK_DIR.join("evidence/gate3/gate3-summary.json")
 SOURCE_AI = ROOT.join("templates/gracevista-3", VERSION, "base_templete.ai")
 CASE_IDS = %w[
   source
+  vm-point1
   normal-renovation
   reform
   long

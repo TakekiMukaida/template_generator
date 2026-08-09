@@ -48,6 +48,12 @@ PLAN_SOURCE = Pathname(
 
 CASE_SPECS = {
   "source" => {text: :source, equipment: [], media: false},
+  "vm-point1" => {
+    text: :source,
+    display_overrides: {"point1" => "7階部分眺望良好"},
+    equipment: [],
+    media: false,
+  },
   "normal-renovation" => {
     text: "normal-renovation",
     equipment: %w[system_kitchen unit_bath all_wallpaper house_cleaning],
@@ -167,8 +173,13 @@ CASE_SPECS.each do |case_id, spec|
   )
   FileUtils.cp(RUNTIME_JSX, case_dir.join("inject_content_to_final_output.jsx"))
   adjusted = Marshal.load(Marshal.dump(base_adjusted))
-  adjusted["displayTextMap"] =
-    spec.fetch(:text) == :source ? source_display_map : text_case_maps.fetch(spec.fetch(:text))
+  display_text_map = if spec.fetch(:text) == :source
+    source_display_map
+  else
+    text_case_maps.fetch(spec.fetch(:text))
+  end
+  adjusted["displayTextMap"] = Marshal.load(Marshal.dump(display_text_map))
+  adjusted["displayTextMap"].merge!(spec.fetch(:display_overrides, {}))
   adjusted["displayRunsMap"] = {}
   adjusted["layoutDirectives"] = {}
   selected = spec.fetch(:equipment)
