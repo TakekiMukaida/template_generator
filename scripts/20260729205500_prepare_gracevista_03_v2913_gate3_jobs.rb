@@ -54,6 +54,15 @@ CASE_SPECS = {
     equipment: [],
     media: false,
   },
+  "vm-renovation-summary" => {
+    text: :source,
+    display_overrides: {
+      "renovation_summary_inline" =>
+        "新規リノベーション\n物件\u001f令和9年1月下旬\u001f完了予定",
+    },
+    equipment: [],
+    media: false,
+  },
   "normal-renovation" => {
     text: "normal-renovation",
     equipment: %w[system_kitchen unit_bath all_wallpaper house_cleaning],

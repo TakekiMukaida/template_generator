@@ -26,6 +26,7 @@ SOURCE_AI = ROOT.join("templates/gracevista-3", VERSION, "base_templete.ai")
 CASE_IDS = %w[
   source
   vm-point1
+  vm-renovation-summary
   normal-renovation
   reform
   long
