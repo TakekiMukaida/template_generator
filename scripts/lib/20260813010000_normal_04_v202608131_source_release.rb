@@ -371,7 +371,7 @@ module Normal04V202608131SourceRelease
       - 正本 `#{config.fetch("sourceVersion")}` から、監査で特定したtemplate固有の構造だけを1回の保存で修復した。
       - 候補AI SHA-256は `#{candidate_ai_sha256}`、source release commitは `#{source_commit}`。
       - strict、equipment、property-versionのfresh static auditはすべて0 issueで合格した。
-      - 長文fixtureでpoint2_point3_displayの1行fitを保つため、template固有の最小サイズを4.5ptに設定した。
+      - 最長29文字のfixtureでpoint2_point3_displayの1行fitを保つため、template固有の最小サイズを3.5ptに設定した。
       - canonical意味・写真枠geometry・共通runtime・API・schemaは変更していない。
       - current-runtime fixture、300dpi視覚比較、DEV VM Gate、normal-03 strict回帰、同一versionのユーザー承認が終わるまで有効化しない。
     MARKDOWN
@@ -424,7 +424,7 @@ module Normal04V202608131SourceRelease
         "sourceKind" => "raster",
       },
       "templateSpecificFitPolicy" => {
-        "point2Point3DisplayMinSizePt" => 4.5,
+        "point2Point3DisplayMinSizePt" => 3.5,
         "reason" => "fit long point2 and point3 values within the authored single-line slot",
       },
       "releaseEligibility" => false,

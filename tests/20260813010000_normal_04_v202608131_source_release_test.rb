@@ -31,7 +31,7 @@ class Normal04V202608131SourceReleaseTest < Minitest::Test
       manifest.dig("capabilities", "runtimeProfile")
     assert_equal 18, manifest.dig("canonicalContract", "logicalFields")
     assert_equal 4, manifest.dig("imageContract", "expectedSlotCount")
-    assert_equal 4.5,
+    assert_equal 3.5,
       manifest.dig("templateSpecificFitPolicy", "point2Point3DisplayMinSizePt")
     assert_equal false, manifest.fetch("releaseReady")
     assert_equal "STATIC_AUDIT_PENDING", manifest.fetch("releaseState")
@@ -121,14 +121,14 @@ class Normal04V202608131SourceReleaseTest < Minitest::Test
       property_version.fetch("expectedSourceReferenceDirectCompoundPathCount")
   end
 
-  def test_長文point2_point3はtemplate固有の4_5pt下限でfitさせる
+  def test_長文point2_point3はtemplate固有の3_5pt下限でfitさせる
     policy_path = File.expand_path(
       "../templates/normal-04/2026.08.13.1/text_layout_policy.config.json",
       __dir__,
     )
     policy = JSON.parse(File.read(policy_path))
 
-    assert_equal 4.5,
+    assert_equal 3.5,
       policy.dig("items", "point2_point3_display", "minSize")
   end
 
