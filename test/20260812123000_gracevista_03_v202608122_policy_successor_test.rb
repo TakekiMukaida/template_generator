@@ -10,6 +10,7 @@ class Gracevista03V202608122PolicySuccessorTest < Minitest::Test
   VERSION = "2026.08.12.2"
   CANDIDATE = ROOT.join("templates/gracevista-3", VERSION)
   PREDECESSOR = ROOT.join("templates/gracevista-3/2026.08.12.1")
+  SOURCE_COMMIT = "bed1d6fbacf475b79562a71624912f8186019318"
   DERIVED_FILES = %w[
     adjusted_text_bounds.json
     base_templete_text_frame_metadata.json
@@ -24,6 +25,8 @@ class Gracevista03V202608122PolicySuccessorTest < Minitest::Test
 
     assert_equal VERSION, manifest.fetch("version")
     assert_equal VERSION, provenance.fetch("version")
+    assert_equal SOURCE_COMMIT, manifest.fetch("sourceCommit")
+    assert_equal SOURCE_COMMIT, provenance.dig("generator", "sourceCommit")
     assert_equal sha256(PREDECESSOR.join("base_templete.ai")),
       sha256(CANDIDATE.join("base_templete.ai"))
     assert_equal false, provenance.dig("conversion", "sourceSaved")
