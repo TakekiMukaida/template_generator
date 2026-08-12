@@ -598,11 +598,7 @@
       Tsume: roundNumber(safeRead(function () { return charAttrs.Tsume; }, null), 3),
       proportionalMetrics: toBool(safeRead(function () { return charAttrs.proportionalMetrics; }, null), null),
       justification: toText(safeRead(function () { return tf.paragraphs[0].paragraphAttributes.justification; }, ""), ""),
-      textKind: toText(safeRead(function () { return tf.kind; }, ""), ""),
-      horizontalScale: roundNumber(safeRead(function () { return charAttrs.horizontalScale; }, null), 3),
-      verticalScale: roundNumber(safeRead(function () { return charAttrs.verticalScale; }, null), 3),
-      baselineShift: roundNumber(safeRead(function () { return charAttrs.baselineShift; }, null), 3),
-      orientation: toText(safeRead(function () { return tf.orientation; }, ""), "")
+      textKind: toText(safeRead(function () { return tf.kind; }, ""), "")
     };
   }
 
@@ -708,14 +704,6 @@
     var style = sourceMatch ? getTextFrameStyle(sourceMatch.candidate.item) : null;
     var name = toText(safeRead(function () { return item.name; }, ""), "");
     var layoutPolicy = buildLayoutPolicy(name, sourceMatch, style, layoutPolicyConfig);
-    var sourceStyleOverride = layoutPolicy && layoutPolicy.sourceStyleOverride;
-    if (style && sourceStyleOverride && typeof sourceStyleOverride === "object") {
-      for (var styleKey in sourceStyleOverride) {
-        if (!sourceStyleOverride.hasOwnProperty(styleKey)) continue;
-        if (sourceStyleOverride[styleKey] === null || sourceStyleOverride[styleKey] === undefined) continue;
-        style[styleKey] = sourceStyleOverride[styleKey];
-      }
-    }
 
     var meta = {
       index: index,
@@ -763,10 +751,6 @@
       proportionalMetrics: style ? style.proportionalMetrics : null,
       justification: style ? style.justification : "",
       textKind: style ? style.textKind : "",
-      horizontalScale: style ? style.horizontalScale : null,
-      verticalScale: style ? style.verticalScale : null,
-      baselineShift: style ? style.baselineShift : null,
-      orientation: style ? style.orientation : "",
       textStyle: style,
       layoutPolicy: layoutPolicy
     };
