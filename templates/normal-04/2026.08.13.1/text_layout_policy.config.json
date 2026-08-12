@@ -130,7 +130,7 @@
     },
     "point2_point3_display": {
       "horizontalAlign": "CENTER",
-      "minSize": 5.5
+      "minSize": 4.5
     },
     "room_name": {
       "horizontalAlign": "CENTER",
