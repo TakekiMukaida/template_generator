@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "sourceMode": "embedded_outline_slots_v1",
+  "targetName": "property_version",
+  "layers": {
+    "library": "__property_version_library__",
+    "slots": "__property_version_slots__",
+    "output": "__property_version_output__"
+  },
+  "sourceReferenceGroup": "property_version__source_reference_outline",
+  "variants": {
+    "RENOVATION": "property_version__renovation_outline",
+    "REFORM": "property_version__reform_outline"
+  },
+  "slot": {
+    "name": "property_version.slot",
+    "alignment": "visible_bounds_center",
+    "boundsPt": {
+      "left": 42.143,
+      "top": -39.321,
+      "right": 490.185,
+      "bottom": -89.19,
+      "width": 448.042,
+      "height": 49.869,
+      "centerX": 266.164,
+      "centerY": -64.256
+    }
+  },
+  "outputGroupName": "property_version__rendered_outline",
+  "rules": {
+    "runtimeScaling": false,
+    "emptyValue": "omit",
+    "unknownValue": "error",
+    "exactVariantMatchRequired": true,
+    "removeSourceReference": true,
+    "cleanupLayers": [
+      "__property_version_library__",
+      "__property_version_slots__"
+    ],
+    "artboardContainmentRequired": true
+  },
+  "artworkProvenance": {
+    "RENOVATION": "normal-04 authored outline",
+    "REFORM": "residential-flyer demo-standard authored outline, normalized to the normal-04 spot color without scaling"
+  }
+}

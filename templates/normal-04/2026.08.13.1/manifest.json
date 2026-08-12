@@ -1,0 +1,229 @@
+{
+  "templateId": "normal-04",
+  "version": "2026.08.13.1",
+  "sourceVersion": "2026.07.20.4",
+  "sourceCommit": null,
+  "sourceCommitPending": true,
+  "schemaVersion": 2,
+  "runtimeProfile": "strict-named-contract-v1",
+  "capabilities": {
+    "runtimeProfile": "strict-named-contract-v1",
+    "bandOverride": false,
+    "qr": false
+  },
+  "runtimeCommit": "5f24908af4e880daa34ef68394162667e2fd3624",
+  "runtimeJsxSha256": "4ae6d51a345d00c3b2abd163cdda3c7885707945b9d7bce20002d0f25878977e",
+  "exporterProfile": "named-contract-v2",
+  "exporterSha256": "15829b6ef7ea048ecf140bfb28019f63f708495692ad6ab18166d1d4c512932a",
+  "files": {
+    "base_templete.ai": "4453f9e7136412ca93f69aa344c89b79d348c897919405c5b5ec7c996a0bbcb1",
+    "text_layout_policy.config.json": "d0ebd21a806e9468f44916e82ef98d8238e307817701d3e7b0e8ad588294069a",
+    "image_replace.config.json": "1f9ea5683becaefdfbfaa14b2068258bfc800a0d0fd4b2f0efef95075fcab4d3",
+    "thumbnail.jpg": "ec5783a746e3b340eb8160720e34c0291b6daef724f8a36da4eff5fbbf840c10"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "018daafd9c3d9b76f90191662f811a936d3e8b11ec931e338a414989bb39e591",
+    "equipment_slot_contract.json": "7a34ef8abea4ca93c856a9ea67a212b5a814b9cc181fcdc76dfda6037ba91eca",
+    "fixed_decoration_contract.json": "632b019c38650076aace326879c4ac4639fb5b840baa898a04bf777afba997c0",
+    "gate1.config.json": "e662cc30f1d43fafa05752a2da6b2666d5b9efd1c9d6ceab8c042fcf9082649d",
+    "property_version_slot_contract.json": "553b1ff9bdc5756d3749305291b2170a578d0bc552919ccc09d1d1a24a378985",
+    "provenance.json": "f652735d73d9425c820405ec32df4751406e9da0e8c87e10c3ec96eaa20df827",
+    "release-notes.md": "896ed6935832da8f64ba4950d09d452122bad3b6dd69516cb0b9f1d6e3283e33"
+  },
+  "sourceAssetProvenance": {
+    "authoritativeCommit": "4b8882e3171a6050ff38544120e239443f535cf7",
+    "authoritativeVersion": "2026.07.20.4",
+    "authoritativeAiSha256": "4ee7504a1b70669aac0387750eccab376b6b7768caf1ca4c32e64bcb8aff0a1e",
+    "copyMode": "template-specific-structure-repair-successor"
+  },
+  "canonicalContract": {
+    "logicalFields": 18,
+    "physicalTextFrames": 15,
+    "embeddedOutlineTargets": 1,
+    "derivedTargets": 2
+  },
+  "imageContract": {
+    "contractMode": "exact-named-slots-v1",
+    "expectedSlotCount": 4,
+    "sourceKind": "raster"
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "pending",
+  "releaseState": "STATIC_AUDIT_PENDING",
+  "knownGateFailures": [
+    "source commit pinning is pending",
+    "post-repair static and canonical gates have not passed",
+    "DEV Windows VM and normal-03 strict regression have not run",
+    "same-version user visual approval remains pending"
+  ],
+  "allowedNextStep": "run fresh static audits and current-runtime fixtures; do not activate or push",
+  "validation": {
+    "pdfCompatibleA4Landscape": "pass",
+    "authoritativeAiByteIdentical": false,
+    "strictIllustratorAudit": "pending",
+    "equipmentContractAudit": "pending",
+    "propertyVersionAudit": "pending",
+    "canonicalFixtures": "pending",
+    "windowsVmIllustrator": "pending",
+    "normal03StrictRegression": "pending"
+  },
+  "templateSpecificRepair": {
+    "status": "pass",
+    "candidateSaveCount": 1,
+    "geometryChanged": false,
+    "layers": [
+      {
+        "name": "__text_bounds_debug__",
+        "visibleBefore": true,
+        "printableBefore": true
+      },
+      {
+        "name": "__plan_bounds_debug__",
+        "visibleBefore": true,
+        "printableBefore": true
+      }
+    ],
+    "photos": [
+      {
+        "name": "img_living",
+        "flattened": false,
+        "groupBoundsBefore": [
+          189.342844902397,
+          -166.782791875513,
+          575.180201155305,
+          -423.536710947419
+        ],
+        "groupBoundsAfter": [
+          189.342844902397,
+          -166.782791875513,
+          575.180201155305,
+          -423.536710947419
+        ],
+        "rasterBoundsBefore": [
+          190.092595741714,
+          -166.811632737316,
+          575.180201155305,
+          -423.536710947419
+        ],
+        "rasterBoundsAfter": [
+          190.092595741714,
+          -166.811632737316,
+          575.180201155305,
+          -423.536710947419
+        ],
+        "geometryChanged": false
+      },
+      {
+        "name": "img_kitchen",
+        "flattened": true,
+        "groupBoundsBefore": [
+          502.462141978456,
+          13.2124216802731,
+          605.736828861551,
+          -141.667963605413
+        ],
+        "groupBoundsAfter": [
+          502.462141978456,
+          13.2124216802731,
+          605.736828861551,
+          -141.667963605413
+        ],
+        "rasterBoundsBefore": [
+          502.462141978456,
+          13.2124216802731,
+          605.736828861551,
+          -141.667961173531
+        ],
+        "rasterBoundsAfter": [
+          502.462141978456,
+          13.2124216802731,
+          605.736828861551,
+          -141.667961173531
+        ],
+        "geometryChanged": false
+      },
+      {
+        "name": "img_bathroom",
+        "flattened": false,
+        "groupBoundsBefore": [
+          606.285133486374,
+          3.85013475148207,
+          703.898879890927,
+          -142.570426768276
+        ],
+        "groupBoundsAfter": [
+          606.285133486374,
+          3.85013475148207,
+          703.898879890927,
+          -142.570426768276
+        ],
+        "rasterBoundsBefore": [
+          606.285133486374,
+          3.85013475148207,
+          703.898879890927,
+          -142.570426768276
+        ],
+        "rasterBoundsAfter": [
+          606.285133486374,
+          3.85013475148207,
+          703.898879890927,
+          -142.570426768276
+        ],
+        "geometryChanged": false
+      },
+      {
+        "name": "img_powderroom",
+        "flattened": false,
+        "groupBoundsBefore": [
+          707.277772425012,
+          -12.2028963921111,
+          804.891520112909,
+          -142.354556640511
+        ],
+        "groupBoundsAfter": [
+          707.277772425012,
+          -12.2028963921111,
+          804.891520112909,
+          -142.354556640511
+        ],
+        "rasterBoundsBefore": [
+          707.277772425012,
+          -12.2028963921111,
+          804.891520112909,
+          -142.354556640511
+        ],
+        "rasterBoundsAfter": [
+          707.277772425012,
+          -12.2028963921111,
+          804.891520112909,
+          -142.354556640511
+        ],
+        "geometryChanged": false
+      }
+    ],
+    "beforeAiSha256": "4ee7504a1b70669aac0387750eccab376b6b7768caf1ca4c32e64bcb8aff0a1e",
+    "afterAiSha256": "4453f9e7136412ca93f69aa344c89b79d348c897919405c5b5ec7c996a0bbcb1",
+    "illustratorResult": "normal-04 static repair=pass saveCount=1",
+    "policy": {
+      "hiddenNonprintingLayers": [
+        "__text_bounds_debug__",
+        "__plan_bounds_debug__"
+      ],
+      "unnamedRasterSlots": [
+        "img_living",
+        "img_kitchen",
+        "img_bathroom",
+        "img_powderroom"
+      ],
+      "flattenSingleRasterSlots": [
+        "img_kitchen"
+      ],
+      "maximumCandidateSaveCount": 1,
+      "allowGeometryChange": false
+    }
+  }
+}

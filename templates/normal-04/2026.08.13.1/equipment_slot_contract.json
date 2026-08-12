@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "status": "static_audit_pending",
+  "templateId": "normal-04",
+  "version": "2026.08.13.1",
+  "sourceMode": "embedded_library_slots_v1",
+  "componentArtworkSource": "normal-04 authored equipment vectors plus pipe_update imported from normal-03-v1 2026.07.19.6 and normalized to the normal-04 authored palette",
+  "layers": {
+    "library": "__equipment_library__",
+    "slots": "__equipment_slots__",
+    "output": "__equipment_output__"
+  },
+  "componentCounts": {
+    "total": 13,
+    "items": 10,
+    "labels": 3,
+    "compactVariants": 7,
+    "libraryComponentLayers": 20,
+    "namedSlots": 35,
+    "maxSelectedItems": 10
+  },
+  "region": {
+    "coordinateSystem": "illustrator_points",
+    "left": 604.0,
+    "top": -248.0,
+    "right": 804.0,
+    "bottom": -309.0,
+    "width": 200.0,
+    "height": 61.0
+  },
+  "fixedSectionHeading": {
+    "label": "改修済み設備",
+    "source": "normal-04 authored outline plus background path",
+    "behavior": "preserved outside the dynamic group output"
+  },
+  "groups": {
+    "new_exchange": {
+      "labelComponentId": "new_exchange_label",
+      "orderedItemComponentIds": [
+        "system_kitchen",
+        "unit_bath",
+        "washstand",
+        "toilet",
+        "fittings",
+        "dishwasher",
+        "pipe_update"
+      ],
+      "labelSlot": "new_exchange.label",
+      "itemSlots": [
+        "new_exchange.item.01",
+        "new_exchange.item.02",
+        "new_exchange.item.03",
+        "new_exchange.item.04",
+        "new_exchange.item.05",
+        "new_exchange.item.06",
+        "new_exchange.layout.1.item.01",
+        "new_exchange.layout.2.item.01",
+        "new_exchange.layout.2.item.02",
+        "new_exchange.layout.3.item.01",
+        "new_exchange.layout.3.item.02",
+        "new_exchange.layout.3.item.03",
+        "new_exchange.layout.4.item.01",
+        "new_exchange.layout.4.item.02",
+        "new_exchange.layout.4.item.03",
+        "new_exchange.layout.4.item.04",
+        "new_exchange.layout.5.item.01",
+        "new_exchange.layout.5.item.02",
+        "new_exchange.layout.5.item.03",
+        "new_exchange.layout.5.item.04",
+        "new_exchange.layout.5.item.05",
+        "new_exchange.layout.7.item.01",
+        "new_exchange.layout.7.item.02",
+        "new_exchange.layout.7.item.03",
+        "new_exchange.layout.7.item.04",
+        "new_exchange.layout.7.item.05",
+        "new_exchange.layout.7.item.06",
+        "new_exchange.layout.7.item.07"
+      ],
+      "itemSlotLayoutsByCount": {
+        "1": [
+          "new_exchange.layout.1.item.01"
+        ],
+        "2": [
+          "new_exchange.layout.2.item.01",
+          "new_exchange.layout.2.item.02"
+        ],
+        "3": [
+          "new_exchange.layout.3.item.01",
+          "new_exchange.layout.3.item.02",
+          "new_exchange.layout.3.item.03"
+        ],
+        "4": [
+          "new_exchange.layout.4.item.01",
+          "new_exchange.layout.4.item.02",
+          "new_exchange.layout.4.item.03",
+          "new_exchange.layout.4.item.04"
+        ],
+        "5": [
+          "new_exchange.layout.5.item.01",
+          "new_exchange.layout.5.item.02",
+          "new_exchange.layout.5.item.03",
+          "new_exchange.layout.5.item.04",
+          "new_exchange.layout.5.item.05"
+        ],
+        "6": [
+          "new_exchange.item.01",
+          "new_exchange.item.02",
+          "new_exchange.item.03",
+          "new_exchange.item.04",
+          "new_exchange.item.05",
+          "new_exchange.item.06"
+        ],
+        "7": [
+          "new_exchange.layout.7.item.01",
+          "new_exchange.layout.7.item.02",
+          "new_exchange.layout.7.item.03",
+          "new_exchange.layout.7.item.04",
+          "new_exchange.layout.7.item.05",
+          "new_exchange.layout.7.item.06",
+          "new_exchange.layout.7.item.07"
+        ]
+      },
+      "componentVariantSuffixBySelectedCount": {
+        "7": "__layout_7_compact"
+      },
+      "variants": {
+        "layout_7_compact": {
+          "scalePercent": 78.0,
+          "normalizationStage": "illustrator_library_build",
+          "runtimeScaling": false,
+          "componentIds": [
+            "system_kitchen",
+            "unit_bath",
+            "washstand",
+            "toilet",
+            "fittings",
+            "dishwasher",
+            "pipe_update"
+          ]
+        }
+      },
+      "fixedRegion": {
+        "left": 604.2,
+        "top": -248.617,
+        "right": 803.671,
+        "bottom": -276.414
+      },
+      "layout7Metrics": {
+        "componentSizePt": 21.438,
+        "centerY": -262.516,
+        "centersX": [
+          640.036,
+          664.836,
+          689.636,
+          714.436,
+          739.236,
+          764.036,
+          788.836
+        ],
+        "coordinateBasis": "measured normal-04 fixed region; normal-03 display coordinates were not reused"
+      }
+    },
+    "new_replace": {
+      "labelComponentId": "new_replace_label",
+      "orderedItemComponentIds": [
+        "all_wallpaper",
+        "flooring"
+      ],
+      "labelSlot": "new_replace.label",
+      "itemSlots": [
+        "new_replace.item.01",
+        "new_replace.item.02",
+        "new_replace.layout.1.item.01"
+      ],
+      "itemSlotLayoutsByCount": {
+        "1": [
+          "new_replace.layout.1.item.01"
+        ],
+        "2": [
+          "new_replace.item.01",
+          "new_replace.item.02"
+        ]
+      },
+      "fixedRegion": {
+        "left": 604.2,
+        "top": -281.125,
+        "right": 682.882,
+        "bottom": -308.609
+      }
+    },
+    "other": {
+      "labelComponentId": "other_label",
+      "orderedItemComponentIds": [
+        "house_cleaning"
+      ],
+      "labelSlot": "other.label",
+      "itemSlots": [
+        "other.item.01"
+      ],
+      "itemSlotLayoutsByCount": {
+        "1": [
+          "other.item.01"
+        ]
+      },
+      "fixedRegion": {
+        "left": 690.344,
+        "top": -281.125,
+        "right": 743.276,
+        "bottom": -308.609
+      }
+    }
+  },
+  "commonApi": {
+    "groupIds": [
+      "new_exchange",
+      "new_replace",
+      "other"
+    ],
+    "allItemIds": [
+      "system_kitchen",
+      "unit_bath",
+      "washstand",
+      "toilet",
+      "fittings",
+      "dishwasher",
+      "pipe_update",
+      "all_wallpaper",
+      "flooring",
+      "house_cleaning"
+    ],
+    "supportedItemIds": [
+      "system_kitchen",
+      "unit_bath",
+      "washstand",
+      "toilet",
+      "fittings",
+      "dishwasher",
+      "pipe_update",
+      "all_wallpaper",
+      "flooring",
+      "house_cleaning"
+    ],
+    "unsupportedSourceItemIds": [
+
+    ],
+    "unsupportedBehavior": "none; every common equipment ID is supported"
+  },
+  "sourceProvenance": {
+    "pipe_update": {
+      "sourceTemplate": "normal-03-v1",
+      "sourceVersion": "2026.07.19.6",
+      "sourceAi": "/Users/takekimukaida/.codex/worktrees/9ba1/templete_generator/templates/normal-03-v1/2026.07.19.6/base_templete.ai",
+      "sourceAiSha256": "9abea081cbb4a68f889ffc46c38147d1e0da3590ddaef623865614ad792e1d99",
+      "vectorGeometry": "preserved",
+      "normal04PaletteNormalization": true
+    }
+  },
+  "rules": {
+    "emptyGroupLabel": "omit",
+    "crossGroupCompaction": false,
+    "withinGroupPlacement": "selected_order_to_count_specific_named_slots",
+    "runtimeScaling": false,
+    "alignment": "visible_bounds_center",
+    "paletteNormalization": {
+      "pipe_update": {
+        "background": "SpotColor C=0 M=62 Y=100 K=6 tint 70",
+        "foregroundCmyk": {
+          "cyan": 0,
+          "magenta": 0,
+          "yellow": 0,
+          "black": 0
+        }
+      }
+    },
+    "cleanupRequired": [
+      "__equipment_library__",
+      "__equipment_slots__"
+    ],
+    "libraryArtworkMayBeOutsideArtboard": true,
+    "libraryLocation": "fully right of the artboard",
+    "unknownSelectedComponent": "error"
+  },
+  "runtimeReady": true,
+  "releaseReady": false,
+  "vmValidation": "pending"
+}

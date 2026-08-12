@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "templateId": "normal-04",
+  "version": "2026.08.13.1",
+  "authoritativeSource": {
+    "version": "2026.07.20.4",
+    "commit": "4b8882e3171a6050ff38544120e239443f535cf7",
+    "commitTime": "2026-07-20T16:38:31+09:00",
+    "path": "/Users/takekimukaida/.codex/worktrees/d439/normal04-generator-source/templates/normal-04/2026.07.20.4",
+    "aiSha256": "4ee7504a1b70669aac0387750eccab376b6b7768caf1ca4c32e64bcb8aff0a1e",
+    "sizeBytes": 59436447
+  },
+  "conversion": {
+    "mode": "template-specific-structure-repair-successor",
+    "sourceSaved": false,
+    "candidateSaveCountForThisVersion": 1,
+    "canonicalMeaningChanged": false,
+    "sharedRuntimeChanged": false,
+    "commonApiChanged": false,
+    "databaseSchemaChanged": false
+  },
+  "runtime": {
+    "commit": "5f24908af4e880daa34ef68394162667e2fd3624",
+    "runtimeJsxSha256": "4ae6d51a345d00c3b2abd163cdda3c7885707945b9d7bce20002d0f25878977e",
+    "profile": "strict-named-contract-v1",
+    "exporterProfile": "named-contract-v2",
+    "exporterSha256": "15829b6ef7ea048ecf140bfb28019f63f708495692ad6ab18166d1d4c512932a"
+  },
+  "illustrator": {
+    "application": "Adobe Illustrator 2026",
+    "openDocumentsAtPreflight": 0,
+    "sourceChangedDuringDiagnostics": false
+  },
+  "releaseState": "STATIC_AUDIT_PENDING",
+  "releaseReady": false,
+  "activationPerformed": false,
+  "pushPerformed": false,
+  "staticRepair": {
+    "status": "pass",
+    "candidateSaveCount": 1,
+    "geometryChanged": false,
+    "layers": [
+      {
+        "name": "__text_bounds_debug__",
+        "visibleBefore": true,
+        "printableBefore": true
+      },
+      {
+        "name": "__plan_bounds_debug__",
+        "visibleBefore": true,
+        "printableBefore": true
+      }
+    ],
+    "photos": [
+      {
+        "name": "img_living",
+        "flattened": false,
+        "groupBoundsBefore": [
+          189.342844902397,
+          -166.782791875513,
+          575.180201155305,
+          -423.536710947419
+        ],
+        "groupBoundsAfter": [
+          189.342844902397,
+          -166.782791875513,
+          575.180201155305,
+          -423.536710947419
+        ],
+        "rasterBoundsBefore": [
+          190.092595741714,
+          -166.811632737316,
+          575.180201155305,
+          -423.536710947419
+        ],
+        "rasterBoundsAfter": [
+          190.092595741714,
+          -166.811632737316,
+          575.180201155305,
+          -423.536710947419
+        ],
+        "geometryChanged": false
+      },
+      {
+        "name": "img_kitchen",
+        "flattened": true,
+        "groupBoundsBefore": [
+          502.462141978456,
+          13.2124216802731,
+          605.736828861551,
+          -141.667963605413
+        ],
+        "groupBoundsAfter": [
+          502.462141978456,
+          13.2124216802731,
+          605.736828861551,
+          -141.667963605413
+        ],
+        "rasterBoundsBefore": [
+          502.462141978456,
+          13.2124216802731,
+          605.736828861551,
+          -141.667961173531
+        ],
+        "rasterBoundsAfter": [
+          502.462141978456,
+          13.2124216802731,
+          605.736828861551,
+          -141.667961173531
+        ],
+        "geometryChanged": false
+      },
+      {
+        "name": "img_bathroom",
+        "flattened": false,
+        "groupBoundsBefore": [
+          606.285133486374,
+          3.85013475148207,
+          703.898879890927,
+          -142.570426768276
+        ],
+        "groupBoundsAfter": [
+          606.285133486374,
+          3.85013475148207,
+          703.898879890927,
+          -142.570426768276
+        ],
+        "rasterBoundsBefore": [
+          606.285133486374,
+          3.85013475148207,
+          703.898879890927,
+          -142.570426768276
+        ],
+        "rasterBoundsAfter": [
+          606.285133486374,
+          3.85013475148207,
+          703.898879890927,
+          -142.570426768276
+        ],
+        "geometryChanged": false
+      },
+      {
+        "name": "img_powderroom",
+        "flattened": false,
+        "groupBoundsBefore": [
+          707.277772425012,
+          -12.2028963921111,
+          804.891520112909,
+          -142.354556640511
+        ],
+        "groupBoundsAfter": [
+          707.277772425012,
+          -12.2028963921111,
+          804.891520112909,
+          -142.354556640511
+        ],
+        "rasterBoundsBefore": [
+          707.277772425012,
+          -12.2028963921111,
+          804.891520112909,
+          -142.354556640511
+        ],
+        "rasterBoundsAfter": [
+          707.277772425012,
+          -12.2028963921111,
+          804.891520112909,
+          -142.354556640511
+        ],
+        "geometryChanged": false
+      }
+    ],
+    "beforeAiSha256": "4ee7504a1b70669aac0387750eccab376b6b7768caf1ca4c32e64bcb8aff0a1e",
+    "afterAiSha256": "4453f9e7136412ca93f69aa344c89b79d348c897919405c5b5ec7c996a0bbcb1",
+    "illustratorResult": "normal-04 static repair=pass saveCount=1",
+    "policy": {
+      "hiddenNonprintingLayers": [
+        "__text_bounds_debug__",
+        "__plan_bounds_debug__"
+      ],
+      "unnamedRasterSlots": [
+        "img_living",
+        "img_kitchen",
+        "img_bathroom",
+        "img_powderroom"
+      ],
+      "flattenSingleRasterSlots": [
+        "img_kitchen"
+      ],
+      "maximumCandidateSaveCount": 1,
+      "allowGeometryChange": false
+    }
+  }
+}
