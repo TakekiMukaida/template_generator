@@ -2,7 +2,7 @@
   "templateId": "normal-04",
   "version": "2026.08.13.1",
   "sourceVersion": "2026.07.20.4",
-  "sourceCommit": "f08c035c3f827a64ed5a7fab6e0639a088e60125",
+  "sourceCommit": "79e57d84df8b592cc446a4befe0531b02ce16e19",
   "sourceCommitPending": false,
   "schemaVersion": 2,
   "runtimeProfile": "strict-named-contract-v1",
@@ -17,7 +17,7 @@
   "exporterSha256": "15829b6ef7ea048ecf140bfb28019f63f708495692ad6ab18166d1d4c512932a",
   "files": {
     "base_templete.ai": "4453f9e7136412ca93f69aa344c89b79d348c897919405c5b5ec7c996a0bbcb1",
-    "text_layout_policy.config.json": "ba21098a3a6dff07aa82536e7f1c1cdbe39e0aee6852a9ca6413e3e5b5f942c3",
+    "text_layout_policy.config.json": "302de77e67636da5c4272b529317af0e4e5e14a176fc107b8c1ee32b4b1dd171",
     "image_replace.config.json": "1f9ea5683becaefdfbfaa14b2068258bfc800a0d0fd4b2f0efef95075fcab4d3",
     "thumbnail.jpg": "ec5783a746e3b340eb8160720e34c0291b6daef724f8a36da4eff5fbbf840c10"
   },
@@ -27,8 +27,8 @@
     "fixed_decoration_contract.json": "632b019c38650076aace326879c4ac4639fb5b840baa898a04bf777afba997c0",
     "gate1.config.json": "e662cc30f1d43fafa05752a2da6b2666d5b9efd1c9d6ceab8c042fcf9082649d",
     "property_version_slot_contract.json": "553b1ff9bdc5756d3749305291b2170a578d0bc552919ccc09d1d1a24a378985",
-    "provenance.json": "22b5916981b5b6b8be5619c79fc03394d914c95b03c4d320fd5dfe5d852bebb6",
-    "release-notes.md": "bc1b42f068e73f1fefc05cc2fb9afe9591da99e7bba88bb967f5bff7d6357de2"
+    "provenance.json": "96cac0638b7d9116d3399f0fcd35af642db4c9a11b994189f36fcc8ca7f3922d",
+    "release-notes.md": "2e49df76ac007b008d23936a8dfa60ade781e3e44f3d2bab437d94bc5b7eca7e"
   },
   "sourceAssetProvenance": {
     "authoritativeCommit": "4b8882e3171a6050ff38544120e239443f535cf7",
@@ -48,7 +48,7 @@
     "sourceKind": "raster"
   },
   "templateSpecificFitPolicy": {
-    "point2Point3DisplayMinSizePt": 4.5,
+    "point2Point3DisplayMinSizePt": 3.5,
     "reason": "fit long point2 and point3 values within the authored single-line slot"
   },
   "releaseEligibility": false,
