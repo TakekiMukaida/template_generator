@@ -1,7 +1,7 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# Gate 1 exporterとsource contractを結合し、2026.08.12.14 derived bundleを作る。
+# Gate 1 exporterとsource contractを結合し、指定versionのderived bundleを作る。
 
 require "digest"
 require "fileutils"
@@ -17,7 +17,7 @@ RUNTIME_ROOT = Pathname(
 ).expand_path
 require RUNTIME_ROOT.join("scripts/vm_test/lib/template_asset_builder")
 
-VERSION = "2026.08.12.14"
+VERSION = ENV.fetch("GRACEVISTA_VERSION", "2026.08.12.14")
 RUNTIME_COMMIT = "ef16f5be6364b99e034e8ac9c6bcc10ab1844b56"
 EXPORTER_SHA256 =
   "15829b6ef7ea048ecf140bfb28019f63f708495692ad6ab18166d1d4c512932a"

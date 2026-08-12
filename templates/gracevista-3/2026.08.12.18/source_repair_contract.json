@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "status": "executed_saved_closed_and_reopened",
+  "templateId": "gracevista-3",
+  "version": "2026.08.12.18",
+  "originalFrozenInput": {
+    "name": "flyer-019feed3-7d3c-7626-a29f-d9517ef85d0d-019feed4-38d1-7ce8-bbd4-98c39512ce5e [復元].ai",
+    "sha256": "eaecdaa7711f772e5e63f023b40631bc0073530759164cec7120b1027addc2a0",
+    "sizeBytes": 26148448
+  },
+  "repair": {
+    "script": "../../../scripts/20260812221000_author_gracevista_03_v2026081214_recovered_source.jsx",
+    "changeScope": [
+      "rename exact canonical price target from prise to price",
+      "align Life Information columns to one source y position",
+      "apply bold source style to Life Information facility names",
+      "name one existing living photo clipping group",
+      "add non-printing text and plan logical bounds",
+      "preserve original fixed renovated facilities",
+      "convert detail to writable point text on a dedicated printing layer"
+    ],
+    "saveCount": 1,
+    "closedAfterSave": true,
+    "reopenedForVerification": true
+  },
+  "sourceCandidate": {
+    "path": "base_templete.ai",
+    "sha256": "f414d8ddc8e3bfef90be7639eac7aefb456367ff775d40e35d5f01cdd5636fa3",
+    "status": "saved_closed_and_reopened"
+  },
+  "mustPreserve": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 17,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "fixedEquipmentMinimumComponents": 10,
+    "artboardCount": 1,
+    "pdfCompatible": true
+  },
+  "releaseReady": false
+}

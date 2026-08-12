@@ -11,7 +11,7 @@ require "pathname"
 require_relative "lib/20260812222900_gracevista_03_local_payload"
 
 ROOT = Pathname(__dir__).parent
-VERSION = "2026.08.12.14"
+VERSION = ENV.fetch("GRACEVISTA_VERSION", "2026.08.12.14")
 SOURCE = ROOT.join("templates/gracevista-3", VERSION)
 DERIVED = ROOT.join("work/gracevista-3-#{VERSION}-candidate/derived")
 RUNTIME_ROOT = Pathname(
@@ -151,7 +151,13 @@ FileUtils.mkdir_p(OUTPUT.join("cases"))
 deploy_config = JSON.parse(DEPLOY_CONFIG.read)
 deploy_config["bandReplace"] = deploy_config.fetch("bandReplace").merge("enabled" => false)
 deploy_config["qrReplace"] = deploy_config.fetch("qrReplace").merge("enabled" => false)
-deploy_config["planReplace"] = deploy_config.fetch("planReplace").merge("enabled" => false)
+replacement_assets = ENV.fetch("GRACEVISTA_REPLACEMENT_ASSETS", "")
+replacement_enabled = !replacement_assets.empty?
+replacement_root = replacement_enabled ? Pathname(replacement_assets).expand_path : nil
+deploy_config["planReplace"] = deploy_config.fetch("planReplace").merge(
+  "enabled" => replacement_enabled,
+  "sourceAi" => "./input/final_templete.ai",
+)
 base_adjusted = JSON.parse(DERIVED.join("adjusted_text_bounds.json").read)
 records = []
 failures = []
@@ -174,6 +180,22 @@ API_EQUIVALENT_ROOT.join("cases").children.select(&:directory?).sort.each do |so
     input_directory.join("final_templete.ai"),
     preserve: true,
   )
+  image_rules = []
+  if replacement_enabled
+    living = replacement_root.join("living.jpg")
+    plan = replacement_root.join("plan.ai")
+    raise "replacement living photo is missing: #{living}" unless living.file?
+    raise "replacement plan is missing: #{plan}" unless plan.file?
+    FileUtils.mkdir_p(input_directory.join("img"))
+    FileUtils.mkdir_p(input_directory.join("plan"))
+    FileUtils.cp(living, input_directory.join("img/living.jpg"), preserve: true)
+    FileUtils.cp(plan, input_directory.join("plan/plan.ai"), preserve: true)
+    image_rules << {
+      "match" => "(?:^|/)img_living(?:/|$)",
+      "flags" => "i",
+      "to" => "./img/living.jpg",
+    }
+  end
   write_json(
     input_directory.join("image_replace.config.json"),
     {
@@ -181,7 +203,7 @@ API_EQUIVALENT_ROOT.join("cases").children.select(&:directory?).sort.each do |so
       "fitMode" => "cover",
       "preserveRotation" => true,
       "alignAnchor" => "LEFT_TOP",
-      "rules" => [],
+      "rules" => image_rules,
     },
   )
 
@@ -225,6 +247,13 @@ API_EQUIVALENT_ROOT.join("cases").children.select(&:directory?).sort.each do |so
   output_adjusted = adjusted_output_path.file? ? read_runtime_json(adjusted_output_path) : {}
   log_text = log_path.file? ? log_path.read : ""
   case_diagnostics = diagnostics(log_text)
+  if replacement_enabled
+    case_failures << "living photo was not replaced" unless
+      log_text.include?("[IMG][OK]") &&
+      log_text.include?("replaced=1")
+    case_failures << "plan was not placed" unless
+      log_text.include?("[PLAN][OK] placed asset")
+  end
   case_failures.concat(case_diagnostics.map { |line| "diagnostic: #{line}" })
   item_records = item_summary(output_adjusted)
   failed_items = item_records.filter_map do |name, item|
@@ -286,6 +315,7 @@ report = {
     Digest::SHA256.file(DERIVED.join("adjusted_text_bounds.json")).hexdigest,
   "records" => records,
   "failures" => failures,
+  "replacementAssetsEnabled" => replacement_enabled,
 }
 write_json(OUTPUT.join("baseline-report.json"), report)
 puts JSON.pretty_generate(report.except("records"))

@@ -8,7 +8,7 @@ require "json"
 require "pathname"
 
 ROOT = Pathname(__dir__).parent
-VERSION = "2026.08.12.14"
+VERSION = ENV.fetch("GRACEVISTA_VERSION", "2026.08.12.14")
 SOURCE = ROOT.join("templates/gracevista-3", VERSION)
 EVIDENCE = ROOT.join("work/gracevista-3-#{VERSION}-candidate/evidence")
 
@@ -35,6 +35,8 @@ abort("Gate 1 did not pass") unless gate1.fetch("status") == "pass"
 abort("local five did not pass") unless local_five.fetch("status") == "pass"
 abort("local five did not cover exactly five properties") unless
   local_five.fetch("caseCount") == 5 && local_five.fetch("passedCount") == 5
+abort("replacement asset gate did not run") unless
+  local_five.fetch("replacementAssetsEnabled", false)
 abort("local five contains diagnostics") unless local_five.fetch("records").all? do |record|
   record.fetch("diagnostics").empty? && record.fetch("failedItems").empty?
 end
@@ -52,6 +54,8 @@ provenance["localValidation"] = provenance.fetch("localValidation").merge(
   "warningCount" => 0,
   "fallbackCount" => 0,
   "missingCount" => 0,
+  "photoReplacement" => "pass",
+  "planReplacement" => "pass",
   "contactSheet" => EVIDENCE.join("local-five/contact-sheet.png").to_s,
   "report" => EVIDENCE.join("local-five/baseline-report.json").to_s,
 )
@@ -68,6 +72,8 @@ manifest["validation"] = manifest.fetch("validation").merge(
   "apiEquivalentProperties" => "pass",
   "apiEquivalentPropertyCount" => 5,
   "warningsFallbackMissing" => 0,
+  "photoReplacement" => "pass",
+  "planReplacement" => "pass",
 )
 manifest["sidecarFiles"]["provenance.json"] = sha256(provenance_path)
 manifest["sidecarFiles"]["release-notes.md"] = sha256(SOURCE.join("release-notes.md"))

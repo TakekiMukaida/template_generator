@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-3",
+  "version": "2026.08.12.18",
+  "sourceAiSha256": "eaecdaa7711f772e5e63f023b40631bc0073530759164cec7120b1027addc2a0",
+  "coordinateSystem": "Illustrator global points",
+  "items": {
+    "room_name": {
+      "baseFontSize": 27.0,
+      "position": {
+        "x": 2653.145,
+        "y": 563.374
+      },
+      "postScriptName": "KozMinPr6N-Bold",
+      "leading": 25.0
+    },
+    "point1": {
+      "baseFontSize": 7.0,
+      "position": {
+        "x": 2709.416,
+        "y": 491.673
+      },
+      "postScriptName": "KozMinPr6N-Medium",
+      "leading": 15.235
+    },
+    "point2": {
+      "baseFontSize": 9.0,
+      "position": {
+        "x": 2865.065,
+        "y": 499.722
+      },
+      "postScriptName": "KozMinPr6N-Medium",
+      "leading": 15.235
+    },
+    "point3": {
+      "baseFontSize": 9.0,
+      "position": {
+        "x": 2869.938,
+        "y": 484.548
+      },
+      "postScriptName": "KozMinPr6N-Medium",
+      "leading": 15.235
+    },
+    "property_type": {
+      "baseFontSize": 6.0,
+      "position": {
+        "x": 2984.963,
+        "y": 418.847
+      },
+      "postScriptName": "GenWanMin2JP-M",
+      "leading": 8.0
+    },
+    "completion_date": {
+      "baseFontSize": 7.0,
+      "position": {
+        "x": 2978.063,
+        "y": 444.715
+      },
+      "postScriptName": "GenWanMin2JP-M",
+      "leading": 10.187
+    },
+    "is_it_done": {
+      "baseFontSize": 12.0,
+      "position": {
+        "x": 2978.913,
+        "y": 433.909
+      },
+      "postScriptName": "GenWanMin2JP-M",
+      "leading": 15.37
+    },
+    "life_information_name": {
+      "baseFontSize": 6.5,
+      "position": {
+        "x": 3072.332,
+        "y": 432.412
+      },
+      "postScriptName": "KozMinPr6N-Regular",
+      "leading": 10.0
+    },
+    "life_information_distance": {
+      "baseFontSize": 6.5,
+      "position": {
+        "x": 3144.272,
+        "y": 432.377
+      },
+      "postScriptName": "KozMinPr6N-Regular",
+      "leading": 10.0
+    }
+  }
+}

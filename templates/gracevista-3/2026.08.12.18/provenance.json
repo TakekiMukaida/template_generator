@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-3",
+  "version": "2026.08.12.18",
+  "sourceAssetProvenance": {
+    "recoveredSourceAiName": "flyer-019feed3-7d3c-7626-a29f-d9517ef85d0d-019feed4-38d1-7ce8-bbd4-98c39512ce5e [復元].ai",
+    "recoveredSourceAiSha256": "eaecdaa7711f772e5e63f023b40631bc0073530759164cec7120b1027addc2a0",
+    "recoveredSourceSizeBytes": 26148448,
+    "temporaryCopySha256AfterAuthoring": "eaecdaa7711f772e5e63f023b40631bc0073530759164cec7120b1027addc2a0",
+    "sourceVisualRasterAe150Dpi": 42980,
+    "sourceWhiteDiff": "/Users/takekimukaida/.codex/worktrees/gracevista03-dev-20260808/templete_generator/work/gracevista-3-2026.08.12.14-candidate/evidence/authoring/visual/source-white-diff.png"
+  },
+  "sourceCandidate": {
+    "relativePath": "templates/gracevista-3/2026.08.12.18/base_templete.ai",
+    "sha256": "78ec9ee6a1e6873b189048fd0173494981ffd2fddded98270ee8d8122c3e3239",
+    "sizeBytes": 26150423,
+    "status": "authored_once_reopened"
+  },
+  "conversion": {
+    "mode": "template-runtime-target-unlock-successor",
+    "sourceSaved": true,
+    "candidateSaveCountForThisVersion": 1,
+    "reopened": true,
+    "canonicalMeaningChanged": false,
+    "sharedRuntimeChanged": false,
+    "commonApiChanged": false,
+    "databaseSchemaChanged": false,
+    "existingAiChanged": false
+  },
+  "runtime": {
+    "commit": "ef16f5be6364b99e034e8ac9c6bcc10ab1844b56",
+    "runtimeJsxSha256": "4ae6d51a345d00c3b2abd163cdda3c7885707945b9d7bce20002d0f25878977e",
+    "changedByThisVersion": false,
+    "commonApiChanged": false,
+    "workerChanged": false,
+    "illustratorRuntimeChanged": false
+  },
+  "generator": {
+    "startingCommit": "b1bd95834803a4f7dfa18b58375bb0b71c58e473",
+    "branch": "codex/gracevista-03-dev-20260808",
+    "sourceCommit": null
+  },
+  "illustrator": {
+    "application": "Adobe Illustrator 2026",
+    "openDocumentsBefore": 0,
+    "openDocumentsAfter": 0,
+    "sourceChangedDuringDiagnostics": false
+  },
+  "scope": {
+    "templateOnly": true,
+    "windowsVmUsed": true,
+    "uploadPerformed": false,
+    "activationPerformed": false,
+    "pushPerformed": false
+  },
+  "releaseReady": false,
+  "releaseState": "LOCAL_GATE_PASS_DEV_PENDING",
+  "localValidation": {
+    "status": "pass",
+    "authoring": "pass",
+    "sourceVisualRasterAe150Dpi": 0,
+    "fixedEquipmentPreserved": true,
+    "lifeInformationVerticalRhythm": "pass",
+    "apiEquivalentProperties": "pass",
+    "gate1": "pass",
+    "apiEquivalentPropertyCount": 5,
+    "warningCount": 0,
+    "fallbackCount": 0,
+    "missingCount": 0,
+    "contactSheet": "/Users/takekimukaida/.codex/worktrees/gracevista03-dev-20260808/templete_generator/work/gracevista-3-2026.08.12.18-candidate/evidence/local-five/contact-sheet.png",
+    "report": "/Users/takekimukaida/.codex/worktrees/gracevista03-dev-20260808/templete_generator/work/gracevista-3-2026.08.12.18-candidate/evidence/local-five/baseline-report.json",
+    "runtimeWritableTargets": "pass",
+    "photoReplacement": "pass",
+    "planReplacement": "pass"
+  }
+}

@@ -1,7 +1,7 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# gracevista-3 2026.08.12.14の同一SHA Gate 1監査とstrict exporterを実行する。
+# gracevista-3の同一SHA Gate 1監査とstrict exporterを実行する。
 
 require "digest"
 require "fileutils"
@@ -10,7 +10,7 @@ require "open3"
 require "pathname"
 
 ROOT = Pathname(__dir__).parent
-VERSION = "2026.08.12.14"
+VERSION = ENV.fetch("GRACEVISTA_VERSION", "2026.08.12.14")
 SOURCE = ROOT.join("templates/gracevista-3", VERSION)
 EVIDENCE = ROOT.join("work/gracevista-3-#{VERSION}-candidate/evidence/gate1")
 INPUT = EVIDENCE.join("input/candidate.ai")
