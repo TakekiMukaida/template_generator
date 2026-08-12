@@ -1,0 +1,294 @@
+{
+  "runtimeProfile": "strict-named-contract-v1",
+  "defaults": {
+    "textType": "POINTTEXT",
+    "horizontalAlign": "LEFT",
+    "verticalAlign": "TOP",
+    "maxLines": 1,
+    "allowWrap": false,
+    "sizeStep": 0.1,
+    "fitToLogicalBounds": true,
+    "validateToLogicalBounds": true,
+    "requireExactSourceFrameName": true,
+    "failOnTextOverflow": true,
+    "selfFitReplacement": true,
+    "reuseSourceFrame": true,
+    "preserveSourceBaseStyle": true,
+    "preserveSourceTextRuns": true,
+    "preserveSourceCharacterTransforms": true,
+    "preserveSourceFramePlacement": true,
+    "preserveExactSourceWhenDisplayUnchanged": true,
+    "recoverSourceFrameByContract": true,
+    "deferSourceFrameRemoval": false
+  },
+  "items": {
+    "room_name": {
+      "horizontalAlign": "CENTER",
+      "minSize": 13,
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": false,
+      "sourceCharacterTransform": {
+        "horizontalScale": 100,
+        "verticalScale": 100,
+        "baselineShift": 0
+      },
+      "maxLines": 2,
+      "sourceStyleOverride": {
+        "baseFontSize": 15.2,
+        "leading": 16.955,
+        "orientation": "TextOrientation.VERTICAL"
+      }
+    },
+    "renovation_summary_inline": {
+      "horizontalAlign": "CENTER",
+      "minSize": 7,
+      "displayValueNormalization": {
+        "rule": "gracevista_renovation_summary_inline_v2",
+        "source": "canonical property_type with zero or one line break, completion_date, and is_it_done joined with U+001F",
+        "inputPattern": "^([^\\r\\n\\u001f]+)(?:\\r\\n|\\r|\\n)?([^\\r\\n\\u001f]*)\\u001f([^\\r\\n\\u001f]+)\\u001f([^\\r\\n\\u001f]+)$",
+        "replacement": "$1 〈$3$4〉",
+        "normalizedPattern": "^[^\\r\\n]+ 〈[^\\r\\n]+〉$"
+      },
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": false,
+      "sourceCharacterTransform": {
+        "horizontalScale": 100,
+        "verticalScale": 100,
+        "baselineShift": 0
+      }
+    },
+    "detail": {
+      "textType": "AREATEXT",
+      "horizontalAlign": "LEFT",
+      "maxLines": 10,
+      "allowWrap": true,
+      "minSize": 5,
+      "sizeStep": 0.1,
+      "preserveSourceFramePlacement": true,
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": false,
+      "sourceCharacterTransform": {
+        "horizontalScale": 100,
+        "verticalScale": 100,
+        "baselineShift": 0
+      }
+    },
+    "price": {
+      "horizontalAlign": "CENTER",
+      "minSize": 24,
+      "templateValuePattern": {
+        "numericOnly": true,
+        "stripInputSuffixes": [
+          "万円",
+          "万",
+          "円"
+        ],
+        "preserveSourceNumericStyle": true,
+        "preserveSourcePunctuationStyles": true
+      },
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": true,
+      "sourceCharacterTransform": {
+        "horizontalScale": 77.317,
+        "verticalScale": 100,
+        "baselineShift": 0
+      }
+    },
+    "room_size": {
+      "horizontalAlign": "CENTER",
+      "minSize": 14,
+      "templateValuePattern": {
+        "numericOnly": true,
+        "stripInputSuffixes": [
+          "㎡",
+          "m2",
+          "m²"
+        ],
+        "preserveSourceNumericStyle": true
+      },
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": true,
+      "sourceCharacterTransform": {
+        "horizontalScale": 82.15,
+        "verticalScale": 100,
+        "baselineShift": 0
+      }
+    },
+    "room_type": {
+      "horizontalAlign": "CENTER",
+      "minSize": 18,
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": true,
+      "sourceCharacterTransform": {
+        "horizontalScale": 82.15,
+        "verticalScale": 100,
+        "baselineShift": 0
+      }
+    },
+    "walking_time": {
+      "horizontalAlign": "CENTER",
+      "minSize": 8,
+      "templateValuePattern": {
+        "numericOnly": true,
+        "stripInputPrefixes": [
+          "徒歩",
+          "歩"
+        ],
+        "stripInputSuffixes": [
+          "分"
+        ],
+        "prefix": "徒歩",
+        "suffix": "分",
+        "preserveSourceNumericStyle": true
+      },
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": false,
+      "sourceCharacterTransform": {
+        "horizontalScale": 100,
+        "verticalScale": 100,
+        "baselineShift": 0
+      }
+    },
+    "station_name": {
+      "horizontalAlign": "CENTER",
+      "minSize": 8,
+      "templateValuePattern": {
+        "stripInputPrefixes": [
+          "「"
+        ],
+        "stripInputSuffixes": [
+          "駅",
+          "」"
+        ],
+        "prefix": "「",
+        "suffix": "」"
+      },
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": false,
+      "sourceCharacterTransform": {
+        "horizontalScale": 100,
+        "verticalScale": 100,
+        "baselineShift": 0
+      }
+    },
+    "route_display": {
+      "horizontalAlign": "CENTER",
+      "minSize": 6,
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": false,
+      "sourceCharacterTransform": {
+        "horizontalScale": 100,
+        "verticalScale": 100,
+        "baselineShift": 0
+      }
+    },
+    "life_information_name": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 5,
+      "maxInputLines": 5,
+      "allowWrap": false,
+      "minSize": 5.5,
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": true,
+      "sourceCharacterTransform": {
+        "horizontalScale": 50,
+        "verticalScale": 50,
+        "baselineShift": 2.343
+      },
+      "linkedLineDecoration": {
+        "name": "life_information_bullets_fixed",
+        "lineValue": "■",
+        "sourceContents": "■\n■\n■\n■\n■",
+        "sourceLayerPath": "テキスト/life_information_bullets_fixed",
+        "createFromTarget": true,
+        "targetOffsetX": -4.82
+      }
+    },
+    "life_information_distance": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 5,
+      "maxInputLines": 5,
+      "allowWrap": false,
+      "minSize": 5.5,
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": true,
+      "sourceCharacterTransform": {
+        "horizontalScale": 50,
+        "verticalScale": 50,
+        "baselineShift": 2.343
+      },
+      "maxSize": 12.3
+    },
+    "point1": {
+      "horizontalAlign": "CENTER",
+      "minSize": 7,
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": true,
+      "sourceCharacterTransform": {
+        "horizontalScale": 100,
+        "verticalScale": 100,
+        "baselineShift": 0
+      },
+      "preserveSourceFramePlacement": false,
+      "sharedFontGroup": "selling_points",
+      "sharedFontPriority": 30,
+      "templateValuePattern": {
+        "stripInputPrefixes": [
+          "・",
+          "●",
+          "■"
+        ],
+        "prefix": "・",
+        "suffix": ""
+      }
+    },
+    "point2": {
+      "horizontalAlign": "CENTER",
+      "minSize": 7,
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": true,
+      "sourceCharacterTransform": {
+        "horizontalScale": 100,
+        "verticalScale": 100,
+        "baselineShift": 0
+      },
+      "preserveSourceFramePlacement": false,
+      "sharedFontGroup": "selling_points",
+      "sharedFontPriority": 20,
+      "templateValuePattern": {
+        "stripInputPrefixes": [
+          "・",
+          "●",
+          "■"
+        ],
+        "prefix": "・",
+        "suffix": ""
+      }
+    },
+    "point3": {
+      "horizontalAlign": "CENTER",
+      "minSize": 7,
+      "recoverSourceFrameByContract": true,
+      "deferSourceFrameRemoval": true,
+      "sourceCharacterTransform": {
+        "horizontalScale": 100,
+        "verticalScale": 100,
+        "baselineShift": 0
+      },
+      "preserveSourceFramePlacement": false,
+      "sharedFontGroup": "selling_points",
+      "sharedFontPriority": 10,
+      "templateValuePattern": {
+        "stripInputPrefixes": [
+          "・",
+          "●",
+          "■"
+        ],
+        "prefix": "・",
+        "suffix": ""
+      }
+    }
+  }
+}
