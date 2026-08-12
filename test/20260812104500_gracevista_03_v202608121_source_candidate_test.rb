@@ -27,6 +27,10 @@ class Gracevista03V202608121SourceCandidateTest < Minitest::Test
     assert_equal VERSION, manifest.fetch("version")
     assert_equal VERSION, provenance.fetch("version")
     assert_equal "strict-named-contract-v1", manifest.fetch("runtimeProfile")
+    assert_equal "strict-named-contract-v1",
+      manifest.dig("capabilities", "runtimeProfile")
+    assert_equal false, manifest.dig("capabilities", "bandOverride")
+    assert_equal false, manifest.dig("capabilities", "qr")
     assert_equal "named-contract-v2", manifest.fetch("exporterProfile")
     assert_equal "b0e87b9622390f308c9b3ceba158e86c4984cf5a",
       manifest.fetch("sourceCommit")

@@ -5,6 +5,11 @@
   "sourceCommit": "b0e87b9622390f308c9b3ceba158e86c4984cf5a",
   "schemaVersion": 1,
   "runtimeProfile": "strict-named-contract-v1",
+  "capabilities": {
+    "runtimeProfile": "strict-named-contract-v1",
+    "bandOverride": false,
+    "qr": false
+  },
   "runtimeCommit": "5f24908af4e880daa34ef68394162667e2fd3624",
   "exporterProfile": "named-contract-v2",
   "files": {
