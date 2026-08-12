@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "static_audit_pending",
+  "status": "static_pass",
   "templateId": "normal-04",
   "version": "2026.08.13.1",
   "sourceMode": "embedded_library_slots_v1",

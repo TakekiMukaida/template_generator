@@ -31,7 +31,7 @@
     "openDocumentsAtPreflight": 0,
     "sourceChangedDuringDiagnostics": false
   },
-  "releaseState": "STATIC_AUDIT_PENDING",
+  "releaseState": "STATIC_PASS",
   "releaseReady": false,
   "activationPerformed": false,
   "pushPerformed": false,
@@ -189,5 +189,29 @@
       "maximumCandidateSaveCount": 1,
       "allowGeometryChange": false
     }
+  },
+  "sourceReleaseCommit": "10247afc4e64287a54b1eaf1e48bd8cd95472829",
+  "staticAudit": {
+    "status": "pass",
+    "summarySha256": "a0f5ae913f5024c73f232fb141e2a5441f4908b72a8843b580c5961c903ea741",
+    "candidateAiSha256": "4453f9e7136412ca93f69aa344c89b79d348c897919405c5b5ec7c996a0bbcb1",
+    "auditSourceCommit": "562d6b3ff10551362efcc55657f240df07001091",
+    "audits": [
+      {
+        "id": "strict",
+        "status": "pass",
+        "scriptSha256": "8b1eae760b9ebe62246e0178a05d70d4928197a14a16f720ded7b3e87189e580"
+      },
+      {
+        "id": "equipment",
+        "status": "pass",
+        "scriptSha256": "a89bb264282350001bb873cf3295fa8643e0e1b96af7fed26314290378c391fb"
+      },
+      {
+        "id": "property-version",
+        "status": "pass",
+        "scriptSha256": "fb6fdac8d024977db267602b0c015498233881abd71cf0c23f2a370594808967"
+      }
+    ]
   }
 }

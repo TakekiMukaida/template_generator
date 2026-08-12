@@ -272,6 +272,110 @@ module Normal04V202608131SourceRelease
     MARKDOWN
   end
 
+  def pin_source_commit(
+    target_directory:,
+    source_commit:,
+    static_audit_summary_path:
+  )
+    target_path = Pathname(target_directory).expand_path
+    summary_path = Pathname(static_audit_summary_path).expand_path
+    raise "source commit must be a full Git SHA" unless source_commit.match?(/\A[0-9a-f]{40}\z/)
+    raise "target directory is missing: #{target_path}" unless target_path.directory?
+    raise "static audit summary is missing: #{summary_path}" unless summary_path.file?
+
+    summary = JSON.parse(summary_path.read)
+    candidate_ai_sha256 = sha256(target_path.join("base_templete.ai"))
+    raise "static audit did not pass" unless summary.fetch("status") == "pass"
+    raise "static audit candidate SHA-256 mismatch" unless
+      summary.fetch("candidateAiSha256") == candidate_ai_sha256
+    raise "static audit inherited Illustrator documents" unless
+      summary.fetch("beforeDocuments").empty?
+    raise "static audit left Illustrator documents open" unless
+      summary.fetch("afterDocuments").empty?
+    statuses = summary.fetch("audits").to_h do |audit|
+      [audit.fetch("id"), audit.fetch("status")]
+    end
+    required_audits = %w[strict equipment property-version]
+    raise "required static audit did not pass" unless
+      required_audits.all? { |audit_id| statuses[audit_id] == "pass" }
+
+    provenance_path = target_path.join("provenance.json")
+    provenance = JSON.parse(provenance_path.read)
+    provenance["sourceReleaseCommit"] = source_commit
+    provenance["releaseState"] = "STATIC_PASS"
+    provenance["staticAudit"] = {
+      "status" => "pass",
+      "summarySha256" => sha256(summary_path),
+      "candidateAiSha256" => candidate_ai_sha256,
+      "auditSourceCommit" => summary.fetch("auditSourceCommit", nil),
+      "audits" => summary.fetch("audits").map do |audit|
+        {
+          "id" => audit.fetch("id"),
+          "status" => audit.fetch("status"),
+          "scriptSha256" => audit.fetch("scriptSha256"),
+        }
+      end,
+    }
+    write_json(provenance_path, provenance)
+
+    equipment_path = target_path.join("equipment_slot_contract.json")
+    equipment = JSON.parse(equipment_path.read)
+    equipment["status"] = "static_pass"
+    equipment["releaseReady"] = false
+    equipment["vmValidation"] = "pending"
+    write_json(equipment_path, equipment)
+    target_path.join("release-notes.md").write(
+      static_pass_release_notes(
+        candidate_ai_sha256:,
+        source_commit:,
+      ),
+    )
+
+    file_hashes = source_filenames.to_h do |filename|
+      [filename, sha256(target_path.join(filename))]
+    end
+    manifest = build_manifest(file_hashes:)
+    manifest["sourceCommit"] = source_commit
+    manifest["sourceCommitPending"] = false
+    manifest["sourceAssetProvenance"]["copyMode"] =
+      "template-specific-structure-repair-successor"
+    manifest["templateSpecificRepair"] = provenance.fetch("staticRepair")
+    manifest["staticAuditEvidence"] = provenance.fetch("staticAudit")
+    manifest["releaseState"] = "STATIC_PASS"
+    manifest["knownGateFailures"] = [
+      "current-runtime canonical fixtures and 300dpi visual comparison have not passed",
+      "DEV Windows VM and normal-03 strict regression have not run",
+      "same-version user visual approval remains pending",
+    ]
+    manifest["allowedNextStep"] =
+      "intake exact source commit into residential-flyer and run current-runtime gates; do not activate or push"
+    manifest["validation"]["authoritativeAiByteIdentical"] = false
+    manifest["validation"]["strictIllustratorAudit"] = "pass"
+    manifest["validation"]["equipmentContractAudit"] = "pass"
+    manifest["validation"]["propertyVersionAudit"] = "pass"
+    write_json(target_path.join("manifest.json"), manifest)
+    {
+      "status" => "pass",
+      "sourceCommit" => source_commit,
+      "candidateAiSha256" => candidate_ai_sha256,
+      "staticAuditSummarySha256" => sha256(summary_path),
+    }
+  end
+
+  def static_pass_release_notes(candidate_ai_sha256:, source_commit:)
+    <<~MARKDOWN
+      # normal-04 2026.08.13.1 immutable source candidate
+
+      Status: `STATIC_PASS / CURRENT_RUNTIME_FIXTURES_PENDING`
+
+      - 正本 `#{config.fetch("sourceVersion")}` から、監査で特定したtemplate固有の構造だけを1回の保存で修復した。
+      - 候補AI SHA-256は `#{candidate_ai_sha256}`、source release commitは `#{source_commit}`。
+      - strict、equipment、property-versionのfresh static auditはすべて0 issueで合格した。
+      - canonical意味・写真枠geometry・共通runtime・API・schemaは変更していない。
+      - current-runtime fixture、300dpi視覚比較、DEV VM Gate、normal-03 strict回帰、同一versionのユーザー承認が終わるまで有効化しない。
+    MARKDOWN
+  end
+
   def build_manifest(file_hashes:)
     missing_hashes = source_filenames - file_hashes.keys
     raise ArgumentError, "missing hashes: #{missing_hashes.join(",")}" unless

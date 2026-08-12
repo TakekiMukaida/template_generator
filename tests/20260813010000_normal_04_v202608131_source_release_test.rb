@@ -193,6 +193,56 @@ class Normal04V202608131SourceReleaseTest < Minitest::Test
     end
   end
 
+  def test_pin_source_commitはfresh_static_passだけを固定する
+    Dir.mktmpdir do |directory|
+      target_directory = File.join(directory, "target")
+      FileUtils.mkdir_p(target_directory)
+      Normal04V202608131SourceRelease.source_filenames.each do |filename|
+        content = case filename
+        when "provenance.json"
+          JSON.generate("conversion" => {}, "staticRepair" => { "candidateSaveCount" => 1 })
+        when "equipment_slot_contract.json"
+          JSON.generate("status" => "static_audit_pending")
+        else
+          "candidate:#{filename}"
+        end
+        File.binwrite(File.join(target_directory, filename), content)
+      end
+      candidate_ai_sha256 = Digest::SHA256.file(
+        File.join(target_directory, "base_templete.ai"),
+      ).hexdigest
+      summary_path = File.join(directory, "static-audit-summary.json")
+      File.write(
+        summary_path,
+        JSON.generate(
+          "status" => "pass",
+          "candidateAiSha256" => candidate_ai_sha256,
+          "beforeDocuments" => [],
+          "afterDocuments" => [],
+          "audits" => %w[strict equipment property-version].map do |audit_id|
+            { "id" => audit_id, "status" => "pass", "scriptSha256" => "a" * 64 }
+          end,
+        ),
+      )
+
+      result = Normal04V202608131SourceRelease.pin_source_commit(
+        target_directory:,
+        source_commit: "1" * 40,
+        static_audit_summary_path: summary_path,
+      )
+
+      assert_equal "pass", result.fetch("status")
+      manifest = JSON.parse(
+        File.read(File.join(target_directory, "manifest.json")),
+      )
+      assert_equal "1" * 40, manifest.fetch("sourceCommit")
+      assert_equal false, manifest.fetch("sourceCommitPending")
+      assert_equal "STATIC_PASS", manifest.fetch("releaseState")
+      assert_equal "pass", manifest.dig("validation", "strictIllustratorAudit")
+      assert_equal false, manifest.fetch("releaseReady")
+    end
+  end
+
   private
 
   def copied_filenames

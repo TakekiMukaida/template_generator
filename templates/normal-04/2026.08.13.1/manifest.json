@@ -2,8 +2,8 @@
   "templateId": "normal-04",
   "version": "2026.08.13.1",
   "sourceVersion": "2026.07.20.4",
-  "sourceCommit": null,
-  "sourceCommitPending": true,
+  "sourceCommit": "10247afc4e64287a54b1eaf1e48bd8cd95472829",
+  "sourceCommitPending": false,
   "schemaVersion": 2,
   "runtimeProfile": "strict-named-contract-v1",
   "capabilities": {
@@ -23,12 +23,12 @@
   },
   "sidecarFiles": {
     "canonical_render_contract.json": "018daafd9c3d9b76f90191662f811a936d3e8b11ec931e338a414989bb39e591",
-    "equipment_slot_contract.json": "7a34ef8abea4ca93c856a9ea67a212b5a814b9cc181fcdc76dfda6037ba91eca",
+    "equipment_slot_contract.json": "475cb3674ecd7d3a6426b944b95ef654acdcfdf3235ebcfd472183026b2f42a0",
     "fixed_decoration_contract.json": "632b019c38650076aace326879c4ac4639fb5b840baa898a04bf777afba997c0",
     "gate1.config.json": "e662cc30f1d43fafa05752a2da6b2666d5b9efd1c9d6ceab8c042fcf9082649d",
     "property_version_slot_contract.json": "553b1ff9bdc5756d3749305291b2170a578d0bc552919ccc09d1d1a24a378985",
-    "provenance.json": "f652735d73d9425c820405ec32df4751406e9da0e8c87e10c3ec96eaa20df827",
-    "release-notes.md": "896ed6935832da8f64ba4950d09d452122bad3b6dd69516cb0b9f1d6e3283e33"
+    "provenance.json": "87537716e989908fff36459002e155190d8a6a5a4c45ca1c0c7c044a7e8cccfa",
+    "release-notes.md": "57021875c3630de80041672643ef0abef0f3ebeefcf4bead62199ba43619ad1e"
   },
   "sourceAssetProvenance": {
     "authoritativeCommit": "4b8882e3171a6050ff38544120e239443f535cf7",
@@ -53,20 +53,19 @@
   "userVisualReviewApproved": false,
   "activationPerformed": false,
   "vmValidationStatus": "pending",
-  "releaseState": "STATIC_AUDIT_PENDING",
+  "releaseState": "STATIC_PASS",
   "knownGateFailures": [
-    "source commit pinning is pending",
-    "post-repair static and canonical gates have not passed",
+    "current-runtime canonical fixtures and 300dpi visual comparison have not passed",
     "DEV Windows VM and normal-03 strict regression have not run",
     "same-version user visual approval remains pending"
   ],
-  "allowedNextStep": "run fresh static audits and current-runtime fixtures; do not activate or push",
+  "allowedNextStep": "intake exact source commit into residential-flyer and run current-runtime gates; do not activate or push",
   "validation": {
     "pdfCompatibleA4Landscape": "pass",
     "authoritativeAiByteIdentical": false,
-    "strictIllustratorAudit": "pending",
-    "equipmentContractAudit": "pending",
-    "propertyVersionAudit": "pending",
+    "strictIllustratorAudit": "pass",
+    "equipmentContractAudit": "pass",
+    "propertyVersionAudit": "pass",
     "canonicalFixtures": "pending",
     "windowsVmIllustrator": "pending",
     "normal03StrictRegression": "pending"
@@ -225,5 +224,28 @@
       "maximumCandidateSaveCount": 1,
       "allowGeometryChange": false
     }
+  },
+  "staticAuditEvidence": {
+    "status": "pass",
+    "summarySha256": "a0f5ae913f5024c73f232fb141e2a5441f4908b72a8843b580c5961c903ea741",
+    "candidateAiSha256": "4453f9e7136412ca93f69aa344c89b79d348c897919405c5b5ec7c996a0bbcb1",
+    "auditSourceCommit": "562d6b3ff10551362efcc55657f240df07001091",
+    "audits": [
+      {
+        "id": "strict",
+        "status": "pass",
+        "scriptSha256": "8b1eae760b9ebe62246e0178a05d70d4928197a14a16f720ded7b3e87189e580"
+      },
+      {
+        "id": "equipment",
+        "status": "pass",
+        "scriptSha256": "a89bb264282350001bb873cf3295fa8643e0e1b96af7fed26314290378c391fb"
+      },
+      {
+        "id": "property-version",
+        "status": "pass",
+        "scriptSha256": "fb6fdac8d024977db267602b0c015498233881abd71cf0c23f2a370594808967"
+      }
+    ]
   }
 }
