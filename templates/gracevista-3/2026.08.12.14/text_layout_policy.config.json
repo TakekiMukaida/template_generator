@@ -1,0 +1,402 @@
+{
+  "runtimeProfile": "strict-named-contract-v1",
+  "defaults": {
+    "textType": "POINTTEXT",
+    "horizontalAlign": "LEFT",
+    "verticalAlign": "TOP",
+    "maxLines": 1,
+    "allowWrap": false,
+    "sizeStep": 0.1,
+    "fitToLogicalBounds": true,
+    "validateToLogicalBounds": true,
+    "requireExactSourceFrameName": true,
+    "failOnTextOverflow": true,
+    "selfFitReplacement": true,
+    "reuseSourceFrame": true,
+    "preserveSourceBaseStyle": true,
+    "preserveSourceTextRuns": true,
+    "preserveSourceCharacterTransforms": true,
+    "preserveSourceFramePlacement": true,
+    "preserveExactSourceWhenDisplayUnchanged": true,
+    "recoverSourceFrameByContract": true,
+    "deferSourceFrameRemoval": false
+  },
+  "items": {
+    "room_name": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 2,
+      "maxInputLines": 2,
+      "allowWrap": false,
+      "minSize": 16.0,
+      "preserveSourceFramePlacement": true,
+      "sourcePosition": {
+        "x": 2653.145,
+        "y": 563.374
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPr6N-Bold",
+        "baseFontSize": 27.0,
+        "leading": 25.0,
+        "orientation": "TextOrientation.HORIZONTAL"
+      }
+    },
+    "point1": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 5.0,
+      "preserveSourceFramePlacement": true,
+      "sourcePosition": {
+        "x": 2709.416,
+        "y": 491.673
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPr6N-Medium",
+        "baseFontSize": 7.0,
+        "leading": 15.235,
+        "orientation": "TextOrientation.HORIZONTAL"
+      }
+    },
+    "point2": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 5.5,
+      "preserveSourceFramePlacement": true,
+      "sourcePosition": {
+        "x": 2865.065,
+        "y": 499.722
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPr6N-Medium",
+        "baseFontSize": 9.0,
+        "leading": 15.235,
+        "orientation": "TextOrientation.HORIZONTAL"
+      }
+    },
+    "point3": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 5.5,
+      "preserveSourceFramePlacement": true,
+      "sourcePosition": {
+        "x": 2869.938,
+        "y": 484.548
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPr6N-Medium",
+        "baseFontSize": 9.0,
+        "leading": 15.235,
+        "orientation": "TextOrientation.HORIZONTAL"
+      }
+    },
+    "detail": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 10,
+      "maxInputLines": 10,
+      "allowWrap": true,
+      "minSize": 4.5,
+      "preserveSourceFramePlacement": true,
+      "sourcePosition": {
+        "x": 2503.143,
+        "y": 204.271
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPr6N-Regular",
+        "baseFontSize": 6.0,
+        "leading": 8.0,
+        "orientation": "TextOrientation.HORIZONTAL"
+      },
+      "textType": "POINTTEXT",
+      "displayValueNormalization": {
+        "rule": "DETAIL_SEMANTIC_GROUPS_4",
+        "source": "text_layout_policy.config.json#items.detail.displayValueNormalization",
+        "inputPattern": "^(.+?)(●土地権利／.+?)(●管理費／.+?)(●エレベーター／.+)$",
+        "replacement": "$1\n$2\n$3\n$4",
+        "normalizedPattern": "^(?:[^\\n]+\\n){3}[^\\n]+$"
+      }
+    },
+    "railway": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 5.0,
+      "preserveSourceFramePlacement": false,
+      "sourcePosition": {
+        "x": 3073.228,
+        "y": 483.533
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPr6N-Regular",
+        "baseFontSize": 7.0,
+        "leading": 8.4,
+        "orientation": "TextOrientation.HORIZONTAL"
+      }
+    },
+    "line": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 5.0,
+      "preserveSourceFramePlacement": false,
+      "sourcePosition": {
+        "x": 3073.12,
+        "y": 473.855
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPr6N-Regular",
+        "baseFontSize": 7.0,
+        "leading": 8.4,
+        "orientation": "TextOrientation.HORIZONTAL"
+      }
+    },
+    "station_name": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 10.0,
+      "preserveSourceFramePlacement": true,
+      "sourcePosition": {
+        "x": 3112.513,
+        "y": 484.113
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPr6N-Regular",
+        "baseFontSize": 18.0,
+        "leading": 21.6,
+        "orientation": "TextOrientation.HORIZONTAL"
+      },
+      "templateValuePattern": {
+        "stripInputSuffixes": [
+          "駅"
+        ],
+        "suffix": "駅"
+      }
+    },
+    "walking_time": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 12.0,
+      "preserveSourceFramePlacement": true,
+      "sourcePosition": {
+        "x": 3206.834,
+        "y": 487.595
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPr6N-Regular",
+        "baseFontSize": 23.0,
+        "leading": 27.6,
+        "orientation": "TextOrientation.HORIZONTAL"
+      },
+      "templateValuePattern": {
+        "numericOnly": true,
+        "stripInputPrefixes": [
+          "徒歩",
+          "歩"
+        ],
+        "stripInputSuffixes": [
+          "分"
+        ],
+        "suffix": " 分",
+        "preserveSourceNumericStyle": true
+      }
+    },
+    "school_names": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 6,
+      "maxInputLines": 6,
+      "allowWrap": false,
+      "minSize": 5.0,
+      "preserveSourceFramePlacement": false,
+      "sourcePosition": {
+        "x": 3072.332,
+        "y": 432.412
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPr6N-Bold",
+        "baseFontSize": 6.5,
+        "leading": 7.5,
+        "orientation": "TextOrientation.HORIZONTAL"
+      },
+      "sharedFontGroup": "life_information_pair",
+      "sharedFontPriority": 0,
+      "preserveSharedFontMemberPlacement": true
+    },
+    "school_distances": {
+      "horizontalAlign": "RIGHT",
+      "verticalAlign": "TOP",
+      "maxLines": 6,
+      "maxInputLines": 6,
+      "allowWrap": false,
+      "minSize": 5.0,
+      "preserveSourceFramePlacement": false,
+      "sourcePosition": {
+        "x": 3144.272,
+        "y": 432.412
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPr6N-Regular",
+        "baseFontSize": 6.5,
+        "leading": 7.5,
+        "orientation": "TextOrientation.HORIZONTAL"
+      },
+      "sharedFontGroup": "life_information_pair",
+      "sharedFontPriority": 0,
+      "preserveSharedFontMemberPlacement": true,
+      "preserveSourceTextRuns": false
+    },
+    "property_type": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 2,
+      "maxInputLines": 2,
+      "allowWrap": false,
+      "minSize": 5.0,
+      "preserveSourceFramePlacement": true,
+      "sourcePosition": {
+        "x": 2984.963,
+        "y": 418.847
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "GenWanMin2JP-M",
+        "baseFontSize": 6.0,
+        "leading": 8.0,
+        "orientation": "TextOrientation.HORIZONTAL"
+      }
+    },
+    "completion_date": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 6.0,
+      "preserveSourceFramePlacement": true,
+      "sourcePosition": {
+        "x": 2978.063,
+        "y": 444.715
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "GenWanMin2JP-M",
+        "baseFontSize": 7.0,
+        "leading": 10.187,
+        "orientation": "TextOrientation.HORIZONTAL"
+      }
+    },
+    "is_it_done": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 8.0,
+      "preserveSourceFramePlacement": true,
+      "sourcePosition": {
+        "x": 2978.913,
+        "y": 433.909
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "GenWanMin2JP-M",
+        "baseFontSize": 12.0,
+        "leading": 15.37,
+        "orientation": "TextOrientation.HORIZONTAL"
+      }
+    },
+    "room_type": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 9.0,
+      "preserveSourceFramePlacement": true,
+      "sourcePosition": {
+        "x": 3056.5,
+        "y": 315.816
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPr6N-Regular",
+        "baseFontSize": 13.308,
+        "leading": 15.97,
+        "orientation": "TextOrientation.HORIZONTAL"
+      }
+    },
+    "room_size": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 8.0,
+      "preserveSourceFramePlacement": true,
+      "sourcePosition": {
+        "x": 3118.011,
+        "y": 313.702
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPr6N-Regular",
+        "baseFontSize": 11.407,
+        "leading": 13.688,
+        "orientation": "TextOrientation.HORIZONTAL"
+      },
+      "templateValuePattern": {
+        "numericOnly": true,
+        "stripInputSuffixes": [
+          "㎡",
+          "m2",
+          "m²"
+        ],
+        "suffix": "㎡",
+        "preserveSourceNumericStyle": true
+      }
+    },
+    "price": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 18.0,
+      "preserveSourceFramePlacement": true,
+      "sourcePosition": {
+        "x": 3076.062,
+        "y": 293.198
+      },
+      "sourceStyleOverride": {
+        "postScriptName": "KozMinPro-Medium",
+        "baseFontSize": 26.0,
+        "leading": 31.2,
+        "orientation": "TextOrientation.HORIZONTAL"
+      },
+      "templateValuePattern": {
+        "numericOnly": true,
+        "stripInputSuffixes": [
+          "万円",
+          "万",
+          "円"
+        ],
+        "preserveSourceNumericStyle": true,
+        "preserveSourcePunctuationStyles": true
+      }
+    }
+  }
+}

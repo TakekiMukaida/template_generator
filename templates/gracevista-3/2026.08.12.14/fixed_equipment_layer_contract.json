@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-3",
+  "version": "2026.08.12.14",
+  "layer": {
+    "name": "リフォームコンテンツ",
+    "visible": true,
+    "printable": true
+  },
+  "baseState": "authored_fixed_equipment_visible",
+  "runtimeBehavior": "preserve_authored_fixed_equipment",
+  "minimumVisibleComponentCount": 10,
+  "dynamicArtworkLayer": null
+}

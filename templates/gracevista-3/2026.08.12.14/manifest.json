@@ -1,0 +1,78 @@
+{
+  "templateId": "gracevista-3",
+  "version": "2026.08.12.14",
+  "sourceVersion": "recovered-source@eaecdaa7711f772e5e63f023b40631bc0073530759164cec7120b1027addc2a0",
+  "sourceCommit": null,
+  "schemaVersion": 1,
+  "runtimeProfile": "strict-named-contract-v1",
+  "capabilities": {
+    "runtimeProfile": "strict-named-contract-v1",
+    "bandOverride": false,
+    "qr": false
+  },
+  "runtimeCommit": "ef16f5be6364b99e034e8ac9c6bcc10ab1844b56",
+  "runtimeJsxSha256": "4ae6d51a345d00c3b2abd163cdda3c7885707945b9d7bce20002d0f25878977e",
+  "exporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "f414d8ddc8e3bfef90be7639eac7aefb456367ff775d40e35d5f01cdd5636fa3",
+    "text_layout_policy.config.json": "0c0e3d12b63e272d38eb4be969b0018863854f8c3968eb3f2a37f03c6ea3596d",
+    "image_replace.config.json": "8931b0b202510bd26e168048fe61cdfd7e1c6d2749f161fbd7a43b15b4efb35e",
+    "thumbnail.jpg": "b901dd83824b72c369dab6187a41dc4145c4c2136eedd010da50a3925c1a36e1"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "3ad132c856a27db4e275f7e65a8d61bbcc82d5e7f4f1d4d32b4457eac24fc952",
+    "fixed_equipment_layer_contract.json": "83f2d42e1411f72ea6f0327f83a428c6dcd32b1e5cabc27b047b9dad18847a86",
+    "gate1.config.json": "f85b2867bb535f2936f57e48ead0f295660ab45583aa5c72a542de0fdeb416c8",
+    "image_layer_contract.json": "c2f84eeca536892603a1bd0a63fbcf5fd7f35e659dbc77d0c7f75a13fae04f4a",
+    "provenance.json": "c711e0785ecc1760b91cd4bfc1db8275021795f092aa97a8735cf9a31b92340b",
+    "release-notes.md": "8175beddc8d1d07c2a1703955c6c1494af376b71d8fbce28746998dd0442895a",
+    "source_reference_contract.json": "856a15593757fbf08147d86fa8d6343d726510b3046673478497778d670eb341",
+    "source_repair_contract.json": "5498caaea93e913cec3eaf6753c8c38db4f5d3088fe41d3108eb7d39b3edd806"
+  },
+  "sourceAssetProvenance": {
+    "sourceAiName": "flyer-019feed3-7d3c-7626-a29f-d9517ef85d0d-019feed4-38d1-7ce8-bbd4-98c39512ce5e [復元].ai",
+    "sourceAiSha256": "eaecdaa7711f772e5e63f023b40631bc0073530759164cec7120b1027addc2a0",
+    "copyMode": "temporary-copy-single-save-recovered-source"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 17,
+    "propertyVersionPhysicalTarget": false,
+    "lifeInformationPhysicalTargets": 2,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "dynamicEquipment": false,
+    "fixedEquipmentLayer": "リフォームコンテンツ",
+    "fixedEquipmentMinimumComponents": 10,
+    "debugBoundsVisible": false,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "pending",
+  "releaseState": "LOCAL_GATE_PASS_DEV_PENDING",
+  "knownGateFailures": [
+    "DEV Windows VM and strict/legacy regression have not run",
+    "same-version user visual approval has not been requested",
+    "sourceCommit remains pending until the first local source commit"
+  ],
+  "allowedNextStep": "pin sourceCommit, stage one immutable DEV bundle, and run same-version VM Gate; do not activate or push",
+  "validation": {
+    "authoring": "pass",
+    "sourceVisualRasterAe150Dpi": 42980,
+    "fixedEquipmentPreserved": true,
+    "lifeInformationVerticalRhythm": "pass",
+    "apiEquivalentProperties": "pass",
+    "windowsVmIllustrator": "pending",
+    "normal03StrictRegression": "pending_dev_gate",
+    "demoStandardLegacyRegression": "pending_dev_gate",
+    "gate1": "pass",
+    "apiEquivalentPropertyCount": 5,
+    "warningsFallbackMissing": 0
+  }
+}
