@@ -28,6 +28,10 @@ class Gracevista03V202608121SourceCandidateTest < Minitest::Test
     assert_equal VERSION, provenance.fetch("version")
     assert_equal "strict-named-contract-v1", manifest.fetch("runtimeProfile")
     assert_equal "named-contract-v2", manifest.fetch("exporterProfile")
+    assert_equal "b0e87b9622390f308c9b3ceba158e86c4984cf5a",
+      manifest.fetch("sourceCommit")
+    assert_equal manifest.fetch("sourceCommit"),
+      provenance.dig("generator", "sourceCommit")
     assert_equal "5f24908af4e880daa34ef68394162667e2fd3624",
       manifest.fetch("runtimeCommit")
     assert_equal SOURCE_INPUT_SHA256,
