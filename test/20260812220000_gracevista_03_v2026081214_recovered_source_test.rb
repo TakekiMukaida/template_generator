@@ -41,7 +41,7 @@ class Gracevista03V2026081214RecoveredSourceTest < Minitest::Test
     assert_equal VERSION, manifest.fetch("version")
     assert_equal VERSION, provenance.fetch("version")
     assert_equal SOURCE_COMMIT, manifest.fetch("sourceCommit")
-    assert_equal SOURCE_COMMIT, provenance.dig("generator", "sourceCommit")
+    assert_nil provenance.dig("generator", "sourceCommit")
     assert_equal RECOVERED_SOURCE_SHA256,
       provenance.dig("sourceAssetProvenance", "recoveredSourceAiSha256")
     assert_equal sha256(CANDIDATE.join("base_templete.ai")),

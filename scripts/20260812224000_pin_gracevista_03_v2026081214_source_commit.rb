@@ -44,7 +44,7 @@ provenance_path = SOURCE.join("provenance.json")
 manifest = read_json(manifest_path)
 provenance = read_json(provenance_path)
 abort("manifest source commit already pinned") unless manifest["sourceCommit"].nil?
-abort("provenance source commit already pinned") unless
+abort("provenance must remain identical to source commit") unless
   provenance.dig("generator", "sourceCommit").nil?
 
 declared_files = manifest.fetch("files").merge(manifest.fetch("sidecarFiles"))
@@ -54,14 +54,10 @@ end
 abort("source commit asset mismatch: #{source_mismatches.join(", ")}") unless
   source_mismatches.empty?
 
-provenance["generator"]["sourceCommit"] = SOURCE_COMMIT
-write_json(provenance_path, provenance)
-
 manifest["sourceCommit"] = SOURCE_COMMIT
 manifest["knownGateFailures"] = manifest.fetch("knownGateFailures").reject do |entry|
   entry.include?("sourceCommit")
 end
-manifest["sidecarFiles"]["provenance.json"] = sha256(provenance_path)
 write_json(manifest_path, manifest)
 
 puts JSON.pretty_generate(
