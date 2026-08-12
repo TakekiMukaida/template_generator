@@ -2,7 +2,7 @@
   "templateId": "gracevista-3",
   "version": "2026.08.12.18",
   "sourceVersion": "2026.08.12.14",
-  "sourceCommit": null,
+  "sourceCommit": "6f7044d9e6207d7f1c66c14fc273a17fbdb20b4f",
   "schemaVersion": 1,
   "runtimeProfile": "strict-named-contract-v1",
   "capabilities": {
@@ -59,8 +59,7 @@
   "releaseState": "LOCAL_GATE_PASS_DEV_PENDING",
   "knownGateFailures": [
     "DEV Windows VM gate has not passed for this successor",
-    "same-version user visual approval has not been requested",
-    "sourceCommit remains pending until the first local source commit"
+    "same-version user visual approval has not been requested"
   ],
   "allowedNextStep": "pin sourceCommit, stage one immutable DEV bundle, and run same-version VM Gate; do not activate or push",
   "validation": {

@@ -9,9 +9,12 @@ require "open3"
 require "pathname"
 
 ROOT = Pathname(__dir__).parent
-VERSION = "2026.08.12.14"
+VERSION = ENV.fetch("GRACEVISTA_VERSION", "2026.08.12.14")
 SOURCE = ROOT.join("templates/gracevista-3", VERSION)
-SOURCE_COMMIT = "2d7aca7832087c755434771c863f3ce32344669f"
+SOURCE_COMMIT = ENV.fetch(
+  "GRACEVISTA_SOURCE_COMMIT",
+  "2d7aca7832087c755434771c863f3ce32344669f",
+)
 
 def read_json(path)
   JSON.parse(path.read)
