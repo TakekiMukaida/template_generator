@@ -3,6 +3,7 @@
 require "digest"
 require "json"
 require "minitest/autorun"
+require "open3"
 require "pathname"
 require_relative "../scripts/lib/20260812222900_gracevista_03_local_payload"
 
@@ -12,6 +13,7 @@ class Gracevista03V2026081214RecoveredSourceTest < Minitest::Test
   CANDIDATE = ROOT.join("templates", "gracevista-3", VERSION)
   RECOVERED_SOURCE_SHA256 =
     "eaecdaa7711f772e5e63f023b40631bc0073530759164cec7120b1027addc2a0"
+  SOURCE_COMMIT = "2d7aca7832087c755434771c863f3ce32344669f"
   TEXT_TARGETS = %w[
     room_name
     point1
@@ -38,6 +40,8 @@ class Gracevista03V2026081214RecoveredSourceTest < Minitest::Test
 
     assert_equal VERSION, manifest.fetch("version")
     assert_equal VERSION, provenance.fetch("version")
+    assert_equal SOURCE_COMMIT, manifest.fetch("sourceCommit")
+    assert_equal SOURCE_COMMIT, provenance.dig("generator", "sourceCommit")
     assert_equal RECOVERED_SOURCE_SHA256,
       provenance.dig("sourceAssetProvenance", "recoveredSourceAiSha256")
     assert_equal sha256(CANDIDATE.join("base_templete.ai")),
@@ -54,6 +58,17 @@ class Gracevista03V2026081214RecoveredSourceTest < Minitest::Test
     assert_equal 0, provenance.dig("localValidation", "warningCount")
     assert_equal false, provenance.dig("conversion", "commonApiChanged")
     assert_equal false, provenance.dig("conversion", "databaseSchemaChanged")
+  end
+
+  def test_source_commit_contains_all_non_self_referential_bundle_files
+    manifest = read_json("manifest.json")
+    declared_files = manifest.fetch("files").merge(manifest.fetch("sidecarFiles"))
+
+    declared_files.each do |name, digest|
+      next if name == "provenance.json"
+
+      assert_equal digest, committed_sha256(name), name
+    end
   end
 
   def test_text_contract_uses_the_recovered_source_layout_directly
@@ -192,6 +207,16 @@ class Gracevista03V2026081214RecoveredSourceTest < Minitest::Test
 
   def sha256(path)
     Digest::SHA256.file(path).hexdigest
+  end
+
+  def committed_sha256(name)
+    stdout, stderr, status = Open3.capture3(
+      "git", "-C", ROOT.to_s, "show",
+      "#{SOURCE_COMMIT}:templates/gracevista-3/#{VERSION}/#{name}",
+    )
+    raise stderr unless status.success?
+
+    stdout[/^oid sha256:([0-9a-f]{64})$/, 1] || Digest::SHA256.hexdigest(stdout)
   end
 
   def assert_item(items, name, font_size, x, y)
