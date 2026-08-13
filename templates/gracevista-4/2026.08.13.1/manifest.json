@@ -1,0 +1,65 @@
+{
+  "templateId": "gracevista-4",
+  "version": "2026.08.13.1",
+  "sourceVersion": "gracevista-4/2026.07.29.8@54a3e00176f165aa7c3a719b7463171bf1f016f11086db80f3e5d4bcf06b1db9",
+  "sourceCommit": null,
+  "schemaVersion": 1,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeCommit": "3e511f4ac5cd558c67208b8140468e90a7773734",
+  "runtimeJsxSha256": "cdda47442f9076e38bb553db4513c5b2523a7db55526ac752e8112865cbaac02",
+  "exporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "54a3e00176f165aa7c3a719b7463171bf1f016f11086db80f3e5d4bcf06b1db9",
+    "text_layout_policy.config.json": "f1c056bcaeff95aa2400f3722e34e8f1d2f578aec61501f0dbcac257e4e46eef",
+    "image_replace.config.json": "345917269840e9a1728ad53e4ed6cd2b5b16d6311764e0d31c265c2ca70f3637",
+    "thumbnail.jpg": "2ef8486e893da0a23099f34385f27aea3fc75654d20bb237a19db3e7b490f1bf"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "b4df953ad0c2ff0a44e5e5b3fb3279105528804d1affa6ea415e5c8e886c269c",
+    "image_layer_contract.json": "fdfc4de8477edc214cbf9d948b21afc7fa79dc64eaf396264a5dcf87b17febab",
+    "fixed_equipment_layer_contract.json": "33a0b7044875ea44af785112522847987bbc94a46e4c34ed64dc6115e13797ba",
+    "equipment_slot_contract.json": "b35e30fca0e1df0114172b53a5e006facceda5581264348cf0199fb6040ce26f",
+    "gate1.config.json": "6170b1ae3925050b9b66e81aebad3ca5870ea2f9c51ab58f9f59d9b113f5edf2",
+    "provenance.json": "e2d96071b12bdf60f8e6b2bbb7e145853aae6c899e07e2f76dbed7bc191bed3d",
+    "release-notes.md": "50f4549781f2cccd3fd59c7b69268ededbbb4b11c53428a0b90ab16c33e59ca5",
+    "source_repair_contract.json": "14a758833139cac67f50694467752f55fdbdaad203580f30b9908e760d2d9724"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "templates/gracevista-4/2026.07.29.8/base_templete.ai",
+    "sourceAiSha256": "54a3e00176f165aa7c3a719b7463171bf1f016f11086db80f3e5d4bcf06b1db9",
+    "originalSourceAiSha256": "97a881dfef377e34c82b5ae1f5fea56b52261a375932e5ab47ed57989de01780",
+    "copyMode": "immutable-byte-identical-successor-without-save"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 16,
+    "propertyVersionPhysicalTarget": false,
+    "lifeInformationPhysicalTargets": 2,
+    "lifeInformationMaximumRows": 4,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28,
+    "busAccessV1": true,
+    "busAccessInputPolicy": "all_or_none",
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": false,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "pending_current_runtime_static_gates",
+  "releaseState": "SOURCE_RECEIVED",
+  "knownGateFailures": [
+    "current runtime Gate 1 through Gate 3 are pending",
+    "normal-03 strict regression is pending",
+    "Windows VM Gate is pending",
+    "release approval and user visual approval are not granted"
+  ],
+  "allowedNextStep": "run current-runtime static gates; stage inactive only after all pass"
+}
