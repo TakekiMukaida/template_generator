@@ -123,18 +123,19 @@
   },
   "releaseReady": false,
   "localValidation": {
-    "status": "pending",
-    "gate1": "pending",
-    "gate2": "pending",
-    "gate3": "pending",
-    "visualEvaluation": "pending",
-    "normal03StrictRegression": "pending",
-    "demoStandardLegacyRegression": "pending"
+    "status": "pass",
+    "gate1": "pass",
+    "gate2": "pass",
+    "gate3": "pass_17_process_fresh_cases_repeat_raster_ae_0",
+    "visualEvaluation": "pass_five_actual_properties",
+    "normal03StrictRegression": "pass_raster_ae_0",
+    "demoStandardLegacyRegression": "pass_raster_ae_0"
   },
   "immediatePredecessor": {
     "version": "2026.08.14.3",
     "sha256": "1d11c8b0ae545279ac79a6c44ac8766b4684a3dda754ddaf2eae8036671cce0a",
     "releaseState": "REJECTED_BY_VISUAL_REVIEW"
   },
-  "releaseState": "LOCAL_GATE_PENDING"
+  "releaseState": "GENERATOR_VISUAL_PASS",
+  "sourceCommit": "f2cbde5"
 }

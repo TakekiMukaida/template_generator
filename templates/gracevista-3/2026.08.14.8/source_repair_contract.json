@@ -184,5 +184,14 @@
     "workerChanged": false,
     "illustratorRuntimeChanged": false
   },
-  "releaseReady": false
+  "releaseReady": false,
+  "sourceCommit": "f2cbde5",
+  "localValidation": {
+    "gate1": "pass",
+    "gate2": "pass",
+    "gate3": "pass",
+    "fivePropertyVisual": "pass",
+    "normal03StrictRegression": "pass",
+    "demoStandardLegacyRegression": "pass"
+  }
 }

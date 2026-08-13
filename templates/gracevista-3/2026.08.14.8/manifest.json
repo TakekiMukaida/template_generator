@@ -2,7 +2,7 @@
   "templateId": "gracevista-3",
   "version": "2026.08.14.8",
   "sourceVersion": "gracevista-3/2026.08.14.3@1d11c8b0ae545279ac79a6c44ac8766b4684a3dda754ddaf2eae8036671cce0a",
-  "sourceCommit": null,
+  "sourceCommit": "f2cbde5",
   "schemaVersion": 1,
   "runtimeProfile": "strict-named-contract-v1",
   "runtimeCommit": "d357e06486fa82e973380d58587d013cc5fefd66",
@@ -19,9 +19,9 @@
     "fixed_equipment_layer_contract.json": "a8f242fb397ebf12f4361250be78bf3faeeb14331a0ab5396fac8a1074f6500e",
     "equipment_slot_contract.json": "c20ca7d44a0cf46fc8fb0079cf1596271039732c1980201f8b80c2d741bb0771",
     "gate1.config.json": "b5fa25610e6d6d59a4d1f6132840d38712f5e56c0bf95a84ff2d85e543380456",
-    "provenance.json": "8c233de2fc55a87ee699c98751b52a21641dc36f76daf273b59ca81fdff30b81",
-    "release-notes.md": "71dd06d9f1644427fc690b08f88e44e7fcb90db4b2c4c63fdc33b19daede4177",
-    "source_repair_contract.json": "cca1217fee9986441c80f584c864f18e1a92eae0bac47025c6e7e0c9b3525737"
+    "provenance.json": "0ee03777eef01eab8d16db2ce3c32e14d44c4d30426ee7c5f50b909f6dfb08be",
+    "release-notes.md": "27e29b15250ed70902019dd8afc49bb4db8be66bda55b37963d2e973d2906ba1",
+    "source_repair_contract.json": "1fe04d6418653e2ebd7d35a2dd38b2fc8ae28bc8f63c8d70105da918dbe2c7c8"
   },
   "sourceAssetProvenance": {
     "sourceAi": "templates/gracevista-3/2026.08.14.3/base_templete.ai",
@@ -49,25 +49,48 @@
   "userVisualReviewApproved": false,
   "activationPerformed": false,
   "vmValidationStatus": "pending",
-  "releaseState": "LOCAL_GATE_PENDING",
+  "releaseState": "GENERATOR_VISUAL_PASS",
   "knownGateFailures": [
-    "Gate1, Gate2, and Gate3 have not run for this successor",
-    "normal-03 strict and demo-standard legacy regressions have not run after the API follow-up",
-    "DEV Windows VM and user visual approval have not run"
+
   ],
-  "allowedNextStep": "run local Gate1 through Gate3, visual comparison, and shared-API regressions; do not upload, activate, push, or update golden",
+  "allowedNextStep": "stage this exact bundle to an immutable Blob prefix, then run inactive DEV Gate 4; do not activate or push",
   "validation": {
-    "gate1LocalIllustrator": "pending",
-    "gate2ActualAdapter": "pending",
-    "gate3ProcessFreshCases": 0,
-    "roomNameAndNumberVisual": "pending",
-    "stationSuffixVisual": "pending",
-    "renovationVisual": "pending",
-    "lifeInformationVisual": "pending",
-    "equipmentVisual": "pending",
-    "windowsVmIllustrator": "pending",
-    "normal03StrictRegression": "pending",
-    "demoStandardLegacyRegression": "pending"
+    "gate1LocalIllustrator": "pass",
+    "sameAiShaAcrossGate1ThroughGate3": true,
+    "gate2ActualAdapter": "pass",
+    "apiPytestFocused": "8 passed, 80 deselected, 1 warning in 1.00s",
+    "apiPytestFull": "591 passed, 1 skipped",
+    "workerPytestFull": "56 passed, 1 skipped",
+    "webVitestFull": "42 passed",
+    "gate3ProcessFreshCases": 17,
+    "gate3RepeatRasterAe": 0,
+    "fivePropertyVisual": "pass",
+    "fivePropertyCaseCount": 5,
+    "roomNameAndNumberVisual": "pass",
+    "roomNameLogicalHeightPt": 174.0,
+    "roomNameFontSizePt": 20.305,
+    "roomNameWordBoundaryVisual": "pass",
+    "stationSuffixVisual": "pass",
+    "completionDateVerticalPositionPt": -30.437,
+    "renovationVisual": "pass",
+    "lifeInformationVisual": "pass_0_to_6_rows",
+    "equipmentVisual": "pass",
+    "warningCount": 0,
+    "errorCount": 0,
+    "fallbackCount": 0,
+    "missingCount": 0,
+    "duplicateCount": 0,
+    "cleanupFailureCount": 0,
+    "overflowCount": 0,
+    "normal03StrictRegression": "pass_same_input_ai_pdf_raster_ae_0",
+    "demoStandardLegacyRegression": "pass_same_input_ai_pdf_raster_ae_0_existing_warnings_unchanged",
+    "windowsVmIllustrator": "pending"
   },
-  "runtimeJsxSha256": "cdda47442f9076e38bb553db4513c5b2523a7db55526ac752e8112865cbaac02"
+  "runtimeJsxSha256": "cdda47442f9076e38bb553db4513c5b2523a7db55526ac752e8112865cbaac02",
+  "remainingReleaseGates": [
+    "immutable Blob upload and read-back",
+    "inactive DEV validation record and Windows VM Gate 4",
+    "explicit user visual approval for version 2026.08.14.8",
+    "DEV public record activation"
+  ]
 }

@@ -1,10 +1,17 @@
 # gracevista-3 2026.08.14.8
 
-状態: LOCAL GATE PENDING / RELEASE BLOCKED
+状態: GENERATOR VISUAL PASS / DEV VM・ユーザー承認待ち
 
-- 物件名の20.305ptを維持し、縦方向の表示領域を広げました。
-- カタカナ語と後続の漢字・棟番号との境界を優先し、語の途中で改行しません。
-- 固定文字だった「駅」を駅名TextFrameへ統合し、差し替え後も表示します。
-- 完了予定日は元AIのx=688pt、y=-30.437ptを保持します。
-- Worker、Illustrator runtime、DB schema、demo-standard資産は変更していません。
-- Local Gate、既存テンプレート回帰、Windows VM Gate、アップロード、DB参照変更、activate、pushは未実施です。
+- 物件名の論理枠を高さ174ptへ拡張し、元AIの20.305ptを維持しました。
+- 長い物件名は語の境界を優先し、カタカナ語を途中で分割しない最大2列の縦組みにしました。
+- 横線の上を物件名、下を漢数字の部屋番号として維持します。
+- 駅名は`「駅名」駅`と表示し、固定装飾と重複させません。
+- 「新規リノベーション」は11.803pt、完了予定日は7.869pt・y=-30.437ptで元AIの高さを維持します。
+- Life Informationは施設名に`■ `を付け、距離列をx=590ptから左揃えにしました。
+- 改修済み設備、おすすめポイント、写真、間取りの既存契約を維持しています。
+- Local Gate 1〜3は合格（17 process-fresh cases、repeat raster AE=0、WARN / ERROR / fallback / missing / overflow=0）です。
+- 実物5物件は全件合格しました。
+- `normal-03`と`demo-standard`は変更前後のadapter JSON・adjusted項目・ログが一致し、AI/PDF raster AE=0です。
+- Worker、Illustrator runtime、DB schemaは変更していません。
+- source commit: `f2cbde5` / API commit: `d357e06486fa82e973380d58587d013cc5fefd66`
+- Blob upload、DEV検証DB、Windows VM Gate、公開用DB、activate、pushは未実施です。
