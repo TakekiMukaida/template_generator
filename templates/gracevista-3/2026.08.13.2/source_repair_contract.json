@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "status": "executed_saved_closed_and_reopened",
+  "templateId": "gracevista-3",
+  "version": "2026.08.13.2",
+  "originalFrozenInput": {
+    "version": "2026.07.23.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-3/2026.07.23.1/base_templete.ai",
+    "sha256": "07df8799f6846b84ccce477c73456fa152b85d59a9890c96b6f3cb300c579005",
+    "sizeBytes": 9520570,
+    "modifiedAt": "2026-07-23T09:37:20+0900"
+  },
+  "immediatePredecessor": {
+    "version": "2026.08.09.2",
+    "sha256": "e2764aa6b586e351433b92b80538e8469b9c49bc89cf2d80c7498a12a9a6783e",
+    "releaseState": "STATIC_PASS_VM_PENDING"
+  },
+  "repair": {
+    "script": "../../../scripts/20260813110000_repair_gracevista_03_v202608132_layout.jsx",
+    "changeScope": [
+      "restore room_name to the original GraceVista source position",
+      "restore point1 through point3 logical widths from the original GraceVista design",
+      "make life_information_name semibold and restore exact alternating row rhythm",
+      "preserve embedded equipment library, slots, output, and fixed frame"
+    ],
+    "sourcePositions": {
+      "room_name": {
+        "x": 83.442,
+        "y": -248.252
+      },
+      "life_information_name": {
+        "x": 561.127,
+        "y": -151.091
+      },
+      "life_information_distance": {
+        "x": 584.087,
+        "y": -162.427
+      }
+    },
+    "logicalBounds": {
+      "point1": {
+        "left": 120.0,
+        "top": -426.0,
+        "right": 190.0,
+        "bottom": -448.0,
+        "width": 70.0,
+        "height": 22.0
+      },
+      "point2": {
+        "left": 195.0,
+        "top": -426.0,
+        "right": 365.0,
+        "bottom": -448.0,
+        "width": 170.0,
+        "height": 22.0
+      },
+      "point3": {
+        "left": 355.0,
+        "top": -426.0,
+        "right": 540.0,
+        "bottom": -448.0,
+        "width": 185.0,
+        "height": 22.0
+      }
+    },
+    "textFrameStyles": {
+      "life_information_name": {
+        "postScriptName": "GenWanMin2JP-SB",
+        "leading": 22.672
+      },
+      "life_information_distance": {
+        "postScriptName": "GenWanMin2JP-R",
+        "leading": 22.672
+      }
+    },
+    "lifeInformation": {
+      "rowOffsetPt": 11.336
+    },
+    "equipmentContractPreserved": true,
+    "saveCount": 1,
+    "closedAfterSave": true,
+    "reopenedForVerification": true
+  },
+  "sourceCandidate": {
+    "path": "base_templete.ai",
+    "sha256": "37d2662f1416c9ac461a56b608bfebe1e4af08c36d16fd9a5541cd7cf91f4f12",
+    "status": "saved_closed_and_reopened"
+  },
+  "mustPreserve": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 14,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 13,
+    "equipmentNamedSlots": 35,
+    "artboardCount": 1,
+    "pdfCompatible": true
+  },
+  "runtime": {
+    "inheritedCommit": "9f9f7fb8c70b0dad42f0f76d0e24f9006d6b91f7",
+    "changed": false,
+    "commonApiChanged": false,
+    "workerChanged": false,
+    "illustratorRuntimeChanged": false
+  },
+  "releaseReady": false
+}

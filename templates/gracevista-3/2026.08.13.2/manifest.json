@@ -1,0 +1,101 @@
+{
+  "templateId": "gracevista-3",
+  "version": "2026.08.13.2",
+  "sourceVersion": "gracevista-3/2026.08.09.2@e2764aa6b586e351433b92b80538e8469b9c49bc89cf2d80c7498a12a9a6783e",
+  "sourceCommit": null,
+  "schemaVersion": 1,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeCommit": "9f9f7fb8c70b0dad42f0f76d0e24f9006d6b91f7",
+  "exporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "37d2662f1416c9ac461a56b608bfebe1e4af08c36d16fd9a5541cd7cf91f4f12",
+    "text_layout_policy.config.json": "6b2bdbe7c943705e843f450fdf5da27c9aaf42e0b84800b219173f59c190115a",
+    "image_replace.config.json": "8931b0b202510bd26e168048fe61cdfd7e1c6d2749f161fbd7a43b15b4efb35e",
+    "thumbnail.jpg": "7e4d8c47e77adcbe519bef349a8bf70e0d52e05a17c874109568313c3b9ee2e1"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "03c15204cad4a5ac671c8827248cc9a4bc3c0615afc2810636ce171a878c20bc",
+    "image_layer_contract.json": "e422727292309a00f24c313a087115968a1818e889a2ca67d17a05305a111436",
+    "fixed_equipment_layer_contract.json": "4459c2e0d28c57fe61ce517306a161c87447eff9f8cd54d8cda1606557189650",
+    "equipment_slot_contract.json": "6137de3b85217910abdd7ca7b4a7be3f321114403beaacbdb9efb64b0c917f53",
+    "gate1.config.json": "673131e4f6adb3e1b4cdbe4cc47db142d5fa1f48133b1978d08e7ef4baae4841",
+    "provenance.json": "c88fb6f5bcc190bd289d545a7cc96f8478fc06f469f785ee1b5fe357a8f5e6fa",
+    "release-notes.md": "016a9df9b02b32526a72cf25bb1ce0e0e7dae4d4a61cf2260af18817cd4dba00",
+    "source_repair_contract.json": "1f997f719ddb548218577270132708959ae936c76d5f32718bccab18994397ca"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "templates/gracevista-3/2026.08.09.2/base_templete.ai",
+    "sourceAiSha256": "e2764aa6b586e351433b92b80538e8469b9c49bc89cf2d80c7498a12a9a6783e",
+    "copyMode": "immutable-illustrator-template-local-layout-repair-successor"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 14,
+    "propertyVersionPhysicalTarget": false,
+    "lifeInformationPhysicalTargets": 2,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 13,
+    "equipmentNamedSlots": 35,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": false,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "pending",
+  "releaseState": "STATIC_PASS_VM_PENDING",
+  "knownGateFailures": [
+    "DEV Windows VM Gate and same-version user visual approval have not run",
+    "sourceCommit remains pending until the first local source commit"
+  ],
+  "allowedNextStep": "commit the source bundle, then stage it inactive in DEV and run the Windows VM Gate; do not activate, push, or update golden",
+  "validation": {
+    "gate1LocalIllustrator": "pass",
+    "sameAiShaAcrossGate1ThroughGate3": true,
+    "gate2ActualAdapter": "pass",
+    "apiPytest": "144 passed, 1 warning in 663.08s (0:11:03)",
+    "gate3ProcessFreshCases": 16,
+    "gate3RepeatRasterAe": 0,
+    "roomNameFixture": "pass",
+    "roomNameFontSize": 20.305,
+    "renovationSummaryFixture": "pass",
+    "renovationSummaryText": "新規リノベーション 〈令和8年3月10日完了〉",
+    "renovationSummaryFontSize": 11.803,
+    "sellingPointsVisual": "pass",
+    "sellingPointsFontSizes": [
+      11.265,
+      11.265,
+      11.265
+    ],
+    "sellingPointsFits": [
+      true,
+      true,
+      true
+    ],
+    "sellingPointsOverflowTotal": 0,
+    "lifeInformationVisual": "pass",
+    "lifeInformationNameFont": "GenWanMin2JP-SB",
+    "lifeInformationDistanceFont": "GenWanMin2JP-R",
+    "lifeInformationLeading": 22.672,
+    "equipmentVisual": "pass",
+    "equipmentImportedComponents": 7,
+    "warningCount": 0,
+    "errorCount": 0,
+    "fallbackCount": 0,
+    "missingCount": 0,
+    "duplicateCount": 0,
+    "cleanupFailureCount": 0,
+    "overflowCount": 0,
+    "windowsVmIllustrator": "pending",
+    "normal03StrictRegression": "not_required_template_local_change",
+    "gracevista01StrictRegression": "not_required_template_local_change",
+    "demoStandardLegacyRegression": "not_required_template_local_change"
+  },
+  "runtimeJsxSha256": "cdda47442f9076e38bb553db4513c5b2523a7db55526ac752e8112865cbaac02"
+}
