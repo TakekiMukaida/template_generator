@@ -1,0 +1,100 @@
+{
+  "templateId": "gracevista-3",
+  "version": "2026.08.14.11",
+  "sourceVersion": "gracevista-3/2026.08.14.8@057f318781e07532e978e2f415305c72d35c274123163dd6bff3ec6be3a7bbf1",
+  "sourceCommit": "814cfc263c84db66438059e75939d3289f4928d6",
+  "schemaVersion": 1,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeCommit": "d357e06486fa82e973380d58587d013cc5fefd66",
+  "exporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "f52434c566e618ca7eda9634b06efe8cff14658b084622fb07845ccb6e88a1b2",
+    "text_layout_policy.config.json": "2c862235a1c4b6787e64a63615747f1fd659fc75ef3ad21677079ef933aa4ec2",
+    "image_replace.config.json": "8931b0b202510bd26e168048fe61cdfd7e1c6d2749f161fbd7a43b15b4efb35e",
+    "thumbnail.jpg": "7e4d8c47e77adcbe519bef349a8bf70e0d52e05a17c874109568313c3b9ee2e1"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "175638c75a7b6377dedc02b17ee2d2494b4ca27a535303edb97cc1b56a13bbcd",
+    "image_layer_contract.json": "5a4eeb5f879b69da2134ab5bfe56add873ccdde29a930d3b9f0dc13e0532512a",
+    "fixed_equipment_layer_contract.json": "8ee4cf7632b501f562a9a2fce98f6ad70e811513dbcd49961e93ffc56b47f421",
+    "equipment_slot_contract.json": "b2112a0bb0cb59c4c78bd035c6b64b7f985338eb457b63d98dc122ad562a2a2d",
+    "gate1.config.json": "28d25e6e1924e09595e6531d2d5010a23135de6169efd849afe62aee6ca31bff",
+    "provenance.json": "94e5dc7f66701f0d7105a04a9aae3bd2723cd6c073e49041e15258afb360c0df",
+    "release-notes.md": "ca3b1b3212fed4baddc224d5fcb0e4c4edbe0fbfa2c012f2645beca78e0ec643",
+    "source_repair_contract.json": "37f032794aec6eb436df707b1bfc15827c71908ac86385ad290855e346e65c53"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "templates/gracevista-3/2026.08.14.8/base_templete.ai",
+    "sourceAiSha256": "057f318781e07532e978e2f415305c72d35c274123163dd6bff3ec6be3a7bbf1",
+    "copyMode": "immutable-template-only-layout-successor"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 16,
+    "propertyVersionPhysicalTarget": false,
+    "lifeInformationPhysicalTargets": 2,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 13,
+    "equipmentNamedSlots": 35,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": false,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "pending",
+  "releaseState": "GENERATOR_VISUAL_PASS",
+  "knownGateFailures": [
+
+  ],
+  "allowedNextStep": "obtain user visual approval, then upload this exact bundle and run inactive DEV Gate 4; do not activate or push",
+  "validation": {
+    "gate1LocalIllustrator": "pass",
+    "sameAiShaAcrossGate1ThroughGate3": true,
+    "gate1TextTargetCount": 14,
+    "gate2ActualAdapter": "pass",
+    "apiPytestFocused": "8 passed, 80 deselected, 1 warning in 1.03s",
+    "gate3ProcessFreshCases": 19,
+    "gate3RepeatRasterAe": 0,
+    "fivePropertyVisual": "pass",
+    "fivePropertyCaseCount": 5,
+    "roomNameAndNumberVisual": "pass_single_column_kanji_room_number",
+    "roomNameLogicalHeightPt": 236.0,
+    "roomNameFontSizePt": 20.305,
+    "completionLogicalTopPt": -26.812,
+    "completionRuntimeTopPt": -27.187,
+    "sellingPointsVisual": "pass_single_line",
+    "sellingPointsFontSizePtByProperty": {
+      "アドリ-ム石切山手410号室": 11.265,
+      "エクレ-ル小松島301号室": 11.265,
+      "チサンマンション一乗寺307号室": 11.265,
+      "保谷ハウス126号室": 11.265,
+      "高品ハイツ-号棟713号室": 11.1
+    },
+    "equipmentOtherVisual": "pass_full_height_like_new_replace",
+    "lifeInformationVisual": "pass_0_to_6_rows",
+    "warningCount": 0,
+    "errorCount": 0,
+    "fallbackCount": 0,
+    "missingCount": 0,
+    "duplicateCount": 0,
+    "cleanupFailureCount": 0,
+    "overflowCount": 0,
+    "normal03StrictRegression": "not_required_template_only",
+    "demoStandardLegacyRegression": "not_required_template_only",
+    "windowsVmIllustrator": "pending"
+  },
+  "runtimeJsxSha256": "cdda47442f9076e38bb553db4513c5b2523a7db55526ac752e8112865cbaac02",
+  "remainingReleaseGates": [
+    "explicit user visual approval for version 2026.08.14.11",
+    "immutable Blob upload and read-back",
+    "inactive DEV validation record and Windows VM Gate 4",
+    "DEV public record activation"
+  ]
+}
