@@ -4,6 +4,7 @@ require "digest"
 require "fileutils"
 require "json"
 require "minitest/autorun"
+require "open3"
 require "pathname"
 require "tmpdir"
 require_relative "../scripts/20260813105000_build_gracevista_04_v202608131_source"
@@ -17,6 +18,7 @@ class Gracevista04V202608131SourceCandidateTest < Minitest::Test
   RUNTIME_COMMIT = "3e511f4ac5cd558c67208b8140468e90a7773734"
   RUNTIME_JSX_SHA256 =
     "cdda47442f9076e38bb553db4513c5b2523a7db55526ac752e8112865cbaac02"
+  SOURCE_COMMIT = "d9d3641ab5ba5f0d3872a6b465896093054bee68"
 
   def setup
     @temporary_directory = Dir.mktmpdir("gracevista-04-v202608131-test-")
@@ -103,6 +105,29 @@ class Gracevista04V202608131SourceCandidateTest < Minitest::Test
     end
 
     assert_match(/already exists/, error.message)
+  end
+
+  def test_final_candidateのsource_commitは全source資産を再現する
+    candidate = ROOT.join("templates/gracevista-4", VERSION)
+    manifest = read_json(candidate.join("manifest.json"))
+
+    assert_equal SOURCE_COMMIT, manifest.fetch("sourceCommit")
+    manifest.fetch("files").merge(manifest.fetch("sidecarFiles")).each do |name, expected|
+      next if name == "provenance.json"
+
+      git_path = "templates/gracevista-4/#{VERSION}/#{name}"
+      stdout, stderr, status = Open3.capture3(
+        "git",
+        "-C",
+        ROOT.to_s,
+        "show",
+        "#{SOURCE_COMMIT}:#{git_path}",
+      )
+      assert status.success?, "#{name}: #{stderr}"
+      lfs_sha256 = stdout.match(/^oid sha256:([0-9a-f]{64})$/)&.[](1)
+      actual = lfs_sha256 || Digest::SHA256.hexdigest(stdout)
+      assert_equal expected, actual, name
+    end
   end
 
   private

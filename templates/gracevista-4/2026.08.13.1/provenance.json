@@ -58,7 +58,7 @@
   },
   "generator": {
     "branch": "codex/gracevista-04-20260813-v1",
-    "sourceCommit": null,
+    "sourceCommit": "d9d3641ab5ba5f0d3872a6b465896093054bee68",
     "predecessorManifestCommit": "b29dded741fd51b120b9cdd45cffecd6f5558552"
   },
   "illustrator": {
