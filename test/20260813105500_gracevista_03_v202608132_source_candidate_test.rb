@@ -33,6 +33,10 @@ class Gracevista03V202608132SourceCandidateTest < Minitest::Test
       sha256(CANDIDATE.join("base_templete.ai"))
     assert_equal false, provenance.dig("conversion", "sharedRuntimeChanged")
     assert_equal false, provenance.dig("conversion", "commonApiChanged")
+    assert_equal "80198e3e3a35630a938c98c59dfea1ba0d3607be",
+      manifest.fetch("sourceCommit")
+    assert_equal manifest.fetch("sourceCommit"),
+      provenance.dig("generator", "sourceCommit")
     assert_equal false, manifest.fetch("activationPerformed")
     assert_equal false, manifest.fetch("releaseReady")
   end

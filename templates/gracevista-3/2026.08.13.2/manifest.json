@@ -2,7 +2,7 @@
   "templateId": "gracevista-3",
   "version": "2026.08.13.2",
   "sourceVersion": "gracevista-3/2026.08.09.2@e2764aa6b586e351433b92b80538e8469b9c49bc89cf2d80c7498a12a9a6783e",
-  "sourceCommit": null,
+  "sourceCommit": "80198e3e3a35630a938c98c59dfea1ba0d3607be",
   "schemaVersion": 1,
   "runtimeProfile": "strict-named-contract-v1",
   "runtimeCommit": "9f9f7fb8c70b0dad42f0f76d0e24f9006d6b91f7",
@@ -19,7 +19,7 @@
     "fixed_equipment_layer_contract.json": "4459c2e0d28c57fe61ce517306a161c87447eff9f8cd54d8cda1606557189650",
     "equipment_slot_contract.json": "6137de3b85217910abdd7ca7b4a7be3f321114403beaacbdb9efb64b0c917f53",
     "gate1.config.json": "673131e4f6adb3e1b4cdbe4cc47db142d5fa1f48133b1978d08e7ef4baae4841",
-    "provenance.json": "c88fb6f5bcc190bd289d545a7cc96f8478fc06f469f785ee1b5fe357a8f5e6fa",
+    "provenance.json": "77ff49d0f7a304896ed1602e425ede4bf1ab3b0a9e92d01287fcf971976dc41c",
     "release-notes.md": "016a9df9b02b32526a72cf25bb1ce0e0e7dae4d4a61cf2260af18817cd4dba00",
     "source_repair_contract.json": "1f997f719ddb548218577270132708959ae936c76d5f32718bccab18994397ca"
   },
@@ -51,8 +51,7 @@
   "vmValidationStatus": "pending",
   "releaseState": "STATIC_PASS_VM_PENDING",
   "knownGateFailures": [
-    "DEV Windows VM Gate and same-version user visual approval have not run",
-    "sourceCommit remains pending until the first local source commit"
+    "DEV Windows VM Gate and same-version user visual approval have not run"
   ],
   "allowedNextStep": "commit the source bundle, then stage it inactive in DEV and run the Windows VM Gate; do not activate, push, or update golden",
   "validation": {
