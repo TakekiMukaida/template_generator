@@ -1,0 +1,236 @@
+{
+  "runtimeProfile": "strict-named-contract-v1",
+  "defaults": {
+    "textType": "POINTTEXT",
+    "horizontalAlign": "LEFT",
+    "verticalAlign": "TOP",
+    "maxLines": 1,
+    "allowWrap": false,
+    "sizeStep": 0.1,
+    "fitToLogicalBounds": true,
+    "validateToLogicalBounds": true,
+    "requireExactSourceFrameName": true,
+    "failOnTextOverflow": true,
+    "selfFitReplacement": true,
+    "reuseSourceFrame": true,
+    "preserveSourceBaseStyle": true,
+    "preserveSourceTextRuns": true,
+    "preserveSourceCharacterTransforms": true,
+    "preserveSourceFramePlacement": true,
+    "preserveExactSourceWhenDisplayUnchanged": true
+  },
+  "items": {
+    "room_name": {
+      "textType": "POINTTEXT",
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 2,
+      "maxInputLines": 2,
+      "allowWrap": false,
+      "minSize": 7,
+      "reuseSourceFrame": true,
+      "preserveSourceFramePlacement": false
+    },
+    "detail": {
+      "textType": "AREATEXT",
+      "horizontalAlign": "LEFT",
+      "maxLines": 10,
+      "allowWrap": true,
+      "minSize": 5,
+      "sizeStep": 0.1,
+      "preserveSourceFramePlacement": false
+    },
+    "price": {
+      "horizontalAlign": "CENTER",
+      "minSize": 24,
+      "templateValuePattern": {
+        "numericOnly": true,
+        "stripInputSuffixes": [
+          "万円",
+          "万",
+          "円"
+        ],
+        "preserveSourceNumericStyle": true,
+        "preserveSourcePunctuationStyles": true
+      }
+    },
+    "room_size": {
+      "horizontalAlign": "CENTER",
+      "minSize": 14,
+      "templateValuePattern": {
+        "numericOnly": true,
+        "stripInputSuffixes": [
+          "㎡",
+          "m2",
+          "m²"
+        ],
+        "preserveSourceNumericStyle": true
+      }
+    },
+    "room_type": {
+      "horizontalAlign": "CENTER",
+      "minSize": 18
+    },
+    "walking_time": {
+      "horizontalAlign": "CENTER",
+      "minSize": 8,
+      "templateValuePattern": {
+        "numericOnly": true,
+        "stripInputPrefixes": [
+          "徒歩",
+          "歩"
+        ],
+        "stripInputSuffixes": [
+          "分"
+        ],
+        "prefix": "徒歩",
+        "suffix": "分",
+        "preserveSourceNumericStyle": true
+      }
+    },
+    "station_name": {
+      "horizontalAlign": "CENTER",
+      "minSize": 8,
+      "templateValuePattern": {
+        "stripInputPrefixes": [
+          "「"
+        ],
+        "stripInputSuffixes": [
+          "駅",
+          "」"
+        ],
+        "prefix": "「",
+        "suffix": "」駅"
+      }
+    },
+    "route_display": {
+      "horizontalAlign": "CENTER",
+      "minSize": 6
+    },
+    "life_information_name": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 6,
+      "maxInputLines": 6,
+      "allowWrap": false,
+      "minSize": 5.5,
+      "sharedFontGroup": "life_information",
+      "sharedFontPriority": 0,
+      "preserveSharedFontMemberPlacement": true,
+      "preserveSourceFramePlacement": true
+    },
+    "life_information_distance": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 6,
+      "maxInputLines": 6,
+      "allowWrap": false,
+      "minSize": 5.5,
+      "sharedFontGroup": "life_information",
+      "sharedFontPriority": 0,
+      "preserveSharedFontMemberPlacement": true,
+      "preserveSourceFramePlacement": true
+    },
+    "point1": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "MIDDLE",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 7,
+      "sharedFontGroup": "selling_points",
+      "sharedFontPriority": 10,
+      "preserveSharedFontMemberPlacement": false,
+      "preserveSourceFramePlacement": false,
+      "reuseSourceFrame": false,
+      "templateValuePattern": {
+        "stripInputPrefixes": [
+          "・"
+        ],
+        "prefix": "・",
+        "preserveSourceValueStyle": true
+      }
+    },
+    "point2": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "MIDDLE",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 7,
+      "sharedFontGroup": "selling_points",
+      "sharedFontPriority": 20,
+      "preserveSharedFontMemberPlacement": false,
+      "preserveSourceFramePlacement": false,
+      "reuseSourceFrame": false,
+      "templateValuePattern": {
+        "stripInputPrefixes": [
+          "・"
+        ],
+        "prefix": "・",
+        "preserveSourceValueStyle": true
+      }
+    },
+    "point3": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "MIDDLE",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 7,
+      "sharedFontGroup": "selling_points",
+      "sharedFontPriority": 30,
+      "preserveSharedFontMemberPlacement": false,
+      "preserveSourceFramePlacement": false,
+      "reuseSourceFrame": false,
+      "templateValuePattern": {
+        "stripInputPrefixes": [
+          "・"
+        ],
+        "prefix": "・",
+        "preserveSourceValueStyle": true
+      }
+    },
+    "room_number": {
+      "horizontalAlign": "CENTER",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 13,
+      "preserveSourceFramePlacement": true
+    },
+    "property_type": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 2,
+      "allowWrap": false,
+      "minSize": 10.5,
+      "preserveSourceFramePlacement": true,
+      "displayValueNormalization": {
+        "rule": "gracevista_property_type_v1",
+        "source": "canonical property_type without its optional 物件 suffix",
+        "inputPattern": "^([^\\r\\n]+?)(?:\\r\\n|\\r|\\n)?(?:物件)?$",
+        "replacement": "$1",
+        "normalizedPattern": "^[^\\r\\n]+$"
+      }
+    },
+    "completion_date_and_is_it_done": {
+      "horizontalAlign": "LEFT",
+      "verticalAlign": "TOP",
+      "maxLines": 1,
+      "maxInputLines": 1,
+      "allowWrap": false,
+      "minSize": 6,
+      "preserveSourceFramePlacement": false,
+      "displayValueNormalization": {
+        "rule": "gracevista_completion_v1",
+        "source": "canonical completion_date and is_it_done joined with U+001F",
+        "inputPattern": "^([^\\r\\n\\u001f]+)\\u001f([^\\r\\n\\u001f]+)$",
+        "replacement": "〈$1$2〉",
+        "normalizedPattern": "^〈[^\\r\\n]+〉$"
+      }
+    }
+  }
+}
