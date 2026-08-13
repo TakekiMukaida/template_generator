@@ -13,5 +13,5 @@
 - 実物5物件は全件合格しました。
 - `normal-03`と`demo-standard`は変更前後のadapter JSON・adjusted項目・ログが一致し、AI/PDF raster AE=0です。
 - Worker、Illustrator runtime、DB schemaは変更していません。
-- source commit: `f2cbde5` / API commit: `d357e06486fa82e973380d58587d013cc5fefd66`
+- source commit: `f2cbde564b95489a105c8352e5b42491ec3018fc` / API commit: `d357e06486fa82e973380d58587d013cc5fefd66`
 - Blob upload、DEV検証DB、Windows VM Gate、公開用DB、activate、pushは未実施です。
