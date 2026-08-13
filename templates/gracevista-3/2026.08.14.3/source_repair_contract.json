@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "status": "executed_saved_closed_and_reopened",
+  "templateId": "gracevista-3",
+  "version": "2026.08.14.3",
+  "originalFrozenInput": {
+    "version": "2026.07.23.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-3/2026.07.23.1/base_templete.ai",
+    "sha256": "07df8799f6846b84ccce477c73456fa152b85d59a9890c96b6f3cb300c579005",
+    "sizeBytes": 9520570,
+    "modifiedAt": "2026-07-23T09:37:20+0900"
+  },
+  "immediatePredecessor": {
+    "version": "2026.08.13.2",
+    "sha256": "37d2662f1416c9ac461a56b608bfebe1e4af08c36d16fd9a5541cd7cf91f4f12",
+    "releaseState": "STATIC_PASS_VM_PENDING"
+  },
+  "repair": {
+    "script": "../../../scripts/20260813230500_repair_gracevista_03_v202608143_layout.jsx",
+    "changeScope": [
+      "split the vertical building name and Japanese-numeral room number across the original separator",
+      "split the renovation heading and completion note to preserve the original 11.803pt and 7.869pt hierarchy",
+      "prefix each life-information name with a black square and left-align distances from x=590pt",
+      "preserve embedded equipment library, slots, output, and fixed frame"
+    ],
+    "sourcePositions": {
+      "room_name": {
+        "x": 83.442,
+        "y": -248.252
+      },
+      "room_number": {
+        "x": 83.442,
+        "y": -374.792
+      },
+      "property_type": {
+        "x": 569.78,
+        "y": -23.725
+      },
+      "completion_date_and_is_it_done": {
+        "x": 688.0,
+        "y": -27.959
+      },
+      "life_information_name": {
+        "x": 556.307,
+        "y": -151.091
+      },
+      "life_information_distance": {
+        "x": 590.0,
+        "y": -162.427
+      }
+    },
+    "separatorLine": {
+      "y": -360.967,
+      "strokeWidth": 0.472
+    },
+    "logicalBounds": {
+      "room_name": {
+        "left": 70.0,
+        "top": -240.0,
+        "right": 122.0,
+        "bottom": -356.0,
+        "width": 52.0,
+        "height": 116.0
+      },
+      "room_number": {
+        "left": 78.0,
+        "top": -368.0,
+        "right": 110.0,
+        "bottom": -486.0,
+        "width": 32.0,
+        "height": 118.0
+      },
+      "property_type": {
+        "left": 565.0,
+        "top": -18.0,
+        "right": 690.0,
+        "bottom": -45.0,
+        "width": 125.0,
+        "height": 27.0
+      },
+      "completion_date_and_is_it_done": {
+        "left": 686.0,
+        "top": -18.0,
+        "right": 828.0,
+        "bottom": -45.0,
+        "width": 142.0,
+        "height": 27.0
+      },
+      "life_information_name": {
+        "left": 556.0,
+        "top": -144.0,
+        "right": 666.0,
+        "bottom": -268.75,
+        "width": 110.0,
+        "height": 124.75
+      },
+      "life_information_distance": {
+        "left": 590.0,
+        "top": -156.0,
+        "right": 666.0,
+        "bottom": -280.75,
+        "width": 76.0,
+        "height": 124.75
+      },
+      "point1": {
+        "left": 120.0,
+        "top": -426.0,
+        "right": 250.0,
+        "bottom": -448.0,
+        "width": 130.0,
+        "height": 22.0
+      },
+      "point2": {
+        "left": 265.0,
+        "top": -426.0,
+        "right": 395.0,
+        "bottom": -448.0,
+        "width": 130.0,
+        "height": 22.0
+      },
+      "point3": {
+        "left": 410.0,
+        "top": -426.0,
+        "right": 540.0,
+        "bottom": -448.0,
+        "width": 130.0,
+        "height": 22.0
+      }
+    },
+    "textFrameStyles": {
+      "room_name": {
+        "postScriptName": "GenWanMin2JP-M",
+        "size": 20.305
+      },
+      "room_number": {
+        "postScriptName": "GenWanMin2JP-M",
+        "size": 20.305
+      },
+      "property_type": {
+        "postScriptName": "KozMinPr6N-Medium",
+        "size": 11.803
+      },
+      "completion_date_and_is_it_done": {
+        "postScriptName": "KozMinPr6N-Medium",
+        "size": 7.869
+      },
+      "life_information_name": {
+        "postScriptName": "GenWanMin2JP-SB",
+        "leading": 22.672
+      },
+      "life_information_distance": {
+        "postScriptName": "GenWanMin2JP-R",
+        "leading": 22.672
+      }
+    },
+    "equipmentContractPreserved": true,
+    "saveCount": 1,
+    "closedAfterSave": true,
+    "reopenedForVerification": true
+  },
+  "sourceCandidate": {
+    "path": "base_templete.ai",
+    "sha256": "1d11c8b0ae545279ac79a6c44ac8766b4684a3dda754ddaf2eae8036671cce0a",
+    "status": "saved_closed_and_reopened"
+  },
+  "mustPreserve": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 16,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 13,
+    "equipmentNamedSlots": 35,
+    "artboardCount": 1,
+    "pdfCompatible": true
+  },
+  "runtime": {
+    "inheritedCommit": "9f9f7fb8c70b0dad42f0f76d0e24f9006d6b91f7",
+    "changed": true,
+    "commonApiChanged": true,
+    "workerChanged": false,
+    "illustratorRuntimeChanged": false
+  },
+  "releaseReady": false
+}

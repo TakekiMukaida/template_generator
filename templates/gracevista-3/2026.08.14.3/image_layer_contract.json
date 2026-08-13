@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-3",
+  "version": "2026.08.14.3",
+  "layer": "背景",
+  "resolution": "exact_name_and_layer_only",
+  "duplicateTargetBehavior": "hard_error",
+  "slots": [
+    {
+      "name": "img_living",
+      "groupPath": "背景/img_living",
+      "placeholderName": "img_living__placeholder",
+      "clipName": "img_living__clip",
+      "requiredCounts": {
+        "ancestorGroup": 1,
+        "placeholderRaster": 1,
+        "clippingPath": 1
+      }
+    }
+  ]
+}

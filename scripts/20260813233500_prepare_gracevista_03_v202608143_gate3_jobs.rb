@@ -1,0 +1,280 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# gracevista-3 2026.08.14.3のGate3 job matrixを構築する。
+
+require "digest"
+require "fileutils"
+require "json"
+require "pathname"
+
+ROOT = Pathname(__dir__).parent
+VERSION = "2026.08.14.3"
+AI_SHA = "1d11c8b0ae545279ac79a6c44ac8766b4684a3dda754ddaf2eae8036671cce0a"
+RUNTIME_JSX_SHA = "cdda47442f9076e38bb553db4513c5b2523a7db55526ac752e8112865cbaac02"
+SOURCE_DIR = ROOT.join("templates/gracevista-3", VERSION)
+WORK_DIR = ROOT.join("work/gracevista-3-#{VERSION}-candidate")
+DERIVED_DIR = WORK_DIR.join("derived")
+GATE2_SUMMARY = WORK_DIR.join("evidence/gate2/gate2-summary.json")
+JOBS_DIR = WORK_DIR.join("evidence/gate3/jobs")
+RUNTIME_JSX = Pathname(
+  ENV.fetch(
+    "GRACEVISTA_RUNTIME_JSX",
+    "/Users/takekimukaida/Documents/Internship/AITech/" \
+      "auto-flyer/residential-flyer/" \
+      "packages/backend/illustrator/dist/inject_content_to_final_output.jsx",
+  ),
+)
+PHOTO_SOURCE = Pathname(
+  "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/" \
+    "residential-flyer/output/pdf/" \
+    "normal03-v1-2026.07.19.6-release-blockers-20260720/" \
+    "demo-standard-full-source-head-baseline-same-input-v6-final/" \
+    "job-packages/runtime/normal/before/input/img/living.jpg",
+)
+PLAN_SOURCE = Pathname(
+  "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/" \
+    "residential-flyer/output/pdf/" \
+    "normal03-v1-2026.07.19.6-release-blockers-20260720/" \
+    "room-normalization-and-plan-cover-e2e-v2/job-packages/plans/" \
+    "chisan-ratio/runtime/input/plan.ai",
+)
+
+CASE_SPECS = {
+  "source" => {text: :source, equipment: [], media: false},
+  "vm-point1" => {
+    text: :source,
+    display_overrides: {"point1" => "7階部分眺望良好"},
+    equipment: [],
+    media: false,
+  },
+  "vm-renovation-summary" => {
+    text: :source,
+    display_overrides: {
+      "property_type" => "新規リノベーション\n物件",
+      "completion_date_and_is_it_done" =>
+        "令和9年1月下旬\u001f完了予定",
+    },
+    equipment: [],
+    media: false,
+  },
+  "normal-renovation" => {
+    text: "normal-renovation",
+    equipment: %w[system_kitchen unit_bath all_wallpaper house_cleaning],
+    media: true,
+  },
+  "reform" => {
+    text: "reform",
+    equipment: %w[toilet],
+    media: true,
+  },
+  "long" => {
+    text: "long",
+    equipment: :all,
+    media: true,
+  },
+  "empty" => {text: "empty", equipment: [], media: false},
+  "life-0" => {text: "life-0", equipment: [], media: false},
+  "life-1" => {text: "life-1", equipment: [], media: false},
+  "life-2" => {text: "life-2", equipment: [], media: false},
+  "life-3" => {text: "life-3", equipment: [], media: false},
+  "life-4" => {text: "life-4", equipment: [], media: false},
+  "life-5" => {text: "life-5", equipment: [], media: false},
+  "life-6" => {text: "life-6", equipment: [], media: false},
+  "equipment-unknown" => {
+    text: "normal-renovation",
+    equipment: %w[unknown_component],
+    media: false,
+    expected_error: "equipment_embedded_unknown_component",
+  },
+  "repeat-a" => {
+    text: "normal-renovation",
+    equipment: %w[system_kitchen unit_bath all_wallpaper house_cleaning],
+    media: true,
+  },
+  "repeat-b" => {
+    text: "normal-renovation",
+    equipment: %w[system_kitchen unit_bath all_wallpaper house_cleaning],
+    media: true,
+  },
+}.freeze
+
+def read_json(path)
+  JSON.parse(path.read)
+end
+
+def write_json(path, payload)
+  FileUtils.mkdir_p(path.dirname)
+  path.write("#{JSON.pretty_generate(payload)}\n")
+end
+
+def sha256(path)
+  Digest::SHA256.file(path).hexdigest
+end
+
+def equipment_meta(contract)
+  components = {}
+  groups = {}
+  contract.fetch("groups").each do |group_id, group|
+    groups[group_id] = group.merge("labelId" => group.fetch("labelComponentId"))
+    components[group.fetch("labelComponentId")] = {
+      "kind" => "label",
+      "group" => group_id,
+      "order" => 0,
+    }
+    group.fetch("orderedItemComponentIds").each_with_index do |component_id, index|
+      components[component_id] = {
+        "kind" => "item",
+        "group" => group_id,
+        "order" => (index + 1) * 10,
+      }
+    end
+  end
+  {
+    "version" => 3,
+    "sourceMode" => contract.fetch("sourceMode"),
+    "layoutProfile" => contract,
+    "groups" => groups,
+    "components" => components,
+  }
+end
+
+abort("candidate AI SHA mismatch") unless
+  sha256(SOURCE_DIR.join("base_templete.ai")) == AI_SHA
+abort("runtime JSX SHA mismatch") unless
+  RUNTIME_JSX.file? && sha256(RUNTIME_JSX) == RUNTIME_JSX_SHA
+abort("photo source missing") unless PHOTO_SOURCE.file?
+abort("plan source missing") unless PLAN_SOURCE.file?
+abort("Gate2 did not pass") unless read_json(GATE2_SUMMARY).fetch("status") == "pass"
+abort("jobs already exist: #{JOBS_DIR}") if JOBS_DIR.exist?
+
+base_adjusted = read_json(DERIVED_DIR.join("adjusted_text_bounds.json"))
+equipment_contract = read_json(SOURCE_DIR.join("equipment_slot_contract.json"))
+equipment_icon_meta = equipment_meta(equipment_contract)
+item_ids = equipment_contract.dig("commonApi", "supportedItemIds")
+gate2 = read_json(GATE2_SUMMARY)
+text_case_maps = gate2.fetch("textCases").filter_map do |entry|
+  [entry.fetch("id"), entry.fetch("displayTextMap")] if entry["status"] == "pass"
+end.to_h
+source_display_map = base_adjusted.fetch("textBounds").to_h do |entry|
+  [entry.fetch("name"), entry.dig("sourceTextFrame", "contents").to_s]
+end
+# derived targetはsource表示値ではなくGate2 actual adapterの値を使う。
+%w[
+  room_name
+  room_number
+  property_type
+  completion_date_and_is_it_done
+  life_information_name
+  route_display
+].each do |target|
+  source_display_map[target] = text_case_maps.fetch("source").fetch(target)
+end
+plan_sha = sha256(PLAN_SOURCE)
+
+CASE_SPECS.each do |case_id, spec|
+  case_dir = JOBS_DIR.join(case_id)
+  input_dir = case_dir.join("input")
+  output_dir = case_dir.join("output")
+  FileUtils.mkdir_p(input_dir)
+  FileUtils.mkdir_p(output_dir)
+  FileUtils.cp(
+    SOURCE_DIR.join("base_templete.ai"),
+    input_dir.join("final_templete.ai"),
+    preserve: true,
+  )
+  FileUtils.cp(RUNTIME_JSX, case_dir.join("inject_content_to_final_output.jsx"))
+  adjusted = Marshal.load(Marshal.dump(base_adjusted))
+  display_text_map = if spec.fetch(:text) == :source
+    source_display_map
+  else
+    text_case_maps.fetch(spec.fetch(:text))
+  end
+  adjusted["displayTextMap"] = Marshal.load(Marshal.dump(display_text_map))
+  adjusted["displayTextMap"].merge!(spec.fetch(:display_overrides, {}))
+  adjusted["displayRunsMap"] = {}
+  adjusted["layoutDirectives"] = {}
+  selected = spec.fetch(:equipment)
+  if selected == :all
+    selected = item_ids
+    adjusted["equipmentSelection"] = item_ids.to_h { |id| [id, true] }
+    selected_for_manifest = selected
+  else
+    adjusted["equipmentSelection"] = item_ids.to_h { |id| [id, selected.include?(id)] }
+    selected.each do |id|
+      adjusted["equipmentSelection"][id] = true unless item_ids.include?(id)
+    end
+    selected_for_manifest = selected
+  end
+  adjusted["equipmentIconMeta"] = equipment_icon_meta
+  adjusted["runtimeCapabilities"] = {
+    "supportsBandOverride" => false,
+    "supportsQr" => false,
+  }
+  adjusted["outputPurpose"] = "gracevista-3-#{VERSION}-#{case_id}-local-gate3"
+  write_json(input_dir.join("adjusted_text_bounds.json"), adjusted)
+
+  media = spec.fetch(:media)
+  if media
+    FileUtils.mkdir_p(input_dir.join("img"))
+    FileUtils.mkdir_p(input_dir.join("plan"))
+    FileUtils.cp(PHOTO_SOURCE, input_dir.join("img/living.jpg"))
+    FileUtils.cp(PLAN_SOURCE, input_dir.join("plan/plan.ai"))
+    FileUtils.cp(
+      SOURCE_DIR.join("image_replace.config.json"),
+      input_dir.join("image_replace.config.json"),
+    )
+  end
+  config = {
+    "inputAi" => "./input/final_templete.ai",
+    "targetTextBoundsJson" => "./input/adjusted_text_bounds.json",
+    "adjustedTextBoundsJson" => "./output/adjusted_text_bounds.json",
+    "outputAi" => "./output/final_output.ai",
+    "outputPdf" => "./output/final_output.pdf",
+    "logFile" => "./output/inject_content_to_final_output.log",
+    "imageReplaceConfigJson" => media ? "./input/image_replace.config.json" : "",
+    "bandReplace" => {"enabled" => false},
+    "qrReplace" => {"enabled" => false},
+    "planReplace" => if media
+      {
+        "enabled" => true,
+        "sourceAi" => "./input/final_templete.ai",
+        "targetLayer" => "__plan_bounds_debug__",
+        "targetName" => "plan",
+        "requireName" => true,
+        "asset" => "./input/plan/plan.ai",
+        "assetSha256" => plan_sha,
+        "fitMode" => "cover",
+        "alignAnchor" => "CENTER",
+        "preserveRotation" => true,
+        "cleanupLayer" => "図面",
+        "destinationLayer" => "図面",
+        "placeAt" => "BEGINNING",
+      }
+    else
+      {"enabled" => false}
+    end,
+    "closeDocumentAfterExport" => true,
+    "quitAppAtEnd" => false,
+    "selfFitting" => true,
+  }
+  write_json(case_dir.join("inject_content_to_final_output.config.json"), config)
+  write_json(
+    case_dir.join("job-manifest.json"),
+    {
+      "caseId" => case_id,
+      "version" => VERSION,
+      "sourceAiSha256" => AI_SHA,
+      "runtimeJsxSha256" => RUNTIME_JSX_SHA,
+      "selectedEquipmentIds" => selected_for_manifest,
+      "photoSlots" => media ? 1 : 0,
+      "planSlots" => media ? 1 : 0,
+      "expectedError" => spec[:expected_error],
+      "releaseReady" => false,
+    },
+  )
+end
+
+puts "gracevista-3 #{VERSION} Gate3 local matrix prepared"
+puts "jobs: #{CASE_SPECS.keys.join(', ')}"
+puts "source AI SHA-256: #{AI_SHA}"

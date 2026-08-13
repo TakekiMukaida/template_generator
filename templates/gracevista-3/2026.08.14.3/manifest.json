@@ -1,0 +1,72 @@
+{
+  "templateId": "gracevista-3",
+  "version": "2026.08.14.3",
+  "sourceVersion": "gracevista-3/2026.08.13.2@37d2662f1416c9ac461a56b608bfebe1e4af08c36d16fd9a5541cd7cf91f4f12",
+  "sourceCommit": null,
+  "schemaVersion": 1,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeCommit": "9f9f7fb8c70b0dad42f0f76d0e24f9006d6b91f7",
+  "exporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "1d11c8b0ae545279ac79a6c44ac8766b4684a3dda754ddaf2eae8036671cce0a",
+    "text_layout_policy.config.json": "713d65b7419d6b61b267412bafeeb882b43b76482c22ddb2bd49902125bc0059",
+    "image_replace.config.json": "8931b0b202510bd26e168048fe61cdfd7e1c6d2749f161fbd7a43b15b4efb35e",
+    "thumbnail.jpg": "7e4d8c47e77adcbe519bef349a8bf70e0d52e05a17c874109568313c3b9ee2e1"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "45d6e7bf8018e2f8ae0cc7d9544d5406018e6f466e3ef73f8990005f1cea4dba",
+    "image_layer_contract.json": "5a4285390209ae10c0df880679cb4c89bb95d263599ec8398358af385df33f75",
+    "fixed_equipment_layer_contract.json": "f93c0504f301336ed2cbd2e49b9a325bbb449e389fb6d0ac3dae9a80eb72c8f2",
+    "equipment_slot_contract.json": "e67663db7241c3c1d25ef9ddf6c4729cd603920ee2a7724aa568c33f7849d078",
+    "gate1.config.json": "2d8cdc7efab5766123d5c627f30c019998155f1f5abe108d4f31c7b8f2dd88a4",
+    "provenance.json": "765970bb2b85e569a1cecb41feb638846827c8d4f2e8748d1121ad2b7937b4ab",
+    "release-notes.md": "ddaafc1fc54c1c6a141da5bd09fc7c82708ee7eda3a9116dec6f9c0884174e2f",
+    "source_repair_contract.json": "d64402bb70f29c474033b0bd95910a88a6c0b9b2da01e126a0a57e119b7ed5d7"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "templates/gracevista-3/2026.08.13.2/base_templete.ai",
+    "sourceAiSha256": "37d2662f1416c9ac461a56b608bfebe1e4af08c36d16fd9a5541cd7cf91f4f12",
+    "copyMode": "immutable-illustrator-template-layout-and-opt-in-transform-successor"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 16,
+    "propertyVersionPhysicalTarget": false,
+    "lifeInformationPhysicalTargets": 2,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 13,
+    "equipmentNamedSlots": 35,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": false,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "pending",
+  "releaseState": "LOCAL_GATE_PENDING",
+  "knownGateFailures": [
+    "Gate1, Gate2, and Gate3 have not run for this successor",
+    "normal-03 strict and demo-standard legacy regressions have not run after the common API change",
+    "DEV Windows VM and user visual approval have not run"
+  ],
+  "allowedNextStep": "run local Gate1 through Gate3, visual comparison, and shared-API regressions; do not upload, activate, push, or update golden",
+  "validation": {
+    "gate1LocalIllustrator": "pending",
+    "gate2ActualAdapter": "pending",
+    "gate3ProcessFreshCases": 0,
+    "roomNameAndNumberVisual": "pending",
+    "renovationVisual": "pending",
+    "lifeInformationVisual": "pending",
+    "equipmentVisual": "pending",
+    "windowsVmIllustrator": "pending",
+    "normal03StrictRegression": "pending",
+    "demoStandardLegacyRegression": "pending"
+  },
+  "runtimeJsxSha256": "cdda47442f9076e38bb553db4513c5b2523a7db55526ac752e8112865cbaac02"
+}
