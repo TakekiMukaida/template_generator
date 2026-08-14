@@ -116,12 +116,12 @@
     "templateOnly": true,
     "gracevista02Changed": false,
     "gracevista04Through16Changed": false,
-    "windowsVmUsed": false,
-    "uploadPerformed": false,
-    "activationPerformed": false,
+    "windowsVmUsed": true,
+    "uploadPerformed": true,
+    "activationPerformed": true,
     "pushPerformed": false
   },
-  "releaseReady": false,
+  "releaseReady": true,
   "localValidation": {
     "status": "pass",
     "gate1": "pass",
@@ -137,13 +137,37 @@
     "sha256": "65f0445c550cf9f827ce162b700ff1d176aa65cbbf95361dfda72c53888636d0",
     "releaseState": "SUPERSEDED_BY_ALIGNMENT_SUCCESSOR"
   },
-  "releaseState": "USER_VISUAL_APPROVED_PENDING_DEV",
+  "releaseState": "DEV_ACTIVE_PUBLIC_SMOKE_PASS",
   "userVisualReview": {
     "approved": true,
     "approvedAt": "2026-08-14T19:51:06+09:00",
     "approvedForAiSha256": "ec63bc4335927b9188cdd5875204483dafd0abd135457a2d1b4a0144bbaa3955",
     "inheritedFromVersion": null,
     "reason": "user explicitly requested DEV deployment after reviewing the 14.16 output"
+  },
+  "devRelease": {
+    "completedAt": "2026-08-14T20:45:04+09:00",
+    "blobPrefix": "templates/gracevista-3/2026.08.14.16/",
+    "validationTemplateUuid": "019ffff7-1080-7b8d-9ec0-8a00af690b16",
+    "publicTemplateUuid": "019ffff7-1080-7b8d-9ec0-8a00af690b16",
+    "vmGateJobId": "01a00010-7a5f-7bc9-b9ac-1e79d1fc31d9",
+    "publicSmokeJobId": "01a00014-3591-7dff-b5b1-bc682fc2ec29",
+    "targetStructuredChangedItems": [
+      "point1",
+      "room_name"
+    ],
+    "targetOutsideAllowedRegionsAe": 0,
+    "normal03RasterAe": 0,
+    "gracevista01RasterAe": 0,
+    "demoStandardRasterAe": 0,
+    "publicCandidateRasterAe": 0,
+    "warningCount": 0,
+    "errorCount": 0,
+    "fallbackCount": 0,
+    "schemaMutationPerformed": false,
+    "demoStandardChanged": false,
+    "pushPerformed": false,
+    "supersededFailedVmGateAttempts": 2
   },
   "sourceCommit": "b7d9fc37764bde724f1604e039937e7cf8d54a0a"
 }

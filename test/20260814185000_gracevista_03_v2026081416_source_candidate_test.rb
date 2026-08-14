@@ -35,8 +35,14 @@ class Gracevista03V2026081416SourceCandidateTest < Minitest::Test
     assert_equal false, provenance.dig("conversion", "illustratorRuntimeChanged")
     assert_equal false, provenance.dig("conversion", "databaseChanged")
     assert_equal false, provenance.dig("conversion", "demoStandardChanged")
-    assert_equal false, manifest.fetch("activationPerformed")
-    assert_equal false, manifest.fetch("releaseReady")
+    assert_equal true, manifest.fetch("activationPerformed")
+    assert_equal true, manifest.fetch("releaseReady")
+    assert_equal "DEV_ACTIVE_PUBLIC_SMOKE_PASS",
+      manifest.fetch("releaseState")
+    assert_equal false,
+      manifest.dig("devReleaseEvidence", "schemaMutationPerformed")
+    assert_equal false,
+      manifest.dig("devReleaseEvidence", "demoStandardChanged")
   end
 
   def test_物件名と部屋番号は実行時の横中心を一致させる

@@ -32,8 +32,8 @@
     "fixed_equipment_layer_contract.json": "208d387d7c20984ddacec5d51df1cfcc91ddd763f5285d32a4acfefc6496a0e1",
     "equipment_slot_contract.json": "27be1bd66bf514a2a4ef07d21c21a1f12e94572fe253bb08859c6b153339d30d",
     "gate1.config.json": "c60d5bf5a9ee828f5f06d32e51607a2b3c3797791fb88d8cedae1178fdeb6e75",
-    "provenance.json": "8bbcf6695ca66fbc715bc2a37d731ba8e58cee9e0ae85fc37cc7f9acf2f46925",
-    "release-notes.md": "107e7c09427576aed5d4ee8b1c12ee83549bb332b0e7c882ab7762999773066e",
+    "provenance.json": "3b12fdff5a8927a91972ddad72b8fd631a37a87a3aaf034726f9cafaa88f882b",
+    "release-notes.md": "00bf6490e3a5b2b37282bd866a1976e020409512cc78962c986e0f49c32f122d",
     "source_repair_contract.json": "5a5f1e5ea30537df36dd97214486be035caf5d62b99c7e9761225c8bd77b331c"
   },
   "sourceAssetProvenance": {
@@ -57,18 +57,18 @@
     "spatialFallback": false
   },
   "releaseEligibility": true,
-  "releaseReady": false,
+  "releaseReady": true,
   "releaseApproved": true,
   "userVisualReviewApproved": true,
   "userVisualReviewApprovedAt": "2026-08-14T19:51:06+09:00",
   "userVisualReviewApprovedForAiSha256": "ec63bc4335927b9188cdd5875204483dafd0abd135457a2d1b4a0144bbaa3955",
-  "activationPerformed": false,
-  "vmValidationStatus": "pending",
-  "releaseState": "USER_VISUAL_APPROVED_PENDING_DEV",
+  "activationPerformed": true,
+  "vmValidationStatus": "pass",
+  "releaseState": "DEV_ACTIVE_PUBLIC_SMOKE_PASS",
   "knownGateFailures": [
 
   ],
-  "allowedNextStep": "upload this exact bundle, create an inactive DEV validation record, run Windows VM Gate 4, then activate only gracevista-3 after all gates pass; do not push",
+  "allowedNextStep": "DEV release is complete; keep git push pending user action",
   "validation": {
     "gate1LocalIllustrator": "pass",
     "sameAiShaAcrossGate1ThroughGate3": true,
@@ -184,15 +184,42 @@
     "duplicateCount": 0,
     "cleanupFailureCount": 0,
     "overflowCount": 0,
-    "normal03StrictRegression": "not_required_template_only",
-    "demoStandardLegacyRegression": "not_required_template_only",
+    "normal03StrictRegression": "pass_exact_input_pdf_ai_ae_0",
+    "demoStandardLegacyRegression": "pass_exact_input_pdf_ai_ae_0",
     "databaseSchemaMutation": false,
-    "windowsVmIllustrator": "pending"
+    "windowsVmIllustrator": "pass",
+    "windowsVmTargetJobId": "01a00010-7a5f-7bc9-b9ac-1e79d1fc31d9",
+    "windowsVmAllowedRegionOutsideAe": 0,
+    "windowsVmStructuredChangedItems": [
+      "point1",
+      "room_name"
+    ],
+    "publicRouteSmoke": "pass",
+    "publicSmokeJobId": "01a00014-3591-7dff-b5b1-bc682fc2ec29",
+    "publicCandidateRasterAe": 0,
+    "publicBaseAiReadBack": "templates/gracevista-3/2026.08.14.16/base_templete.ai"
   },
   "runtimeJsxSha256": "cbdd38c7540c89aa6c42f157bfba67080f69357bdd5cadbd9572fee8ff8a4847",
-  "remainingReleaseGates": [
-    "immutable Blob upload and read-back",
-    "inactive DEV validation record and Windows VM Gate 4",
-    "DEV public record activation"
-  ]
+  "devReleaseEvidence": {
+    "completedAt": "2026-08-14T20:45:04+09:00",
+    "blobPrefix": "templates/gracevista-3/2026.08.14.16/",
+    "blobStageReport": "residential-flyer/output/qa/gracevista-3-2026.08.14.16-dev-release/blob-stage.json",
+    "blobStageReportSha256": "f93122d943c873b7484d2f52d2372d5b46230fe4d4a0b39548db6a4917457a4e",
+    "databaseStageReport": "residential-flyer/output/qa/gracevista-3-2026.08.14.16-dev-release/database-stage.json",
+    "databaseStageReportSha256": "a2344046f57970c3acaad08c1ca9ac4b086055f9f5793d779b3900d12618fc34",
+    "validationTemplateUuid": "019ffff7-1080-7b8d-9ec0-8a00af690b16",
+    "vmGateReport": "residential-flyer/output/pdf/gracevista-3-2026.08.14.16-vm-gate-retry2/release-gate.json",
+    "vmGateReportSha256": "c53caff0ea94ab2bc150dc45285282a0cebd20cbcdfc8c6953814832af0b8da4",
+    "activationReport": "residential-flyer/output/qa/gracevista-3-2026.08.14.16-dev-release/activation-report.json",
+    "activationReportSha256": "d91782d4f17f718634bd668803d5445a19e4ecc45309b0d06ed9a2117d9e95de",
+    "publicTemplateUuid": "019ffff7-1080-7b8d-9ec0-8a00af690b16",
+    "publicSmokeReport": "residential-flyer/output/pdf/gracevista-3-2026.08.14.16-public-smoke/release-gate.json",
+    "publicSmokeReportSha256": "02125bbdc9c21b3c47ce7ed964d503b9b219caa183106b8f171e2adc577dd29e",
+    "publicSmokePdf300DpiSha256": "0d955f9173e5805504f78ffe604ee8201cca65393b997ba8a3c6744e0dc77c5b",
+    "schemaMutationPerformed": false,
+    "demoStandardChanged": false,
+    "pushPerformed": false,
+    "supersededFailedVmGateAttempts": 2
+  },
+  "remainingReleaseGates": []
 }
