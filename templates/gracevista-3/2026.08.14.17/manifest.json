@@ -1,0 +1,88 @@
+{
+  "templateId": "gracevista-3",
+  "version": "2026.08.14.17",
+  "sourceVersion": "gracevista-3/2026.08.14.16@ec63bc4335927b9188cdd5875204483dafd0abd135457a2d1b4a0144bbaa3955",
+  "sourceCommit": null,
+  "schemaVersion": 1,
+  "runtimeProfile": "strict-named-contract-v1",
+  "runtimeCommit": "1bf6d5e5995be5797aaa95220c85e74c255beed2",
+  "exporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "ec63bc4335927b9188cdd5875204483dafd0abd135457a2d1b4a0144bbaa3955",
+    "text_layout_policy.config.json": "2c862235a1c4b6787e64a63615747f1fd659fc75ef3ad21677079ef933aa4ec2",
+    "image_replace.config.json": "8931b0b202510bd26e168048fe61cdfd7e1c6d2749f161fbd7a43b15b4efb35e",
+    "thumbnail.jpg": "7e4d8c47e77adcbe519bef349a8bf70e0d52e05a17c874109568313c3b9ee2e1",
+    "equipment-icons/new_exchange_label.ai": "20e70aef4e6d845902446886d6355b1eb2e644d4a1364ce756890d95c5573cf8",
+    "equipment-icons/system_kitchen.ai": "55398577dda17b5dc4e91afcf3b8eabf4cd578fa9635d54e663d3405f54e6ddc",
+    "equipment-icons/unit_bath.ai": "eb7cf12e3146410178342eceaa8d02553bb2f8daec02c07685dd9c9268964cca",
+    "equipment-icons/washstand.ai": "725929af1b0fea912d9ac85d15121a4f5f2222162b12e9156e7b4bb79e203c36",
+    "equipment-icons/toilet.ai": "cb81dfca37bc2691a83f88a5e5c8bd0f20467745c4bd53fba979e0740758ebba",
+    "equipment-icons/fittings.ai": "f22d4feb62d37cc15b9a9447375327d0c8e7129d40e06509737a89a24bee4dc8",
+    "equipment-icons/dishwasher.ai": "ee2dda946dfff7b49f5c7233d03af93d9e41a5aa8f9efe2202f9165f3ca13162",
+    "equipment-icons/pipe_update.ai": "ea33317678b190218d96a46a59d96d3a077335e318dc3e4a692fb448d69e38f9",
+    "equipment-icons/new_replace_label.ai": "c6e69db7783be9f4d4823fd626e297c96fd9820f91b7679cef352f783ae9c18f",
+    "equipment-icons/all_wallpaper.ai": "cb233ecc6bef339ab909a029f3121a4003c381892b6828a3e6a57706183adaeb",
+    "equipment-icons/flooring.ai": "91d129d1a12def3a96c838e1af6f69c27700ff9e8b5ad928eb527c97e8b055c5",
+    "equipment-icons/other_label.ai": "ece5d97553177b4bc453e2f154ac31cc43ca3c5a85a8a9ef1398681a67ea3704",
+    "equipment-icons/house_cleaning.ai": "2f27f76f0703d0cb904ee10e58ddf68e61b8eefb9cae28cd286d8ca3d27ff059"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "fe7cbd66dd9a5bd680347ef7d05925637c9758ccccc2db8dd009a1adb160aecb",
+    "image_layer_contract.json": "1ce8247c443c17506ce46d84b2964aff861b9f0a2f2de88096afb6a70998e68d",
+    "fixed_equipment_layer_contract.json": "f5d255717c3c99317973219fb720d96225a452518422eb248a95a73acf26c7ec",
+    "equipment_slot_contract.json": "c906944063b3df70d83c8981bc09f9e35c5d27c9b1f95d9c682002203551a7c5",
+    "gate1.config.json": "e8e30b630ccb109fec7ce5f3891d7ce98635cc42b8e8f448ee330c82567b99a4",
+    "provenance.json": "0c7444215beb641490561aa8ab78dfad76ab8ed59e1bdcf43c39755265bafb6a",
+    "release-notes.md": "52c8bd2e4b612dbe818bf9a198e13ba934e0d96571e4590b6687c8eda5d7a01e",
+    "source_repair_contract.json": "640309bbbcd74bafd325e278e3079ded793726123378fe4bec6786b19004e512"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "templates/gracevista-3/2026.08.14.16/base_templete.ai",
+    "sourceAiSha256": "ec63bc4335927b9188cdd5875204483dafd0abd135457a2d1b4a0144bbaa3955",
+    "copyMode": "immutable-template-only-equipment-contract-successor"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 16,
+    "propertyVersionPhysicalTarget": false,
+    "lifeInformationPhysicalTargets": 2,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 13,
+    "equipmentNamedSlots": 0,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": false,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "pending",
+  "releaseState": "LOCAL_GATE_PENDING",
+  "knownGateFailures": [
+    "Gate1, Gate2, Gate3, and server-resolved equipment contract Gate have not run",
+    "DEV Windows VM and user visual approval have not run"
+  ],
+  "allowedNextStep": "run local and server-resolved Gates; do not activate, push, or update golden",
+  "validation": {
+    "gate1LocalIllustrator": "pending",
+    "gate2ActualAdapter": "pending",
+    "gate3ProcessFreshCases": 0,
+    "fivePropertyVisual": "pending",
+    "equipmentContractVersion": 2,
+    "serverResolvedEquipmentContract": "pending",
+    "normal03StrictRegression": "not_required_template_only",
+    "demoStandardLegacyRegression": "not_required_template_only",
+    "databaseSchemaMutation": false
+  },
+  "runtimeJsxSha256": "cbdd38c7540c89aa6c42f157bfba67080f69357bdd5cadbd9572fee8ff8a4847",
+  "devReleaseEvidence": {
+    "schemaMutationPerformed": false,
+    "demoStandardChanged": false,
+    "pushPerformed": false
+  }
+}
