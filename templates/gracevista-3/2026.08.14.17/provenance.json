@@ -123,19 +123,29 @@
   },
   "releaseReady": false,
   "localValidation": {
-    "status": "pending",
-    "gate1": "pending",
-    "gate2": "pending",
-    "gate3": "pending",
-    "visualEvaluation": "pending",
-    "serverResolvedEquipmentContract": "pending",
+    "status": "pass",
+    "gate1": "pass",
+    "gate2": "pass",
+    "gate3": "pass_18_process_fresh_cases_repeat_raster_ae_0",
+    "visualEvaluation": "pass_five_actual_properties",
+    "alignmentEvaluation": "pass_room_center_and_selling_point_bounds_all_five",
     "normal03StrictRegression": "not_required_template_only",
-    "demoStandardLegacyRegression": "not_required_template_only"
+    "demoStandardLegacyRegression": "not_required_template_only",
+    "equipmentContractVersion": 2,
+    "serverResolvedEquipmentContract": "pending"
   },
   "immediatePredecessor": {
     "version": "2026.08.14.16",
     "sha256": "ec63bc4335927b9188cdd5875204483dafd0abd135457a2d1b4a0144bbaa3955",
     "releaseState": "SUPERSEDED_BY_EQUIPMENT_CONTRACT_SUCCESSOR"
   },
-  "releaseState": "LOCAL_GATE_PENDING"
+  "releaseState": "GENERATOR_VISUAL_PASS",
+  "sourceCommit": "95111c4193cc06d3d3e049ca051f270c188012f2",
+  "userVisualReview": {
+    "approved": false,
+    "approvedAt": null,
+    "approvedForAiSha256": null,
+    "inheritedFromVersion": null,
+    "reason": "14.16 changes visible alignment and requires explicit review"
+  }
 }

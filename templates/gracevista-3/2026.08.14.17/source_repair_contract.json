@@ -213,18 +213,21 @@
   },
   "releaseReady": false,
   "localValidation": {
-    "gate1": "pending",
-    "gate2": "pending",
-    "gate3": "pending",
-    "fivePropertyVisual": "pending",
-    "serverResolvedEquipmentContract": "pending",
+    "gate1": "pass",
+    "gate2": "pass",
+    "gate3": "pass",
+    "fivePropertyVisual": "pass",
+    "alignmentVisual": "pass",
     "normal03StrictRegression": "not_required_template_only",
-    "demoStandardLegacyRegression": "not_required_template_only"
+    "demoStandardLegacyRegression": "not_required_template_only",
+    "equipmentContractVersion": 2,
+    "serverResolvedEquipmentContract": "pending"
   },
   "equipmentContractRepair": {
     "predecessorVersionValue": "2026.08.14.16",
     "correctedVersionValue": 2,
     "reason": "version is the equipment layout contract schema version, not the template release version",
     "aiChanged": false
-  }
+  },
+  "sourceCommit": "95111c4193cc06d3d3e049ca051f270c188012f2"
 }
