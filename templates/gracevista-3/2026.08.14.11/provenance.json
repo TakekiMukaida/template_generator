@@ -136,6 +136,11 @@
     "sha256": "fc2ad4f41873c493eea6a363b359a32f14a6443bb5ba8ed2b2d9fdf390e404c6",
     "releaseState": "REJECTED_BY_VISUAL_REVIEW"
   },
-  "releaseState": "GENERATOR_VISUAL_PASS",
-  "sourceCommit": "814cfc263c84db66438059e75939d3289f4928d6"
+  "releaseState": "USER_VISUAL_APPROVED_PENDING_DEV",
+  "sourceCommit": "bf705cb77796fd26c07601c1b53f618523888f08",
+  "userVisualReview": {
+    "approved": true,
+    "approvedAt": "2026-08-14T09:05:25+09:00",
+    "approvedForAiSha256": "f52434c566e618ca7eda9634b06efe8cff14658b084622fb07845ccb6e88a1b2"
+  }
 }

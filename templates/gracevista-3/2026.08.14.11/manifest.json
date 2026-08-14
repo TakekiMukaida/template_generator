@@ -2,7 +2,7 @@
   "templateId": "gracevista-3",
   "version": "2026.08.14.11",
   "sourceVersion": "gracevista-3/2026.08.14.8@057f318781e07532e978e2f415305c72d35c274123163dd6bff3ec6be3a7bbf1",
-  "sourceCommit": "814cfc263c84db66438059e75939d3289f4928d6",
+  "sourceCommit": "bf705cb77796fd26c07601c1b53f618523888f08",
   "schemaVersion": 1,
   "runtimeProfile": "strict-named-contract-v1",
   "runtimeCommit": "d357e06486fa82e973380d58587d013cc5fefd66",
@@ -19,9 +19,9 @@
     "fixed_equipment_layer_contract.json": "8ee4cf7632b501f562a9a2fce98f6ad70e811513dbcd49961e93ffc56b47f421",
     "equipment_slot_contract.json": "b2112a0bb0cb59c4c78bd035c6b64b7f985338eb457b63d98dc122ad562a2a2d",
     "gate1.config.json": "28d25e6e1924e09595e6531d2d5010a23135de6169efd849afe62aee6ca31bff",
-    "provenance.json": "94e5dc7f66701f0d7105a04a9aae3bd2723cd6c073e49041e15258afb360c0df",
-    "release-notes.md": "ca3b1b3212fed4baddc224d5fcb0e4c4edbe0fbfa2c012f2645beca78e0ec643",
-    "source_repair_contract.json": "37f032794aec6eb436df707b1bfc15827c71908ac86385ad290855e346e65c53"
+    "provenance.json": "85ae05445ff20885ab8947c6f1350e0b08b120e662e9fd24ebe97f643a481cd4",
+    "release-notes.md": "6460bfc1c707e2e2c586fd6d51d564d8a92c9bc26fea47e4d47c837046718d74",
+    "source_repair_contract.json": "38ad512caf51149813c6e917a1dee786772f2f041bebdc5d74ed2146bbd2626e"
   },
   "sourceAssetProvenance": {
     "sourceAi": "templates/gracevista-3/2026.08.14.8/base_templete.ai",
@@ -46,14 +46,16 @@
   "releaseEligibility": false,
   "releaseReady": false,
   "releaseApproved": false,
-  "userVisualReviewApproved": false,
+  "userVisualReviewApproved": true,
+  "userVisualReviewApprovedAt": "2026-08-14T09:05:25+09:00",
+  "userVisualReviewApprovedForAiSha256": "f52434c566e618ca7eda9634b06efe8cff14658b084622fb07845ccb6e88a1b2",
   "activationPerformed": false,
   "vmValidationStatus": "pending",
-  "releaseState": "GENERATOR_VISUAL_PASS",
+  "releaseState": "USER_VISUAL_APPROVED_PENDING_DEV",
   "knownGateFailures": [
 
   ],
-  "allowedNextStep": "obtain user visual approval, then upload this exact bundle and run inactive DEV Gate 4; do not activate or push",
+  "allowedNextStep": "upload this exact bundle and run inactive DEV Gate 4; activate only after all DEV gates pass; do not push",
   "validation": {
     "gate1LocalIllustrator": "pass",
     "sameAiShaAcrossGate1ThroughGate3": true,
@@ -92,7 +94,6 @@
   },
   "runtimeJsxSha256": "cdda47442f9076e38bb553db4513c5b2523a7db55526ac752e8112865cbaac02",
   "remainingReleaseGates": [
-    "explicit user visual approval for version 2026.08.14.11",
     "immutable Blob upload and read-back",
     "inactive DEV validation record and Windows VM Gate 4",
     "DEV public record activation"
