@@ -103,7 +103,7 @@
   "generator": {
     "startingCommit": "978f86329d2a921b5353f1cc0542e8eac2e586d5",
     "branch": "codex/gracevista-03-dev-20260808",
-    "sourceCommit": "PENDING_AFTER_SOURCE_COMMIT"
+    "sourceCommit": "888176cab33e8aee3e270c9a8d1f7dec7debd455"
   },
   "illustrator": {
     "application": "Adobe Illustrator 2026",
@@ -137,7 +137,7 @@
     "releaseState": "SUPERSEDED_BEFORE_DEV_DATABASE_GATE"
   },
   "releaseState": "USER_VISUAL_APPROVED_PENDING_DEV",
-  "sourceCommit": "PENDING_AFTER_SOURCE_COMMIT",
+  "sourceCommit": "888176cab33e8aee3e270c9a8d1f7dec7debd455",
   "userVisualReview": {
     "approved": true,
     "approvedAt": "2026-08-14T09:05:25+09:00",
