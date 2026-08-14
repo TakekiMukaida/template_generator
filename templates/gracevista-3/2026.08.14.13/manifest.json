@@ -2,7 +2,7 @@
   "templateId": "gracevista-3",
   "version": "2026.08.14.13",
   "sourceVersion": "gracevista-3/2026.08.14.12@f52434c566e618ca7eda9634b06efe8cff14658b084622fb07845ccb6e88a1b2",
-  "sourceCommit": "888176cab33e8aee3e270c9a8d1f7dec7debd455",
+  "sourceCommit": "c220ef705a16dda9fcd6b5cb4e1354e864ddd549",
   "schemaVersion": 1,
   "runtimeProfile": "strict-named-contract-v1",
   "runtimeCommit": "342b55b66f613ed11c77fd9c94f405cee44c41de",
@@ -15,13 +15,13 @@
   },
   "sidecarFiles": {
     "canonical_render_contract.json": "175638c75a7b6377dedc02b17ee2d2494b4ca27a535303edb97cc1b56a13bbcd",
-    "image_layer_contract.json": "7f06edc7a436fc35223df4b9240e51a2d1ff92edbc1a5eef7c0c0d4fc6840eeb",
-    "fixed_equipment_layer_contract.json": "29f3866f4012ce625b2d58d12bfa0eee04095c0a45a181e448b9508300120852",
-    "equipment_slot_contract.json": "b325360b1cdd581c97b958af75a740f978fe01b760c4b597f0645677c4251998",
-    "gate1.config.json": "97c41a4c10ad1720d2d84ccb3a4234c6afde6ae78e195f74262bafa96b65693e",
-    "provenance.json": "efc31775cf11ab1f812b4464638f4c1534d137cf8dd554aa41d655d42c3403a2",
-    "release-notes.md": "571420f9efebca4392545864fba12c611f3b170841a3006cfa15764fcf64dce9",
-    "source_repair_contract.json": "1a7c28dfaa6c684a918ed61bc6f39585894f4e6ffd1373347e7ff1336f4a45c7"
+    "image_layer_contract.json": "cdd438aa4d35769b3b8ba4d1fffc78831522adfe5bf78b2fc15a163cd966fa2e",
+    "fixed_equipment_layer_contract.json": "04e0fe509bf8d4c1e40346661489cba41680db9efd8768cf246d3ead4c02278c",
+    "equipment_slot_contract.json": "f54a0ed926d4c6048b08e66a48fce5e97ed342494db252cb159df1abf231f50a",
+    "gate1.config.json": "6a6564c02ad25edc992c630d58f5540a652f637dcce681383eb35656e2a01a52",
+    "provenance.json": "512160ea1c0a695fa8781bce52f67ff4906e12510df824aea03e8287f8b88202",
+    "release-notes.md": "66cfcfd11cfc4665ab7f089d790bdcbca465cf20740af326b84f894d381453eb",
+    "source_repair_contract.json": "2bbb539ffb93fd72df41e016cf98d03077e3eb203e6f88e25c2cb36023f2fd33"
   },
   "sourceAssetProvenance": {
     "sourceAi": "templates/gracevista-3/2026.08.14.12/base_templete.ai",
