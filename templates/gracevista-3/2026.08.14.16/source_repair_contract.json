@@ -213,11 +213,13 @@
   },
   "releaseReady": false,
   "localValidation": {
-    "gate1": "pending",
-    "gate2": "pending",
-    "gate3": "pending",
-    "fivePropertyVisual": "pending",
+    "gate1": "pass",
+    "gate2": "pass",
+    "gate3": "pass",
+    "fivePropertyVisual": "pass",
+    "alignmentVisual": "pass",
     "normal03StrictRegression": "not_required_template_only",
     "demoStandardLegacyRegression": "not_required_template_only"
-  }
+  },
+  "sourceCommit": "b7d9fc37764bde724f1604e039937e7cf8d54a0a"
 }

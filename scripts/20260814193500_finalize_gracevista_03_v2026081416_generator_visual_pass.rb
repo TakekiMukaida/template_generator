@@ -256,6 +256,13 @@ provenance["localValidation"] = {
 }
 provenance["releaseState"] = "GENERATOR_VISUAL_PASS"
 provenance["releaseReady"] = false
+provenance["userVisualReview"] = {
+  "approved" => false,
+  "approvedAt" => nil,
+  "approvedForAiSha256" => nil,
+  "inheritedFromVersion" => nil,
+  "reason" => "14.16 changes visible alignment and requires explicit review",
+}
 write_json(provenance_path, provenance)
 
 repair_path = SOURCE_DIR.join("source_repair_contract.json")

@@ -123,11 +123,12 @@
   },
   "releaseReady": false,
   "localValidation": {
-    "status": "pending",
-    "gate1": "pending",
-    "gate2": "pending",
-    "gate3": "pending",
-    "visualEvaluation": "pending",
+    "status": "pass",
+    "gate1": "pass",
+    "gate2": "pass",
+    "gate3": "pass_18_process_fresh_cases_repeat_raster_ae_0",
+    "visualEvaluation": "pass_five_actual_properties",
+    "alignmentEvaluation": "pass_room_center_and_selling_point_bounds_all_five",
     "normal03StrictRegression": "not_required_template_only",
     "demoStandardLegacyRegression": "not_required_template_only"
   },
@@ -136,12 +137,13 @@
     "sha256": "65f0445c550cf9f827ce162b700ff1d176aa65cbbf95361dfda72c53888636d0",
     "releaseState": "SUPERSEDED_BY_ALIGNMENT_SUCCESSOR"
   },
-  "releaseState": "LOCAL_GATE_PENDING",
+  "releaseState": "GENERATOR_VISUAL_PASS",
   "userVisualReview": {
-    "approved": true,
-    "approvedAt": "2026-08-14T09:05:25+09:00",
-    "approvedForAiSha256": "65f0445c550cf9f827ce162b700ff1d176aa65cbbf95361dfda72c53888636d0",
-    "inheritedFromVersion": "2026.08.14.11",
-    "reason": "AI and all visual layout assets are byte-identical"
-  }
+    "approved": false,
+    "approvedAt": null,
+    "approvedForAiSha256": null,
+    "inheritedFromVersion": null,
+    "reason": "14.16 changes visible alignment and requires explicit review"
+  },
+  "sourceCommit": "b7d9fc37764bde724f1604e039937e7cf8d54a0a"
 }
