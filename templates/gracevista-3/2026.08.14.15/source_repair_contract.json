@@ -202,7 +202,7 @@
     "illustratorRuntimeChanged": true
   },
   "releaseReady": false,
-  "sourceCommit": null,
+  "sourceCommit": "794ec2bc78f9fb867e655961aeb7e48bcdb5b489",
   "localValidation": {
     "gate1": "pass",
     "gate2": "pass",
