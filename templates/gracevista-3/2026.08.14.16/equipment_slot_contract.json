@@ -1,0 +1,357 @@
+{
+  "version": "2026.08.14.16",
+  "unit": "pt",
+  "coordinateSystem": "artboard_top_left",
+  "destinationLayer": "__equipment_output__",
+  "cleanupLayers": [
+
+  ],
+  "componentArtworkSource": "GraceVista-3 2026.08.14.14 embedded vectors exported as immutable external AI components",
+  "componentAssets": {
+    "new_exchange_label": "templates/gracevista-3/2026.08.14.16/equipment-icons/new_exchange_label.ai",
+    "system_kitchen": "templates/gracevista-3/2026.08.14.16/equipment-icons/system_kitchen.ai",
+    "unit_bath": "templates/gracevista-3/2026.08.14.16/equipment-icons/unit_bath.ai",
+    "washstand": "templates/gracevista-3/2026.08.14.16/equipment-icons/washstand.ai",
+    "toilet": "templates/gracevista-3/2026.08.14.16/equipment-icons/toilet.ai",
+    "fittings": "templates/gracevista-3/2026.08.14.16/equipment-icons/fittings.ai",
+    "dishwasher": "templates/gracevista-3/2026.08.14.16/equipment-icons/dishwasher.ai",
+    "pipe_update": "templates/gracevista-3/2026.08.14.16/equipment-icons/pipe_update.ai",
+    "new_replace_label": "templates/gracevista-3/2026.08.14.16/equipment-icons/new_replace_label.ai",
+    "all_wallpaper": "templates/gracevista-3/2026.08.14.16/equipment-icons/all_wallpaper.ai",
+    "flooring": "templates/gracevista-3/2026.08.14.16/equipment-icons/flooring.ai",
+    "other_label": "templates/gracevista-3/2026.08.14.16/equipment-icons/other_label.ai",
+    "house_cleaning": "templates/gracevista-3/2026.08.14.16/equipment-icons/house_cleaning.ai"
+  },
+  "region": {
+    "leftPt": 564.802,
+    "topPt": 411.845,
+    "widthPt": 233.498,
+    "heightPt": 62.178,
+    "overflow": "error",
+    "groupPlacement": {
+      "strategy": "explicit",
+      "axis": "horizontal",
+      "gapPt": 0,
+      "justify": "start"
+    }
+  },
+  "groups": [
+    {
+      "key": "new_exchange",
+      "displayOrder": 10,
+      "originXPt": 0.0,
+      "originYPt": 0.0,
+      "emptyBehavior": "collapse",
+      "label": {
+        "centerXPt": 16.756,
+        "centerYPt": 32.723
+      },
+      "sizing": {
+        "maxWidthPt": 112.0,
+        "maxHeightPt": 62.178
+      },
+      "itemLayout": {
+        "strategy": "explicit_slots",
+        "slots": [
+          {
+            "centerXPt": 39.0,
+            "centerYPt": 16.477
+          },
+          {
+            "centerXPt": 64.0,
+            "centerYPt": 16.477
+          },
+          {
+            "centerXPt": 87.5,
+            "centerYPt": 16.477
+          },
+          {
+            "centerXPt": 110.5,
+            "centerYPt": 16.477
+          },
+          {
+            "centerXPt": 44.762,
+            "centerYPt": 46.004
+          },
+          {
+            "centerXPt": 74.996,
+            "centerYPt": 46.004
+          },
+          {
+            "centerXPt": 105.23,
+            "centerYPt": 46.004
+          }
+        ],
+        "slotsByCount": {
+          "1": [
+            {
+              "centerXPt": 75.5165,
+              "centerYPt": 31.2405
+            }
+          ],
+          "2": [
+            {
+              "centerXPt": 55.1885,
+              "centerYPt": 31.2405
+            },
+            {
+              "centerXPt": 95.8465,
+              "centerYPt": 31.2405
+            }
+          ],
+          "3": [
+            {
+              "centerXPt": 44.7615,
+              "centerYPt": 31.2405
+            },
+            {
+              "centerXPt": 74.9955,
+              "centerYPt": 31.2405
+            },
+            {
+              "centerXPt": 105.2295,
+              "centerYPt": 31.2405
+            }
+          ],
+          "4": [
+            {
+              "centerXPt": 55.1885,
+              "centerYPt": 16.477
+            },
+            {
+              "centerXPt": 95.8465,
+              "centerYPt": 16.477
+            },
+            {
+              "centerXPt": 55.1885,
+              "centerYPt": 46.004
+            },
+            {
+              "centerXPt": 95.8465,
+              "centerYPt": 46.004
+            }
+          ],
+          "5": [
+            {
+              "centerXPt": 44.7615,
+              "centerYPt": 16.477
+            },
+            {
+              "centerXPt": 74.9955,
+              "centerYPt": 16.477
+            },
+            {
+              "centerXPt": 105.2295,
+              "centerYPt": 16.477
+            },
+            {
+              "centerXPt": 60.3995,
+              "centerYPt": 46.004
+            },
+            {
+              "centerXPt": 90.6355,
+              "centerYPt": 46.004
+            }
+          ],
+          "6": [
+            {
+              "centerXPt": 44.7615,
+              "centerYPt": 16.477
+            },
+            {
+              "centerXPt": 74.9955,
+              "centerYPt": 16.477
+            },
+            {
+              "centerXPt": 105.2295,
+              "centerYPt": 16.477
+            },
+            {
+              "centerXPt": 44.7615,
+              "centerYPt": 46.004
+            },
+            {
+              "centerXPt": 74.9955,
+              "centerYPt": 46.004
+            },
+            {
+              "centerXPt": 105.2295,
+              "centerYPt": 46.004
+            }
+          ],
+          "7": [
+            {
+              "centerXPt": 39.0,
+              "centerYPt": 16.477
+            },
+            {
+              "centerXPt": 64.0,
+              "centerYPt": 16.477
+            },
+            {
+              "centerXPt": 87.5,
+              "centerYPt": 16.477
+            },
+            {
+              "centerXPt": 110.5,
+              "centerYPt": 16.477
+            },
+            {
+              "centerXPt": 44.762,
+              "centerYPt": 46.004
+            },
+            {
+              "centerXPt": 74.996,
+              "centerYPt": 46.004
+            },
+            {
+              "centerXPt": 105.23,
+              "centerYPt": 46.004
+            }
+          ]
+        }
+      },
+      "orderedItemComponentIds": [
+        "system_kitchen",
+        "unit_bath",
+        "washstand",
+        "toilet",
+        "fittings",
+        "dishwasher",
+        "pipe_update"
+      ]
+    },
+    {
+      "key": "new_replace",
+      "displayOrder": 20,
+      "originXPt": 112.0,
+      "originYPt": 0.0,
+      "emptyBehavior": "collapse",
+      "label": {
+        "centerXPt": 17.4645,
+        "centerYPt": 31.088
+      },
+      "sizing": {
+        "maxWidthPt": 53.0,
+        "maxHeightPt": 62.178
+      },
+      "itemLayout": {
+        "strategy": "explicit_slots",
+        "slots": [
+          {
+            "centerXPt": 43.8905,
+            "centerYPt": 13.2295
+          },
+          {
+            "centerXPt": 42.7475,
+            "centerYPt": 44.167
+          }
+        ],
+        "slotsByCount": {
+          "1": [
+            {
+              "centerXPt": 43.2735,
+              "centerYPt": 31.241
+            }
+          ],
+          "2": [
+            {
+              "centerXPt": 43.8905,
+              "centerYPt": 13.2295
+            },
+            {
+              "centerXPt": 42.7475,
+              "centerYPt": 44.167
+            }
+          ]
+        }
+      },
+      "orderedItemComponentIds": [
+        "all_wallpaper",
+        "flooring"
+      ]
+    },
+    {
+      "key": "other",
+      "displayOrder": 30,
+      "originXPt": 165.0,
+      "originYPt": 0.0,
+      "emptyBehavior": "collapse",
+      "label": {
+        "centerXPt": 15.405,
+        "centerYPt": 31.088
+      },
+      "sizing": {
+        "maxWidthPt": 68.498,
+        "maxHeightPt": 62.178
+      },
+      "itemLayout": {
+        "strategy": "explicit_slots",
+        "slots": [
+          {
+            "centerXPt": 42.8625,
+            "centerYPt": 31.241
+          }
+        ],
+        "slotsByCount": {
+          "1": [
+            {
+              "centerXPt": 42.8625,
+              "centerYPt": 31.241
+            }
+          ]
+        }
+      },
+      "orderedItemComponentIds": [
+        "house_cleaning"
+      ]
+    }
+  ],
+  "validation": {
+    "allowOverlap": false
+  },
+  "rules": {
+    "emptyGroupLabel": "omit",
+    "crossGroupCompaction": false,
+    "withinGroupPlacement": "selected_order_to_count_specific_external_slots",
+    "runtimeScaling": false,
+    "alignment": "visible_bounds_center",
+    "unknownSelectedComponent": "error"
+  },
+  "commonApi": {
+    "groupIds": [
+      "new_exchange",
+      "new_replace",
+      "other"
+    ],
+    "allItemIds": [
+      "system_kitchen",
+      "unit_bath",
+      "washstand",
+      "toilet",
+      "fittings",
+      "dishwasher",
+      "pipe_update",
+      "all_wallpaper",
+      "flooring",
+      "house_cleaning"
+    ],
+    "supportedItemIds": [
+      "system_kitchen",
+      "unit_bath",
+      "washstand",
+      "toilet",
+      "fittings",
+      "dishwasher",
+      "pipe_update",
+      "all_wallpaper",
+      "flooring",
+      "house_cleaning"
+    ],
+    "unsupportedItemIds": [
+
+    ]
+  },
+  "runtimeReady": true,
+  "releaseReady": false
+}

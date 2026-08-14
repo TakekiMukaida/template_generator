@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-3",
+  "version": "2026.08.14.16",
+  "frozenInput": {
+    "version": "2026.07.23.1",
+    "path": "/Users/takekimukaida/Documents/Internship/AITech/auto-flyer/templete_generator/work/uncommitted-template-source-archive-20260729/templates/gracevista-3/2026.07.23.1/base_templete.ai",
+    "sha256": "07df8799f6846b84ccce477c73456fa152b85d59a9890c96b6f3cb300c579005",
+    "sizeBytes": 9520570,
+    "modifiedAt": "2026-07-23T09:37:20+0900"
+  },
+  "failedImmutableVersions": [
+    {
+      "version": "2026.07.29.1",
+      "sha256": "3d3f83cf0edda27a979589c21883eecfaeb8ce6f2ae62f122d8570e688ab8fae",
+      "reason": "Gate1 rejected visible text and plan debug layers"
+    },
+    {
+      "version": "2026.07.29.2",
+      "sha256": "bb67e872a3fe7ed042c0dc58a6998c14f9593be5a6181ad4314357b0dfa33a5b",
+      "reason": "Gate1 visual comparison rejected underscaled split glyphs"
+    },
+    {
+      "version": "2026.07.29.3",
+      "sha256": "94805c948df20a7d83d4d37f7ad5d2d25536e26f71b70c21b28b1505d38bcf08",
+      "reason": "post-save reopen failed with Illustrator MRAP"
+    },
+    {
+      "version": "2026.07.29.4",
+      "sha256": null,
+      "reason": "planned immutable version consumed by pre-save MRAP"
+    },
+    {
+      "version": "2026.07.29.5",
+      "sha256": null,
+      "reason": "planned immutable version consumed by pre-save MRAP"
+    },
+    {
+      "version": "2026.07.29.6",
+      "sha256": "6b631d285fb84ea53f870a5bbe3508ec3138d7073ab3c3d3a2c52b5ab12876fd",
+      "reason": "save completed but alert-blocked reopen verification was interrupted"
+    },
+    {
+      "version": "2026.07.29.7",
+      "sha256": "1195d51f51943749d87dbe5e11082567d2c3c76e1b8c3fba9dbc48a56c208ba4",
+      "reason": "Gate1 visual comparison rejected residual split-frame anchor offsets"
+    },
+    {
+      "version": "2026.07.29.8",
+      "sha256": "c0eb1c9a304aa6088def9cdddf4b827600e69cb5f812b996abe97b0649479235",
+      "reason": "300dpi residual vertical offset remained after first positional correction"
+    },
+    {
+      "version": "2026.07.29.9",
+      "sha256": "cbb6369045e293bf6a0f20152d36099ac3fea89b4b6856527c9d1c5c4326000f",
+      "reason": "300dpi per-frame horizontal residual remained"
+    },
+    {
+      "version": "2026.07.29.10",
+      "sha256": "b94c5e5615aa0f47967042767b3ce06a6eb9e1e8788bdda2868e825aae15f7a7",
+      "reason": "Gate3 actual JSX rejected detail replacement area-path creation on the inherited テキスト layer"
+    },
+    {
+      "version": "2026.07.29.11",
+      "sha256": "546dcec467811dc57ef6d901e7ef97dc25bbcf5f5cce2ecad4012772f35601e8",
+      "reason": "Gate3 all-equipment actual JSX detected all_wallpaper/flooring collision from insufficient slot separation"
+    },
+    {
+      "version": "2026.07.29.12",
+      "sha256": "0c2c1249015dbae9ce05884c03902728902bf64435311fdd6fc6f80b70725abd",
+      "reason": "actual Gate3 malformed equipmentSelection proved a generic shared-runtime fail-open defect; source AI passed and remains byte-identical"
+    }
+  ],
+  "sourceCandidate": {
+    "relativePath": "templates/gracevista-3/2026.08.14.16/base_templete.ai",
+    "sha256": "ec63bc4335927b9188cdd5875204483dafd0abd135457a2d1b4a0144bbaa3955",
+    "sizeBytes": 9422336,
+    "status": "saved_closed_and_reopened"
+  },
+  "conversion": {
+    "mode": "illustrator-template-only-alignment-successor",
+    "sourceSaved": false,
+    "candidateSaveCountForThisVersion": 1,
+    "reopened": true,
+    "canonicalMeaningChanged": false,
+    "sharedRuntimeChanged": false,
+    "commonApiChanged": false,
+    "workerChanged": false,
+    "illustratorRuntimeChanged": false,
+    "databaseChanged": false,
+    "demoStandardChanged": false,
+    "existingAiChanged": false
+  },
+  "runtime": {
+    "commit": "1bf6d5e5995be5797aaa95220c85e74c255beed2",
+    "changed": false,
+    "commonApiChanged": false,
+    "workerChanged": true,
+    "illustratorRuntimeChanged": true,
+    "templateBranchOrPositionFallbackAdded": false,
+    "existingCapability": "external profile placement with count-specific explicit slots"
+  },
+  "generator": {
+    "startingCommit": "978f86329d2a921b5353f1cc0542e8eac2e586d5",
+    "branch": "codex/gracevista-03-dev-20260808",
+    "sourceCommit": "794ec2bc78f9fb867e655961aeb7e48bcdb5b489"
+  },
+  "illustrator": {
+    "application": "Adobe Illustrator 2026",
+    "version": "30.4.0",
+    "openDocumentsBefore": 0,
+    "openDocumentsAfter": 0,
+    "sourceChangedDuringDiagnostics": false
+  },
+  "scope": {
+    "templateOnly": true,
+    "gracevista02Changed": false,
+    "gracevista04Through16Changed": false,
+    "windowsVmUsed": false,
+    "uploadPerformed": false,
+    "activationPerformed": false,
+    "pushPerformed": false
+  },
+  "releaseReady": false,
+  "localValidation": {
+    "status": "pending",
+    "gate1": "pending",
+    "gate2": "pending",
+    "gate3": "pending",
+    "visualEvaluation": "pending",
+    "normal03StrictRegression": "not_required_template_only",
+    "demoStandardLegacyRegression": "not_required_template_only"
+  },
+  "immediatePredecessor": {
+    "version": "2026.08.14.15",
+    "sha256": "65f0445c550cf9f827ce162b700ff1d176aa65cbbf95361dfda72c53888636d0",
+    "releaseState": "SUPERSEDED_BY_ALIGNMENT_SUCCESSOR"
+  },
+  "releaseState": "LOCAL_GATE_PENDING",
+  "userVisualReview": {
+    "approved": true,
+    "approvedAt": "2026-08-14T09:05:25+09:00",
+    "approvedForAiSha256": "65f0445c550cf9f827ce162b700ff1d176aa65cbbf95361dfda72c53888636d0",
+    "inheritedFromVersion": "2026.08.14.11",
+    "reason": "AI and all visual layout assets are byte-identical"
+  }
+}
