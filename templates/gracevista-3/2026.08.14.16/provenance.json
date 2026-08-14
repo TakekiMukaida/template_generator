@@ -137,13 +137,13 @@
     "sha256": "65f0445c550cf9f827ce162b700ff1d176aa65cbbf95361dfda72c53888636d0",
     "releaseState": "SUPERSEDED_BY_ALIGNMENT_SUCCESSOR"
   },
-  "releaseState": "GENERATOR_VISUAL_PASS",
+  "releaseState": "USER_VISUAL_APPROVED_PENDING_DEV",
   "userVisualReview": {
-    "approved": false,
-    "approvedAt": null,
-    "approvedForAiSha256": null,
+    "approved": true,
+    "approvedAt": "2026-08-14T19:51:06+09:00",
+    "approvedForAiSha256": "ec63bc4335927b9188cdd5875204483dafd0abd135457a2d1b4a0144bbaa3955",
     "inheritedFromVersion": null,
-    "reason": "14.16 changes visible alignment and requires explicit review"
+    "reason": "user explicitly requested DEV deployment after reviewing the 14.16 output"
   },
   "sourceCommit": "b7d9fc37764bde724f1604e039937e7cf8d54a0a"
 }

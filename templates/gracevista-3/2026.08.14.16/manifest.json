@@ -32,8 +32,8 @@
     "fixed_equipment_layer_contract.json": "208d387d7c20984ddacec5d51df1cfcc91ddd763f5285d32a4acfefc6496a0e1",
     "equipment_slot_contract.json": "27be1bd66bf514a2a4ef07d21c21a1f12e94572fe253bb08859c6b153339d30d",
     "gate1.config.json": "c60d5bf5a9ee828f5f06d32e51607a2b3c3797791fb88d8cedae1178fdeb6e75",
-    "provenance.json": "b9797573353c5063b230c7240be9bda6eba0201ff85c18d21826d5a69362d0cd",
-    "release-notes.md": "d23af3ccd839412123ce79b65e5ae4fac1f9e1b67830699ea1146ff46ee12ced",
+    "provenance.json": "8bbcf6695ca66fbc715bc2a37d731ba8e58cee9e0ae85fc37cc7f9acf2f46925",
+    "release-notes.md": "107e7c09427576aed5d4ee8b1c12ee83549bb332b0e7c882ab7762999773066e",
     "source_repair_contract.json": "5a5f1e5ea30537df36dd97214486be035caf5d62b99c7e9761225c8bd77b331c"
   },
   "sourceAssetProvenance": {
@@ -56,19 +56,19 @@
     "sourceTextFrameResolution": "exact_name_and_layer_only",
     "spatialFallback": false
   },
-  "releaseEligibility": false,
+  "releaseEligibility": true,
   "releaseReady": false,
-  "releaseApproved": false,
-  "userVisualReviewApproved": false,
-  "userVisualReviewApprovedAt": null,
-  "userVisualReviewApprovedForAiSha256": null,
+  "releaseApproved": true,
+  "userVisualReviewApproved": true,
+  "userVisualReviewApprovedAt": "2026-08-14T19:51:06+09:00",
+  "userVisualReviewApprovedForAiSha256": "ec63bc4335927b9188cdd5875204483dafd0abd135457a2d1b4a0144bbaa3955",
   "activationPerformed": false,
   "vmValidationStatus": "pending",
-  "releaseState": "GENERATOR_VISUAL_PASS",
+  "releaseState": "USER_VISUAL_APPROVED_PENDING_DEV",
   "knownGateFailures": [
 
   ],
-  "allowedNextStep": "obtain user visual approval, then upload this exact bundle and run inactive DEV Gate 4; do not activate or push",
+  "allowedNextStep": "upload this exact bundle, create an inactive DEV validation record, run Windows VM Gate 4, then activate only gracevista-3 after all gates pass; do not push",
   "validation": {
     "gate1LocalIllustrator": "pass",
     "sameAiShaAcrossGate1ThroughGate3": true,
@@ -191,7 +191,6 @@
   },
   "runtimeJsxSha256": "cbdd38c7540c89aa6c42f157bfba67080f69357bdd5cadbd9572fee8ff8a4847",
   "remainingReleaseGates": [
-    "explicit user visual approval for version 2026.08.14.16",
     "immutable Blob upload and read-back",
     "inactive DEV validation record and Windows VM Gate 4",
     "DEV public record activation"
