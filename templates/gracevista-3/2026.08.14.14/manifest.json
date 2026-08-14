@@ -2,7 +2,7 @@
   "templateId": "gracevista-3",
   "version": "2026.08.14.14",
   "sourceVersion": "gracevista-3/2026.08.14.13@f52434c566e618ca7eda9634b06efe8cff14658b084622fb07845ccb6e88a1b2",
-  "sourceCommit": "de52f88ca7e47718e2d74a4699fa2090ec2b9188",
+  "sourceCommit": "d47621d53ac09749f9b76ef5858e9100d4e9ee87",
   "schemaVersion": 1,
   "runtimeProfile": "strict-named-contract-v1",
   "runtimeCommit": "42d924d64878098556e3fb503e5ff530443af396",
@@ -19,9 +19,9 @@
     "fixed_equipment_layer_contract.json": "7057a9c69d382e3a15852944d9497ebaa14396c278aad6488b8295ba5391d0fe",
     "equipment_slot_contract.json": "6dfdba8be3c59ec5eb1e0daeabc4234aed029d200ab34fb92777b2af9e531383",
     "gate1.config.json": "15112b76639e264f17c06a2a9d8333679c4ad1c00b9f1c5e97d748cdf36ec207",
-    "provenance.json": "9967dd0e6f6b308076b1feb72ed4e5b593b5f394e4c52d8240e460a9bdcdde9b",
+    "provenance.json": "9de39825321d1f689bdfd7cc32358d89607048b40f56f2ff20a3f33d59cbc0f8",
     "release-notes.md": "530753952e87b8c97b804c48adc1ebe3d0b4dad91c43066defcf8d535620d7f2",
-    "source_repair_contract.json": "f83b30c750a0551523bf00f98b0eef3c21be7a4157992fa1ac09233b80468507"
+    "source_repair_contract.json": "bf9176d9d0cbc234128a6b457c89b79e9a0be35ecba38b3de7e729504ddb124b"
   },
   "sourceAssetProvenance": {
     "sourceAi": "templates/gracevista-3/2026.08.14.13/base_templete.ai",
