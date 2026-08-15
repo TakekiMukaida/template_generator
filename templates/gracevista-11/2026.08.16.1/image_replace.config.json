@@ -1,0 +1,18 @@
+{
+  "embedAfterRelink": true,
+  "fitMode": "cover",
+  "preserveRotation": true,
+  "alignAnchor": "LEFT_TOP",
+  "rules": [
+    {
+      "match": "(?:^|/)img_living(?:/|$)",
+      "flags": "i",
+      "to": "./img/living.jpg"
+    },
+    {
+      "match": "(?:^|/)img_exterior(?:/|$)",
+      "flags": "i",
+      "to": "./img/exterior.jpg"
+    }
+  ]
+}

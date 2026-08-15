@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "status": "local_illustrator_candidate",
+  "templateId": "gracevista-9",
+  "version": "2026.08.16.1",
+  "sourceMode": "embedded_library_slots_v1",
+  "componentArtworkSource": "Template-local vector equipment artwork extracted from グレイスビスタ_デザイン (9).ai",
+  "layers": {
+    "library": "__equipment_library__",
+    "slots": "__equipment_slots__",
+    "output": "__equipment_output__"
+  },
+  "componentCounts": {
+    "total": 14,
+    "items": 10,
+    "labels": 4,
+    "compactVariants": 0,
+    "libraryComponentLayers": 14,
+    "namedSlots": 30
+  },
+  "region": {
+    "coordinateSystem": "illustrator_points",
+    "left": 472.897,
+    "top": -293.475,
+    "right": 661.614,
+    "bottom": -337.289,
+    "width": 188.717,
+    "height": 43.814
+  },
+  "groups": {
+    "new_exchange": {
+      "labelComponentId": "new_exchange_label",
+      "orderedItemComponentIds": [
+        "system_kitchen",
+        "unit_bath",
+        "washstand",
+        "toilet",
+        "fittings",
+        "pipe_update"
+      ],
+      "labelSlot": "new_exchange.label",
+      "itemSlots": [
+        "new_exchange.layout.1.item.01",
+        "new_exchange.layout.2.item.01",
+        "new_exchange.layout.2.item.02",
+        "new_exchange.layout.3.item.01",
+        "new_exchange.layout.3.item.02",
+        "new_exchange.layout.3.item.03",
+        "new_exchange.layout.4.item.01",
+        "new_exchange.layout.4.item.02",
+        "new_exchange.layout.4.item.03",
+        "new_exchange.layout.4.item.04",
+        "new_exchange.layout.5.item.01",
+        "new_exchange.layout.5.item.02",
+        "new_exchange.layout.5.item.03",
+        "new_exchange.layout.5.item.04",
+        "new_exchange.layout.5.item.05",
+        "new_exchange.layout.6.item.01",
+        "new_exchange.layout.6.item.02",
+        "new_exchange.layout.6.item.03",
+        "new_exchange.layout.6.item.04",
+        "new_exchange.layout.6.item.05",
+        "new_exchange.layout.6.item.06"
+      ],
+      "itemSlotLayoutsByCount": {
+        "1": [
+          "new_exchange.layout.1.item.01"
+        ],
+        "2": [
+          "new_exchange.layout.2.item.01",
+          "new_exchange.layout.2.item.02"
+        ],
+        "3": [
+          "new_exchange.layout.3.item.01",
+          "new_exchange.layout.3.item.02",
+          "new_exchange.layout.3.item.03"
+        ],
+        "4": [
+          "new_exchange.layout.4.item.01",
+          "new_exchange.layout.4.item.02",
+          "new_exchange.layout.4.item.03",
+          "new_exchange.layout.4.item.04"
+        ],
+        "5": [
+          "new_exchange.layout.5.item.01",
+          "new_exchange.layout.5.item.02",
+          "new_exchange.layout.5.item.03",
+          "new_exchange.layout.5.item.04",
+          "new_exchange.layout.5.item.05"
+        ],
+        "6": [
+          "new_exchange.layout.6.item.01",
+          "new_exchange.layout.6.item.02",
+          "new_exchange.layout.6.item.03",
+          "new_exchange.layout.6.item.04",
+          "new_exchange.layout.6.item.05",
+          "new_exchange.layout.6.item.06"
+        ]
+      },
+      "fixedRegion": true
+    },
+    "new_replace": {
+      "labelComponentId": "new_replace_label",
+      "orderedItemComponentIds": [
+        "all_wallpaper",
+        "flooring"
+      ],
+      "labelSlot": "new_replace.label",
+      "itemSlots": [
+        "new_replace.layout.1.item.01",
+        "new_replace.layout.2.item.01",
+        "new_replace.layout.2.item.02"
+      ],
+      "itemSlotLayoutsByCount": {
+        "1": [
+          "new_replace.layout.1.item.01"
+        ],
+        "2": [
+          "new_replace.layout.2.item.01",
+          "new_replace.layout.2.item.02"
+        ]
+      },
+      "fixedRegion": true
+    },
+    "new_install": {
+      "labelComponentId": "new_install_label",
+      "orderedItemComponentIds": [
+        "dishwasher"
+      ],
+      "labelSlot": "new_install.label",
+      "itemSlots": [
+        "new_install.layout.1.item.01"
+      ],
+      "itemSlotLayoutsByCount": {
+        "1": [
+          "new_install.layout.1.item.01"
+        ]
+      },
+      "fixedRegion": true
+    },
+    "other": {
+      "labelComponentId": "other_label",
+      "orderedItemComponentIds": [
+        "house_cleaning"
+      ],
+      "labelSlot": "other.label",
+      "itemSlots": [
+        "other.layout.1.item.01"
+      ],
+      "itemSlotLayoutsByCount": {
+        "1": [
+          "other.layout.1.item.01"
+        ]
+      },
+      "fixedRegion": true
+    }
+  },
+  "rules": {
+    "emptyGroupLabel": "omit",
+    "crossGroupCompaction": false,
+    "withinGroupPlacement": "selected_order_to_count_specific_named_slots",
+    "runtimeScaling": false,
+    "alignment": "visible_bounds_center",
+    "cleanupRequired": [
+      "__equipment_library__",
+      "__equipment_slots__"
+    ]
+  },
+  "commonApi": {
+    "groupIds": [
+      "new_exchange",
+      "new_replace",
+      "new_install",
+      "other"
+    ],
+    "supportedItemIds": [
+      "system_kitchen",
+      "unit_bath",
+      "washstand",
+      "toilet",
+      "fittings",
+      "pipe_update",
+      "all_wallpaper",
+      "flooring",
+      "dishwasher",
+      "house_cleaning"
+    ],
+    "unsupportedItemIds": [
+
+    ]
+  },
+  "runtimeReady": true,
+  "releaseReady": false
+}

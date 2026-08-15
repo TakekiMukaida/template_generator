@@ -602,34 +602,101 @@
     };
   }
 
+  function buildSourceTextFrameCandidate(item, index, targetLayer) {
+    if (!item) return null;
+    if (toText(safeRead(function () { return item.typename; }, ""), "") !== "TextFrame") return null;
+
+    var layerPath = getLayerPath(item);
+    if (pathStartsWith(layerPath, targetLayer)) return null;
+
+    var contents = normalizeLineBreaks(toText(safeRead(function () { return item.contents; }, ""), ""));
+    if (!trimText(contents)) return null;
+
+    var rect = rectFromBounds(safeRead(function () { return item.visibleBounds || item.geometricBounds; }, null));
+    if (!rect) return null;
+
+    return {
+      index: index,
+      item: item,
+      name: toText(safeRead(function () { return item.name; }, ""), ""),
+      note: toText(safeRead(function () { return item.note; }, ""), ""),
+      layerPath: layerPath,
+      contents: contents,
+      position: safeRead(function () { return pointToObject(item.position); }, null),
+      geometricBounds: safeRead(function () { return boundsToObject(item.geometricBounds); }, null),
+      visibleBounds: safeRead(function () { return boundsToObject(item.visibleBounds); }, null),
+      rect: rect
+    };
+  }
+
   function buildSourceTextFrameCandidates(pageItems, targetLayer) {
     var out = [];
-    for (var i = 0; i < pageItems.length; i++) {
-      var item = pageItems[i];
-      if (!item) continue;
-      if (toText(safeRead(function () { return item.typename; }, ""), "") !== "TextFrame") continue;
+    var itemCount = safeRead(function () { return pageItems.length; }, 0);
+    for (var i = 0; i < itemCount; i++) {
+      var item = null;
+      try {
+        item = pageItems[i];
+      } catch (_) {
+        continue;
+      }
+      var candidate = buildSourceTextFrameCandidate(item, i, targetLayer);
+      if (candidate) out.push(candidate);
+    }
+    return out;
+  }
 
-      var layerPath = getLayerPath(item);
-      if (pathStartsWith(layerPath, targetLayer)) continue;
+  function findExactNamedTextFrameInLayers(layers, targetName) {
+    var layerCount = safeRead(function () { return layers.length; }, 0);
+    for (var layerIndex = 0; layerIndex < layerCount; layerIndex++) {
+      var layer = safeRead(function () { return layers[layerIndex]; }, null);
+      if (!layer) continue;
+      var layerMatch = safeRead(function () {
+        return layer.textFrames.getByName(targetName);
+      }, null);
+      if (
+        layerMatch &&
+        toText(safeRead(function () { return layerMatch.name; }, ""), "") === targetName
+      ) {
+        return layerMatch;
+      }
+      var nestedMatch = findExactNamedTextFrameInLayers(
+        safeRead(function () { return layer.layers; }, []),
+        targetName
+      );
+      if (nestedMatch) return nestedMatch;
+    }
+    return null;
+  }
 
-      var contents = normalizeLineBreaks(toText(safeRead(function () { return item.contents; }, ""), ""));
-      if (!trimText(contents)) continue;
+  function findExactNamedTextFrame(documentRef, targetName) {
+    var documentMatch = safeRead(function () {
+      return documentRef.textFrames.getByName(targetName);
+    }, null);
+    if (
+      documentMatch &&
+      toText(safeRead(function () { return documentMatch.name; }, ""), "") === targetName
+    ) {
+      return documentMatch;
+    }
+    return findExactNamedTextFrameInLayers(documentRef.layers, targetName);
+  }
 
-      var rect = rectFromBounds(safeRead(function () { return item.visibleBounds || item.geometricBounds; }, null));
-      if (!rect) continue;
+  function appendExactNamedSourceTextFrameCandidates(out, documentRef, targetItems, targetLayer) {
+    var requestedNames = {};
 
-      out.push({
-        index: i,
-        item: item,
-        name: toText(safeRead(function () { return item.name; }, ""), ""),
-        note: toText(safeRead(function () { return item.note; }, ""), ""),
-        layerPath: layerPath,
-        contents: contents,
-        position: safeRead(function () { return pointToObject(item.position); }, null),
-        geometricBounds: safeRead(function () { return boundsToObject(item.geometricBounds); }, null),
-        visibleBounds: safeRead(function () { return boundsToObject(item.visibleBounds); }, null),
-        rect: rect
-      });
+    for (var targetIndex = 0; targetIndex < targetItems.length; targetIndex++) {
+      var targetItem = targetItems[targetIndex];
+      if (!targetItem) continue;
+      var targetLayerPath = getLayerPath(targetItem);
+      if (!pathStartsWith(targetLayerPath, targetLayer)) continue;
+      var targetName = toText(safeRead(function () { return targetItem.name; }, ""), "");
+      if (!targetName || requestedNames[targetName]) continue;
+      requestedNames[targetName] = true;
+
+      var exactItem = findExactNamedTextFrame(documentRef, targetName);
+      var exactCandidate = buildSourceTextFrameCandidate(exactItem, -1, targetLayer);
+      if (!exactCandidate || exactCandidate.name !== targetName) continue;
+      out.push(exactCandidate);
     }
     return out;
   }
@@ -796,7 +863,16 @@
     appendLine(logFile, "opened " + inputFile.fsName);
 
     var rawPageItems = toArray(doc.pageItems);
-    var sourceTextCandidates = buildSourceTextFrameCandidates(rawPageItems, targetLayer);
+    var sourceTextCandidates = buildSourceTextFrameCandidates(
+      doc.textFrames,
+      targetLayer
+    );
+    appendExactNamedSourceTextFrameCandidates(
+      sourceTextCandidates,
+      doc,
+      rawPageItems,
+      targetLayer
+    );
     var layoutPolicyConfig = layoutPolicyJson ? readJsonFile(layoutPolicyJson) : null;
     var textBounds = [];
     var skipped = [];

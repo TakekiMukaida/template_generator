@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-13",
+  "version": "2026.08.16.1",
+  "sourceAsset": {
+    "relativePath": "テンプレート/グレイビスタ/グレイスビスタ_デザイン (13).ai",
+    "sha256": "4a1d0449ea22679866365ede7cf83fdac571655d953cc7ea96dab23aeb99cde9",
+    "sizeBytes": 33482822
+  },
+  "conversion": {
+    "mode": "local-illustrator-direct-source-conversion-and-strict-repair",
+    "legacyPreparationScript": {
+      "path": "scripts/prepare_ai_base_template.jsx",
+      "sha256": "257160da7b6838e5c300343befdcff454dbda7ca053f11d3e190c16dd1dffe34"
+    },
+    "normalizationScript": {
+      "path": "scripts/20260722_normalize_gracevista_legacy_candidate.jsx",
+      "sha256": "5a0d243c1d1a9fe01a5530193616694b55bc7a97cd2e6e5d30fc4ebb4748b471"
+    },
+    "equipmentConversionScript": {
+      "path": "scripts/20260722_convert_gracevista_existing_equipment.jsx",
+      "sha256": "6ce6ab4608933a2ad1590de8de87afbe9264f3f6c6c3281a3030f57fb18d82ce"
+    },
+    "resultBaseAiSha256": "d224af16d99becadcf10dfdbea281be4f7a0656a8713771169fc60dfdba0ea3c",
+    "repairs": [
+      "canonical 18 logical fields were bound to 17 exact-named physical text frames",
+      "source-specific nested text, image, clipping, stacking, and layer placement were preserved",
+      "1 photo slot(s) and one plan slot received exact names and non-printing debug bounds",
+      "template-local equipment vectors were converted into 14 embedded components and 30 named slots",
+      "empty output removes all equipment artwork while maximum output restores the original full panel",
+      "room_sizeの元表記へ㎡を復元",
+      "station_name、walking_time、room_type、room_size、priceを重なり削除から保護",
+      "life_information_distanceの厳密TextFrame取得を安定化"
+    ]
+  },
+  "generatorSource": {
+    "workingTreeHead": "fe1d74ec97b991ad55df726f209a5005b6227783",
+    "sourceCommit": null,
+    "worktreeClean": false
+  },
+  "releaseEligible": false,
+  "notes": [
+    "Only frozen sources and isolated candidates were opened by local Illustrator; existing open documents were not touched.",
+    "Local strict structure and strengthened equipment Gate 1 passed with zero issues.",
+    "Empty, one, partial, maximum, unknown-ID, and repeat-maximum equipment fixtures passed; maximum PNG repeatability was byte-identical.",
+    "No upload, database change, VM intake, or activation was performed.",
+    "VM fonts, API/Worker/Illustrator E2E, derived-binding runtime fixtures, and user visual approval remain pending.",
+    "Local same-content source-parity validation reached 300dpi AE=0; VM intake and human visual approval remain pending."
+  ]
+}

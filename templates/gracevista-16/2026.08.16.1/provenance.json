@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-16",
+  "version": "2026.08.16.1",
+  "sourceAsset": {
+    "relativePath": "templates/gracevista-16/2026.07.22.1/base_templete.ai",
+    "sha256": "5c992bcb8ab0612b4a7255b82c317b8cb9043d4b638d881e3f711161ebd41516",
+    "sizeBytes": 6382384
+  },
+  "originalSourceAsset": {
+    "relativePath": "テンプレート/グレイビスタ/グレイスビスタ_デザイン (16).ai",
+    "sha256": "0dd73091c3e609229cf5107a64f083aa9da2abeafdead9fd562599ba500e253c",
+    "sizeBytes": 3482475
+  },
+  "previousBundle": {
+    "templateId": "gracevista-16",
+    "version": "2026.07.22.1",
+    "provenanceSha256": "9f8fcc08517c0b5154be8ba34117d35fa6f9f1e8230efb79827feaae17c4c3d0",
+    "manifestRecordedBaseAiSha256": "8d484b64bf379dd3bae2804206a8827194aa8f0c69d9b1a6f1f2f4b7257a9bff",
+    "observedBaseAiSha256": "5c992bcb8ab0612b4a7255b82c317b8cb9043d4b638d881e3f711161ebd41516"
+  },
+  "conversion": {
+    "mode": "versioned-minimal-equipment-layer-visibility-repair",
+    "repairScript": {
+      "path": "scripts/20260723_repair_gracevista_16_hidden_equipment_layers.jsx",
+      "sha256": "aa5f11280c98b97b767c233e7e53f269fbcc5713419fc6922e3f55a58d669dc8"
+    },
+    "resultBaseAiSha256": "7a627ba7bd60f204ccec96e5d5a9ab2eb96c8a8f48278daed19a225294daff4c",
+    "repairs": [
+      "restored __equipment_library__ to hidden and non-printing",
+      "restored __equipment_slots__ to hidden and non-printing",
+      "preserved the empty visible/printable __equipment_output__ base state",
+      "station_nameとwalking_timeを重なり削除から保護",
+      "life_information_fullを元の10行まで許可"
+    ]
+  },
+  "generatorSource": {
+    "workingTreeHead": "fe1d74ec97b991ad55df726f209a5005b6227783",
+    "sourceCommit": null,
+    "worktreeClean": false
+  },
+  "releaseEligible": false,
+  "notes": [
+    "The already-open 2026.07.22.1 Illustrator document was treated as user-owned and was not saved or closed.",
+    "The pre-repair equipment audit failed only because the embedded library and slot layers were visible.",
+    "Reopened-AI static and equipment audits passed with zero issues after the minimal repair.",
+    "Empty, one, partial, maximum, unknown-ID, and repeat-maximum equipment fixtures passed on the repaired AI.",
+    "The pre-repair embedded page, repaired embedded page, and clean Illustrator PDF were pixel-identical at 150 dpi (AE 0; RMSE 0).",
+    "No upload, database change, VM intake, activation, or user approval was performed.",
+    "VM fonts, API/Worker/Illustrator E2E, derived-binding runtime fixtures, and user visual approval remain pending.",
+    "Local same-content source-parity validation reached 300dpi AE=0; VM intake and human visual approval remain pending."
+  ]
+}

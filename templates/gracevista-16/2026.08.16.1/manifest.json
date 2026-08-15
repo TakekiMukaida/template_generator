@@ -1,0 +1,59 @@
+{
+  "templateId": "gracevista-16",
+  "version": "2026.08.16.1",
+  "sourceVersion": "gracevista-16/2026.07.22.1@5c992bcb8ab0612b4a7255b82c317b8cb9043d4b638d881e3f711161ebd41516",
+  "sourceCommit": null,
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "7a627ba7bd60f204ccec96e5d5a9ab2eb96c8a8f48278daed19a225294daff4c",
+    "text_layout_policy.config.json": "a6c7ff0cf70206f8ae674c4c85cdec162db65a4e61376c8d0178c995e4e46c9c",
+    "image_replace.config.json": "8931b0b202510bd26e168048fe61cdfd7e1c6d2749f161fbd7a43b15b4efb35e",
+    "thumbnail.jpg": "e522a052487d0d4f7a55a2a8c8a5ea6893d08b2dbedc15a8c8b0aafa6bd606b7"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "3407849c4e7b2ce7266caa4cf088046d7502185384508d22a38a13a95f06d0ca",
+    "image_layer_contract.json": "066e7bad25c37714bb5563a92e6a543fdba2bd68c85b38fa94b8199c8646d616",
+    "fixed_equipment_layer_contract.json": "7121fa18186ecc5176c69ea7a57afc106ef6d4890df182f488d5825d3a600c45",
+    "equipment_slot_contract.json": "9420ea28f4b2f00b8e9deda232b5449f954b2cf95647e57010397edeab063c53",
+    "provenance.json": "b0a0b8a882f2cadf76f5dfce5d27ff565e80727d9f1792d9b43545923806ebf2",
+    "release-notes.md": "afcfdb20e4e5ffbc9db54f5d6cdac0b7247091ee6c88e42a59a39564f8f2e5e5"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "templates/gracevista-16/2026.07.22.1/base_templete.ai",
+    "sourceAiSha256": "5c992bcb8ab0612b4a7255b82c317b8cb9043d4b638d881e3f711161ebd41516",
+    "copyMode": "versioned-minimal-equipment-layer-visibility-repair"
+  },
+  "previousBundle": {
+    "version": "2026.07.22.1",
+    "manifestRecordedBaseAiSha256": "8d484b64bf379dd3bae2804206a8827194aa8f0c69d9b1a6f1f2f4b7257a9bff",
+    "observedBaseAiSha256": "5c992bcb8ab0612b4a7255b82c317b8cb9043d4b638d881e3f711161ebd41516"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 15,
+    "propertyVersionPhysicalTarget": false,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 14,
+    "equipmentNamedSlots": 30,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": true,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "pending",
+  "releaseState": "LOCAL_SOURCE_PARITY_PASS_VM_PENDING",
+  "knownGateFailures": [
+    "API/Worker/Illustrator VM E2E and derived-binding runtime fixtures have not been completed",
+    "VM font evidence has not been captured",
+    "human visual approval has not been completed",
+    "generator source worktree is dirty and sourceCommit is not fixed"
+  ],
+  "allowedNextStep": "run this immutable local candidate through VM intake and strict runtime/visual regression without uploading or activating it"
+}

@@ -1,0 +1,54 @@
+{
+  "templateId": "gracevista-12",
+  "version": "2026.08.16.1",
+  "sourceVersion": "グレイスビスタ_デザイン (12).ai@b7de1b47848576a3ca6fde1bf474a32fce1b8b77cbf368d6c8613cdd9c37c533",
+  "sourceCommit": null,
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "6fb5d49f2f07a493c8844e5cdf4f51388ba8216c6e4001d3b9f96f07d7f5ebe6",
+    "text_layout_policy.config.json": "af26e2a1515e561bd5e3d115bd363496bc5c89f65681667fa1da9aa2459b39c7",
+    "image_replace.config.json": "8931b0b202510bd26e168048fe61cdfd7e1c6d2749f161fbd7a43b15b4efb35e",
+    "thumbnail.jpg": "58243b1084ed2e2fe16c28649c67067b4ac315bcd9740566c91793675f5fcfab"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "db92e7d5b1339d6e5187e3ddeabbead9abcf8a92c81578d7a1c4cfe20890b608",
+    "image_layer_contract.json": "ad7f2221a4926a8e92b678a22f3da85bd8cae70069a1614a1b0689bdc2ac568b",
+    "fixed_equipment_layer_contract.json": "2b10578c14e1cec300511407b8805c351121e7dbac9819a6c4da2751f79b697e",
+    "equipment_slot_contract.json": "6979f3333dc3d8928f54e45d5d4b66d66c969387e13d4f4cae0f567eee97d450",
+    "provenance.json": "635040f5f21933d31f31449b9fc5f067e9dc3d382b43fc9fcafdad394750d733",
+    "release-notes.md": "fb45fbf49b313038d21f6abe86e53df8e8e242c32ee620d3128b75e1639b8550"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "テンプレート/グレイビスタ/グレイスビスタ_デザイン (12).ai",
+    "sourceAiSha256": "b7de1b47848576a3ca6fde1bf474a32fce1b8b77cbf368d6c8613cdd9c37c533",
+    "copyMode": "direct-source-conversion-and-minimal-strict-repair"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 15,
+    "propertyVersionPhysicalTarget": false,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": true,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "pending",
+  "releaseState": "LOCAL_SOURCE_PARITY_PASS_VM_PENDING",
+  "knownGateFailures": [
+    "API/Worker/Illustrator VM E2E and derived-binding runtime fixtures have not been completed",
+    "VM font evidence has not been captured",
+    "human visual approval has not been completed",
+    "generator source worktree is dirty and sourceCommit is not fixed"
+  ],
+  "allowedNextStep": "run this immutable local candidate through VM intake and strict runtime/visual regression without uploading or activating it"
+}
