@@ -9,6 +9,29 @@ require_relative "../lib/gracevista_source_parity"
 class GracevistaSourceParityTest < Minitest::Test
   ROOT = File.expand_path("..", __dir__)
 
+  def test_source_versionは明示版で既知外の対象も安全に選べる
+    assert_equal(
+      "2026.07.25.2",
+      GracevistaSourceParity.source_version(
+        number: 2,
+        explicit_version: "2026.07.25.2",
+        known_versions: {9 => "2026.07.22.1"},
+      ),
+    )
+  end
+
+  def test_source_versionは明示版なしで未知対象を拒否する
+    error = assert_raises(KeyError) do
+      GracevistaSourceParity.source_version(
+        number: 2,
+        explicit_version: nil,
+        known_versions: {9 => "2026.07.22.1"},
+      )
+    end
+
+    assert_match(/source version is unknown for gracevista-2/, error.message)
+  end
+
   def test_exporterはグループ内のexact_text_frameも候補に含める
     exporter = File.read(File.join(ROOT, "scripts/export_text_bounds.jsx"))
 
@@ -74,6 +97,143 @@ class GracevistaSourceParityTest < Minitest::Test
       GracevistaSourceParity.source_display_map(exported)
     end
     assert_match(/duplicate text target: price/, error.message)
+  end
+
+  def test_same_content_display_mapは元の生活情報リーダーをランタイム保持に委ねる
+    exported = {
+      "textBounds" => [
+        {
+          "name" => "life_information_distance",
+          "sourceTextFrame" => {
+            "contents" => "・・・・約530m\n・・約140m",
+          },
+        },
+      ],
+    }
+    policy = {
+      "items" => {
+        "life_information_distance" => {
+          "preserveSourceLeaderFillers" => true,
+        },
+      },
+    }
+
+    assert_equal(
+      {"life_information_distance" => "約530m\n約140m"},
+      GracevistaSourceParity.same_content_display_map(
+        exported,
+        layout_policy: policy,
+      ),
+    )
+  end
+
+  def test_same_content_policyは最終表示を派生値として再正規化しない
+    original = {
+      "defaults" => {"maxLines" => 1},
+      "items" => {
+        "room_number" => {
+          "maxLines" => 2,
+          "displayValueNormalization" => {
+            "rule" => "gracevista_room_name_unit_two_line_v1",
+          },
+        },
+      },
+      "textBounds" => [
+        {
+          "name" => "room_number",
+          "layoutPolicy" => {
+            "maxLines" => 2,
+            "displayValueNormalization" => {"rule" => "embedded"},
+          },
+        },
+      ],
+    }
+
+    adjusted = GracevistaSourceParity.same_content_layout_policy(original)
+
+    assert_equal 2, adjusted.dig("items", "room_number", "maxLines")
+    refute adjusted.dig("items", "room_number").key?("displayValueNormalization")
+    refute adjusted.dig("textBounds", 0, "layoutPolicy")
+      .key?("displayValueNormalization")
+    assert original.dig("items", "room_number").key?("displayValueNormalization")
+    assert original.dig("textBounds", 0, "layoutPolicy")
+      .key?("displayValueNormalization")
+  end
+
+  def test_vm_intake_contractは未対応operationと不完全な正規化を拒否する
+    issues = GracevistaSourceParity.vm_intake_contract_issues(
+      canonical: {
+        "derivedBindings" => {
+          "custom" => {
+            "target" => "custom",
+            "operation" => "unsupported_operation",
+          },
+        },
+        "canonicalBindings" => {},
+        "physicalRenderTargets" => {
+          "textFrames" => ["custom"],
+          "fixedDecorations" => [],
+        },
+      },
+      layout_policy: {
+        "items" => {
+          "custom" => {
+            "displayValueNormalization" => {"rule" => "incomplete"},
+          },
+        },
+      },
+      manifest: {},
+    )
+
+    assert_includes issues, "unsupported derived operation for custom: \"unsupported_operation\""
+    assert issues.any? { |issue| issue.start_with?("incomplete displayValueNormalization") }
+    assert_includes issues, "manifest capabilities.runtimeProfile must be strict-named-contract-v1"
+    assert_includes issues, "manifest exporterProfile must be named-contract-v2"
+  end
+
+  def test_vm_intake_contractは正式extensionのexact_bindingを受け入れる
+    fields = %w[
+      bus_ride_time_display
+      bus_stop_quoted
+      bus_stop_walking_time
+    ]
+    bindings = fields.to_h do |field|
+      [
+        field,
+        {"kind" => "text_frame", "textFrame" => field, "bounds" => field},
+      ]
+    end
+    issues = GracevistaSourceParity.vm_intake_contract_issues(
+      canonical: {
+        "derivedBindings" => {},
+        "canonicalBindings" => {},
+        "templateExtensions" => {
+          "bus_access_v1" => {
+            "status" => "enabled",
+            "inputPolicy" => "all_or_none",
+            "logicalFields" => fields,
+            "bindings" => bindings,
+          },
+        },
+        "physicalRenderTargets" => {
+          "textFrames" => fields,
+          "fixedDecorations" => [],
+        },
+      },
+      layout_policy: {
+        "items" => fields.to_h { |field| [field, {"minSize" => 7}] },
+      },
+      manifest: {
+        "capabilities" => {
+          "runtimeProfile" => "strict-named-contract-v1",
+          "physicalTextFrames" => fields.length,
+          "templateExtensions" => ["bus_access_v1"],
+        },
+        "exporterProfile" => "named-contract-v2",
+      },
+    )
+
+    assert_empty issues
   end
 
   def test_exact_source_entriesは複数exportの成功分だけを蓄積する
@@ -300,6 +460,73 @@ class GracevistaSourceParityTest < Minitest::Test
         assert_path_exists path
         assert_equal Digest::SHA256.file(path).hexdigest, sha256
       end
+    end
+  end
+
+
+  def test_gracevista_2と4から8のsuccessor_manifestは実ファイルと一致し未公開である
+    [2, 4, 5, 6, 7, 8].each do |number|
+      directory = File.join(
+        ROOT,
+        "templates",
+        "gracevista-#{number}",
+        "2026.08.16.1",
+      )
+      manifest = JSON.parse(File.read(File.join(directory, "manifest.json")))
+      assert_equal "2026.08.16.1", manifest.fetch("version")
+      assert_equal false, manifest.fetch("releaseReady")
+      assert_equal "pending", manifest.fetch("vmValidationStatus")
+      manifest.fetch("files").merge(manifest.fetch("sidecarFiles")).each do |name, sha256|
+        path = File.join(directory, name)
+        assert_path_exists path
+        assert_equal Digest::SHA256.file(path).hexdigest, sha256
+      end
+      refute_path_exists File.join(directory, "base_templete.backup.ai")
+      refute_path_exists File.join(directory, "base_templete.stage1.ai")
+    end
+  end
+
+  def test_gracevista_2と4から8のvm_pending候補は最終契約とhashが一致する
+    [2, 4, 5, 6, 7, 8].each do |number|
+      directory = File.join(
+        ROOT,
+        "templates",
+        "gracevista-#{number}",
+        "2026.08.16.2",
+      )
+      manifest = JSON.parse(File.read(File.join(directory, "manifest.json")))
+      canonical = JSON.parse(
+        File.read(File.join(directory, "canonical_render_contract.json")),
+      )
+      policy = JSON.parse(
+        File.read(File.join(directory, "text_layout_policy.config.json")),
+      )
+
+      assert_equal "2026.08.16.2", manifest.fetch("version")
+      assert_nil manifest.fetch("sourceCommit")
+      assert_equal true, manifest.fetch("sourceCommitPending")
+      assert_equal false, manifest.fetch("releaseReady")
+      assert_equal "pending", manifest.fetch("vmValidationStatus")
+      assert_equal(
+        "strict-named-contract-v1",
+        manifest.dig("capabilities", "runtimeProfile"),
+      )
+      assert_equal "named-contract-v2", manifest.fetch("exporterProfile")
+      physical_count = canonical.dig("physicalRenderTargets", "textFrames").length
+      assert_equal physical_count, manifest.dig("capabilities", "physicalTextFrames")
+      assert_equal physical_count, manifest.dig("contract", "physicalNamedTextFrames")
+      assert_empty GracevistaSourceParity.vm_intake_contract_issues(
+        canonical: canonical,
+        layout_policy: policy,
+        manifest: manifest,
+      )
+      manifest.fetch("files").merge(manifest.fetch("sidecarFiles")).each do |name, sha256|
+        path = File.join(directory, name)
+        assert_path_exists path
+        assert_equal Digest::SHA256.file(path).hexdigest, sha256
+      end
+      refute_path_exists File.join(directory, "base_templete.backup.ai")
+      refute_path_exists File.join(directory, "base_templete.stage1.ai")
     end
   end
 end

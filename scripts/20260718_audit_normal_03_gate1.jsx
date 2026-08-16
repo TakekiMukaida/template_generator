@@ -172,17 +172,21 @@
   var outputFile = new File(resolvePath(config.outputJson, configFile.parent));
   if (!inputFile.exists) throw new Error("Input AI not found: " + inputFile.fsName);
 
-  var previousLevel = app.userInteractionLevel;
-  var previousDialogs = app.displayDialogs;
   var documentRef = null;
+  var auditResult = null;
+  var auditStage = "initialize";
   try {
+    auditStage = "configure_illustrator";
     app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
     app.displayDialogs = DialogModes.NO;
+    auditStage = "open";
     documentRef = app.open(inputFile);
     var issues = [];
     var layers = [];
+    auditStage = "collect_layers";
     collectLayers(documentRef, layers);
 
+    auditStage = "resolve_debug_layers";
     var boundsLayer = findTopLayer(documentRef, config.textBoundsLayer);
     var planLayer = findTopLayer(documentRef, config.planBoundsLayer);
     if (!boundsLayer) issues.push("missing text bounds layer: " + config.textBoundsLayer);
@@ -206,30 +210,71 @@
     for (var expectedPhotoIndex = 0; expectedPhotoIndex < config.expectedPhotoTargets.length; expectedPhotoIndex++) {
       photoMatches[config.expectedPhotoTargets[expectedPhotoIndex]] = { matchingPageItemCount: 0, paths: [] };
     }
-    for (var pageItemIndex = 0; pageItemIndex < documentRef.pageItems.length; pageItemIndex++) {
-      var pageItem = documentRef.pageItems[pageItemIndex];
-      var pageItemName = String(pageItem.name || "");
-      var pageItemPath = itemLayerPath(pageItem);
-      if (String(pageItem.typename || "") === "TextFrame") {
+    auditStage = "scan_text_frames";
+    for (var textFrameIndex = 0; textFrameIndex < documentRef.textFrames.length; textFrameIndex++) {
+      var textFrame = null;
+      try { textFrame = documentRef.textFrames[textFrameIndex]; } catch (_) { continue; }
+      var textFrameName = "";
+      var textFramePath = "";
+      var textFrameContents = "";
+      try {
+        textFrameName = String(textFrame.name || "");
+        textFramePath = itemLayerPath(textFrame);
+        textFrameContents = String(textFrame.contents || "");
+      } catch (_) { continue; }
+      if (
+        expectedKeyMap[textFrameName] &&
+        textFramePath.indexOf(config.textBoundsLayer) !== 0 &&
+        textFramePath.indexOf(config.planBoundsLayer) !== 0
+      ) {
+        textFrameMatches[textFrameName].push({
+          index: textFrameIndex,
+          path: textFramePath,
+          contents: textFrameContents
+        });
+      }
+      if (
+        forbiddenKeyMap[textFrameName] &&
+        textFramePath.indexOf(config.textBoundsLayer) !== 0 &&
+        textFramePath.indexOf(config.planBoundsLayer) !== 0
+      ) {
+        forbiddenTextFrameMatches[textFrameName].push({
+          index: textFrameIndex,
+          path: textFramePath,
+          contents: textFrameContents
+        });
+      }
+    }
+    for (var exactExpectedIndex = 0; exactExpectedIndex < config.expectedTextKeys.length; exactExpectedIndex++) {
+      var exactExpectedName = String(config.expectedTextKeys[exactExpectedIndex]);
+      if (textFrameMatches[exactExpectedName].length > 0) continue;
+      try {
+        var exactExpectedFrame = documentRef.textFrames.getByName(exactExpectedName);
+        var exactExpectedPath = itemLayerPath(exactExpectedFrame);
         if (
-          expectedKeyMap[pageItemName] &&
-          pageItemPath.indexOf(config.textBoundsLayer) !== 0 &&
-          pageItemPath.indexOf(config.planBoundsLayer) !== 0
+          String(exactExpectedFrame.name || "") === exactExpectedName &&
+          exactExpectedPath.indexOf(config.textBoundsLayer) !== 0 &&
+          exactExpectedPath.indexOf(config.planBoundsLayer) !== 0
         ) {
-          textFrameMatches[pageItemName].push({ index: pageItemIndex, path: pageItemPath, contents: String(pageItem.contents || "") });
-        }
-        if (
-          forbiddenKeyMap[pageItemName] &&
-          pageItemPath.indexOf(config.textBoundsLayer) !== 0 &&
-          pageItemPath.indexOf(config.planBoundsLayer) !== 0
-        ) {
-          forbiddenTextFrameMatches[pageItemName].push({
-            index: pageItemIndex,
-            path: pageItemPath,
-            contents: String(pageItem.contents || "")
+          textFrameMatches[exactExpectedName].push({
+            index: -1,
+            path: exactExpectedPath,
+            contents: String(exactExpectedFrame.contents || ""),
+            recoveredBy: "getByName"
           });
         }
-      }
+      } catch (_) {}
+    }
+    auditStage = "scan_page_items";
+    for (var pageItemIndex = 0; pageItemIndex < documentRef.pageItems.length; pageItemIndex++) {
+      var pageItem = null;
+      try { pageItem = documentRef.pageItems[pageItemIndex]; } catch (_) { continue; }
+      var pageItemName = "";
+      var pageItemPath = "";
+      try {
+        pageItemName = String(pageItem.name || "");
+        pageItemPath = itemLayerPath(pageItem);
+      } catch (_) { continue; }
       for (var photoMatchIndex = 0; photoMatchIndex < config.expectedPhotoTargets.length; photoMatchIndex++) {
         var matchPhotoName = config.expectedPhotoTargets[photoMatchIndex];
         if (pageItemName === matchPhotoName || pageItemPath.indexOf("/" + matchPhotoName) >= 0 || pageItemPath === matchPhotoName) {
@@ -248,6 +293,7 @@
       forbiddenBoundsMatches[String(forbiddenTextKeys[forbiddenBoundsIndex])] = [];
     }
     var namedBoundsCount = 0;
+    auditStage = "scan_bounds";
     if (boundsLayer) {
       for (var boundsIndex = 0; boundsIndex < boundsLayer.pageItems.length; boundsIndex++) {
         var boundsItem = boundsLayer.pageItems[boundsIndex];
@@ -319,6 +365,7 @@
     var planRecord = countNamedPaths(planLayer, config.planSlotName);
     if (planRecord.count !== 1) issues.push("plan slot must exist exactly once: " + config.planSlotName + " count=" + planRecord.count);
 
+    auditStage = "build_report";
     var artboard = documentRef.artboards[documentRef.artboards.getActiveArtboardIndex()].artboardRect;
     var report = {
       status: issues.length ? "fail" : "pass",
@@ -349,15 +396,21 @@
       report.issues.push("equipment contract top-level layers are incomplete");
     }
 
+    auditStage = "write_report";
     ensureFolder(outputFile.parent);
     outputFile.encoding = "UTF-8";
     if (!outputFile.open("w")) throw new Error("Cannot write audit: " + outputFile.fsName);
     outputFile.write(stringify(report));
     outputFile.close();
-    return "normal-03 Gate 1 audit=" + report.status + " issues=" + report.issues.length;
-  } finally {
-    try { if (documentRef) documentRef.close(SaveOptions.DONOTSAVECHANGES); } catch (_) {}
-    try { app.userInteractionLevel = previousLevel; } catch (_) {}
-    try { app.displayDialogs = previousDialogs; } catch (_) {}
+    auditResult = "normal-03 Gate 1 audit=" + report.status + " issues=" + report.issues.length;
+  } catch (error) {
+    throw new Error(
+      "Gate 1 audit failed before report stage=" + auditStage +
+      " line=" + String(error.line || "") +
+      " source=" + String(error.source || "") +
+      " error=" + String(error)
+    );
   }
+  documentRef.close(SaveOptions.DONOTSAVECHANGES);
+  return auditResult;
 }(arguments));

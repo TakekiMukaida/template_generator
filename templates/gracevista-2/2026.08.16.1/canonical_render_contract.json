@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "1.0",
+  "sourceMode": "canonical_named_with_derived_v1+non_rendered_control_v1+embedded_library_slots_v1",
+  "contentProfile": "residential-normal-18-v1",
+  "canonicalLogicalFields": [
+    "property_version", "property_type", "is_it_done", "completion_date",
+    "price", "room_size", "room_type", "life_information_distance",
+    "life_information_name", "walking_time", "station_name", "line",
+    "railway", "detail", "point1", "point2", "point3", "room_name"
+  ],
+  "physicalRenderTargets": {
+    "textFrames": [
+      "property_type", "completion_date_and_is_it_done", "price", "room_size",
+      "room_type", "life_information_distance", "life_information_name",
+      "station_name", "route_display", "bus_ride_time_display",
+      "bus_stop_quoted", "bus_stop_walking_time", "detail", "point1",
+      "point2", "point3", "room_name", "room_number"
+    ],
+    "fixedDecorations": [
+      "station_name_suffix_fixed", "room_type_suffix_fixed",
+      "img_exterior__caption_label", "img_living__caption_label",
+      "access_circle_fixed", "after_service_text_fixed",
+      "after_service_frame_fixed", "room_title_rule_fixed",
+      "top_left_logo_fixed", "equipment_section_fixed_frame", "company_footer"
+    ],
+    "nonRenderedCanonicalFields": ["property_version", "walking_time"]
+  },
+  "fixedLiveTextProtection": {
+    "layer": "固定前景文字_背景保護",
+    "runtimeProtectionMarker": "背景",
+    "mustRemainLiveText": true,
+    "items": [
+      {
+        "name": "station_name_suffix_fixed",
+        "contents": "駅",
+        "sourceStyle": "KozMinPr6N-Medium"
+      },
+      {
+        "name": "room_type_suffix_fixed",
+        "contents": "+2WIC",
+        "sourceStyle": "KozMinPr6N-Bold"
+      }
+    ]
+  },
+  "photoSlots": {
+    "count": 2,
+    "targets": ["img_exterior", "img_living"],
+    "contract": "image_replace.config.json",
+    "structureContract": "image_layer_contract.json"
+  },
+  "plan": {
+    "enabled": true,
+    "targetLayer": "__plan_bounds_debug__",
+    "targetName": "plan",
+    "cleanupLayer": "図面",
+    "destinationLayer": "図面",
+    "fitMode": "cover",
+    "alignAnchor": "CENTER",
+    "clipToBounds": true
+  },
+  "fixedEquipment": {
+    "enabled": true,
+    "contract": "fixed_equipment_layer_contract.json"
+  },
+  "dynamicEquipment": {
+    "enabled": true,
+    "contract": "equipment_slot_contract.json",
+    "sourceMode": "embedded_library_slots_v1",
+    "groups": ["new_exchange", "new_replace", "other"],
+    "selectionBehavior": "selected_ids_only",
+    "emptyGroupLabel": "omit",
+    "crossGroupCompaction": false,
+    "runtimeScaling": false
+  },
+  "canonicalBindings": {
+    "property_version": {"kind": "non_rendered_control", "consumedBy": "property_type", "renderBehavior": "omit"},
+    "property_type": {"kind": "text_frame", "textFrame": "property_type", "bounds": "property_type"},
+    "is_it_done": {"kind": "derived_input", "derivedTarget": "completion_date_and_is_it_done"},
+    "completion_date": {"kind": "derived_input", "derivedTarget": "completion_date_and_is_it_done"},
+    "price": {"kind": "text_frame", "textFrame": "price", "bounds": "price"},
+    "room_size": {"kind": "text_frame", "textFrame": "room_size", "bounds": "room_size"},
+    "room_type": {"kind": "text_frame", "textFrame": "room_type", "bounds": "room_type"},
+    "life_information_distance": {"kind": "text_frame", "textFrame": "life_information_distance", "bounds": "life_information_distance"},
+    "life_information_name": {"kind": "text_frame", "textFrame": "life_information_name", "bounds": "life_information_name"},
+    "walking_time": {"kind": "non_rendered_control", "renderBehavior": "omit"},
+    "station_name": {"kind": "text_frame", "textFrame": "station_name", "bounds": "station_name"},
+    "line": {"kind": "derived_input", "derivedTarget": "route_display"},
+    "railway": {"kind": "derived_input", "derivedTarget": "route_display"},
+    "detail": {"kind": "text_frame", "textFrame": "detail", "bounds": "detail"},
+    "point1": {"kind": "text_frame", "textFrame": "point1", "bounds": "point1"},
+    "point2": {"kind": "text_frame", "textFrame": "point2", "bounds": "point2"},
+    "point3": {"kind": "text_frame", "textFrame": "point3", "bounds": "point3"},
+    "room_name": {"kind": "derived_input", "derivedTargets": ["room_name", "room_number"]}
+  },
+  "templateExtensions": {
+    "bus_access_v1": {
+      "status": "template_declared_local_runtime_only",
+      "inputPolicy": "all_or_none",
+      "logicalFields": [
+        "bus_ride_time_display",
+        "bus_stop_quoted",
+        "bus_stop_walking_time"
+      ],
+      "bindings": {
+        "bus_ride_time_display": {
+          "kind": "text_frame",
+          "textFrame": "bus_ride_time_display",
+          "bounds": "bus_ride_time_display"
+        },
+        "bus_stop_quoted": {
+          "kind": "text_frame",
+          "textFrame": "bus_stop_quoted",
+          "bounds": "bus_stop_quoted"
+        },
+        "bus_stop_walking_time": {
+          "kind": "text_frame",
+          "textFrame": "bus_stop_walking_time",
+          "bounds": "bus_stop_walking_time"
+        }
+      }
+    }
+  },
+  "derivedBindings": {
+    "completion_date_and_is_it_done": {
+      "kind": "text_frame", "sources": ["completion_date", "is_it_done"],
+      "target": "completion_date_and_is_it_done", "bounds": "completion_date_and_is_it_done",
+      "operation": "join_nonempty", "separator": "", "finalOwner": "completion_date_and_is_it_done",
+      "consumeSources": true, "emptyBehavior": "clear", "horizontalAlign": "CENTER"
+    },
+    "route_display": {
+      "kind": "text_frame", "sources": ["railway", "line"],
+      "target": "route_display", "bounds": "route_display", "operation": "join_nonempty",
+      "separator": "", "finalOwner": "route_display", "consumeSources": true,
+      "emptyBehavior": "clear", "horizontalAlign": "CENTER"
+    },
+    "room_name": {
+      "kind": "text_frame", "sources": ["room_name"], "target": "room_name",
+      "bounds": "room_name", "operation": "join_nonempty", "separator": "",
+      "finalOwner": "room_name", "consumeSources": true, "emptyBehavior": "clear",
+      "horizontalAlign": "CENTER"
+    },
+    "room_number": {
+      "kind": "text_frame", "sources": ["room_name"], "target": "room_number",
+      "bounds": "room_number", "operation": "join_nonempty", "separator": "",
+      "finalOwner": "room_number", "consumeSources": true, "emptyBehavior": "clear",
+      "horizontalAlign": "CENTER"
+    }
+  },
+  "resolutionRules": {
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false,
+    "contentSearchFallback": false,
+    "duplicateTargetBehavior": "hard_error",
+    "missingTargetBehavior": "hard_error",
+    "unknownCanonicalFieldBehavior": "hard_error"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "templateId": "gracevista-4",
+  "version": "2026.08.16.1",
+  "sourceVersion": "gracevista-4/2026.07.22.1@97a881dfef377e34c82b5ae1f5fea56b52261a375932e5ab47ed57989de01780",
+  "sourceCommit": null,
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "0426cfbf9f69eee6a67db1b3882b006c0757c4ed0ea8f49e30bf4ea40b830f9e",
+    "text_layout_policy.config.json": "86092c05323388a4e13a51d8de12ebc786296344f8d1feb8e673a55d0d7de43e",
+    "image_replace.config.json": "345917269840e9a1728ad53e4ed6cd2b5b16d6311764e0d31c265c2ca70f3637",
+    "thumbnail.jpg": "2ef8486e893da0a23099f34385f27aea3fc75654d20bb237a19db3e7b490f1bf"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "a962ce00a7ee9e24ad827ad7c85f8b59fcf9f453dde4b6b9152eb27127ebd52a",
+    "image_layer_contract.json": "b98957b1d2a0b24d4b4256009ab0f2ecfaeb754c528dbbed9d2cab3b5324b179",
+    "fixed_equipment_layer_contract.json": "2bb34b4df0b22a128df6ea4055cd2d02147b6d5cc599ba91423b89332eaa1f56",
+    "equipment_slot_contract.json": "b34143134e96a557bf5039f372934862d739ef141290b3e0462547f307becd9a",
+    "provenance.json": "2ba28833a911f3f321dac90c5dcb12999bacf9915f1a4c006d39afd6d6213202",
+    "release-notes.md": "9ba7ad85a482d26409f95962551ec084baecaaf7b0974748060cebd810236191"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "templates/gracevista-4/2026.07.22.1/base_templete.ai",
+    "sourceAiSha256": "97a881dfef377e34c82b5ae1f5fea56b52261a375932e5ab47ed57989de01780",
+    "copyMode": "versioned-partial-canonical-runtime-contract-sidecar-repair"
+  },
+  "previousBundle": {
+    "version": "2026.07.22.1",
+    "baseAiSha256": "97a881dfef377e34c82b5ae1f5fea56b52261a375932e5ab47ed57989de01780"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 15,
+    "propertyVersionPhysicalTarget": false,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": true,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "pending",
+  "releaseState": "LOCAL_SOURCE_PARITY_PASS_VM_PENDING",
+  "knownGateFailures": [
+    "bus-access fields and life_information_full still declare unsupported or semantically invalid operations",
+    "API/Worker/Illustrator VM E2E has not been completed",
+    "VM font evidence has not been captured",
+    "human visual approval has not been completed",
+    "generator source worktree is dirty and sourceCommit is not fixed"
+  ],
+  "allowedNextStep": "approve and implement generic bus/life-information capability or redesign those physical targets without uploading or activating this candidate"
+}

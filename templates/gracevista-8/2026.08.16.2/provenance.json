@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-8",
+  "version": "2026.08.16.2",
+  "sourceAsset": {
+    "relativePath": "テンプレート/グレイビスタ/グレイスビスタ_デザイン (8).ai",
+    "sha256": "58543bc873b31c76e6a81b7244f1313cc08b84df4670b681469713b810c69e0f",
+    "sizeBytes": 24192683
+  },
+  "conversion": {
+    "mode": "local-illustrator-direct-source-conversion-and-strict-repair",
+    "legacyPreparationScript": {
+      "path": "scripts/prepare_ai_base_template.jsx",
+      "sha256": "257160da7b6838e5c300343befdcff454dbda7ca053f11d3e190c16dd1dffe34"
+    },
+    "normalizationScript": {
+      "path": "scripts/20260722_normalize_gracevista_legacy_candidate.jsx",
+      "sha256": "5a0d243c1d1a9fe01a5530193616694b55bc7a97cd2e6e5d30fc4ebb4748b471"
+    },
+    "equipmentConversionScript": {
+      "path": "scripts/20260722_convert_gracevista_existing_equipment.jsx",
+      "sha256": "6ce6ab4608933a2ad1590de8de87afbe9264f3f6c6c3281a3030f57fb18d82ce"
+    },
+    "resultBaseAiSha256": "49f2cf1df07becbd7cacfdce7df17e6313ffd7767a3e9dba333aa9ff91b74c3c",
+    "repairs": [
+      "canonical 18 logical fields were bound to 20 exact-named physical text frames",
+      "source-specific nested text, image, clipping, stacking, and layer placement were preserved",
+      "1 photo slot(s) and one plan slot received exact names and non-printing debug bounds",
+      "template-local equipment vectors were converted into 14 embedded components and 30 named slots",
+      "empty output removes all equipment artwork while maximum output restores the original full panel",
+      "walking_timeを重なり削除から保護",
+      "room_sizeの元表記へ㎡を復元",
+      "生活情報を元の8行・右揃えで保持",
+      "生活情報の中黒リーダーを元TextFrameから保持",
+      "第2徒歩アクセスをsecondary_walk_access_v1へ移行",
+      "アクセス吹き出しをaccess_summary_v1へ移行",
+      "追加ポイント枠をpoint_projection_v1へ移行",
+      "固定文字の駅を動的targetから除外",
+      "未対応のテンプレート独自derived operationを除去"
+    ]
+  },
+  "generatorSource": {
+    "sourceCommit": null,
+    "sourceCommitPending": true,
+    "pinningProcedure": "pin the immutable AI and source sidecars first, then update manifest.json only"
+  },
+  "releaseEligible": false,
+  "notes": [
+    "This successor keeps the predecessor artwork and changes only exact target identity or source-authored contracts required by the checked-in runtime.",
+    "No common API, Worker, Illustrator runtime, schema, upload, database, or activation change was performed.",
+    "DEV VM build, API/Worker/Illustrator E2E, VM font evidence, and same-version user approval remain pending."
+  ],
+  "runtimeEvidence": {
+    "residentialFlyerCommit": "0deefed0cfe6cb0dd2308998012f1e18d146cfde",
+    "illustratorJsxSha256": "d3b4145dddbcd21a7511ef9f5ffc827e72a627d3cb0aef9748e84fa7162d2a55",
+    "canonicalAdapterSha256": "50d23748b981b50e426085837dcf12e39846f961b2d94be27ee51e597a04ff51",
+    "exporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935",
+    "supportedDerivedOperations": [
+      "join_nonempty",
+      "join_parallel_lines"
+    ]
+  }
+}

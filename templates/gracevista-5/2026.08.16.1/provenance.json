@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-5",
+  "version": "2026.08.16.1",
+  "sourceAsset": {
+    "relativePath": "テンプレート/グレイビスタ/グレイスビスタ_デザイン (5).ai",
+    "sha256": "c3576c3e29f8cc38479a6f3cf9efca0469f4f942c9faa9f39dd7dc6a2f8aff0d",
+    "sizeBytes": 25716188
+  },
+  "conversion": {
+    "mode": "local-illustrator-direct-source-conversion-and-strict-repair",
+    "legacyPreparationScript": {
+      "path": "scripts/prepare_ai_base_template.jsx",
+      "sha256": "257160da7b6838e5c300343befdcff454dbda7ca053f11d3e190c16dd1dffe34"
+    },
+    "normalizationScript": {
+      "path": "scripts/20260722_normalize_gracevista_legacy_candidate.jsx",
+      "sha256": "dd02627bb72d8068c90aafa8a5a47400eb1ff39d792d22ca1d201bc7988f2ddf"
+    },
+    "equipmentConversionScript": {
+      "path": "scripts/20260722_convert_gracevista_existing_equipment.jsx",
+      "sha256": "d8c71b1c28678b30ebcc185a6596bb5edd24d049a65f1a325bb9ca0ca214afb8"
+    },
+    "resultBaseAiSha256": "0da22364f52a8e72e9e2fc3b3f753a9708f6799a4e7374a0a2dac7386fefe0af",
+    "repairs": [
+      "canonical 18 logical fields were bound to 18 exact-named physical text frames",
+      "nested text and image parents retained their original Illustrator transforms, clipping context, and stacking",
+      "bus access was modeled as three derived physical targets from the walking_time payload",
+      "the fourth selling-point display was retained as extra_point derived from the point3 payload",
+      "img_living received unique ancestor, placeholder, and clip names without changing the source mask",
+      "text and plan authoring bounds are visible but non-printing",
+      "template-local equipment vectors, including the separately placed dishwasher and the pipe-update item, were converted into 13 embedded components and 35 named slots",
+      "empty output removes every equipment icon and label while maximum output restores the original full panel",
+      "station_nameとprimary_access_timeを重なり削除から保護",
+      "room_sizeの元表記へ㎡を復元",
+      "生活情報の中黒リーダーを元TextFrameから保持"
+    ]
+  },
+  "generatorSource": {
+    "workingTreeHead": "fe1d74ec97b991ad55df726f209a5005b6227783",
+    "sourceCommit": null,
+    "worktreeClean": false
+  },
+  "releaseEligible": false,
+  "notes": [
+    "Only the frozen source copy and isolated candidates were opened by local Illustrator; existing open documents were never touched.",
+    "Local strict structure and strengthened equipment Gate 1 passed with zero issues.",
+    "Empty, one, partial, maximum, unknown-ID, and repeat-maximum equipment fixtures passed; maximum PNG repeatability was pixel-identical.",
+    "The empty fixture confirms the separately placed dishwasher no longer leaks into the base state.",
+    "No upload, database change, VM intake, or activation was performed.",
+    "VM fonts, API/Worker/Illustrator E2E, runtime bus-access and point3 derived bindings, and user approval remain pending.",
+    "Local same-content source-parity validation reached 300dpi AE=0; VM intake and human visual approval remain pending."
+  ]
+}

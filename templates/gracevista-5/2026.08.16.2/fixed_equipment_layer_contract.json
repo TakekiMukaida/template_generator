@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-5",
+  "version": "2026.08.16.2",
+  "layer": {
+    "name": "改修済み設備",
+    "visible": true,
+    "printable": true
+  },
+  "fixedRoot": {
+    "name": "equipment_section_fixed_frame",
+    "role": "transparent_equipment_region_boundary",
+    "requiredCount": 1,
+    "boundsPt": {
+      "left": 658.521,
+      "top": -287.946,
+      "right": 802.841,
+      "bottom": -376.842
+    },
+    "tolerancePt": 0.75
+  },
+  "dynamicArtworkLayer": "__equipment_output__",
+  "baseState": "template_background_visible_dynamic_output_empty"
+}

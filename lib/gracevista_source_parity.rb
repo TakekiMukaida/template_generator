@@ -7,8 +7,80 @@ require "pathname"
 
 module GracevistaSourceParity
   STRICT_NAMED_RUNTIME_PROFILE = "strict-named-contract-v1"
+  NAMED_CONTRACT_EXPORTER_PROFILE = "named-contract-v2"
+  SUPPORTED_DERIVED_OPERATIONS = %w[
+    join_nonempty
+    join_parallel_lines
+  ].freeze
+  DISPLAY_NORMALIZATION_REQUIRED_KEYS = %w[
+    rule
+    source
+    inputPattern
+    replacement
+    normalizedPattern
+  ].freeze
+  EXTENSION_SPECS = {
+    "bus_access_v1" => {
+      "status" => "enabled",
+      "inputPolicy" => "all_or_none",
+      "logicalFields" => %w[
+        bus_ride_time_display
+        bus_stop_quoted
+        bus_stop_walking_time
+      ],
+    },
+    "secondary_walk_access_v1" => {
+      "status" => "enabled",
+      "inputPolicy" => "exact_sort_order_optional",
+      "logicalFields" => %w[
+        secondary_route_display
+        secondary_station_name
+        secondary_walking_time
+      ],
+      "integerKeys" => %w[sourceSortOrder],
+    },
+    "access_summary_v1" => {
+      "status" => "enabled",
+      "inputPolicy" => "exact_sort_order_optional",
+      "logicalFields" => %w[access_summary_bubble],
+      "integerKeys" => %w[sourceSortOrder],
+    },
+    "life_information_single_frame_v1" => {
+      "status" => "enabled",
+      "inputPolicy" => "bounded_rows",
+      "logicalFields" => %w[life_information_full],
+      "integerKeys" => %w[maxRowCount],
+      "enumKeys" => {"rowFormat" => %w[inline stacked]},
+    },
+    "point_projection_v1" => {
+      "status" => "enabled",
+      "inputPolicy" => "ordered_contiguous",
+      "integerKeys" => %w[maxPointCount],
+    },
+    "detail_v2" => {
+      "status" => "enabled",
+      "inputPolicy" => "existing_fields",
+    },
+  }.freeze
 
   module_function
+
+  def source_version(number:, explicit_version:, known_versions:)
+    template_number = Integer(number)
+    raise ArgumentError, "template number must be positive" unless template_number.positive?
+
+    unless explicit_version.to_s.empty?
+      version = explicit_version.to_s
+      unless version.match?(/\A\d{4}\.\d{2}\.\d{2}\.\d+\z/)
+        raise ArgumentError, "invalid explicit source version: #{version}"
+      end
+      return version
+    end
+
+    known_versions.fetch(template_number) do
+      raise KeyError, "source version is unknown for gracevista-#{template_number}"
+    end
+  end
 
   def runtime_profile(policy:, manifest:, canonical:)
     explicit = policy["runtimeProfile"] ||
@@ -43,6 +115,186 @@ module GracevistaSourceParity
         entry.fetch("sourceTextFrame").fetch("contents").to_s,
       ]
     end
+  end
+
+  def same_content_display_map(exported_text_bounds, layout_policy:)
+    display_map = source_display_map(exported_text_bounds)
+    policies = layout_policy.fetch("items", {})
+    display_map.transform_values.with_index do |value, index|
+      name = display_map.keys.fetch(index)
+      item_policy = policies.fetch(name, {})
+      next value unless item_policy["preserveSourceLeaderFillers"] == true
+
+      value.gsub("\r\n", "\n").gsub("\r", "\n").lines(chomp: true)
+        .map { |line| line.sub(/\A・+/, "") }
+        .join("\n")
+    end
+  end
+
+  def same_content_layout_policy(policy)
+    adjusted = JSON.parse(JSON.generate(policy))
+    adjusted.fetch("items", {}).each_value do |item|
+      item.delete("displayValueNormalization") if item.is_a?(Hash)
+    end
+    adjusted.fetch("textBounds", []).each do |entry|
+      entry.fetch("layoutPolicy", {}).delete("displayValueNormalization")
+    end
+    adjusted
+  end
+
+  def vm_intake_contract_issues(canonical:, layout_policy:, manifest:)
+    issues = []
+    unless manifest.dig("capabilities", "runtimeProfile") == STRICT_NAMED_RUNTIME_PROFILE
+      issues << "manifest capabilities.runtimeProfile must be #{STRICT_NAMED_RUNTIME_PROFILE}"
+    end
+    unless manifest["exporterProfile"] == NAMED_CONTRACT_EXPORTER_PROFILE
+      issues << "manifest exporterProfile must be #{NAMED_CONTRACT_EXPORTER_PROFILE}"
+    end
+
+    derived_bindings = canonical.fetch("derivedBindings", {})
+    unless derived_bindings.is_a?(Hash)
+      issues << "canonical derivedBindings must be an object"
+      derived_bindings = {}
+    end
+    derived_bindings.each do |name, binding|
+      operation = binding.is_a?(Hash) ? binding["operation"] : nil
+      unless SUPPORTED_DERIVED_OPERATIONS.include?(operation)
+        issues << "unsupported derived operation for #{name}: #{operation.inspect}"
+      end
+    end
+
+    items = layout_policy.fetch("items", {})
+    unless items.is_a?(Hash)
+      issues << "layout policy items must be an object"
+      items = {}
+    end
+    items.each do |name, item|
+      next unless item.is_a?(Hash) && item.key?("displayValueNormalization")
+
+      normalization = item["displayValueNormalization"]
+      missing_keys = if normalization.is_a?(Hash)
+        DISPLAY_NORMALIZATION_REQUIRED_KEYS.reject do |key|
+          normalization[key].is_a?(String) && !normalization[key].empty?
+        end
+      else
+        DISPLAY_NORMALIZATION_REQUIRED_KEYS
+      end
+      unless missing_keys.empty?
+        issues << "incomplete displayValueNormalization for #{name}: #{missing_keys.join(', ')}"
+      end
+    end
+
+    extensions = canonical.fetch("templateExtensions", {})
+    unless extensions.is_a?(Hash)
+      issues << "canonical templateExtensions must be an object"
+      extensions = {}
+    end
+    extension_targets = []
+    extensions.each do |extension_name, extension|
+      spec = EXTENSION_SPECS[extension_name]
+      unless spec
+        issues << "unsupported template extension: #{extension_name}"
+        next
+      end
+      unless extension.is_a?(Hash)
+        issues << "template extension #{extension_name} must be an object"
+        next
+      end
+      %w[status inputPolicy].each do |key|
+        next if extension[key] == spec[key]
+
+        issues << "template extension #{extension_name} #{key} must be #{spec[key].inspect}"
+      end
+      if spec["logicalFields"] && extension["logicalFields"] != spec["logicalFields"]
+        issues << "template extension #{extension_name} logicalFields are invalid"
+      end
+      Array(spec["integerKeys"]).each do |key|
+        value = extension[key]
+        unless value.is_a?(Integer) && value >= 0
+          issues << "template extension #{extension_name} #{key} must be a non-negative integer"
+        end
+      end
+      Hash(spec["enumKeys"]).each do |key, allowed|
+        unless allowed.include?(extension[key])
+          issues << "template extension #{extension_name} #{key} is invalid"
+        end
+      end
+
+      logical_fields = extension["logicalFields"]
+      unless logical_fields.is_a?(Array) && !logical_fields.empty? &&
+          logical_fields.all? { |field| field.is_a?(String) && !field.empty? }
+        issues << "template extension #{extension_name} logicalFields must be a non-empty array"
+        next
+      end
+      bindings = extension["bindings"]
+      unless bindings.is_a?(Hash) && bindings.keys == logical_fields
+        issues << "template extension #{extension_name} bindings must match logicalFields in order"
+        next
+      end
+      logical_fields.each do |field|
+        binding = bindings[field]
+        unless binding.is_a?(Hash) &&
+            binding["kind"] == "text_frame" &&
+            binding["textFrame"] == field &&
+            binding["bounds"] == field
+          issues << "template extension #{extension_name} binding is invalid: #{field}"
+        end
+      end
+      extension_targets.concat(logical_fields)
+    end
+
+    physical_targets = canonical.dig("physicalRenderTargets", "textFrames")
+    unless physical_targets.is_a?(Array) &&
+        physical_targets.all? { |name| name.is_a?(String) && !name.empty? }
+      issues << "physicalRenderTargets.textFrames must be an array"
+      physical_targets = []
+    end
+    duplicate_physical = physical_targets.tally.select { |_name, count| count > 1 }.keys
+    issues << "duplicate physical text targets: #{duplicate_physical.join(', ')}" unless
+      duplicate_physical.empty?
+
+    fixed_decorations = canonical.dig("physicalRenderTargets", "fixedDecorations")
+    fixed_decorations = [] unless fixed_decorations.is_a?(Array)
+    dynamic_fixed_overlap = physical_targets & fixed_decorations
+    unless dynamic_fixed_overlap.empty?
+      issues << "physical text targets overlap fixed decorations: #{dynamic_fixed_overlap.join(', ')}"
+    end
+
+    direct_targets = canonical.fetch("canonicalBindings", {}).values.filter_map do |binding|
+      next unless binding.is_a?(Hash) && binding["kind"] == "text_frame"
+
+      binding["textFrame"]
+    end
+    derived_targets = derived_bindings.values.filter_map do |binding|
+      binding["target"] if binding.is_a?(Hash)
+    end
+    owners = (direct_targets + derived_targets + extension_targets).tally
+    physical_targets.each do |target|
+      owner_count = owners.fetch(target, 0)
+      issues << "physical text target has no runtime owner: #{target}" if owner_count.zero?
+      issues << "physical text target has multiple runtime owners: #{target}" if owner_count > 1
+    end
+    unknown_owners = owners.keys - physical_targets
+    issues << "runtime owners are not physical text targets: #{unknown_owners.join(', ')}" unless
+      unknown_owners.empty?
+
+    missing_policy = physical_targets - items.keys
+    unknown_policy = items.keys - physical_targets
+    issues << "layout policy is missing targets: #{missing_policy.join(', ')}" unless
+      missing_policy.empty?
+    issues << "layout policy has non-physical targets: #{unknown_policy.join(', ')}" unless
+      unknown_policy.empty?
+
+    manifest_physical_count = manifest.dig("capabilities", "physicalTextFrames")
+    if manifest_physical_count && manifest_physical_count != physical_targets.length
+      issues << "manifest physicalTextFrames does not match the canonical contract"
+    end
+    declared_extensions = manifest.dig("capabilities", "templateExtensions")
+    if declared_extensions && declared_extensions != extensions.keys
+      issues << "manifest templateExtensions do not match the canonical contract"
+    end
+
+    issues
   end
 
   def accumulate_exact_source_entries(accumulator, exported_text_bounds)

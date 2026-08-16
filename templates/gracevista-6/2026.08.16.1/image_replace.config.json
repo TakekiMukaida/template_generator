@@ -1,0 +1,13 @@
+{
+  "embedAfterRelink": true,
+  "fitMode": "cover",
+  "preserveRotation": true,
+  "alignAnchor": "LEFT_TOP",
+  "rules": [
+    {
+      "match": "(?:^|/)img_living(?:/|$)",
+      "flags": "i",
+      "to": "./img/living.jpg"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "templateId": "gracevista-6",
+  "version": "2026.08.16.2",
+  "sourceVersion": "グレイスビスタ_デザイン (6).ai@4aa2908a9a5830bc85cbd829a6cd3a37e96897722a89ec5f6dac8569017af9a5",
+  "sourceCommit": null,
+  "schemaVersion": 1,
+  "files": {
+    "base_templete.ai": "36dc489f03c3b8f0b8d0793c70a95dd4d37807d49a232e6d4125a379ed4d60e6",
+    "text_layout_policy.config.json": "4bdaaae3a310f3a278218168d19eea39908ec268cf4c90ef220361bcebf2a8a1",
+    "image_replace.config.json": "8931b0b202510bd26e168048fe61cdfd7e1c6d2749f161fbd7a43b15b4efb35e",
+    "thumbnail.jpg": "2d5911012e8bd175ef2e0709331d056c4acbd39080c37bd047250fbd96ef9917"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "aecd83acb26e62403aa079ebe596110a525fe1d2a1706be65d5eab706ffabb7e",
+    "image_layer_contract.json": "10160cac3b2148562c5922e88818f65c8accecb57ad8256944807ce34ee1e5a5",
+    "fixed_equipment_layer_contract.json": "7c6aacafdbf6ebc9926a81e546811a95f5e6b1d6c576c30240e952af2eda115e",
+    "equipment_slot_contract.json": "587b4bf085704be86c5d88f643697aba4d8753a438e51d03fabb5e293e1fc8cc",
+    "provenance.json": "7e1ecaccee1c0c419bb8ba8e621724a62e15f206f17e0c80a75a6382ef5d2568",
+    "release-notes.md": "fe419cec75c5783044d70df4a3e977e93047a247f38d0aa63eefc77a30a17e78"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "テンプレート/グレイビスタ/グレイスビスタ_デザイン (6).ai",
+    "sourceAiSha256": "4aa2908a9a5830bc85cbd829a6cd3a37e96897722a89ec5f6dac8569017af9a5",
+    "copyMode": "direct-source-conversion-and-minimal-strict-repair"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 16,
+    "propertyVersionPhysicalTarget": false,
+    "photoSlots": 1,
+    "planSlots": 1,
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28,
+    "fixedEquipmentLayer": "改修済み設備",
+    "debugBoundsVisible": true,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "pending",
+  "releaseState": "SOURCE_CANDIDATE_VM_PENDING",
+  "knownGateFailures": [
+    "sourceCommit pinning is pending",
+    "named-contract source build on the DEV VM is pending",
+    "API/Worker/Illustrator DEV VM E2E and VM font evidence are pending",
+    "same-version user visual approval is pending"
+  ],
+  "allowedNextStep": "complete local Gate 1 and same-content visual validation before sourceCommit pinning",
+  "sourceCommitPending": true,
+  "capabilities": {
+    "runtimeProfile": "strict-named-contract-v1",
+    "canonicalLogicalFields": 18,
+    "physicalTextFrames": 16,
+    "photoSlots": 1,
+    "plan": true,
+    "dynamicEquipment": true,
+    "supportedEquipmentItems": 9,
+    "templateExtensions": [
+      "point_projection_v1"
+    ]
+  },
+  "runtimeCommit": "0deefed0cfe6cb0dd2308998012f1e18d146cfde",
+  "illustratorJsxSha256": "d3b4145dddbcd21a7511ef9f5ffc827e72a627d3cb0aef9748e84fa7162d2a55",
+  "canonicalAdapterSha256": "50d23748b981b50e426085837dcf12e39846f961b2d94be27ee51e597a04ff51",
+  "exporterProfile": "named-contract-v2",
+  "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935",
+  "uploaded": false,
+  "devValidationStatus": "source_candidate",
+  "validation": {
+    "manifestContract": "pending_source_commit",
+    "staticIllustratorAudit": "pending",
+    "canonicalContractAudit": "pass",
+    "sameContentVisual300Dpi": "pending",
+    "warnings": 0,
+    "errors": 0,
+    "fallbacks": 0,
+    "windowsDevVm": "pending",
+    "vmFontEvidence": "pending",
+    "userVisualReview": "pending"
+  }
+}

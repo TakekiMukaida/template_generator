@@ -295,7 +295,9 @@ module GracevistaSourceParityRunner
     template_asset_builder:
   )
     exported = read_json(job_directory.join("export/base_text_bounds.json"))
-    policy = read_json(source_directory.join("text_layout_policy.config.json"))
+    policy = GracevistaSourceParity.same_content_layout_policy(
+      read_json(source_directory.join("text_layout_policy.config.json")),
+    )
     equipment = read_json(source_directory.join("equipment_slot_contract.json"))
     canonical = read_json(source_directory.join("canonical_render_contract.json"))
     manifest = read_json(source_directory.join("manifest.json"))
@@ -305,13 +307,18 @@ module GracevistaSourceParityRunner
       raise "exported text targets do not match the canonical contract"
     end
 
-    adjusted = template_asset_builder.merge_exported_text_bounds(
-      exported_text_bounds: exported,
-      existing_adjusted_text_bounds: nil,
-      layout_policy_config: policy,
+    adjusted = GracevistaSourceParity.same_content_layout_policy(
+      template_asset_builder.merge_exported_text_bounds(
+        exported_text_bounds: exported,
+        existing_adjusted_text_bounds: nil,
+        layout_policy_config: policy,
+      ),
     )
     equipment_payload = GracevistaSourceParity.equipment_payload(equipment)
-    adjusted["displayTextMap"] = GracevistaSourceParity.source_display_map(exported)
+    adjusted["displayTextMap"] = GracevistaSourceParity.same_content_display_map(
+      exported,
+      layout_policy: policy,
+    )
     adjusted["displayRunsMap"] = {}
     adjusted["layoutDirectives"] = {}
     adjusted["equipmentIconLayoutProfile"] = equipment
@@ -624,8 +631,6 @@ OptionParser.new do |parser|
   end
 end.parse!
 
-unknown_templates = options.fetch(:templates) - SOURCE_VERSIONS.keys
-abort("unsupported template numbers: #{unknown_templates}") unless unknown_templates.empty?
 output_root = options.fetch(:output_root)
 abort("refusing to overwrite evidence: #{output_root}") if output_root.exist?
 FileUtils.mkdir_p(output_root)
@@ -645,7 +650,11 @@ results = options.fetch(:templates).map.with_index do |number, index|
   $stdout.flush
   result = GracevistaSourceParityRunner.run_template(
     number: number,
-    version: options.fetch(:version) || GracevistaSourceParityRunner.source_version(number),
+    version: GracevistaSourceParity.source_version(
+      number: number,
+      explicit_version: options.fetch(:version),
+      known_versions: SOURCE_VERSIONS,
+    ),
     source_root: options.fetch(:source_root),
     output_root: output_root,
     runtime_identity: runtime_identity,

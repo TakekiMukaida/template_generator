@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-7",
+  "version": "2026.08.16.2",
+  "sourceAsset": {
+    "relativePath": "templates/gracevista-7/2026.07.22.1/base_templete.ai",
+    "sha256": "14aa03d5928485472c236e45c9b4766a5404d555e93664f481e8e45200e00332",
+    "sizeBytes": 44777059
+  },
+  "originalSourceAsset": {
+    "relativePath": "テンプレート/グレイビスタ/グレイスビスタ_デザイン (7).ai",
+    "sha256": "0217704d0c242c346cfec977b1e78b440b4fdf4822cdb1784fe1e80a931df533",
+    "sizeBytes": 44822035
+  },
+  "previousBundle": {
+    "version": "2026.07.22.1",
+    "provenanceSha256": "3e05a3e04943a895642b9a5b70c37bf557c977bc44cd5fe1a4ede29dc1151e1f"
+  },
+  "conversion": {
+    "mode": "versioned-partial-canonical-runtime-contract-sidecar-repair",
+    "resultBaseAiSha256": "56b959bcc4bfb5ce17d735e84abb8d684b41c843b91b579777013b8886f5f042",
+    "baseAiByteIdenticalToPreviousVersion": true,
+    "repairs": [
+      "replaced the unsupported room-number operation with join_nonempty fan-out",
+      "added an explicit room_name self-fan-out because the current API always consumes derived sources",
+      "added complete building and two-line unit normalization policies with fail-closed validation",
+      "walking_timeとlife_information_fullを重なり削除から保護",
+      "life_information_fullを元の10行まで許可",
+      "生活情報1枠をlife_information_single_frame_v1へ移行",
+      "追加ポイント枠をpoint_projection_v1へ移行",
+      "未対応のテンプレート独自derived operationを除去"
+    ]
+  },
+  "runtimeEvidence": {
+    "residentialFlyerCommit": "0deefed0cfe6cb0dd2308998012f1e18d146cfde",
+    "illustratorJsxSha256": "d3b4145dddbcd21a7511ef9f5ffc827e72a627d3cb0aef9748e84fa7162d2a55",
+    "canonicalAdapterSha256": "50d23748b981b50e426085837dcf12e39846f961b2d94be27ee51e597a04ff51",
+    "exporterProfile": "named-contract-v2",
+    "exporterSha256": "8a01159d03ecdce8fc0d87576a5553f7030f418194f698a8c1ecc781f1d4e935",
+    "supportedDerivedOperations": [
+      "join_nonempty",
+      "join_parallel_lines"
+    ]
+  },
+  "generatorSource": {
+    "sourceCommit": null,
+    "sourceCommitPending": true,
+    "pinningProcedure": "pin the immutable AI and source sidecars first, then update manifest.json only"
+  },
+  "releaseEligible": false,
+  "notes": [
+    "This successor keeps the predecessor artwork and changes only exact target identity or source-authored contracts required by the checked-in runtime.",
+    "No common API, Worker, Illustrator runtime, schema, upload, database, or activation change was performed.",
+    "DEV VM build, API/Worker/Illustrator E2E, VM font evidence, and same-version user approval remain pending."
+  ]
+}

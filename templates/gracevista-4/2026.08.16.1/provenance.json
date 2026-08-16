@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-4",
+  "version": "2026.08.16.1",
+  "sourceAsset": {
+    "relativePath": "templates/gracevista-4/2026.07.22.1/base_templete.ai",
+    "sha256": "97a881dfef377e34c82b5ae1f5fea56b52261a375932e5ab47ed57989de01780",
+    "sizeBytes": 30891803
+  },
+  "originalSourceAsset": {
+    "relativePath": "テンプレート/グレイビスタ/グレイスビスタ_デザイン (4).ai",
+    "sha256": "a448a323472d41bc55f6b4bff68aa8b97dc3f45687bad9350e02c593c0e76b29",
+    "sizeBytes": 30994187
+  },
+  "previousBundle": {
+    "version": "2026.07.22.1",
+    "provenanceSha256": "9939e41b6d42548f6db528529cd31daff12556e5f6bf650d1d081c8be945b374"
+  },
+  "conversion": {
+    "mode": "versioned-partial-canonical-runtime-contract-sidecar-repair",
+    "resultBaseAiSha256": "0426cfbf9f69eee6a67db1b3882b006c0757c4ed0ea8f49e30bf4ea40b830f9e",
+    "baseAiByteIdenticalToPreviousVersion": true,
+    "repairs": [
+      "replaced the unsupported renovation-summary operation with join_nonempty and a U+001F separator",
+      "completed the multiline renovation-summary normalization policy with fail-closed validation",
+      "station_nameとprimary_access_timeを重なり削除から保護"
+    ],
+    "remainingRuntimeContractFailures": [
+      "bus ride time, bus stop name, and bus-stop walking time require an approved access extension",
+      "life_information_full requires an approved line-interleave capability or an AI two-frame redesign"
+    ]
+  },
+  "runtimeEvidence": {
+    "residentialFlyerCommit": "14f2ae899df84334eb4d863a478ce13e0bbb67ae",
+    "canonicalAdapterSha256": "4c8a12e9fa7bb921fbcd0eb3474feaabcb9600008611200bcc21d983649c5359",
+    "supportedDerivedOperation": "join_nonempty"
+  },
+  "generatorSource": {
+    "workingTreeHead": "fe1d74ec97b991ad55df726f209a5005b6227783",
+    "sourceCommit": null,
+    "worktreeClean": false
+  },
+  "releaseEligible": false,
+  "notes": [
+    "The AI is byte-identical to 2026.07.22.1; this version repairs only executable sidecar semantics.",
+    "Bus and life-information operations remain unsupported, so the bundle is still runtime-contract-failed.",
+    "No common API, Worker, Illustrator runtime, schema, upload, database, or activation change was performed.",
+    "Local same-content source-parity validation reached 300dpi AE=0; VM intake and human visual approval remain pending."
+  ]
+}

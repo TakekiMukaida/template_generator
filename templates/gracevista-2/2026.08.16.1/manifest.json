@@ -1,0 +1,84 @@
+{
+  "templateId": "gracevista-2",
+  "version": "2026.08.16.1",
+  "sourceVersion": "gracevista-2/2026.07.25.1@05a053a6a43bef9064ae9ba276d4fa469a1558038918de9e049ef5b070364c1e",
+  "sourceCommit": "8fff388437492e157bf6c157d9b89f5aeeb5124e",
+  "schemaVersion": 1,
+  "requiredExporterProfile": "named-contract-v2",
+  "files": {
+    "base_templete.ai": "49c3dec79ec8df844a3d04e801407ec80cd9195bb5b674d757fb40f0ea8c3f97",
+    "text_layout_policy.config.json": "15efe59a3de973fbf2716d51bb97654f0341e9b5d9a7b2b2a1bc574b7059cb30",
+    "image_replace.config.json": "14d1e801e41044e756f8641258c40ee317ce99af60962574950ca677cc1547cf",
+    "thumbnail.jpg": "d9d9e1639599201151fb0a68e42dd328dd61ef31e99b8ef76eae9b485a72a261"
+  },
+  "sidecarFiles": {
+    "canonical_render_contract.json": "209bb9341d6a9816dabadbdf77e558d74529284d553035f188ea5927c2efb276",
+    "image_layer_contract.json": "d9017fa0b1b5127fe923459fb1f52e6ead238d17503065632e0a917311e2449d",
+    "fixed_equipment_layer_contract.json": "ce6b9f6a85db513a5b12cec972e6b2806c99477e5442012ef568a33f294d7f5f",
+    "equipment_slot_contract.json": "31922f1eea98750f7688ebd2d0cfe85cc22028e8eb1b947a7fe95015f11005d4",
+    "provenance.json": "52d56b99a54f93d04c0e876d584a5219b5912edc632fda3c8d732c0312be7777",
+    "release-notes.md": "4552c1615d469861509d1ed14d143ae85ca86965380daef7c070cb95a35bb2f8"
+  },
+  "sourceAssetProvenance": {
+    "sourceAi": "templates/gracevista-2/2026.07.25.1/base_templete.ai",
+    "sourceAiSha256": "05a053a6a43bef9064ae9ba276d4fa469a1558038918de9e049ef5b070364c1e",
+    "originalSourceAi": "テンプレート/グレイビスタ/グレイスビスタ_デザイン (2).ai",
+    "originalSourceAiSha256": "7dd73ce80dc7a92fa53001ed3a1b0fd01c67bb6eafc338cd27fee213f53df382",
+    "copyMode": "source-reference-photo-stack-and-text-geometry-parity-repair"
+  },
+  "previousBundle": {
+    "version": "2026.07.25.1",
+    "baseAiSha256": "05a053a6a43bef9064ae9ba276d4fa469a1558038918de9e049ef5b070364c1e"
+  },
+  "contract": {
+    "canonicalLogicalFields": 18,
+    "physicalNamedTextFrames": 18,
+    "propertyVersionPhysicalTarget": false,
+    "walkingTimePhysicalTarget": false,
+    "busAccessExtensionTextFrames": 3,
+    "photoSlots": 2,
+    "photoForegroundCaptions": 2,
+    "photoForegroundShapes": 5,
+    "planSlots": 1,
+    "equipmentComponents": 12,
+    "equipmentNamedSlots": 28,
+    "fixedEquipmentLayer": "改修済み設備",
+    "fixedForegroundLiveTextLayer": "固定前景文字_背景保護",
+    "imageCaptionLayer": "画像キャプション",
+    "imageForegroundShapeLayer": "画像前景図形",
+    "debugBoundsVisible": false,
+    "debugBoundsPrintable": false,
+    "sourceTextFrameResolution": "exact_name_and_layer_only",
+    "spatialFallback": false
+  },
+  "localValidation": {
+    "staticStructure": "pass",
+    "strictLayers": "pass",
+    "sourceParity": "pass",
+    "layoutGeometryParity": "pass",
+    "runtimeSourceReference": "pass",
+    "runtimeTextFit": "18/18",
+    "runtimeWarnings": 0,
+    "runtimeErrors": 0,
+    "visualDiffDpi": 300,
+    "visualDiffEquipmentExcluded": true,
+    "visualDiffThreshold": "2%",
+    "visualDiffChangedPixels": 9795,
+    "visualDiffChangedRatio": 0.00112543
+  },
+  "releaseEligibility": false,
+  "releaseReady": false,
+  "releaseApproved": false,
+  "userVisualReviewApproved": false,
+  "activationPerformed": false,
+  "vmValidationStatus": "pending",
+  "releaseState": "LOCAL_SOURCE_PARITY_PASS_VM_PENDING",
+  "knownGateFailures": [
+    "The candidate bundle is not present in the recorded clean generator source commit",
+    "API/Worker/Illustrator VM E2E and runtime content fixtures have not been completed for this AI SHA-256",
+    "VM font evidence has not been captured for this version",
+    "The template-local bus_access_v1 extension passes local Illustrator injection but the common API adapter does not yet construct its three physical values",
+    "Human visual approval has not been completed"
+  ],
+  "allowedNextStep": "review the 300dpi original/generated/white-difference evidence, then run this immutable local candidate through named-contract-v2 VM intake without uploading or activating it"
+}

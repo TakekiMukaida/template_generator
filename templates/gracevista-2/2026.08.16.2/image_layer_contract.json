@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-2",
+  "version": "2026.08.16.2",
+  "layer": "画像",
+  "resolution": "exact_name_and_layer_only",
+  "duplicateTargetBehavior": "hard_error",
+  "foregroundCaptions": {
+    "layer": "画像キャプション",
+    "mustBeAboveLayer": "画像",
+    "resolution": "exact_name_and_layer_only",
+    "items": [
+      {
+        "name": "img_exterior__caption_label",
+        "slot": "img_exterior",
+        "contents": "外観",
+        "fixed": true
+      },
+      {
+        "name": "img_living__caption_label",
+        "slot": "img_living",
+        "contents": "※当社施工例\r　　  リビング",
+        "fixed": true
+      }
+    ]
+  },
+  "foregroundShapes": {
+    "layer": "画像前景図形",
+    "mustBeAboveLayer": "画像",
+    "mustBeBelowLayer": "テキスト",
+    "items": [
+      "access_circle_fixed",
+      "after_service_text_fixed",
+      "after_service_frame_fixed",
+      "room_title_rule_fixed",
+      "top_left_logo_fixed"
+    ]
+  },
+  "slots": [
+    {
+      "name": "img_exterior",
+      "groupPath": "画像/img_exterior",
+      "placeholderName": "img_exterior__placeholder",
+      "clipName": "img_exterior__clip",
+      "requiredCounts": {
+        "ancestorGroup": 1,
+        "placeholderRaster": 1,
+        "clippingPath": 1
+      }
+    },
+    {
+      "name": "img_living",
+      "groupPath": "画像/img_living",
+      "placeholderName": "img_living__placeholder",
+      "clipName": "img_living__clip",
+      "requiredCounts": {
+        "ancestorGroup": 1,
+        "placeholderRaster": 1,
+        "clippingPath": 1
+      }
+    }
+  ]
+}

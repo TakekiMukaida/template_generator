@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "templateId": "gracevista-2",
+  "version": "2026.08.16.1",
+  "sourceAsset": {
+    "relativePath": "templates/gracevista-2/2026.07.25.1/base_templete.ai",
+    "sha256": "05a053a6a43bef9064ae9ba276d4fa469a1558038918de9e049ef5b070364c1e",
+    "sizeBytes": 60841284
+  },
+  "originalSourceAsset": {
+    "relativePath": "テンプレート/グレイビスタ/グレイスビスタ_デザイン (2).ai",
+    "sha256": "7dd73ce80dc7a92fa53001ed3a1b0fd01c67bb6eafc338cd27fee213f53df382",
+    "sizeBytes": 60925075
+  },
+  "previousBundle": {
+    "version": "2026.07.25.1",
+    "baseAiSha256": "05a053a6a43bef9064ae9ba276d4fa469a1558038918de9e049ef5b070364c1e"
+  },
+  "conversion": {
+    "mode": "source-reference-photo-stack-and-text-geometry-parity-repair",
+    "stages": [
+      {
+        "script": {
+          "path": "work/gracevista-2-2026.07.25.2/repair/repair_visual_parity.jsx",
+          "sha256": "a438b12c0eb81312f706a759160f77945393b077108fd7c6964cb2797ddf3694"
+        },
+        "report": {
+          "path": "work/gracevista-2-2026.07.25.2/output/repair-report.json",
+          "sha256": "544ebd29dfc22dd2da9386ce4305c42eb7c8f582e11cfd00a1f3c2062cb64f80"
+        }
+      },
+      {
+        "script": {
+          "path": "work/gracevista-2-2026.07.25.2/repair/fine_tune_source_parity.jsx",
+          "sha256": "aef7b4dd2df34d967615c62ecd380d17af2ca9fd6ce8f3d0ad8e93ec8fc3dedd"
+        },
+        "report": {
+          "path": "work/gracevista-2-2026.07.25.2/output/fine-tune-report.json",
+          "sha256": "3c91f2b68f900239509e664c1c94a3c7a94f493f453b06d61c8d80133fc2819d"
+        }
+      }
+    ],
+    "resultBaseAiSha256": "49c3dec79ec8df844a3d04e801407ec80cd9195bb5b674d757fb40f0ea8c3f97",
+    "resultBaseAiBytes": 60845437,
+    "repairs": [
+      "The source photo clipping groups remained at their original geometry.",
+      "The source access circle, AFTER SERVICE objects, room-title rule, and top-left logo were moved above the replaceable photo layer without geometry changes.",
+      "The source bus ride time, bus-stop name, and bus-stop walking time were restored as three exact-named physical TextFrames.",
+      "The incorrect physical walking_time frame was removed because the source 停歩4分 is bus-stop walking time, not station walking time.",
+      "room_name and room_number were shifted by +1.836pt and -0.219pt so every title glyph outline matches the original source within 0.002pt.",
+      "The fixed 駅 and +2WIC suffixes were restored as exact source live text on 固定前景文字_背景保護 and survived runtime cleanup unchanged.",
+      "改修済み設備 was intentionally left unchanged.",
+      "元TextFrameの最終表示を再正規化せず同一内容で検証",
+      "生活情報の中黒リーダーを元TextFrameから保持"
+    ]
+  },
+  "runtimeEvidence": {
+    "residentialFlyerCommit": "88c0669da7f13ceb6eed2fe9326b6d93512fb73a",
+    "branch": "codex/normal-03-final-20260720",
+    "worktreeClean": true,
+    "illustratorRuntime": {
+      "path": "../residential-flyer/packages/backend/illustrator/dist/inject_content_to_final_output.jsx",
+      "sha256": "7d3c497b9a38f579d5f23b63ad8b982ddf69d2261a179620f7d896baa1345a9a"
+    },
+    "runtimeConfig": {
+      "path": "work/gracevista-2-2026.07.25.2/source-reference-runtime/inject_content_to_final_output.config.json",
+      "sha256": "db997f081162caae889989ca43d914c80ae5b330ddf75c9d7f0ef55d1a6db1f0"
+    },
+    "sourceReferenceOutput": {
+      "aiSha256": "93c4d25e804421a92c47b712171d6080c58f45fe0eb5a07add1f2f3deb961676",
+      "pdfSha256": "4cc4a0714bcfcb929259587946a9c87a28eaa2ea74f801d2fc8edb3336a420a8",
+      "adjustedTextBoundsSha256": "63f4f401319d3d44e3d2776ccd3a3b0f112165c8a268e3e8340a940aad29ef77",
+      "physicalTextTargets": 18,
+      "fitPass": 18,
+      "warnings": 0,
+      "errors": 0
+    }
+  },
+  "auditEvidence": {
+    "sourceParity": {
+      "status": "pass",
+      "path": "work/gracevista-2-2026.07.25.2/audit/candidate-visual-parity-contract.json",
+      "sha256": "f1b6c4281adfb41df4fe550ee9dc40bdd505106046b4f5758874a9a200c723c5"
+    },
+    "strictStructure": {
+      "status": "pass",
+      "path": "work/gracevista-2-2026.07.25.2/audit/strict-structure.json",
+      "sha256": "9573d8a423961524ef0124038e7536af9982ac49f65bfc829c6908f67ca59ed1"
+    },
+    "strictLayers": {
+      "status": "pass",
+      "path": "work/gracevista-2-2026.07.25.2/audit/strict-layer-state.json",
+      "sha256": "9f9ce305880f32eba811420e5806eb35d0e841c2216acc7753c31908790d1c82"
+    },
+    "layoutGeometryParity": {
+      "status": "pass",
+      "path": "work/gracevista-2-2026.07.25.2/audit/layout-geometry-parity.json",
+      "sha256": "4647a84e760f7401e3f26e2a713c57235edab194f2fdd8f2343da849b55c7c6c"
+    },
+    "visualComparison": {
+      "status": "pass_with_declared_exclusion",
+      "path": "work/gracevista-2-2026.07.25.2/visual-vs-original-source/comparison-report.json",
+      "sha256": "e40956b44b1a601c903d9bc4a77d985a98544cf2c9ab3bf5db943b99f3ec9a6a",
+      "dpi": 300,
+      "equipmentExcluded": true,
+      "thresholdChangedPixels": 9795,
+      "thresholdChangedRatio": 0.00112543
+    }
+  },
+  "generatorSource": {
+    "workingTreeHead": "8fff388437492e157bf6c157d9b89f5aeeb5124e",
+    "sourceCommit": null,
+    "worktreeClean": false
+  },
+  "releaseEligible": false,
+  "notes": [
+    "The original source and predecessor bundle SHA-256 values did not change.",
+    "Illustrator had zero open documents before and after all final repairs and audits.",
+    "No common API, Worker, Illustrator runtime, schema, upload, database, or activation change was performed.",
+    "The bus-access extension is template-declared and passes the local Illustrator runtime when its three physical values are supplied; the common API adapter does not yet construct these extension values.",
+    "The remaining white difference is confined to thin glyph-edge differences in the runtime-recreated detail AREATEXT; source-matched bounds differ by at most 0.006pt and layout/style checks pass.",
+    "API/Worker/Illustrator VM E2E, VM font evidence, a clean immutable generator commit, and user visual approval remain pending.",
+    "Local same-content source-parity validation reached 300dpi AE=0; VM intake and human visual approval remain pending."
+  ]
+}
